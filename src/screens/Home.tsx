@@ -125,18 +125,18 @@ export default function Home() {
         </button>
       </div>
       <div className="menu">
-        <button className="menu-btn pink" onClick={() => go('/new')}>
-          <span className="menu-emoji">⚔️</span>
+        <button className="menu-btn teal" onClick={() => go('/solo')}>
+          <span className="menu-emoji">🎮</span>
           <span>
-            <strong>Open a game</strong>
-            <small>Anyone on the menu can join you</small>
+            <strong>Solo</strong>
+            <small>Arcade or practice on your own</small>
           </span>
         </button>
-        <button className="menu-btn purple" onClick={() => go('/practice')}>
-          <span className="menu-emoji">🎯</span>
+        <button className="menu-btn pink" onClick={() => go('/new')}>
+          <span className="menu-emoji">🌐</span>
           <span>
-            <strong>Practice</strong>
-            <small>Play any category solo</small>
+            <strong>Online</strong>
+            <small>Open a game: Arcade or Custom</small>
           </span>
         </button>
       </div>
@@ -351,6 +351,7 @@ function OpenGames({ myId }: { myId: string }) {
               <div>
                 <strong>{mine ? 'Your game' : g.host_name}</strong>
                 <small>
+                  {g.settings.mode === 'arcade' ? '🕹️ Arcade · ' : '🎛️ Custom · '}
                   {describeDifficulty(g.settings.difficulty)} · {roundsFor(g.settings.presets ?? 1, g.settings.picks ?? 1)} rounds
                 </small>
               </div>

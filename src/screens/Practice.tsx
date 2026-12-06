@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CATEGORIES, CATEGORY_GROUPS, LEVEL_NAMES } from '../lib/categories';
+import { CATEGORY_GROUPS, LEVEL_NAMES, LEVELS, PICKABLE } from '../lib/categories';
 import { generateRound } from '../lib/generate';
 import { go } from '../lib/router';
 import type { Level, RoundSpec } from '../lib/types';
@@ -51,7 +51,7 @@ export default function Practice() {
       <div className="card">
         <h3>Difficulty</h3>
         <div className="seg">
-          {([1, 2, 3, 4] as Level[]).map((l) => (
+          {LEVELS.map((l) => (
             <button key={l} className={l === level ? 'on' : ''} onClick={() => setLevel(l)}>
               {LEVEL_NAMES[l]}
             </button>
@@ -77,7 +77,7 @@ export default function Practice() {
         <div key={gr.kind}>
           <h3 className="section-title">{gr.title}</h3>
           <div className="cat-grid">
-            {CATEGORIES.filter((c) => c.kind === gr.kind).map((c) => (
+            {PICKABLE.filter((c) => c.kind === gr.kind).map((c) => (
               <CategoryChip key={c.id} id={c.id} onClick={() => start(c.id)} note={busy === c.id ? 'loading…' : undefined} />
             ))}
           </div>

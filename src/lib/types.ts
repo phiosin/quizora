@@ -1,8 +1,8 @@
-export type Level = 1 | 2 | 3 | 4;
+export type Level = 1 | 2 | 3 | 4 | 5 | 6;
 
 export type DifficultySetting =
   | { kind: 'fixed'; level: Level }
-  | { kind: 'rising'; start: 1 | 2 };
+  | { kind: 'rising'; start: 1 | 2 | 3 | 4 };
 
 export interface ChoiceQuestion {
   text: string;
@@ -16,6 +16,7 @@ export type RoundSpec =
       category: string;
       level: Level;
       map: string;
+      region?: string;
       items: string[];
       timeLimit: number;
     }
@@ -23,6 +24,7 @@ export type RoundSpec =
       type: 'choice';
       category: string;
       level: Level;
+      region?: string;
       questions: ChoiceQuestion[];
       perQuestion: number;
     }
@@ -40,6 +42,8 @@ export type RoundSpec =
       category: string;
       level: Level;
       map: string;
+      /** Name of the area the routes are in, e.g. "Hindu Kush". */
+      region?: string;
       puzzles: PathPuzzle[];
       timeLimit: number;
     };
@@ -49,6 +53,10 @@ export interface PathPuzzle {
   to: string;
   /** Guesses allowed (shortest route + spare). */
   guesses: number;
+  /** The task, e.g. "Hannibal sets out from Spain…". */
+  story?: string;
+  /** The story is a real historical journey. */
+  history?: boolean;
 }
 
 export interface ChronoEvent {
@@ -93,7 +101,8 @@ export interface GameRow {
   /** seenAt: last heartbeat (ms) from the host's lobby; 0 once they leave it. */
   /** presets: how many random categories the match starts with (each player then adds one). */
   /** picks: categories each player adds (stored comma-separated in host_veto / guest_veto). */
-  settings: { difficulty: DifficultySetting; seenAt?: number; presets?: number; picks?: number };
+  /** mode: 'arcade' = fixed mix of games with a trivia veto; otherwise the classic pick-your-categories duel. */
+  settings: { difficulty: DifficultySetting; seenAt?: number; presets?: number; picks?: number; mode?: 'arcade' | 'custom' };
   offered: string[];
   host_veto: string | null;
   guest_veto: string | null;

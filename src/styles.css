@@ -533,20 +533,28 @@ input:focus {
   font-size: 14px;
 }
 .level-badge.l1 {
-  background: #2de2c133;
-  color: var(--teal);
+  background: #cd7f3233;
+  color: #e9a66a;
 }
 .level-badge.l2 {
+  background: #c9d1e033;
+  color: #dfe5f0;
+}
+.level-badge.l3 {
   background: #ffd23f33;
   color: var(--yellow);
 }
-.level-badge.l3 {
-  background: #ffa53d33;
-  color: var(--orange);
-}
 .level-badge.l4 {
-  background: #ff475733;
-  color: var(--red);
+  background: #7fe3d633;
+  color: #a6f0e6;
+}
+.level-badge.l5 {
+  background: #8fd3ff33;
+  color: #b5e3ff;
+}
+.level-badge.l6 {
+  background: #ff4f8b33;
+  color: #ff8fb4;
 }
 .how {
   color: var(--muted);
@@ -1741,4 +1749,143 @@ input:focus {
   opacity: 1;
   box-shadow: none;
   cursor: default;
+}
+.path-story {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.35;
+  border-left: 4px solid var(--purple);
+  animation: ev-in 0.35s ease-out;
+}
+.path-story.history {
+  border-left-color: var(--yellow);
+}
+.path-story-tag {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+@media (min-width: 700px) {
+  .path-story {
+    font-size: 17px;
+    padding: 14px 16px;
+  }
+  .path-story-tag {
+    font-size: 13px;
+  }
+}
+@media (max-width: 899px) {
+  /* Phones/portrait tablets: keep the story short so the map keeps its room */
+  .path-story {
+    order: -1;
+  }
+}
+
+/* ---------- Levels, arcade, mode pick ---------- */
+.level-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.level-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  padding: 12px;
+  border-radius: 16px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  position: relative;
+}
+.level-tile strong {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 18px;
+}
+.level-tile small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.25;
+}
+.level-icon {
+  font-size: 26px;
+}
+.level-best {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--yellow);
+}
+.level-tile.on {
+  border-color: var(--teal);
+  background: #2de2c11a;
+}
+.level-tile.l1.on { border-color: #e9a66a; background: #cd7f321f; }
+.level-tile.l2.on { border-color: #dfe5f0; background: #c9d1e01f; }
+.level-tile.l3.on { border-color: var(--yellow); background: #ffd23f1f; }
+.level-tile.l4.on { border-color: #a6f0e6; background: #7fe3d61f; }
+.level-tile.l5.on { border-color: #b5e3ff; background: #8fd3ff1f; }
+.level-tile.l6.on { border-color: #ff8fb4; background: #ff4f8b1f; }
+.veto-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0;
+}
+.mode-pick {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.mode-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  padding: 14px 10px;
+  border-radius: 18px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+}
+.mode-tile strong {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 20px;
+}
+.mode-tile small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.mode-tile.on {
+  border-color: var(--pink);
+  background: #ff4f8b1f;
+}
+.intro-region {
+  font-weight: 800;
+  color: var(--teal);
+}
+.new-best {
+  margin-top: 6px;
+  font-weight: 800;
+  color: var(--yellow);
+  font-size: 18px;
+}
+@media (min-width: 700px) {
+  .level-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .veto-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }

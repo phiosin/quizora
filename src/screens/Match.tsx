@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { backend } from '../lib/backend';
-import { CATEGORIES, CATEGORY_GROUPS, catById, describeDifficulty, LEVEL_NAMES, levelForRound, roundsFor } from '../lib/categories';
+import { PICKABLE, CATEGORY_GROUPS, catById, describeDifficulty, LEVEL_NAMES, levelForRound, roundsFor } from '../lib/categories';
 import { shareLink } from '../lib/codes';
 import { generateRound } from '../lib/generate';
 import { getProfile, rememberGame } from '../lib/profile';
@@ -10,6 +10,8 @@ import type { GameRow, RoundSpec } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
 import BoatRace from '../components/BoatRace';
 import { cannotJoin } from '../lib/limits';
+import { buildArcade } from '../lib/arcade';
+import { VetoPicker } from './Arcade';
 import { Logo, NameCard } from './Home';
 import { matchStatus, total } from './matchStatus';
 import { CategoryChip } from './NewMatch';
@@ -94,6 +96,7 @@ export default function Match({ code }: { code: string }) {
         </Shell>
       );
     if (!bothReady) return <RulesScreen g={g} refresh={refresh} />;
+    if (isArcade(g)) return <ArcadeVeto g={g} refresh={refresh} />;
     return <PickPhase g={g} refresh={refresh} />;
   }
   return <Scoreboard g={g} />;
@@ -256,9 +259,10 @@ function JoinView({ g, onJoined }: { g: GameRow; onJoined: () => Promise<void> }
   return (
     <Shell>
       <div className="card center">
-        <div className="intro-emoji">⚔️</div>
+        <div className="intro-emoji">{isArcade(g) ? '🕹️' : '⚔️'}</div>
         <h2>{g.host_name} challenges you!</h2>
         <p className="muted">
+          {isArcade(g) ? 'Arcade · ' : ''}
           {describeDifficulty(g.settings.difficulty)} · {roundCount(g)} rounds
         </p>
       </div>
@@ -320,6 +324,12 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
       <div className="card rules">
         <h3>How this duel works</h3>
         <ol>
+          {isArcade(g) ? (
+            <li>
+              <strong>Arcade:</strong> a Chrono order, a Border Hop, a trivia mix and one more geography game, in
+              random order. First you each strike one trivia category you don't want ({PICK_SECONDS} seconds).
+            </li>
+          ) : (
           <li>
             <strong>Pick:</strong>{' '}
             {g.offered.length === 0
@@ -327,6 +337,7 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
               : `the match starts with ${g.offered.length === 1 ? '1 random category' : `${g.offered.length} random categories`}. Then ${g.host_name} adds one of their choice, then ${g.guest_name}.`}{' '}
             {PICK_SECONDS} seconds per pick, or a random one is added.
           </li>
+          )}
           <li>
             <strong>{roundCount(g)} rounds</strong> · {describeDifficulty(g.settings.difficulty)}. Both of you get
             exactly the same questions.
@@ -340,6 +351,10 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
           </li>
           <li>
             <strong>Quizzes:</strong> faster right answers score more.
+          </li>
+          <li>
+            <strong>Chrono order:</strong> drag events onto the timeline. <strong>Border Hop:</strong> name the countries
+            that join two countries over land.
           </li>
           <li>You only see your opponent's score for a round after playing it yourself. Most points wins!</li>
         </ol>
@@ -371,7 +386,8 @@ const pickRandom = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 /** A player's picks, stored comma-separated in host_veto / guest_veto. */
 const picksOf = (v: string | null) => (v ? v.split(',').filter(Boolean) : []);
 const picksEach = (g: GameRow) => g.settings.picks ?? 1;
-const roundCount = (g: GameRow) => roundsFor(g.offered.length, picksEach(g));
+const roundCount = (g: GameRow) => roundsFor(g.settings.presets ?? g.offered.length, picksEach(g));
+export const isArcade = (g: GameRow) => g.settings.mode === 'arcade';
 /** Whose turn it is: host and guest alternate, host first. */
 function pickTurn(g: GameRow): 'host' | 'guest' | null {
   const h = picksOf(g.host_veto).length;
@@ -401,7 +417,7 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
   const myTurn = turn !== null && turn === role;
   const turnName = turn === 'host' ? g.host_name : g.guest_name;
   const chosen = matchCategories(g);
-  const available = CATEGORIES.filter((c) => !chosen.includes(c.id)).map((c) => c.id);
+  const available = PICKABLE.filter((c) => !chosen.includes(c.id)).map((c) => c.id);
   const totalRounds = roundCount(g);
   const [sending, setSending] = useState(false);
   const [genErr, setGenErr] = useState('');
@@ -715,6 +731,126 @@ function Scoreboard({ g }: { g: GameRow }) {
       )}
       {spectator && <p className="muted center">This duel already has two players. You're watching.</p>}
       <p className="muted center small">Code: {g.id}</p>
+    </Shell>
+  );
+}
+
+/** Arcade: both players strike one trivia category at the same time, then the rounds are built. */
+function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }) {
+  const me = getProfile();
+  const { role, opponent } = matchStatus(g, me.id);
+  const mine = role === 'host' ? g.host_veto : role === 'guest' ? g.guest_veto : null;
+  const theirs = role === 'host' ? g.guest_veto : g.host_veto;
+  const [choice, setChoice] = useState<string | null>(null);
+  const [sending, setSending] = useState(false);
+  const [genErr, setGenErr] = useState('');
+  const both = g.host_veto !== null && g.guest_veto !== null;
+  const level = levelForRound(g.settings.difficulty, 0, 1);
+
+  const send = async (who: 'host' | 'guest', value: string) => {
+    if (sending) return;
+    setSending(true);
+    try {
+      await backend.setPicks(g.id, who, value, null);
+      await refresh();
+    } finally {
+      setSending(false);
+    }
+  };
+
+  // My strike: PICK_SECONDS, then whatever is selected (or nothing). Opponent away: strike nothing for them.
+  const left = useCountdown(
+    PICK_SECONDS + AWAY_GRACE,
+    !both && role !== 'none' && !sending,
+    () => {
+      if (role === 'none') return;
+      const other = role === 'host' ? 'guest' : 'host';
+      if (theirs === null) void send(other, 'none');
+    },
+    'arcade-veto',
+  );
+  const myLeft = Math.max(0, Math.ceil(left - AWAY_GRACE));
+  useEffect(() => {
+    if (mine === null && myLeft === 0 && role !== 'none') void send(role, choice ?? 'none');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [myLeft === 0]);
+  useEffect(() => {
+    if (role !== 'none') sfx.yourTurn();
+  }, [role]);
+
+  // Both struck: build the rounds. The guest does it right away; the host steps in if that stalls.
+  useEffect(() => {
+    if (!both || g.rounds || role === 'none') return;
+    let cancelled = false;
+    const build = async () => {
+      try {
+        const vetoed = [g.host_veto, g.guest_veto].filter((v): v is string => !!v && v !== 'none');
+        const rounds = await buildArcade(level, vetoed);
+        if (cancelled) return;
+        await backend.setRounds(g.id, rounds);
+        sfx.start();
+        await refresh();
+      } catch (e) {
+        if (!cancelled) setGenErr(String((e as Error).message));
+      }
+    };
+    const t = setTimeout(build, role === 'guest' ? 0 : 6000);
+    return () => {
+      cancelled = true;
+      clearTimeout(t);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [both, g.rounds, role, genErr === '']);
+
+  const label = (v: string | null) => (v === null ? '…' : v === 'none' ? 'nothing' : catById(v).name);
+
+  return (
+    <Shell>
+      <div className="card">
+        <Players g={g} />
+      </div>
+      {both ? (
+        <div className="card center">
+          <div className="intro-emoji">🎲</div>
+          <h3>Building your arcade game…</h3>
+          <p className="muted small">
+            You struck <strong>{label(mine)}</strong>, {opponent} struck <strong>{label(theirs)}</strong>.
+          </p>
+          {genErr && (
+            <>
+              <p className="error">{genErr}</p>
+              <button className="btn primary" onClick={() => setGenErr('')}>
+                Try again
+              </button>
+            </>
+          )}
+        </div>
+      ) : (
+        <div className={`card veto-card ${mine === null ? 'mine' : ''}`}>
+          <div className="veto-head">
+            <h3>{mine === null ? 'Strike a trivia category' : `Waiting for ${opponent}…`}</h3>
+            <span className={`veto-timer ${myLeft <= 3 ? 'low' : ''}`}>{myLeft}s</span>
+          </div>
+          <div className="veto-bar">
+            <div style={{ width: `${(Math.min(myLeft, PICK_SECONDS) / PICK_SECONDS) * 100}%` }} />
+          </div>
+          {mine === null ? (
+            <>
+              <p className="muted small">
+                One round is a trivia mix. Strike the category you're worst at: no questions will come from it (for both of you).
+              </p>
+              <VetoPicker value={choice} onChange={setChoice} disabled={sending} />
+              <button className="btn primary wide" disabled={sending} onClick={() => void send(role as 'host' | 'guest', choice ?? 'none')}>
+                {choice ? `Strike ${catById(choice).name}` : 'Strike nothing'}
+              </button>
+            </>
+          ) : (
+            <p className="muted center">
+              You struck <strong>{label(mine)}</strong>. {opponent} is choosing{theirs !== null ? '' : '…'}
+            </p>
+          )}
+        </div>
+      )}
     </Shell>
   );
 }

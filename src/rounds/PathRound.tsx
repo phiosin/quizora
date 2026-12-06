@@ -233,6 +233,12 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
         </div>
 
         <div className="path-panel">
+          {pz.story && (
+            <div key={pi} className={`path-story ${pz.history ? 'history' : ''}`}>
+              <span className="path-story-tag">{pz.history ? '📜 From history' : '🎲 Mission'}</span>
+              {pz.story}
+            </div>
+          )}
           <div className="path-goal">
             <span className="path-end">{name(pz.from)}</span>
             <span className="path-arrow">→</span>

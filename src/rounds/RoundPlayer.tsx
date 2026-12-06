@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { catById, LEVEL_NAMES } from '../lib/categories';
+import { catById, LEVEL_ICONS, LEVEL_NAMES } from '../lib/categories';
 import { loadChrono, loadMap } from '../lib/generate';
 import type { ChronoEvent, MapData, RoundResult, RoundSpec } from '../lib/types';
 import { sfx } from '../lib/sound';
@@ -66,7 +66,10 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
           {title && <div className="muted">{title}</div>}
           <div className="intro-emoji">{cat.emoji}</div>
           <h2>{cat.name}</h2>
-          <div className={`level-badge l${spec.level}`}>{LEVEL_NAMES[spec.level]}</div>
+          <div className={`level-badge l${spec.level}`}>
+            {LEVEL_ICONS[spec.level]} {LEVEL_NAMES[spec.level]}
+          </div>
+          {'region' in spec && spec.region && <div className="intro-region">📍 {spec.region}</div>}
           <p className="how">
             <strong>{headline(spec, map)}</strong>
             <br />

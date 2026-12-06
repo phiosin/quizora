@@ -1,17 +1,20 @@
 import { useState } from 'react';
 import { backend } from '../lib/backend';
-import { catById, FORMATS, LEVEL_NAMES, randomPresets, roundsFor } from '../lib/categories';
+import { catById, FORMATS, LEVEL_ICONS, LEVEL_NAMES, LEVELS, randomPresets, roundsFor } from '../lib/categories';
 import { newCode } from '../lib/codes';
 import { getProfile, rememberGame } from '../lib/profile';
 import { go } from '../lib/router';
 import type { DifficultySetting, Level } from '../lib/types';
+import { ARCADE_ROUNDS } from '../lib/arcade';
+import { LevelPicker } from './Arcade';
 import { cannotOpen } from '../lib/limits';
 import { Logo } from './Home';
 
 export const DIFFICULTY_OPTIONS: { label: string; value: DifficultySetting }[] = [
-  ...([1, 2, 3, 4] as Level[]).map((l) => ({ label: LEVEL_NAMES[l], value: { kind: 'fixed', level: l } as DifficultySetting })),
-  { label: 'Rising ↗ Easy→Hard', value: { kind: 'rising', start: 1 } },
-  { label: 'Rising ↗ Medium→Very hard', value: { kind: 'rising', start: 2 } },
+  ...LEVELS.map((l) => ({ label: `${LEVEL_ICONS[l]} ${LEVEL_NAMES[l]}`, value: { kind: 'fixed', level: l } as DifficultySetting })),
+  { label: 'Rising ↗ Bronze→Gold', value: { kind: 'rising', start: 1 } },
+  { label: 'Rising ↗ Gold→Diamond', value: { kind: 'rising', start: 3 } },
+  { label: 'Rising ↗ Platinum→Champion', value: { kind: 'rising', start: 4 } },
 ];
 
 export function CategoryChip({ id, vetoed, onClick, note }: { id: string; vetoed?: boolean; onClick?: () => void; note?: string }) {
@@ -27,6 +30,8 @@ export function CategoryChip({ id, vetoed, onClick, note }: { id: string; vetoed
 }
 
 export default function NewMatch() {
+  const [mode, setMode] = useState<'arcade' | 'custom'>('arcade');
+  const [level, setLevel] = useState<Level>(1);
   const [diff, setDiff] = useState(0);
   const [format, setFormat] = useState(FORMATS[0]);
   const [offer, setOffer] = useState(() => randomPresets(FORMATS[0].presets));
@@ -53,8 +58,11 @@ export default function NewMatch() {
           host_name: p.name || 'Player',
           guest_id: null,
           guest_name: null,
-          settings: { difficulty: DIFFICULTY_OPTIONS[diff].value, seenAt: Date.now(), presets: format.presets, picks: format.picks },
-          offered: offer,
+          settings:
+            mode === 'arcade'
+              ? { mode, difficulty: { kind: 'fixed', level }, seenAt: Date.now(), presets: ARCADE_ROUNDS, picks: 0 }
+              : { mode, difficulty: DIFFICULTY_OPTIONS[diff].value, seenAt: Date.now(), presets: format.presets, picks: format.picks },
+          offered: mode === 'arcade' ? [] : offer,
           host_veto: null,
           guest_veto: null,
           rounds: null,
@@ -77,8 +85,29 @@ export default function NewMatch() {
       <button className="back" onClick={() => go('/')}>
         ← Back
       </button>
-      <h2>New duel</h2>
+      <h2>Online game</h2>
+      <p className="muted small">Your game shows up under Open games for everyone. The first to join plays you.</p>
 
+      <div className="mode-pick">
+        <button className={`mode-tile ${mode === 'arcade' ? 'on' : ''}`} onClick={() => setMode('arcade')}>
+          <span className="menu-emoji">🕹️</span>
+          <strong>Arcade</strong>
+          <small>A random mix of {ARCADE_ROUNDS} games. Just pick a level.</small>
+        </button>
+        <button className={`mode-tile ${mode === 'custom' ? 'on' : ''}`} onClick={() => setMode('custom')}>
+          <span className="menu-emoji">🎛️</span>
+          <strong>Custom</strong>
+          <small>You and your opponent pick the categories.</small>
+        </button>
+      </div>
+
+      {mode === 'arcade' ? (
+        <div className="card">
+          <h3>Level</h3>
+          <LevelPicker value={level} onChange={setLevel} />
+        </div>
+      ) : (
+      <>
       <div className="card">
         <h3>1 · Length</h3>
         <div className="seg">
@@ -138,6 +167,8 @@ export default function NewMatch() {
           ))}
         </div>
       </div>
+      )}
+      </>
       )}
 
       {err && <p className="error">{err}</p>}
