@@ -1,5 +1,6 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import type { GameRow, Player, Results, RoundSpec } from './types';
+import { t } from './i18n';
 
 export interface Backend {
   mode: 'online' | 'local';
@@ -207,7 +208,7 @@ function localBackend(): Backend {
     mode: 'local',
     async createGame(g) {
       const db = all();
-      if (db[g.id]) throw new Error('Code already in use');
+      if (db[g.id]) throw new Error(t('Code already in use'));
       db[g.id] = { ...g, created_at: new Date().toISOString() };
       save(db);
     },

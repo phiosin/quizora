@@ -1,9 +1,9 @@
-import { CATEGORIES, shuffle } from './categories';
-import { generateRound, triviaMixRound } from './generate';
+import { CATEGORIES, catById, shuffle } from './categories';
+import { generateRound, loadChrono, triviaMixRound } from './generate';
 import type { Level, RoundResult, RoundSpec } from './types';
 
-/** Trivia categories players can veto before an arcade game. */
-export const TRIVIA_CATS = CATEGORIES.filter((c) => c.kind === 'trivia' && c.trivia);
+/** Trivia themes players can veto before an arcade game, or pick as the arcade's theme. */
+export const TRIVIA_CATS = CATEGORIES.filter((c) => c.kind === 'trivia' && c.trivia && !c.hidden);
 
 /** Rounds in an arcade game. */
 export const ARCADE_ROUNDS = 4;
@@ -11,13 +11,27 @@ export const ARCADE_ROUNDS = 4;
 /** The fourth round: one geography game, picked at random (countries and capitals more often). */
 const OTHERS = ['map', 'map', 'cap-world', 'cap-world', 'map-us', 'map-rivers'];
 
-/** One Chrono order, one Border Hop, a trivia mix without the vetoed categories, and one geography round, shuffled. */
-export async function buildArcade(level: Level, vetoed: string[]): Promise<RoundSpec[]> {
+/** Timeline for a theme: its own event set when there are enough events, else the world one. */
+async function chronoFor(theme: string | undefined): Promise<string> {
+  if (!theme || theme === 'history') return 'chr-world';
+  const id = `chr-${theme}`;
+  if (!CATEGORIES.some((c) => c.id === id)) return 'chr-world';
+  const events = await loadChrono();
+  return events.filter((e) => e.set === catById(id).chrono).length >= 20 ? id : 'chr-world';
+}
+
+/**
+ * One Chrono order, one Border Hop, a trivia round and one geography round, shuffled.
+ * Mixed: the trivia is a mix without the vetoed themes. Themed (a trivia slug like "gaming"):
+ * trivia, timeline and Border Hop missions all lean into the theme.
+ */
+export async function buildArcade(level: Level, vetoed: string[], theme?: string): Promise<RoundSpec[]> {
   const other = OTHERS[Math.floor(Math.random() * OTHERS.length)];
+  const themeCat = theme ? TRIVIA_CATS.find((c) => c.trivia === theme) : undefined;
   const rounds = await Promise.all([
-    generateRound('chr-world', level),
-    generateRound('path', level),
-    triviaMixRound(vetoed, level),
+    chronoFor(themeCat?.trivia).then((id) => generateRound(id, level)),
+    generateRound('path', level, undefined, themeCat?.trivia),
+    themeCat ? generateRound(themeCat.id, level) : triviaMixRound(vetoed, level),
     generateRound(other, level),
   ]);
   return shuffle(rounds);
@@ -27,6 +41,8 @@ export async function buildArcade(level: Level, vetoed: string[]): Promise<Round
 export interface SoloRun {
   level: Level;
   vetoed: string | null;
+  /** Theme (trivia slug); none = mixed. */
+  theme?: string;
   rounds: RoundSpec[];
   results: (RoundResult | null)[];
   startedAt: number;

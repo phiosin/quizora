@@ -1,0 +1,211 @@
+# Arts, part 2: painting, sculpture, architecture, literature, classical music, theatre
+1 Which tool does a sculptor use with a hammer to carve stone? | Chisel | Brush | Pen | Needle
+  Welches Werkzeug benutzt ein Bildhauer mit dem Hammer, um Stein zu bearbeiten? | Meißel | Pinsel | Feder | Nadel
+  ¿Qué herramienta usa un escultor con el martillo para tallar piedra? | Cincel | Pincel | Pluma | Aguja
+1 Which composer wrote "Für Elise"? | Ludwig van Beethoven | Wolfgang Amadeus Mozart | Johann Sebastian Bach | Frédéric Chopin
+  Welcher Komponist schrieb "Für Elise"?
+  ¿Qué compositor escribió "Para Elisa"?
+1 Which famous composer was a child prodigy from Salzburg? | Wolfgang Amadeus Mozart | Joseph Haydn | Franz Schubert | Johann Strauss
+  Welcher berühmte Komponist war ein Wunderkind aus Salzburg?
+  ¿Qué famoso compositor fue un niño prodigio de Salzburgo?
+1 What is a painting of a person called? | Portrait | Landscape | Still life | Mural
+  Wie nennt man ein gemaltes Bild einer Person? | Porträt | Landschaft | Stillleben | Wandbild
+  ¿Cómo se llama una pintura de una persona? | Retrato | Paisaje | Bodegón | Mural
+1 Who wrote "The Jungle Book"? | Rudyard Kipling | Mark Twain | Jack London | Robert Louis Stevenson
+  Wer schrieb "Das Dschungelbuch"?
+  ¿Quién escribió "El libro de la selva"?
+1 Who wrote "The Adventures of Tom Sawyer"? | Mark Twain | Charles Dickens | Jack London | Herman Melville
+  Wer schrieb "Die Abenteuer des Tom Sawyer"?
+  ¿Quién escribió "Las aventuras de Tom Sawyer"?
+1 Which instrument usually has 88 keys? | Piano | Organ | Accordion | Harpsichord
+  Welches Instrument hat normalerweise 88 Tasten? | Klavier | Orgel | Akkordeon | Cembalo
+  ¿Qué instrumento tiene normalmente 88 teclas? | Piano | Órgano | Acordeón | Clavecín
+1 How many strings does a violin have? | 4 | 5 | 6 | 3
+  Wie viele Saiten hat eine Geige?
+  ¿Cuántas cuerdas tiene un violín?
+1 Who directs an orchestra using a baton? | Conductor | Composer | Soloist | Concertmaster
+  Wer leitet ein Orchester mit einem Taktstock? | Dirigent | Komponist | Solist | Konzertmeister
+  ¿Quién dirige una orquesta con una batuta? | Director de orquesta | Compositor | Solista | Concertino
+1 Which Australian building has a roof shaped like sails? | Sydney Opera House | Sydney Harbour Bridge | Parliament House, Canberra | Federation Square
+  Welches australische Gebäude hat ein Dach in Form von Segeln? | Opernhaus Sydney | Sydney Harbour Bridge | Parlamentsgebäude in Canberra | Federation Square
+  ¿Qué edificio australiano tiene un tejado con forma de velas? | Ópera de Sídney | Puente de la Bahía de Sídney | Parlamento de Canberra | Federation Square
+1 In which city is the Colosseum? | Rome | Athens | Naples | Verona
+  In welcher Stadt steht das Kolosseum? | Rom | Athen | Neapel | Verona
+  ¿En qué ciudad está el Coliseo? | Roma | Atenas | Nápoles | Verona
+1 Which fairy-tale girl loses a glass slipper at a ball? | Cinderella | Snow White | Rapunzel | Sleeping Beauty
+  Welches Märchenmädchen verliert auf einem Ball einen gläsernen Schuh? | Aschenputtel | Schneewittchen | Rapunzel | Dornröschen
+  ¿Qué chica de cuento pierde un zapato de cristal en un baile? | Cenicienta | Blancanieves | Rapunzel | La Bella Durmiente
+1 Who wrote the "Percy Jackson" books? | Rick Riordan | Suzanne Collins | Jeff Kinney | Christopher Paolini
+  Wer schrieb die "Percy Jackson"-Bücher?
+  ¿Quién escribió los libros de "Percy Jackson"?
+1 Who wrote "Diary of a Wimpy Kid"? | Jeff Kinney | Rick Riordan | Dav Pilkey | R. L. Stine
+  Wer schrieb "Gregs Tagebuch"?
+  ¿Quién escribió "Diario de Greg"?
+1 Which colour do you get by mixing blue and yellow? | Green | Purple | Orange | Brown
+  Welche Farbe entsteht, wenn man Blau und Gelb mischt? | Grün | Lila | Orange | Braun
+  ¿Qué color sale al mezclar azul y amarillo? | Verde | Morado | Naranja | Marrón
+1 On what does a painter mix their paints? | Palette | Easel | Canvas | Chisel
+  Worauf mischt ein Maler seine Farben? | Palette | Staffelei | Leinwand | Meißel
+  ¿Dónde mezcla un pintor sus colores? | Paleta | Caballete | Lienzo | Cincel
+1 Which instrument family does the trumpet belong to? | Brass | Woodwind | Strings | Percussion
+  Zu welcher Instrumentenfamilie gehört die Trompete? | Blechblasinstrumente | Holzblasinstrumente | Streichinstrumente | Schlaginstrumente
+  ¿A qué familia de instrumentos pertenece la trompeta? | Viento metal | Viento madera | Cuerda | Percusión
+1 Which famous statue stands in New York Harbor? | Statue of Liberty | Christ the Redeemer | Colossus of Rhodes | The Thinker
+  Welche berühmte Statue steht im Hafen von New York? | Freiheitsstatue | Cristo Redentor | Koloss von Rhodos | Der Denker
+  ¿Qué famosa estatua se alza en el puerto de Nueva York? | Estatua de la Libertad | Cristo Redentor | Coloso de Rodas | El pensador
+1 What are the special ballet shoes for dancing on the tips of the toes called? | Pointe shoes | Tap shoes | Clogs | Trainers
+  Wie heißen die Ballettschuhe, mit denen man auf den Zehenspitzen tanzt? | Spitzenschuhe | Steppschuhe | Clogs | Turnschuhe
+  ¿Cómo se llaman las zapatillas de ballet para bailar sobre la punta de los pies? | Zapatillas de punta | Zapatos de claqué | Zuecos | Deportivas
+1 Which is the largest bowed string instrument in an orchestra? | Double bass | Cello | Viola | Violin
+  Welches ist das größte Streichinstrument im Orchester? | Kontrabass | Cello | Bratsche | Geige
+  ¿Cuál es el instrumento de cuerda frotada más grande de la orquesta? | Contrabajo | Violonchelo | Viola | Violín
+1 What is the name of the hunchback of Notre-Dame? | Quasimodo | Esmeralda | Frollo | Phoebus
+  Wie heißt der Glöckner von Notre-Dame? | Quasimodo | Esmeralda | Frollo | Phoebus
+  ¿Cómo se llama el jorobado de Notre Dame? | Quasimodo | Esmeralda | Frollo | Febo
+1 What do we call a person who writes poems? | Poet | Novelist | Playwright | Critic
+  Wie nennt man jemanden, der Gedichte schreibt? | Dichter | Romanautor | Dramatiker | Kritiker
+  ¿Cómo se llama a quien escribe poemas? | Poeta | Novelista | Dramaturgo | Crítico
+1 Which craft shapes clay on a spinning wheel? | Pottery | Weaving | Wood carving | Etching
+  Bei welchem Handwerk formt man Ton auf einer Drehscheibe? | Töpfern | Weben | Holzschnitzen | Radieren
+  ¿Qué oficio da forma al barro en un torno? | Alfarería | Tejido | Talla en madera | Grabado
+1 What is the name of King Arthur's sword? | Excalibur | Durendal | Tizona | Joyeuse
+  Wie heißt das Schwert von König Artus? | Excalibur | Durendal | Tizona | Joyeuse
+  ¿Cómo se llama la espada del rey Arturo? | Excalibur | Durandarte | Tizona | Joyeuse
+2 Who wrote "Treasure Island"? | Robert Louis Stevenson | Daniel Defoe | Jules Verne | Jonathan Swift
+  Wer schrieb "Die Schatzinsel"?
+  ¿Quién escribió "La isla del tesoro"? | Robert Louis Stevenson | Daniel Defoe | Julio Verne | Jonathan Swift
+2 Which museum in Bilbao is covered in titanium panels? | Guggenheim Museum | Reina Sofía | Thyssen-Bornemisza | Museum of Fine Arts
+  Welches Museum in Bilbao ist mit Titanplatten verkleidet? | Guggenheim-Museum | Reina Sofía | Thyssen-Bornemisza | Museum der Schönen Künste
+  ¿Qué museo de Bilbao está revestido de placas de titanio? | Museo Guggenheim | Reina Sofía | Thyssen-Bornemisza | Museo de Bellas Artes
+2 Who composed "The Nutcracker" and "Swan Lake"? | Pyotr Tchaikovsky | Sergei Prokofiev | Igor Stravinsky | Nikolai Rimsky-Korsakov
+  Wer komponierte "Der Nussknacker" und "Schwanensee"? | Pjotr Tschaikowski | Sergei Prokofjew | Igor Strawinsky | Nikolai Rimski-Korsakow
+  ¿Quién compuso "El cascanueces" y "El lago de los cisnes"? | Piotr Chaikovski | Serguéi Prokófiev | Ígor Stravinski | Nikolái Rimski-Kórsakov
+2 What is the name of Don Quixote's loyal squire? | Sancho Panza | Rocinante | Dulcinea | Lazarillo
+  Wie heißt der treue Knappe von Don Quijote?
+  ¿Cómo se llama el fiel escudero de don Quijote?
+2 Who wrote "Heidi"? | Johanna Spyri | Astrid Lindgren | Erich Kästner | Selma Lagerlöf
+  Wer schrieb "Heidi"?
+  ¿Quién escribió "Heidi"?
+2 Which temple on the Acropolis of Athens was dedicated to Athena? | Parthenon | Pantheon | Temple of Zeus | Temple of Apollo
+  Welcher Tempel auf der Akropolis von Athen war Athene geweiht? | Parthenon | Pantheon | Zeustempel | Apollontempel
+  ¿Qué templo de la Acrópolis de Atenas estaba dedicado a Atenea? | Partenón | Panteón | Templo de Zeus | Templo de Apolo
+2 Which composer wrote "The Four Seasons"? | Antonio Vivaldi | Johann Sebastian Bach | George Frideric Handel | Antonio Salieri
+  Welcher Komponist schrieb "Die vier Jahreszeiten"? | Antonio Vivaldi | Johann Sebastian Bach | Georg Friedrich Händel | Antonio Salieri
+  ¿Qué compositor escribió "Las cuatro estaciones"? | Antonio Vivaldi | Johann Sebastian Bach | Georg Friedrich Händel | Antonio Salieri
+2 Which composer wrote the "Brandenburg Concertos"? | Johann Sebastian Bach | Georg Philipp Telemann | George Frideric Handel | Ludwig van Beethoven
+  Welcher Komponist schrieb die "Brandenburgischen Konzerte"? | Johann Sebastian Bach | Georg Philipp Telemann | Georg Friedrich Händel | Ludwig van Beethoven
+  ¿Qué compositor escribió los "Conciertos de Brandeburgo"? | Johann Sebastian Bach | Georg Philipp Telemann | Georg Friedrich Händel | Ludwig van Beethoven
+2 Which composer wrote the opera "Carmen", set in Seville? | Georges Bizet | Giuseppe Verdi | Giacomo Puccini | Gioachino Rossini
+  Welcher Komponist schrieb die Oper "Carmen", die in Sevilla spielt?
+  ¿Qué compositor escribió la ópera "Carmen", ambientada en Sevilla?
+2 Which Italian composed the operas "La traviata" and "Aida"? | Giuseppe Verdi | Giacomo Puccini | Gioachino Rossini | Antonio Vivaldi
+  Welcher Italiener komponierte die Opern "La traviata" und "Aida"?
+  ¿Qué italiano compuso las óperas "La traviata" y "Aida"?
+2 Who wrote "Moby-Dick"? | Herman Melville | Mark Twain | Edgar Allan Poe | Nathaniel Hawthorne
+  Wer schrieb "Moby Dick"?
+  ¿Quién escribió "Moby Dick"?
+2 Which American wrote the poem "The Raven" and many horror stories? | Edgar Allan Poe | H. P. Lovecraft | Stephen King | Washington Irving
+  Welcher Amerikaner schrieb das Gedicht "Der Rabe" und viele Schauergeschichten?
+  ¿Qué estadounidense escribió el poema "El cuervo" y muchos relatos de terror?
+2 Which German playwright wrote "The Robbers" and "William Tell"? | Friedrich Schiller | Johann Wolfgang von Goethe | Gotthold Ephraim Lessing | Heinrich von Kleist
+  Welcher deutsche Dramatiker schrieb "Die Räuber" und "Wilhelm Tell"?
+  ¿Qué dramaturgo alemán escribió "Los bandidos" y "Guillermo Tell"?
+2 Which German author wrote "Emil and the Detectives"? | Erich Kästner | Michael Ende | Cornelia Funke | Otfried Preußler
+  Welcher deutsche Autor schrieb "Emil und die Detektive"?
+  ¿Qué autor alemán escribió "Emilio y los detectives"?
+2 Who created the picture stories of "Max and Moritz"? | Wilhelm Busch | Heinrich Hoffmann | Erich Kästner | The Brothers Grimm
+  Wer schuf die Bildergeschichte "Max und Moritz"? | Wilhelm Busch | Heinrich Hoffmann | Erich Kästner | Die Brüder Grimm
+  ¿Quién creó las historietas de "Max y Moritz"? | Wilhelm Busch | Heinrich Hoffmann | Erich Kästner | Los hermanos Grimm
+2 Which Gaudí building in Barcelona is also called "La Pedrera"? | Casa Milà | Casa Batlló | Park Güell | Palau Güell
+  Welches Gaudí-Gebäude in Barcelona wird auch "La Pedrera" genannt?
+  ¿Qué edificio de Gaudí en Barcelona se conoce también como "La Pedrera"?
+2 In which Spanish city is the Alhambra? | Granada | Seville | Córdoba | Toledo
+  In welcher spanischen Stadt steht die Alhambra? | Granada | Sevilla | Córdoba | Toledo
+  ¿En qué ciudad española está la Alhambra? | Granada | Sevilla | Córdoba | Toledo
+2 Who painted "The Night Watch"? | Rembrandt | Johannes Vermeer | Peter Paul Rubens | Frans Hals
+  Wer malte "Die Nachtwache"?
+  ¿Quién pintó "La ronda de noche"?
+2 Who painted "The Last Supper" on a wall in Milan? | Leonardo da Vinci | Michelangelo | Raphael | Titian
+  Wer malte "Das Abendmahl" an eine Wand in Mailand? | Leonardo da Vinci | Michelangelo | Raffael | Tizian
+  ¿Quién pintó "La última cena" en una pared de Milán? | Leonardo da Vinci | Miguel Ángel | Rafael | Tiziano
+2 Which Pop Art artist painted comic-style images with dots, like "Whaam!"? | Roy Lichtenstein | Andy Warhol | Keith Haring | Jasper Johns
+  Welcher Pop-Art-Künstler malte Comicbilder mit Punkten wie "Whaam!"?
+  ¿Qué artista del pop art pintó imágenes de cómic con puntos, como "Whaam!"?
+2 Which French Impressionist is famous for painting ballet dancers? | Edgar Degas | Claude Monet | Pierre-Auguste Renoir | Paul Cézanne
+  Welcher französische Impressionist ist für seine Balletttänzerinnen berühmt?
+  ¿Qué impresionista francés es famoso por pintar bailarinas de ballet?
+2 Which Shakespeare play features a Scottish king and three witches? | Macbeth | King Lear | Othello | Richard III
+  In welchem Stück von Shakespeare kommen ein schottischer König und drei Hexen vor? | Macbeth | König Lear | Othello | Richard III.
+  ¿Qué obra de Shakespeare incluye a un rey escocés y tres brujas? | Macbeth | El rey Lear | Otelo | Ricardo III
+2 Who wrote "The Count of Monte Cristo"? | Alexandre Dumas | Victor Hugo | Jules Verne | Gustave Flaubert
+  Wer schrieb "Der Graf von Monte Christo"?
+  ¿Quién escribió "El conde de Montecristo"? | Alejandro Dumas | Victor Hugo | Julio Verne | Gustave Flaubert
+2 Who wrote the novel "Jane Eyre"? | Charlotte Brontë | Emily Brontë | Jane Austen | George Eliot
+  Wer schrieb den Roman "Jane Eyre"?
+  ¿Quién escribió la novela "Jane Eyre"?
+2 What is the Japanese art of paper folding called? | Origami | Ikebana | Kirigami | Bonsai
+  Wie heißt die japanische Kunst des Papierfaltens?
+  ¿Cómo se llama el arte japonés de doblar papel?
+3 Which Spanish composer wrote the "Concierto de Aranjuez"? | Joaquín Rodrigo | Manuel de Falla | Isaac Albéniz | Enrique Granados
+  Welcher spanische Komponist schrieb das "Concierto de Aranjuez"?
+  ¿Qué compositor español escribió el "Concierto de Aranjuez"?
+3 Which Spanish poet wrote "Campos de Castilla"? | Antonio Machado | Federico García Lorca | Juan Ramón Jiménez | Miguel Hernández
+  Welcher spanische Dichter schrieb "Campos de Castilla"?
+  ¿Qué poeta español escribió "Campos de Castilla"?
+3 Who designed the great dome of Florence Cathedral? | Filippo Brunelleschi | Michelangelo | Donato Bramante | Leon Battista Alberti
+  Wer entwarf die große Kuppel des Doms von Florenz?
+  ¿Quién diseñó la gran cúpula de la catedral de Florencia? | Filippo Brunelleschi | Miguel Ángel | Donato Bramante | Leon Battista Alberti
+3 Which Swiss-French architect designed the Villa Savoye? | Le Corbusier | Walter Gropius | Ludwig Mies van der Rohe | Frank Lloyd Wright
+  Welcher schweizerisch-französische Architekt entwarf die Villa Savoye?
+  ¿Qué arquitecto suizo-francés diseñó la Villa Savoye?
+3 Which American architect designed the house "Fallingwater"? | Frank Lloyd Wright | Louis Sullivan | Philip Johnson | Richard Neutra
+  Welcher amerikanische Architekt entwarf das Haus "Fallingwater"?
+  ¿Qué arquitecto estadounidense diseñó la casa "Fallingwater" (la Casa de la Cascada)?
+3 Who wrote "Crime and Punishment"? | Fyodor Dostoevsky | Leo Tolstoy | Anton Chekhov | Nikolai Gogol
+  Wer schrieb "Schuld und Sühne"? | Fjodor Dostojewski | Lew Tolstoi | Anton Tschechow | Nikolai Gogol
+  ¿Quién escribió "Crimen y castigo"? | Fiódor Dostoyevski | León Tolstói | Antón Chéjov | Nikolái Gógol
+3 Who composed the opera cycle "The Ring of the Nibelung"? | Richard Wagner | Richard Strauss | Carl Maria von Weber | Engelbert Humperdinck
+  Wer komponierte den Opernzyklus "Der Ring des Nibelungen"?
+  ¿Quién compuso el ciclo de óperas "El anillo del nibelungo"?
+3 Who wrote "Platero and I", about a little donkey? | Juan Ramón Jiménez | Antonio Machado | Gustavo Adolfo Bécquer | Rubén Darío
+  Wer schrieb "Platero und ich" über einen kleinen Esel?
+  ¿Quién escribió "Platero y yo", sobre un pequeño burro?
+3 Which Flemish Baroque painter is famous for his full-figured women? | Peter Paul Rubens | Anthony van Dyck | Jan van Eyck | Pieter Bruegel the Elder
+  Welcher flämische Barockmaler ist für seine üppigen Frauenfiguren berühmt? | Peter Paul Rubens | Anthonis van Dyck | Jan van Eyck | Pieter Bruegel der Ältere
+  ¿Qué pintor barroco flamenco es famoso por sus mujeres voluptuosas? | Pedro Pablo Rubens | Antoon van Dyck | Jan van Eyck | Pieter Brueghel el Viejo
+3 Who painted "The Arnolfini Portrait"? | Jan van Eyck | Rogier van der Weyden | Hans Holbein the Younger | Hieronymus Bosch
+  Wer malte "Die Arnolfini-Hochzeit"? | Jan van Eyck | Rogier van der Weyden | Hans Holbein der Jüngere | Hieronymus Bosch
+  ¿Quién pintó "El matrimonio Arnolfini"? | Jan van Eyck | Rogier van der Weyden | Hans Holbein el Joven | El Bosco
+3 Which Basque sculptor made the steel "Comb of the Wind" in San Sebastián? | Eduardo Chillida | Jorge Oteiza | Juan Muñoz | Pablo Gargallo
+  Welcher baskische Bildhauer schuf den stählernen "Peine del Viento" in San Sebastián?
+  ¿Qué escultor vasco creó el "Peine del Viento" de acero en San Sebastián?
+3 Who wrote the novel "The Tin Drum"? | Günter Grass | Heinrich Böll | Thomas Mann | Siegfried Lenz
+  Wer schrieb den Roman "Die Blechtrommel"?
+  ¿Quién escribió la novela "El tambor de hojalata"?
+3 Which German author wrote "All Quiet on the Western Front"? | Erich Maria Remarque | Ernst Jünger | Heinrich Böll | Bertolt Brecht
+  Welcher deutsche Autor schrieb "Im Westen nichts Neues"?
+  ¿Qué autor alemán escribió "Sin novedad en el frente"?
+3 Who wrote "The Threepenny Opera" with composer Kurt Weill? | Bertolt Brecht | Friedrich Dürrenmatt | Max Frisch | Gerhart Hauptmann
+  Wer schrieb mit dem Komponisten Kurt Weill "Die Dreigroschenoper"?
+  ¿Quién escribió "La ópera de cuatro cuartos" con el compositor Kurt Weill?
+3 Which Austrian composer wrote the waltz "The Blue Danube"? | Johann Strauss II | Joseph Haydn | Franz Schubert | Gustav Mahler
+  Welcher österreichische Komponist schrieb den Walzer "An der schönen blauen Donau"? | Johann Strauss (Sohn) | Joseph Haydn | Franz Schubert | Gustav Mahler
+  ¿Qué compositor austriaco escribió el vals "El Danubio azul"? | Johann Strauss hijo | Joseph Haydn | Franz Schubert | Gustav Mahler
+3 Which composer wrote the "Unfinished Symphony"? | Franz Schubert | Gustav Mahler | Anton Bruckner | Johannes Brahms
+  Welcher Komponist schrieb die "Unvollendete"?
+  ¿Qué compositor escribió la "Sinfonía inacabada"?
+3 Which Italian Baroque sculptor made "Apollo and Daphne"? | Gian Lorenzo Bernini | Antonio Canova | Donatello | Benvenuto Cellini
+  Welcher italienische Barockbildhauer schuf "Apollo und Daphne"?
+  ¿Qué escultor barroco italiano creó "Apolo y Dafne"?
+3 Which Spanish novelist wrote "The Shadow of the Wind"? | Carlos Ruiz Zafón | Arturo Pérez-Reverte | Javier Marías | Almudena Grandes
+  Welcher spanische Romanautor schrieb "Der Schatten des Windes"?
+  ¿Qué novelista español escribió "La sombra del viento"?
+3 Which Spanish writer created Captain Alatriste? | Arturo Pérez-Reverte | Carlos Ruiz Zafón | Eduardo Mendoza | Camilo José Cela
+  Welcher spanische Schriftsteller erfand Kapitän Alatriste?
+  ¿Qué escritor español creó al capitán Alatriste?
+3 Which Russian composer's "The Rite of Spring" caused a riot in Paris in 1913? | Igor Stravinsky | Sergei Rachmaninoff | Sergei Prokofiev | Dmitri Shostakovich
+  Welcher russische Komponist löste 1913 in Paris mit "Le sacre du printemps" einen Tumult aus? | Igor Strawinsky | Sergei Rachmaninow | Sergei Prokofjew | Dmitri Schostakowitsch
+  ¿Qué compositor ruso provocó un escándalo en París en 1913 con "La consagración de la primavera"? | Ígor Stravinski | Serguéi Rajmáninov | Serguéi Prokófiev | Dmitri Shostakóvich
+3 Which Dutch painter made "Composition with Red, Blue and Yellow"? | Piet Mondrian | Theo van Doesburg | M. C. Escher | Kazimir Malevich
+  Welcher niederländische Maler schuf "Komposition mit Rot, Blau und Gelb"? | Piet Mondrian | Theo van Doesburg | M. C. Escher | Kasimir Malewitsch
+  ¿Qué pintor neerlandés creó "Composición con rojo, azul y amarillo"? | Piet Mondrian | Theo van Doesburg | M. C. Escher | Kazimir Malévich

@@ -1,5 +1,6 @@
 import { ROUNDS_PER_MATCH, roundsFor } from '../lib/categories';
 import type { GameRow, Results } from '../lib/types';
+import { t } from '../lib/i18n';
 
 export const doneCount = (r: Results) => Object.values(r).filter((x) => x.status === 'done' || x.status === 'started').length;
 export const total = (r: Results) => Object.values(r).reduce((s, x) => s + (x.score || 0), 0);
@@ -17,21 +18,21 @@ export function matchStatus(g: GameRow, me: string) {
   let label = '';
   let tone = '';
   if (!g.guest_id) {
-    label = role === 'host' ? 'Waiting for opponent' : 'Open';
+    label = role === 'host' ? t('Waiting for opponent') : t('Open');
     tone = 'wait';
   } else if (!g.rounds) {
-    label = 'Picking…';
+    label = t('Picking…');
     tone = 'turn';
   } else if (myDone && theirDone) {
     const a = total(mine),
       b = total(theirs);
-    label = a > b ? 'You won!' : a < b ? 'You lost' : 'Draw';
+    label = a > b ? t('You won!') : a < b ? t('You lost') : t('Draw');
     tone = a > b ? 'win' : a < b ? 'lose' : 'wait';
   } else if (!myDone) {
-    label = 'Your turn';
+    label = t('Your turn');
     tone = 'turn';
   } else {
-    label = 'Their turn';
+    label = t('Their turn');
     tone = 'wait';
   }
   return { role, opponent, mine, theirs, myDone, theirDone, label, tone, finished: myDone && theirDone };

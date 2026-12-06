@@ -1,0 +1,232 @@
+# Health: body, medicine, nutrition, fitness
+1 How many teeth does an adult usually have? | 32 | 28 | 24 | 36
+  Wie viele Zähne hat ein Erwachsener normalerweise?
+  ¿Cuántos dientes tiene normalmente un adulto?
+1 Which organ pumps blood through the body? | Heart | Lungs | Liver | Kidneys
+  Welches Organ pumpt das Blut durch den Körper? | Herz | Lunge | Leber | Nieren
+  ¿Qué órgano bombea la sangre por el cuerpo? | Corazón | Pulmones | Hígado | Riñones
+1 Which vitamin does your skin make from sunlight? | Vitamin D | Vitamin C | Vitamin A | Vitamin B12
+  Welches Vitamin bildet die Haut mit Sonnenlicht? | Vitamin D | Vitamin C | Vitamin A | Vitamin B12
+  ¿Qué vitamina produce la piel con la luz del sol? | Vitamina D | Vitamina C | Vitamina A | Vitamina B12
+1 Which organ do we breathe with? | Lungs | Heart | Stomach | Liver
+  Mit welchem Organ atmen wir? | Lunge | Herz | Magen | Leber
+  ¿Con qué órgano respiramos? | Pulmones | Corazón | Estómago | Hígado
+1 How many bones does an adult human have? | 206 | 106 | 306 | 186
+  Wie viele Knochen hat ein erwachsener Mensch?
+  ¿Cuántos huesos tiene un ser humano adulto?
+1 Which fruit is famous for lots of vitamin C? | Orange | Banana | Avocado | Coconut
+  Welche Frucht ist für viel Vitamin C bekannt? | Orange | Banane | Avocado | Kokosnuss
+  ¿Qué fruta es famosa por tener mucha vitamina C? | Naranja | Plátano | Aguacate | Coco
+1 What is the normal human body temperature? | About 37 °C | About 35 °C | About 39 °C | About 33 °C
+  Wie hoch ist die normale Körpertemperatur? | Etwa 37 °C | Etwa 35 °C | Etwa 39 °C | Etwa 33 °C
+  ¿Cuál es la temperatura corporal normal? | Unos 37 °C | Unos 35 °C | Unos 39 °C | Unos 33 °C
+1 What do you call a doctor for children? | Paediatrician | Dermatologist | Cardiologist | Orthopaedist
+  Wie heißt ein Kinderarzt in der Fachsprache? | Pädiater | Dermatologe | Kardiologe | Orthopäde
+  ¿Cómo se llama el médico de niños? | Pediatra | Dermatólogo | Cardiólogo | Traumatólogo
+1 Which is the largest organ of the human body? | Skin | Liver | Brain | Lungs
+  Welches ist das größte Organ des Menschen? | Haut | Leber | Gehirn | Lunge
+  ¿Cuál es el órgano más grande del cuerpo humano? | Piel | Hígado | Cerebro | Pulmones
+1 How many hours of sleep do adults need on average? | 7–9 | 4–5 | 10–12 | 5–6
+  Wie viele Stunden Schlaf brauchen Erwachsene im Schnitt?
+  ¿Cuántas horas de sueño necesita un adulto de media?
+1 What do muscles need to grow after training? | Protein | Sugar only | Salt | Caffeine
+  Was brauchen Muskeln, um nach dem Training zu wachsen? | Eiweiß | Nur Zucker | Salz | Koffein
+  ¿Qué necesitan los músculos para crecer tras entrenar? | Proteínas | Solo azúcar | Sal | Cafeína
+1 What does the heart rate measure? | Heartbeats per minute | Breaths per minute | Blood sugar | Blood pressure
+  Was misst die Herzfrequenz? | Herzschläge pro Minute | Atemzüge pro Minute | Blutzucker | Blutdruck
+  ¿Qué mide la frecuencia cardiaca? | Latidos por minuto | Respiraciones por minuto | Azúcar en sangre | Presión arterial
+1 Which sense organ is the nose? | Smell | Taste | Hearing | Touch
+  Für welchen Sinn ist die Nase zuständig? | Riechen | Schmecken | Hören | Tasten
+  ¿De qué sentido es órgano la nariz? | Olfato | Gusto | Oído | Tacto
+1 What do we call a sickness caused by a virus that gives a runny nose? | A cold | A broken bone | A sunburn | An allergy
+  Wie nennt man eine Viruserkrankung mit laufender Nase? | Erkältung | Knochenbruch | Sonnenbrand | Allergie
+  ¿Cómo se llama la enfermedad vírica que da mocos? | Resfriado | Fractura | Quemadura solar | Alergia
+1 Which mineral do bones need most? | Calcium | Iron | Sodium | Zinc
+  Welchen Mineralstoff brauchen Knochen am meisten? | Kalzium | Eisen | Natrium | Zink
+  ¿Qué mineral necesitan más los huesos? | Calcio | Hierro | Sodio | Zinc
+1 How much of the human body is water, roughly? | About 60% | About 20% | About 90% | About 40%
+  Wie viel Prozent des Körpers sind ungefähr Wasser? | Etwa 60 % | Etwa 20 % | Etwa 90 % | Etwa 40 %
+  ¿Qué parte del cuerpo humano es agua, aproximadamente? | Un 60 % | Un 20 % | Un 90 % | Un 40 %
+1 What protects your brain? | The skull | The ribs | The spine | The pelvis
+  Was schützt das Gehirn? | Der Schädel | Die Rippen | Die Wirbelsäule | Das Becken
+  ¿Qué protege el cerebro? | El cráneo | Las costillas | La columna | La pelvis
+1 How long should you brush your teeth, as dentists recommend? | 2 minutes | 30 seconds | 10 minutes | 5 seconds
+  Wie lange sollte man laut Zahnärzten Zähne putzen? | 2 Minuten | 30 Sekunden | 10 Minuten | 5 Sekunden
+  ¿Cuánto tiempo recomiendan los dentistas cepillarse los dientes? | 2 minutos | 30 segundos | 10 minutos | 5 segundos
+1 Which drink has caffeine? | Coffee | Milk | Water | Apple juice
+  Welches Getränk enthält Koffein? | Kaffee | Milch | Wasser | Apfelsaft
+  ¿Qué bebida tiene cafeína? | Café | Leche | Agua | Zumo de manzana
+1 Which body part has the cornea and the retina? | Eye | Ear | Nose | Tongue
+  Welches Körperteil hat Hornhaut und Netzhaut? | Auge | Ohr | Nase | Zunge
+  ¿Qué parte del cuerpo tiene córnea y retina? | Ojo | Oído | Nariz | Lengua
+1 How many steps a day is a popular fitness goal? | 10,000 | 1,000 | 100,000 | 500
+  Wie viele Schritte am Tag sind ein beliebtes Fitnessziel? | 10.000 | 1.000 | 100.000 | 500
+  ¿Cuántos pasos al día son un objetivo popular de forma física? | 10.000 | 1.000 | 100.000 | 500
+1 What does the stomach do? | Digests food | Cleans the blood | Makes hormones for sleep | Pumps air
+  Was macht der Magen? | Verdaut Nahrung | Reinigt das Blut | Macht Schlafhormone | Pumpt Luft
+  ¿Qué hace el estómago? | Digiere la comida | Limpia la sangre | Produce hormonas del sueño | Bombea aire
+1 Which food group are bread, rice and pasta? | Carbohydrates | Proteins | Fats | Vitamins
+  Zu welcher Nährstoffgruppe gehören Brot, Reis und Nudeln? | Kohlenhydrate | Eiweiße | Fette | Vitamine
+  ¿A qué grupo de nutrientes pertenecen el pan, el arroz y la pasta? | Hidratos de carbono | Proteínas | Grasas | Vitaminas
+1 What is the common name for the clavicle? | Collarbone | Shinbone | Kneecap | Breastbone
+  Wie heißt die Klavikula auf Deutsch? | Schlüsselbein | Schienbein | Kniescheibe | Brustbein
+  ¿Cómo se llama comúnmente la clavícula? | Clavícula | Espinilla | Rótula | Esternón
+1 What should you put on a small burn first? | Cool running water | Butter | Ice directly | Toothpaste
+  Was sollte man zuerst auf eine kleine Verbrennung geben? | Kühles fließendes Wasser | Butter | Direkt Eis | Zahnpasta
+  ¿Qué hay que poner primero en una quemadura pequeña? | Agua fría corriente | Mantequilla | Hielo directamente | Pasta de dientes
+1 What emergency number works across the whole EU? | 112 | 911 | 999 | 110
+  Welche Notrufnummer gilt in der ganzen EU?
+  ¿Qué número de emergencias funciona en toda la UE?
+2 Which organ makes insulin? | Pancreas | Liver | Kidney | Spleen
+  Welches Organ bildet Insulin? | Bauchspeicheldrüse | Leber | Niere | Milz
+  ¿Qué órgano produce la insulina? | Páncreas | Hígado | Riñón | Bazo
+2 Which blood type is the universal donor? | O negative | AB positive | A positive | B negative
+  Welche Blutgruppe ist der Universalspender? | 0 negativ | AB positiv | A positiv | B negativ
+  ¿Qué grupo sanguíneo es el donante universal? | 0 negativo | AB positivo | A positivo | B negativo
+2 What is the smallest bone in the human body? | Stapes (in the ear) | Finger bone | Toe bone | Kneecap
+  Was ist der kleinste Knochen des Menschen? | Steigbügel (im Ohr) | Fingerknochen | Zehenknochen | Kniescheibe
+  ¿Cuál es el hueso más pequeño del cuerpo? | Estribo (en el oído) | Falange del dedo | Hueso del pie | Rótula
+2 What does BMI stand for? | Body Mass Index | Body Muscle Indicator | Blood Mineral Index | Basic Metabolic Intake
+  Wofür steht BMI? | Body-Mass-Index | Body-Muscle-Indikator | Blut-Mineral-Index | Basic Metabolic Intake
+  ¿Qué significa IMC? | Índice de masa corporal | Indicador de masa muscular | Índice mineral de la sangre | Ingesta metabólica básica
+2 Which vitamin deficiency causes scurvy? | Vitamin C | Vitamin D | Vitamin A | Vitamin K
+  Welcher Vitaminmangel verursacht Skorbut? | Vitamin C | Vitamin D | Vitamin A | Vitamin K
+  ¿La falta de qué vitamina causa el escorbuto? | Vitamina C | Vitamina D | Vitamina A | Vitamina K
+2 Which organ filters blood and makes urine? | Kidneys | Liver | Bladder | Spleen
+  Welches Organ filtert das Blut und bildet Urin? | Nieren | Leber | Blase | Milz
+  ¿Qué órgano filtra la sangre y produce orina? | Riñones | Hígado | Vejiga | Bazo
+2 Who developed the first vaccine, against smallpox? | Edward Jenner | Louis Pasteur | Robert Koch | Alexander Fleming
+  Wer entwickelte die erste Impfung, gegen Pocken?
+  ¿Quién desarrolló la primera vacuna, contra la viruela?
+2 What do antibiotics fight? | Bacteria | Viruses | Allergies | Broken bones
+  Wogegen wirken Antibiotika? | Bakterien | Viren | Allergien | Knochenbrüche
+  ¿Contra qué actúan los antibióticos? | Bacterias | Virus | Alergias | Fracturas
+2 Which part of the brain controls balance? | Cerebellum | Frontal lobe | Brain stem | Hippocampus
+  Welcher Teil des Gehirns steuert das Gleichgewicht? | Kleinhirn | Stirnlappen | Hirnstamm | Hippocampus
+  ¿Qué parte del cerebro controla el equilibrio? | Cerebelo | Lóbulo frontal | Tronco encefálico | Hipocampo
+2 What does a normal resting heart rate for adults lie between? | 60 and 100 beats per minute | 20 and 40 | 120 and 160 | 150 and 200
+  In welchem Bereich liegt ein normaler Ruhepuls bei Erwachsenen? | 60 bis 100 Schläge pro Minute | 20 bis 40 | 120 bis 160 | 150 bis 200
+  ¿Entre qué valores está el pulso normal en reposo de un adulto? | 60 y 100 latidos por minuto | 20 y 40 | 120 y 160 | 150 y 200
+2 What carries oxygen in red blood cells? | Haemoglobin | Insulin | Collagen | Keratin
+  Was transportiert in roten Blutkörperchen den Sauerstoff? | Hämoglobin | Insulin | Kollagen | Keratin
+  ¿Qué transporta el oxígeno en los glóbulos rojos? | Hemoglobina | Insulina | Colágeno | Queratina
+2 Which part of the eye gives it its colour? | Iris | Pupil | Retina | Lens
+  Welcher Teil des Auges gibt ihm seine Farbe? | Iris | Pupille | Netzhaut | Linse
+  ¿Qué parte del ojo le da su color? | Iris | Pupila | Retina | Cristalino
+2 What is the main symptom of hay fever? | Sneezing and itchy eyes | High fever | Broken skin | Joint pain
+  Was ist das Hauptsymptom von Heuschnupfen? | Niesen und juckende Augen | Hohes Fieber | Aufgerissene Haut | Gelenkschmerzen
+  ¿Cuál es el síntoma principal de la alergia al polen? | Estornudos y picor de ojos | Fiebre alta | Piel agrietada | Dolor de articulaciones
+2 Which nutrient gives the most energy per gram? | Fat | Protein | Carbohydrates | Fibre
+  Welcher Nährstoff liefert pro Gramm die meiste Energie? | Fett | Eiweiß | Kohlenhydrate | Ballaststoffe
+  ¿Qué nutriente da más energía por gramo? | Grasa | Proteína | Hidratos de carbono | Fibra
+2 What does CPR stand for in first aid? | Cardiopulmonary resuscitation | Cardiac pressure release | Chest pumping routine | Central pulse recovery
+  Wie heißt CPR auf Deutsch? | Herz-Lungen-Wiederbelebung | Herzdruckentlastung | Brustpumproutine | Zentrale Pulserholung
+  ¿Qué significa RCP en primeros auxilios? | Reanimación cardiopulmonar | Relajación cardiaca por presión | Rutina de compresión pectoral | Recuperación central del pulso
+2 How many chest compressions per minute are recommended in CPR? | 100–120 | 30–40 | 200–250 | 60
+  Wie viele Herzdruckmassagen pro Minute werden empfohlen?
+  ¿Cuántas compresiones por minuto se recomiendan en la RCP?
+2 Which disease is spread by mosquitoes and causes fever cycles? | Malaria | Tuberculosis | Measles | Cholera
+  Welche Krankheit wird von Mücken übertragen und verursacht Fieberschübe? | Malaria | Tuberkulose | Masern | Cholera
+  ¿Qué enfermedad transmiten los mosquitos y causa fiebres cíclicas? | Malaria | Tuberculosis | Sarampión | Cólera
+2 Which hormone is known as the "stress hormone"? | Cortisol | Melatonin | Insulin | Oxytocin
+  Welches Hormon gilt als "Stresshormon"? | Cortisol | Melatonin | Insulin | Oxytocin
+  ¿Qué hormona se conoce como la "hormona del estrés"? | Cortisol | Melatonina | Insulina | Oxitocina
+2 Which hormone helps you fall asleep? | Melatonin | Adrenaline | Cortisol | Testosterone
+  Welches Hormon hilft beim Einschlafen? | Melatonin | Adrenalin | Cortisol | Testosteron
+  ¿Qué hormona ayuda a dormirse? | Melatonina | Adrenalina | Cortisol | Testosterona
+2 Where in the body is the femur? | Thigh | Arm | Chest | Skull
+  Wo im Körper liegt der Femur? | Oberschenkel | Arm | Brustkorb | Schädel
+  ¿Dónde está el fémur? | Muslo | Brazo | Pecho | Cráneo
+2 What is a normal blood pressure for adults, roughly? | 120/80 mmHg | 200/150 mmHg | 80/40 mmHg | 160/120 mmHg
+  Was ist ein normaler Blutdruck für Erwachsene ungefähr?
+  ¿Cuál es aproximadamente la tensión arterial normal de un adulto?
+2 Which organ stores bile? | Gallbladder | Liver | Pancreas | Spleen
+  Welches Organ speichert Galle? | Gallenblase | Leber | Bauchspeicheldrüse | Milz
+  ¿Qué órgano almacena la bilis? | Vesícula biliar | Hígado | Páncreas | Bazo
+2 How many litres of blood does an adult have, roughly? | 5 | 2 | 10 | 15
+  Wie viele Liter Blut hat ein Erwachsener ungefähr?
+  ¿Cuántos litros de sangre tiene un adulto aproximadamente?
+2 Which vitamin is important for good night vision? | Vitamin A | Vitamin C | Vitamin E | Vitamin B1
+  Welches Vitamin ist wichtig für gutes Sehen in der Dämmerung? | Vitamin A | Vitamin C | Vitamin E | Vitamin B1
+  ¿Qué vitamina es importante para ver bien de noche? | Vitamina A | Vitamina C | Vitamina E | Vitamina B1
+2 What type of exercise is running a marathon? | Endurance (aerobic) | Strength | Flexibility | Balance
+  Welche Art Training ist ein Marathon? | Ausdauer | Kraft | Beweglichkeit | Gleichgewicht
+  ¿Qué tipo de ejercicio es correr un maratón? | Resistencia (aeróbico) | Fuerza | Flexibilidad | Equilibrio
+2 Which organ is affected by hepatitis? | Liver | Lungs | Heart | Kidneys
+  Welches Organ betrifft Hepatitis? | Leber | Lunge | Herz | Nieren
+  ¿Qué órgano afecta la hepatitis? | Hígado | Pulmones | Corazón | Riñones
+2 What does the WHO stand for? | World Health Organization | World Hospital Office | Worldwide Healing Order | World Hygiene Organisation
+  Wofür steht die WHO? | Weltgesundheitsorganisation | Welt-Krankenhaus-Amt | Weltweiter Heilorden | Welthygieneorganisation
+  ¿Qué significa OMS? | Organización Mundial de la Salud | Oficina Mundial de Hospitales | Orden Mundial de Sanación | Organización Mundial de Higiene
+3 Which bacterium causes most stomach ulcers? | Helicobacter pylori | E. coli | Salmonella | Streptococcus
+  Welches Bakterium verursacht die meisten Magengeschwüre?
+  ¿Qué bacteria causa la mayoría de las úlceras de estómago?
+3 What is the medical name for the voice box? | Larynx | Pharynx | Trachea | Oesophagus
+  Wie heißt der Kehlkopf in der Fachsprache? | Larynx | Pharynx | Trachea | Ösophagus
+  ¿Cómo se llama médicamente la caja de la voz? | Laringe | Faringe | Tráquea | Esófago
+3 Who discovered the bacterium that causes tuberculosis? | Robert Koch | Louis Pasteur | Joseph Lister | Paul Ehrlich
+  Wer entdeckte den Tuberkulose-Erreger?
+  ¿Quién descubrió la bacteria de la tuberculosis?
+3 Which part of the brain forms new memories? | Hippocampus | Cerebellum | Amygdala | Medulla
+  Welcher Hirnteil bildet neue Erinnerungen? | Hippocampus | Kleinhirn | Amygdala | Medulla
+  ¿Qué parte del cerebro forma nuevos recuerdos? | Hipocampo | Cerebelo | Amígdala | Bulbo raquídeo
+3 Which disease was declared eradicated worldwide in 1980? | Smallpox | Polio | Measles | Malaria
+  Welche Krankheit wurde 1980 als weltweit ausgerottet erklärt? | Pocken | Kinderlähmung | Masern | Malaria
+  ¿Qué enfermedad se declaró erradicada en el mundo en 1980? | Viruela | Polio | Sarampión | Malaria
+3 What is the name of the fear of spiders? | Arachnophobia | Claustrophobia | Agoraphobia | Acrophobia
+  Wie heißt die Angst vor Spinnen? | Arachnophobie | Klaustrophobie | Agoraphobie | Akrophobie
+  ¿Cómo se llama el miedo a las arañas? | Aracnofobia | Claustrofobia | Agorafobia | Acrofobia
+3 What are the tiny air sacs in the lungs called? | Alveoli | Bronchi | Villi | Nephrons
+  Wie heißen die winzigen Luftbläschen der Lunge? | Alveolen | Bronchien | Zotten | Nephrone
+  ¿Cómo se llaman los pequeños sacos de aire de los pulmones? | Alvéolos | Bronquios | Vellosidades | Nefronas
+3 Which vitamin is also called thiamine? | B1 | B12 | C | K
+  Welches Vitamin heißt auch Thiamin?
+  ¿Qué vitamina se llama también tiamina?
+3 Which blood cells help blood to clot? | Platelets | Red blood cells | White blood cells | Stem cells
+  Welche Blutzellen helfen bei der Gerinnung? | Blutplättchen | Rote Blutkörperchen | Weiße Blutkörperchen | Stammzellen
+  ¿Qué células ayudan a coagular la sangre? | Plaquetas | Glóbulos rojos | Glóbulos blancos | Células madre
+3 What is the largest internal organ? | Liver | Lungs | Stomach | Intestines
+  Welches ist das größte innere Organ? | Leber | Lunge | Magen | Darm
+  ¿Cuál es el órgano interno más grande? | Hígado | Pulmones | Estómago | Intestinos
+3 Which medicine was first made from willow bark? | Aspirin | Penicillin | Morphine | Insulin
+  Welches Medikament wurde ursprünglich aus Weidenrinde gewonnen? | Aspirin | Penicillin | Morphin | Insulin
+  ¿Qué medicamento se obtuvo primero de la corteza de sauce? | Aspirina | Penicilina | Morfina | Insulina
+3 What is the medical term for high blood pressure? | Hypertension | Hypotension | Hyperglycaemia | Tachycardia
+  Wie nennt man Bluthochdruck in der Fachsprache? | Hypertonie | Hypotonie | Hyperglykämie | Tachykardie
+  ¿Cómo se llama médicamente la tensión alta? | Hipertensión | Hipotensión | Hiperglucemia | Taquicardia
+3 How many chambers does the human heart have? | 4 | 2 | 3 | 6
+  Wie viele Kammern und Vorhöfe hat das Herz zusammen?
+  ¿Cuántas cavidades tiene el corazón humano?
+3 Which nerve connects the eye to the brain? | Optic nerve | Vagus nerve | Sciatic nerve | Facial nerve
+  Welcher Nerv verbindet Auge und Gehirn? | Sehnerv | Vagusnerv | Ischiasnerv | Gesichtsnerv
+  ¿Qué nervio une el ojo con el cerebro? | Nervio óptico | Nervio vago | Nervio ciático | Nervio facial
+3 What is the longest nerve in the human body? | Sciatic nerve | Optic nerve | Vagus nerve | Ulnar nerve
+  Welcher ist der längste Nerv des Menschen? | Ischiasnerv | Sehnerv | Vagusnerv | Ellennerv
+  ¿Cuál es el nervio más largo del cuerpo? | Nervio ciático | Nervio óptico | Nervio vago | Nervio cubital
+3 Which type of diabetes is usually linked to lifestyle? | Type 2 | Type 1 | Type 3 | Gestational only
+  Welcher Diabetestyp hängt meist mit dem Lebensstil zusammen? | Typ 2 | Typ 1 | Typ 3 | Nur Schwangerschaftsdiabetes
+  ¿Qué tipo de diabetes suele estar ligado al estilo de vida? | Tipo 2 | Tipo 1 | Tipo 3 | Solo gestacional
+3 What does an ECG record? | The heart's electrical activity | Brain waves | Lung volume | Bone density
+  Was zeichnet ein EKG auf? | Die elektrische Aktivität des Herzens | Hirnströme | Lungenvolumen | Knochendichte
+  ¿Qué registra un electrocardiograma? | La actividad eléctrica del corazón | Las ondas cerebrales | El volumen pulmonar | La densidad ósea
+3 Which famous nurse improved hospital hygiene during the Crimean War? | Florence Nightingale | Clara Barton | Mary Seacole | Edith Cavell
+  Welche berühmte Krankenschwester verbesserte im Krimkrieg die Hygiene?
+  ¿Qué famosa enfermera mejoró la higiene en la guerra de Crimea?
+3 What does "MRI" stand for? | Magnetic resonance imaging | Medical radiation inspection | Muscle reflex index | Multiple ray imaging
+  Wofür steht "MRT"? | Magnetresonanztomographie | Medizinische Röntgenuntersuchung | Muskelreflexindex | Mehrstrahltomographie
+  ¿Qué significa "RM" en medicina? | Resonancia magnética | Radiografía médica | Reflejo muscular | Rayos múltiples
+3 Which enzyme in saliva starts digesting starch? | Amylase | Pepsin | Lipase | Trypsin
+  Welches Enzym im Speichel beginnt die Stärkeverdauung? | Amylase | Pepsin | Lipase | Trypsin
+  ¿Qué enzima de la saliva empieza a digerir el almidón? | Amilasa | Pepsina | Lipasa | Tripsina
+3 How many vertebrae does the human spine usually have? | 33 | 24 | 12 | 40
+  Wie viele Wirbel hat die Wirbelsäule normalerweise?
+  ¿Cuántas vértebras tiene normalmente la columna?
+3 Which condition is a lack of red blood cells or haemoglobin? | Anaemia | Leukaemia | Haemophilia | Asthma
+  Wie heißt ein Mangel an roten Blutkörperchen oder Hämoglobin? | Anämie | Leukämie | Hämophilie | Asthma
+  ¿Cómo se llama la falta de glóbulos rojos o hemoglobina? | Anemia | Leucemia | Hemofilia | Asma
+3 Which joint connects the thigh bone to the hip? | Ball-and-socket joint | Hinge joint | Pivot joint | Saddle joint
+  Was für ein Gelenk ist das Hüftgelenk? | Kugelgelenk | Scharniergelenk | Drehgelenk | Sattelgelenk
+  ¿Qué tipo de articulación es la cadera? | Enartrosis (esférica) | Bisagra | Pivote | Silla de montar
+3 Which country first performed a human heart transplant (1967)? | South Africa | USA | United Kingdom | Germany
+  In welchem Land fand 1967 die erste Herztransplantation statt? | Südafrika | USA | Großbritannien | Deutschland
+  ¿En qué país se hizo el primer trasplante de corazón (1967)? | Sudáfrica | EE. UU. | Reino Unido | Alemania

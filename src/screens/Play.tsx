@@ -7,6 +7,7 @@ import type { Results, RoundResult } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
 import { useGame } from './Match';
 import { matchStatus } from './matchStatus';
+import { t } from '../lib/i18n';
 
 export default function Play({ code, round }: { code: string; round: number }) {
   const { g } = useGame(code);
@@ -17,7 +18,7 @@ export default function Play({ code, round }: { code: string; round: number }) {
   const back = () => go(`/m/${code}`);
 
   if (!fixed.current) {
-    if (!g) return <div className="screen"><p className="muted center">Loading…</p></div>;
+    if (!g) return <div className="screen"><p className="muted center">{t('Loading…')}</p></div>;
     const st = matchStatus(g, me.id);
     const spec = g.rounds?.[round];
     if (st.role === 'none' || !spec) {
@@ -37,13 +38,13 @@ export default function Play({ code, round }: { code: string; round: number }) {
 
   const save = (r: RoundResult) => {
     local.current = { ...local.current!, [round]: r };
-    backend.saveResults(code, role, local.current).catch((e) => alert(`Could not save your score: ${e.message}`));
+    backend.saveResults(code, role, local.current).catch((e) => alert(t('Could not save your score: {error}', { error: e.message })));
   };
 
   return (
     <RoundPlayer
       spec={spec}
-      title={`Round ${round + 1} of ${count}`}
+      title={t('Round {n} of {total}', { n: round + 1, total: count })}
       onStart={() => save({ status: 'started', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0 })}
       onEnd={save}
       onContinue={() => {

@@ -1,0 +1,196 @@
+# Health (set 2)
+1 Which organ do we use to think? | Brain | Heart | Liver | Lungs
+  Mit welchem Organ denken wir? | Gehirn | Herz | Leber | Lunge
+  ¿Con qué órgano pensamos? | Cerebro | Corazón | Hígado | Pulmones
+1 How many senses do humans traditionally have? | 5 | 3 | 7 | 10
+  Wie viele Sinne hat der Mensch nach klassischer Zählung?
+  ¿Cuántos sentidos tiene el ser humano según la cuenta tradicional?
+1 How many lungs does a person have? | 2 | 1 | 3 | 4
+  Wie viele Lungenflügel hat ein Mensch?
+  ¿Cuántos pulmones tiene una persona?
+1 What should you do before eating to avoid germs? | Wash your hands | Drink a glass of milk | Brush your hair | Do some push-ups
+  Was solltest du vor dem Essen tun, um Keime zu vermeiden? | Hände waschen | Ein Glas Milch trinken | Haare kämmen | Liegestütze machen
+  ¿Qué debes hacer antes de comer para evitar gérmenes? | Lavarte las manos | Beber un vaso de leche | Peinarte | Hacer flexiones
+1 Which drink is the healthiest choice when you are thirsty? | Water | Cola | Energy drink | Lemonade
+  Welches Getränk ist bei Durst die gesündeste Wahl? | Wasser | Cola | Energydrink | Limonade
+  ¿Qué bebida es la opción más sana cuando tienes sed? | Agua | Refresco de cola | Bebida energética | Limonada
+1 What is a broken bone also called? | A fracture | A sprain | A bruise | A cramp
+  Wie nennt man einen gebrochenen Knochen auch? | Fraktur | Verstauchung | Bluterguss | Krampf
+  ¿Cómo se llama también un hueso roto? | Fractura | Esguince | Moratón | Calambre
+1 Which doctor looks after your teeth? | Dentist | Optician | Dermatologist | Vet
+  Welcher Arzt kümmert sich um deine Zähne? | Zahnarzt | Optiker | Hautarzt | Tierarzt
+  ¿Qué médico cuida de tus dientes? | Dentista | Óptico | Dermatólogo | Veterinario
+1 Where in the body is the biceps muscle? | Upper arm | Thigh | Calf | Back
+  Wo im Körper sitzt der Bizeps? | Oberarm | Oberschenkel | Wade | Rücken
+  ¿En qué parte del cuerpo está el bíceps? | Brazo | Muslo | Pantorrilla | Espalda
+1 Which of these foods is rich in protein? | Eggs | Apples | Cucumbers | Lettuce
+  Welches dieser Lebensmittel ist reich an Eiweiß? | Eier | Äpfel | Gurken | Salat
+  ¿Cuál de estos alimentos es rico en proteínas? | Huevos | Manzanas | Pepinos | Lechuga
+1 What is a sudden, painful tightening of a muscle called? | A cramp | A fracture | A blister | A rash
+  Wie nennt man ein plötzliches, schmerzhaftes Zusammenziehen eines Muskels? | Krampf | Bruch | Blase | Ausschlag
+  ¿Cómo se llama una contracción repentina y dolorosa de un músculo? | Calambre | Fractura | Ampolla | Sarpullido
+1 Which body system gives the body its shape and support? | Skeleton | Nervous system | Digestive system | Immune system
+  Welches Körpersystem gibt dem Körper Form und Halt? | Skelett | Nervensystem | Verdauungssystem | Immunsystem
+  ¿Qué sistema da al cuerpo su forma y sostén? | Esqueleto | Sistema nervioso | Aparato digestivo | Sistema inmunitario
+1 Dark yellow urine is often a sign of what? | Not drinking enough | Drinking too much | Too much sleep | Too much exercise
+  Dunkelgelber Urin ist oft ein Zeichen wofür? | Zu wenig getrunken | Zu viel getrunken | Zu viel Schlaf | Zu viel Sport
+  ¿De qué suele ser señal la orina amarillo oscuro? | De beber poco | De beber demasiado | De dormir demasiado | De hacer demasiado ejercicio
+1 Of which foods should you eat five portions a day? | Fruit and vegetables | Sweets | Meat | Bread
+  Von welchen Lebensmitteln sollte man fünf Portionen am Tag essen? | Obst und Gemüse | Süßigkeiten | Fleisch | Brot
+  ¿De qué alimentos se recomiendan cinco raciones al día? | Fruta y verdura | Dulces | Carne | Pan
+1 What do you call a doctor who performs operations? | Surgeon | Dermatologist | Psychiatrist | Pharmacist
+  Wie nennt man einen Arzt, der Operationen durchführt? | Chirurg | Hautarzt | Psychiater | Apotheker
+  ¿Cómo se llama el médico que realiza operaciones? | Cirujano | Dermatólogo | Psiquiatra | Farmacéutico
+1 Which substance in cigarettes makes them addictive? | Nicotine | Tar | Ash | Paper
+  Welcher Stoff in Zigaretten macht süchtig? | Nikotin | Teer | Asche | Papier
+  ¿Qué sustancia de los cigarrillos crea adicción? | Nicotina | Alquitrán | Ceniza | Papel
+1 What is the main job of the immune system? | Fighting infections | Digesting food | Moving the muscles | Pumping blood
+  Was ist die Hauptaufgabe des Immunsystems? | Infektionen bekämpfen | Nahrung verdauen | Muskeln bewegen | Blut pumpen
+  ¿Cuál es la función principal del sistema inmunitario? | Combatir infecciones | Digerir la comida | Mover los músculos | Bombear sangre
+1 Which childhood illness causes itchy red spots and blisters? | Chickenpox | Hay fever | Mumps | Tetanus
+  Welche Kinderkrankheit verursacht juckende rote Flecken und Bläschen? | Windpocken | Heuschnupfen | Mumps | Tetanus
+  ¿Qué enfermedad infantil provoca manchas rojas con picor y ampollas? | Varicela | Alergia al polen | Paperas | Tétanos
+1 Which body parts does an optician check? | Eyes | Ears | Teeth | Skin
+  Welche Körperteile prüft ein Optiker? | Augen | Ohren | Zähne | Haut
+  ¿Qué partes del cuerpo revisa un óptico? | Los ojos | Los oídos | Los dientes | La piel
+1 What liquid comes out of your skin when you are hot? | Sweat | Saliva | Tears | Blood
+  Welche Flüssigkeit tritt aus der Haut, wenn dir heiß ist? | Schweiß | Speichel | Tränen | Blut
+  ¿Qué líquido sale de la piel cuando tienes calor? | Sudor | Saliva | Lágrimas | Sangre
+1 Which part of the skeleton protects the heart and lungs? | Ribcage | Skull | Pelvis | Kneecap
+  Welcher Teil des Skeletts schützt Herz und Lunge? | Brustkorb | Schädel | Becken | Kniescheibe
+  ¿Qué parte del esqueleto protege el corazón y los pulmones? | Caja torácica | Cráneo | Pelvis | Rótula
+1 What should you do before sport to avoid injury? | Warm up | Eat a big meal | Drink cola | Take a nap
+  Was solltest du vor dem Sport tun, um Verletzungen zu vermeiden? | Aufwärmen | Viel essen | Cola trinken | Ein Nickerchen machen
+  ¿Qué debes hacer antes del deporte para evitar lesiones? | Calentar | Comer mucho | Beber refresco de cola | Echarte la siesta
+1 What does a doctor listen to with a stethoscope? | Heart and lungs | Brain waves | Bones | Blood type
+  Was hört ein Arzt mit dem Stethoskop ab? | Herz und Lunge | Hirnströme | Knochen | Blutgruppe
+  ¿Qué escucha un médico con el estetoscopio? | Corazón y pulmones | Ondas cerebrales | Huesos | Grupo sanguíneo
+2 Which tube carries food from the mouth to the stomach? | Oesophagus | Trachea | Small intestine | Bronchus
+  Welche Röhre leitet Nahrung vom Mund in den Magen? | Speiseröhre | Luftröhre | Dünndarm | Bronchie
+  ¿Qué conducto lleva la comida de la boca al estómago? | Esófago | Tráquea | Intestino delgado | Bronquio
+2 What are the tiniest blood vessels called? | Capillaries | Arteries | Veins | Ventricles
+  Wie heißen die kleinsten Blutgefäße? | Kapillaren | Arterien | Venen | Herzkammern
+  ¿Cómo se llaman los vasos sanguíneos más pequeños? | Capilares | Arterias | Venas | Ventrículos
+2 What does a cardiologist specialise in? | The heart | The skin | The brain | The bones
+  Worauf ist ein Kardiologe spezialisiert? | Das Herz | Die Haut | Das Gehirn | Die Knochen
+  ¿En qué está especializado un cardiólogo? | El corazón | La piel | El cerebro | Los huesos
+2 What is the hard outer layer of a tooth called? | Enamel | Dentine | Pulp | Plaque
+  Wie heißt die harte äußere Schicht eines Zahns? | Zahnschmelz | Zahnbein | Zahnmark | Zahnbelag
+  ¿Cómo se llama la capa externa dura del diente? | Esmalte | Dentina | Pulpa | Placa
+2 What is the natural sugar in milk called? | Lactose | Fructose | Sucrose | Maltose
+  Wie heißt der natürliche Zucker in Milch? | Laktose | Fruktose | Saccharose | Maltose
+  ¿Cómo se llama el azúcar natural de la leche? | Lactosa | Fructosa | Sacarosa | Maltosa
+2 Where are most nutrients absorbed from food? | Small intestine | Stomach | Large intestine | Oesophagus
+  Wo werden die meisten Nährstoffe aus der Nahrung aufgenommen? | Dünndarm | Magen | Dickdarm | Speiseröhre
+  ¿Dónde se absorben la mayoría de los nutrientes de la comida? | Intestino delgado | Estómago | Intestino grueso | Esófago
+2 Which body part does conjunctivitis affect? | Eye | Ear | Throat | Skin
+  Welchen Körperteil betrifft eine Bindehautentzündung? | Auge | Ohr | Hals | Haut
+  ¿Qué parte del cuerpo afecta la conjuntivitis? | Ojo | Oído | Garganta | Piel
+2 What is the common name for the patella? | Kneecap | Shoulder blade | Shinbone | Ankle bone
+  Wie nennt man die Patella umgangssprachlich? | Kniescheibe | Schulterblatt | Schienbein | Sprungbein
+  ¿Cómo se llama comúnmente la patela? | Rótula | Omóplato | Espinilla | Astrágalo
+2 What should you do if an adult is choking and cannot cough? | Back blows and abdominal thrusts | Give them water | Lay them flat and wait | Hold their arms up
+  Was tust du, wenn ein Erwachsener sich verschluckt und nicht husten kann? | Schläge auf den Rücken und Oberbauchkompressionen | Wasser zu trinken geben | Flach hinlegen und abwarten | Arme hochhalten lassen
+  ¿Qué haces si un adulto se atraganta y no puede toser? | Golpes en la espalda y compresiones abdominales | Darle agua | Tumbarlo y esperar | Hacerle levantar los brazos
+2 What is the recovery position used for? | An unconscious person who is breathing | A broken leg | A nosebleed | A person in cardiac arrest
+  Wofür nutzt man die stabile Seitenlage? | Bewusstlose Person, die atmet | Gebrochenes Bein | Nasenbluten | Person mit Herzstillstand
+  ¿Para qué se usa la posición lateral de seguridad? | Persona inconsciente que respira | Pierna rota | Hemorragia nasal | Persona en parada cardiaca
+2 Which mineral does the body need to make haemoglobin? | Iron | Calcium | Zinc | Sodium
+  Welchen Mineralstoff braucht der Körper, um Hämoglobin zu bilden? | Eisen | Calcium | Zink | Natrium
+  ¿Qué mineral necesita el cuerpo para fabricar hemoglobina? | Hierro | Calcio | Zinc | Sodio
+2 What does SPF on sunscreen stand for? | Sun Protection Factor | Skin Protection Formula | Solar Power Filter | Sun Proof Film
+  Wofür steht SPF auf Sonnencreme? | Sun Protection Factor (Lichtschutzfaktor) | Skin Protection Formula | Solar Power Filter | Sun Proof Film
+  ¿Qué significa SPF en la crema solar? | Factor de protección solar | Fórmula de protección de la piel | Filtro de energía solar | Película antisolar
+2 Which blood vessels carry blood away from the heart? | Arteries | Veins | Capillaries | Lymph vessels
+  Welche Blutgefäße führen das Blut vom Herzen weg? | Arterien | Venen | Kapillaren | Lymphgefäße
+  ¿Qué vasos sanguíneos llevan la sangre desde el corazón? | Arterias | Venas | Capilares | Vasos linfáticos
+2 Which vitamin is essential for blood clotting? | Vitamin K | Vitamin C | Vitamin D | Vitamin B12
+  Welches Vitamin ist für die Blutgerinnung unverzichtbar?
+  ¿Qué vitamina es esencial para la coagulación de la sangre? | Vitamina K | Vitamina C | Vitamina D | Vitamina B12
+2 What is the medical name for the windpipe? | Trachea | Oesophagus | Larynx | Bronchus
+  Wie lautet der Fachbegriff für die Luftröhre? | Trachea | Ösophagus | Larynx | Bronchus
+  ¿Cómo se llama en medicina el conducto del aire al pulmón? | Tráquea | Esófago | Laringe | Bronquio
+2 What does a dermatologist treat? | Skin | Eyes | Bones | Heart
+  Was behandelt ein Dermatologe? | Haut | Augen | Knochen | Herz
+  ¿Qué trata un dermatólogo? | La piel | Los ojos | Los huesos | El corazón
+2 Which of these is a hinge joint? | Elbow | Hip | Shoulder | Wrist
+  Welches dieser Gelenke ist ein Scharniergelenk? | Ellenbogen | Hüfte | Schulter | Handgelenk
+  ¿Cuál de estas articulaciones es de tipo bisagra? | Codo | Cadera | Hombro | Muñeca
+2 What is the liquid part of blood called? | Plasma | Platelets | Haemoglobin | Marrow
+  Wie heißt der flüssige Bestandteil des Blutes? | Plasma | Blutplättchen | Hämoglobin | Knochenmark
+  ¿Cómo se llama la parte líquida de la sangre? | Plasma | Plaquetas | Hemoglobina | Médula
+2 Which diseases does the MMR vaccine protect against? | Measles, mumps, rubella | Malaria, meningitis, rabies | Measles, malaria, rabies | Mumps, meningitis, rickets
+  Wogegen schützt die MMR-Impfung? | Masern, Mumps, Röteln | Malaria, Meningitis, Tollwut | Masern, Malaria, Tollwut | Mumps, Meningitis, Rachitis
+  ¿Contra qué enfermedades protege la vacuna triple vírica (SRP)? | Sarampión, rubeola, paperas | Malaria, meningitis, rabia | Sarampión, malaria, rabia | Paperas, meningitis, raquitismo
+2 Which is the largest muscle in the human body? | Gluteus maximus | Quadriceps | Biceps | Latissimus dorsi
+  Welcher ist der größte Muskel des Menschen? | Großer Gesäßmuskel | Quadrizeps | Bizeps | Breiter Rückenmuskel
+  ¿Cuál es el músculo más grande del cuerpo humano? | Glúteo mayor | Cuádriceps | Bíceps | Dorsal ancho
+2 What does dietary fibre mainly help with? | Digestion | Eyesight | Hair growth | Hearing
+  Wobei helfen Ballaststoffe vor allem? | Verdauung | Sehkraft | Haarwachstum | Gehör
+  ¿En qué ayuda sobre todo la fibra alimentaria? | La digestión | La vista | El crecimiento del pelo | El oído
+2 What does an AED (defibrillator) do? | Gives the heart an electric shock | Measures blood sugar | Pumps oxygen into the lungs | Tests the blood
+  Was macht ein AED (Defibrillator)? | Gibt dem Herzen einen Stromstoß | Misst den Blutzucker | Pumpt Sauerstoff in die Lunge | Untersucht das Blut
+  ¿Qué hace un DEA (desfibrilador)? | Da una descarga eléctrica al corazón | Mide el azúcar en sangre | Bombea oxígeno a los pulmones | Analiza la sangre
+2 Which gland in the neck controls the body's metabolism? | Thyroid | Pituitary | Adrenal | Pineal
+  Welche Drüse im Hals steuert den Stoffwechsel? | Schilddrüse | Hirnanhangdrüse | Nebenniere | Zirbeldrüse
+  ¿Qué glándula del cuello controla el metabolismo? | Tiroides | Hipófisis | Suprarrenal | Pineal
+3 Which blood type is the universal recipient? | AB positive | O negative | A positive | B negative
+  Welche Blutgruppe ist universeller Empfänger? | AB positiv | 0 negativ | A positiv | B negativ
+  ¿Qué grupo sanguíneo es receptor universal? | AB positivo | 0 negativo | A positivo | B negativo
+3 Who discovered the ABO blood groups in 1901? | Karl Landsteiner | Robert Koch | Louis Pasteur | Paul Ehrlich
+  Wer entdeckte 1901 die AB0-Blutgruppen?
+  ¿Quién descubrió los grupos sanguíneos AB0 en 1901?
+3 A lack of which vitamin causes rickets? | Vitamin D | Vitamin C | Vitamin B12 | Vitamin K
+  Der Mangel an welchem Vitamin verursacht Rachitis?
+  ¿La falta de qué vitamina causa raquitismo? | Vitamina D | Vitamina C | Vitamina B12 | Vitamina K
+3 What is the medical name for the shoulder blade? | Scapula | Sternum | Clavicle | Tibia
+  Wie lautet der Fachbegriff für das Schulterblatt? | Skapula | Sternum | Klavikula | Tibia
+  ¿Cómo se llama en medicina el omóplato? | Escápula | Esternón | Clavícula | Tibia
+3 Which cells in the pancreas produce insulin? | Beta cells | Alpha cells | Kupffer cells | Schwann cells
+  Welche Zellen der Bauchspeicheldrüse bilden Insulin? | Betazellen | Alphazellen | Kupffer-Zellen | Schwann-Zellen
+  ¿Qué células del páncreas producen insulina? | Células beta | Células alfa | Células de Kupffer | Células de Schwann
+3 Where are red blood cells made in adults? | Bone marrow | Liver | Spleen | Kidneys
+  Wo werden beim Erwachsenen die roten Blutkörperchen gebildet? | Knochenmark | Leber | Milz | Nieren
+  ¿Dónde se fabrican los glóbulos rojos en los adultos? | Médula ósea | Hígado | Bazo | Riñones
+3 Who developed pasteurisation and a rabies vaccine? | Louis Pasteur | Robert Koch | Edward Jenner | Joseph Lister
+  Wer entwickelte die Pasteurisierung und einen Impfstoff gegen Tollwut?
+  ¿Quién desarrolló la pasteurización y una vacuna contra la rabia?
+3 What is the main protein in hair and nails? | Keratin | Collagen | Elastin | Myosin
+  Welches Protein ist der Hauptbestandteil von Haaren und Nägeln? | Keratin | Kollagen | Elastin | Myosin
+  ¿Cuál es la principal proteína del pelo y las uñas? | Queratina | Colágeno | Elastina | Miosina
+3 Which is the largest part of the human brain? | Cerebrum | Cerebellum | Brainstem | Thalamus
+  Welcher ist der größte Teil des menschlichen Gehirns? | Großhirn | Kleinhirn | Hirnstamm | Thalamus
+  ¿Cuál es la parte más grande del encéfalo humano? | Cerebro | Cerebelo | Tronco encefálico | Tálamo
+3 Which valve lies between the left atrium and left ventricle? | Mitral valve | Tricuspid valve | Aortic valve | Pulmonary valve
+  Welche Klappe liegt zwischen linkem Vorhof und linker Kammer? | Mitralklappe | Trikuspidalklappe | Aortenklappe | Pulmonalklappe
+  ¿Qué válvula está entre la aurícula y el ventrículo izquierdos? | Válvula mitral | Válvula tricúspide | Válvula aórtica | Válvula pulmonar
+3 What is hypoglycaemia? | Low blood sugar | High blood sugar | Low blood pressure | Low body temperature
+  Was ist eine Hypoglykämie? | Unterzuckerung | Überzuckerung | Niedriger Blutdruck | Unterkühlung
+  ¿Qué es la hipoglucemia? | Bajada de azúcar en sangre | Exceso de azúcar en sangre | Tensión baja | Temperatura corporal baja
+3 Which part of the eye is replaced in cataract surgery? | Lens | Cornea | Retina | Iris
+  Welcher Teil des Auges wird bei einer Grauer-Star-Operation ersetzt? | Linse | Hornhaut | Netzhaut | Iris
+  ¿Qué parte del ojo se sustituye en la operación de cataratas? | Cristalino | Córnea | Retina | Iris
+3 Against which disease did Jonas Salk develop a vaccine in the 1950s? | Polio | Measles | Smallpox | Tetanus
+  Gegen welche Krankheit entwickelte Jonas Salk in den 1950er-Jahren einen Impfstoff? | Kinderlähmung (Polio) | Masern | Pocken | Tetanus
+  ¿Contra qué enfermedad desarrolló Jonas Salk una vacuna en los años cincuenta? | Poliomielitis | Sarampión | Viruela | Tétanos
+3 What is the tendon at the back of the ankle called? | Achilles tendon | Patellar tendon | Hamstring | Rotator cuff
+  Wie heißt die Sehne an der Rückseite des Knöchels? | Achillessehne | Patellasehne | Oberschenkelbeuger | Rotatorenmanschette
+  ¿Cómo se llama el tendón de la parte posterior del tobillo? | Tendón de Aquiles | Tendón rotuliano | Isquiotibiales | Manguito rotador
+3 What is the medical term for a heart attack? | Myocardial infarction | Stroke | Angina | Arrhythmia
+  Wie lautet der Fachbegriff für einen Herzinfarkt? | Myokardinfarkt | Schlaganfall | Angina pectoris | Herzrhythmusstörung
+  ¿Cuál es el término médico del ataque al corazón? | Infarto de miocardio | Ictus | Angina de pecho | Arritmia
+3 How many pairs of ribs do humans usually have? | 12 | 10 | 14 | 24
+  Wie viele Rippenpaare hat ein Mensch normalerweise?
+  ¿Cuántos pares de costillas suele tener el ser humano?
+3 Which hormone triggers the "fight or flight" response? | Adrenaline | Insulin | Melatonin | Oxytocin
+  Welches Hormon löst die „Kampf-oder-Flucht“-Reaktion aus? | Adrenalin | Insulin | Melatonin | Oxytocin
+  ¿Qué hormona desencadena la respuesta de «lucha o huida»? | Adrenalina | Insulina | Melatonina | Oxitocina
+3 Which vitamin do vegans usually need to take as a supplement? | Vitamin B12 | Vitamin C | Vitamin E | Vitamin K
+  Welches Vitamin müssen Veganer meist zusätzlich einnehmen?
+  ¿Qué vitamina suelen tomar los veganos como suplemento? | Vitamina B12 | Vitamina C | Vitamina E | Vitamina K
+3 What does a VO₂ max test measure? | Maximum oxygen uptake | Maximum heart rate | Lung volume | Muscle strength
+  Was misst ein VO₂max-Test? | Maximale Sauerstoffaufnahme | Maximale Herzfrequenz | Lungenvolumen | Muskelkraft
+  ¿Qué mide una prueba de VO₂ máx.? | Consumo máximo de oxígeno | Frecuencia cardiaca máxima | Volumen pulmonar | Fuerza muscular
+3 Which sugar is the body's main fuel, carried in the blood? | Glucose | Lactose | Fructose | Sucrose
+  Welcher Zucker ist der wichtigste Brennstoff des Körpers und wird im Blut transportiert? | Glukose | Laktose | Fruktose | Saccharose
+  ¿Qué azúcar es el principal combustible del cuerpo y viaja en la sangre? | Glucosa | Lactosa | Fructosa | Sacarosa

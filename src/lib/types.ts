@@ -8,6 +8,12 @@ export interface ChoiceQuestion {
   text: string;
   options: string[];
   answer: number;
+  /** Trivia bank id: the text is shown in each player's own language. */
+  t?: string;
+  /** Option order: o[i] = index in the bank's [right, wrong, wrong, wrong]. */
+  o?: number[];
+  /** Capitals question: country id, reversed ("X is the capital of…"), option country ids. */
+  cap?: { id: string; rev: boolean; opts: string[] };
 }
 
 export type RoundSpec =
@@ -53,8 +59,11 @@ export interface PathPuzzle {
   to: string;
   /** Guesses allowed (shortest route + spare). */
   guesses: number;
-  /** The task, e.g. "Hannibal sets out from Spain…". */
+  /** The task: a key like "@h:hannibal" / "@f:mixed:3" (older games: plain text). */
   story?: string;
+  /** Map and area of this route (older games: the round's map). */
+  map?: string;
+  region?: string;
   /** The story is a real historical journey. */
   history?: boolean;
 }
@@ -68,6 +77,8 @@ export interface ChronoEvent {
   sub: string;
   img: string | null;
   approx?: boolean;
+  /** German and Spanish [title, subtitle]. */
+  tr?: { de?: [string, string]; es?: [string, string] };
 }
 
 export interface RoundResult {
@@ -114,6 +125,8 @@ export interface GameRow {
 export interface MapItem {
   id: string;
   name: string;
+  /** German / Spanish display names; a missing language means the English name is used. */
+  names?: { de?: string; es?: string };
   aliases: string[];
   tier: Level;
   d: string;

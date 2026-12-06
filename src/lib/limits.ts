@@ -1,6 +1,7 @@
 import { matchStatus } from '../screens/matchStatus';
 import { backend, isOpen } from './backend';
 import type { GameRow } from './types';
+import { t } from './i18n';
 
 /** Most open lobbies (waiting for an opponent) a player can have. */
 export const MAX_OPEN = 1;
@@ -29,14 +30,14 @@ export async function myCounts(me: string): Promise<{ open: number; active: numb
 /** Why you can't open a new game right now, or null if you can. */
 export async function cannotOpen(me: string): Promise<string | null> {
   const c = await myCounts(me);
-  if (c.open >= MAX_OPEN) return 'You already have an open game waiting for an opponent.';
-  if (c.active >= MAX_ACTIVE) return `You already have ${MAX_ACTIVE} duels going. Finish or forfeit one first.`;
+  if (c.open >= MAX_OPEN) return t('You already have an open game waiting for an opponent.');
+  if (c.active >= MAX_ACTIVE) return t('You already have {n} duels going. Finish or forfeit one first.', { n: MAX_ACTIVE });
   return null;
 }
 
 /** Why you can't join a game right now, or null if you can. */
 export async function cannotJoin(me: string): Promise<string | null> {
   const c = await myCounts(me);
-  if (c.active >= MAX_ACTIVE) return `You already have ${MAX_ACTIVE} duels going. Finish or forfeit one first.`;
+  if (c.active >= MAX_ACTIVE) return t('You already have {n} duels going. Finish or forfeit one first.', { n: MAX_ACTIVE });
   return null;
 }

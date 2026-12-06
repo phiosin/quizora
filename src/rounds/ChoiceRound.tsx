@@ -1,4 +1,5 @@
 import { sfx } from '../lib/sound';
+import { t } from '../lib/i18n';
 import { useState } from 'react';
 import type { RoundResult, RoundSpec } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
@@ -60,7 +61,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       <div className="round choice">
         <div className="card center">
           <div className="big-score">{result.score}</div>
-          <div className="muted">points</div>
+          <div className="muted">{t('points')}</div>
           <div className="dots">
             {answers.map((a, k) => (
               <span key={k} className={a ? 'dot-ok' : 'dot-bad'}>
@@ -68,11 +69,9 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
               </span>
             ))}
           </div>
-          <p>
-            {result.correct} of {result.total} right
-          </p>
+          <p>{t('{correct} of {total} right', { correct: result.correct, total: result.total })}</p>
           <button className="btn primary wide" onClick={onContinue}>
-            Continue
+            {t('Continue')}
           </button>
         </div>
       </div>
@@ -82,10 +81,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   return (
     <div className="round choice">
       <div className="round-bar">
-        <span className="pill">
-          Question {i + 1}/{qs.length}
-        </span>
-        <span className="pill">{score} pts</span>
+        <span className="pill">{t('Question {n}/{total}', { n: i + 1, total: qs.length })}</span>
+        <span className="pill">{t('{n} pts', { n: score })}</span>
       </div>
       <div className="qbar">
         <div className="qbar-fill" style={{ width: `${(left / spec.perQuestion) * 100}%` }} />
@@ -106,7 +103,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
           );
         })}
       </div>
-      {picked === -1 && <div className="feedback bad center">⏰ Time's up!</div>}
+      {picked === -1 && <div className="feedback bad center">{t("⏰ Time's up!")}</div>}
     </div>
   );
 }

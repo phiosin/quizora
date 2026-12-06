@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { nameOf, t, tn } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import MapView, { type ItemState } from '../components/MapView';
 import type { MapData, MapSpec, RoundResult } from '../lib/types';
@@ -13,6 +14,18 @@ interface Props {
 
 const POINTS = [100, 60, 30]; // by attempt
 const MAX_TRIES = 3;
+
+/** Puts `node` where `ph` is in a translated sentence (keeps the emphasis inside whole sentences). */
+const emph = (s: string, ph: string, node: React.ReactNode) => {
+  const [a, b = ''] = s.split(ph);
+  return (
+    <>
+      {a}
+      {node}
+      {b}
+    </>
+  );
+};
 
 /** A name is shown; tap it on the map. */
 export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) {
@@ -67,9 +80,9 @@ export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) 
     sfx.wrong();
     const errs = errors + 1;
     setErrors(errs);
-    const t = tries + 1;
-    setTries(t);
-    if (t >= MAX_TRIES) {
+    const nt = tries + 1;
+    setTries(nt);
+    if (nt >= MAX_TRIES) {
       // Show where it was, then move on
       busy.current = true;
       setFlash({ [target.id]: 'hint', [id]: 'wrong' });
@@ -85,9 +98,9 @@ export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) 
   };
 
   const states: Record<string, ItemState> = { ...done, ...flash };
-  if (result) for (const t of targets) if (!done[t.id]) states[t.id] = 'missed';
+  if (result) for (const x of targets) if (!done[x.id]) states[x.id] = 'missed';
   const labels: Record<string, boolean> = {};
-  for (const t of targets) if (done[t.id] || result) labels[t.id] = true;
+  for (const x of targets) if (done[x.id] || result) labels[x.id] = true;
 
   return (
     <div className="round">
@@ -96,27 +109,29 @@ export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) 
         <span className="pill">
           {Math.min(idx + 1, targets.length)}/{targets.length}
         </span>
-        <span className="pill">{score} pts</span>
+        <span className="pill">{t('{n} pts', { n: score })}</span>
         {!result && (
           <button className="btn small ghost" onClick={() => finish(score, correctCount(done), errors, left, true)}>
-            Give up
+            {t('Give up')}
           </button>
         )}
       </div>
       {!result && target && (
         <div className="prompt">
-          Find <strong>{target.name}</strong>
-          {tries > 0 && <span className="tries"> · {MAX_TRIES - tries} tries left</span>}
+          {emph(t('Find {name}'), '{name}', <strong>{nameOf(target)}</strong>)}
+          {tries > 0 && <span className="tries"> · {tn(MAX_TRIES - tries, '{n} try left', '{n} tries left')}</span>}
         </div>
       )}
       <MapView map={map} states={states} labels={labels} onTap={result ? undefined : onTap} />
       {result && (
         <div className="round-foot">
           <div className="result-line">
-            <strong>{result.score} pts</strong> · {result.correct}/{result.total} found · {result.errors} wrong taps
+            <strong>{t('{n} pts', { n: result.score })}</strong> ·{' '}
+            {t('{found}/{total} found', { found: result.correct, total: result.total })} ·{' '}
+            {tn(result.errors, '{n} wrong tap', '{n} wrong taps')}
           </div>
           <button className="btn primary" onClick={onContinue}>
-            Continue
+            {t('Continue')}
           </button>
         </div>
       )}

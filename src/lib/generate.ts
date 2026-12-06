@@ -1,6 +1,9 @@
 import { CATEGORIES, catById, shuffle, type Category } from './categories';
 import { CAPITAL_REGIONS, regionsFor, type Region } from './regions';
-import { funStory, HISTORY } from './stories';
+import { funKey, HISTORY } from './stories';
+import { pickFresh, recency } from './seen';
+import { localizeQuestions, pickTrivia } from './trivia';
+import { lang, nameOf, t } from './i18n';
 import type { ChoiceQuestion, ChronoEvent, Level, MapData, MapItem, MapSpec, PathPuzzle, RoundSpec } from './types';
 
 const BASE = import.meta.env.BASE_URL;
@@ -21,7 +24,11 @@ function fetchJson<T>(path: string): Promise<T> {
 
 export const loadMap = (id: string) => fetchJson<MapData>(`data/maps/${id}.json`);
 
-export const loadChrono = () => fetchJson<ChronoEvent[]>('data/chrono.json');
+/** Chrono events with title and subtitle in the current language. */
+export const loadChrono = () =>
+  fetchJson<ChronoEvent[]>('data/chrono.json').then((all) =>
+    lang() === 'en' ? all : all.map((e) => (e.tr?.[lang() as 'de' | 'es'] ? { ...e, title: e.tr[lang() as 'de' | 'es']![0], sub: e.tr[lang() as 'de' | 'es']![1] } : e)),
+  );
 const loadBorders = () => fetchJson<Record<string, string[]>>('data/borders.json');
 
 /** Land neighbours, limited to countries drawn on this map. */
@@ -71,7 +78,9 @@ async function chronoEvents(set: string, level: Level): Promise<string[]> {
   }
   const gap = CHRONO_GAP[level];
   const picked: ChronoEvent[] = [];
-  for (const e of shuffle(pool)) {
+  // Events not seen lately come first
+  const order = pickFresh(pool, pool.length, (e) => e.id, 'chrono');
+  for (const e of order) {
     if (picked.length >= need) break;
     if (picked.some((p) => Math.abs(p.year - e.year) < gap || p.title === e.title)) continue;
     picked.push(e);
@@ -82,53 +91,99 @@ async function chronoEvents(set: string, level: Level): Promise<string[]> {
 
 // ---------------- Border Hop ----------------
 const PATH_PUZZLES = 3;
-/** Countries in between, per level. */
-const PATH_LEN: [number, number][] = [[0, 0], [1, 2], [1, 3], [2, 3], [2, 4], [3, 5], [3, 6]];
-const PATH_SPARE = [0, 4, 4, 3, 3, 3, 2];
-const PATH_TIME = [0, 150, 160, 180, 200, 220, 240];
+/** Countries in between, per level (short hops are only a fallback). */
+const PATH_LEN: [number, number][] = [[0, 0], [2, 3], [2, 4], [3, 4], [3, 5], [4, 6], [4, 7]];
+/** Guesses allowed on top of the shortest route. */
+const PATH_SPARE = [0, 4, 3, 3, 2, 2, 2];
+const PATH_TIME = [0, 160, 170, 190, 210, 230, 250];
 
-async function pathRound(level: Level): Promise<{ map: MapData; region: Region; puzzles: PathPuzzle[] }> {
-  // Try regions of this level in random order until one gives enough routes
-  for (const region of shuffle(regionsFor(level))) {
-    const map = await loadMap(region.map);
-    const graph = await loadGraph(map);
-    const members = new Set(region.members ?? map.items.map((i) => i.id));
-    const ends = map.items.filter((i) => members.has(i.id) && (graph.get(i.id)?.length ?? 0) > 0).map((i) => i.id);
-    const all: [string, string, number][] = [];
-    for (const a of ends) {
-      const d = distances(graph, a);
-      for (const b of ends) if (a < b && d.has(b)) all.push([a, b, d.get(b)! - 1]);
+interface Candidate {
+  from: string;
+  to: string;
+  n: number;
+  /** Countries on some shortest route between them (ends included). */
+  via: Set<string>;
+}
+
+/** Routes in one region, each with the countries a shortest route can use. */
+async function candidates(region: Region, level: Level) {
+  const map = await loadMap(region.map);
+  const graph = await loadGraph(map);
+  const members = new Set(region.members ?? map.items.map((i) => i.id));
+  const ends = map.items.filter((i) => members.has(i.id) && (graph.get(i.id)?.length ?? 0) > 0).map((i) => i.id);
+  const dist = new Map([...graph.keys()].map((a) => [a, distances(graph, a)]));
+  const all: Candidate[] = [];
+  for (const a of ends)
+    for (const b of ends) {
+      const d = dist.get(a)!.get(b);
+      if (a >= b || d === undefined) continue;
+      const via = new Set<string>();
+      const db = dist.get(b)!;
+      for (const [x, da] of dist.get(a)!) if (da + (db.get(x) ?? 99) === d) via.add(x);
+      all.push({ from: a, to: b, n: d - 1, via });
     }
-    // Prefer the level's route length; small regions may only have shorter ones
-    let [lo, hi] = PATH_LEN[level];
-    let pairs = all.filter(([, , n]) => n >= lo && n <= hi);
-    while (pairs.length < PATH_PUZZLES && lo > 1) {
-      lo--;
-      pairs = all.filter(([, , n]) => n >= lo && n <= hi);
-    }
-    const out: PathPuzzle[] = [];
-    const used = new Set<string>();
-    const name = new Map(map.items.map((i) => [i.id, i.name]));
-    // One or two routes from history when one fits this map and level
-    const history = shuffle(
-      HISTORY.filter((h) => level >= h.levels[0] && level <= h.levels[1] && name.has(h.from) && name.has(h.to)),
-    ).slice(0, Math.random() < 0.4 ? 2 : 1);
-    for (const h of history) {
-      const n = (distances(graph, h.from).get(h.to) ?? 0) - 1;
-      if (n < 1) continue;
-      used.add(h.from).add(h.to);
-      out.push({ from: h.from, to: h.to, guesses: n + PATH_SPARE[level], story: h.text, history: true });
-    }
-    for (const [a, b, n] of shuffle(pairs)) {
+  const [lo, hi] = PATH_LEN[level];
+  let pool = all.filter((c) => c.n >= lo && c.n <= hi);
+  // Small regions: allow one country shorter, never a direct neighbour
+  if (pool.length < 2) pool = all.filter((c) => c.n >= Math.max(1, lo - 1) && c.n <= hi);
+  return { map, graph, pool };
+}
+
+/** Three routes, each in a different region (other maps first), sharing as few countries as possible. */
+async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
+  const regions = shuffle(regionsFor(level));
+  const out: PathPuzzle[] = [];
+  const usedRegions = new Set<string>();
+  const usedMaps = new Set<string>();
+  const usedCountries = new Set<string>();
+  const usedEnds = new Set<string>();
+  const rec = recency('path');
+  for (let round = 0; round < 3 && out.length < PATH_PUZZLES; round++) {
+    // First pass: one region per map; then any unused region; then (few regions at this level) any region again
+    for (const region of round === 2 ? shuffle(regions) : regions) {
       if (out.length >= PATH_PUZZLES) break;
-      if (used.has(a) || used.has(b)) continue;
-      used.add(a).add(b);
-      const [from, to] = Math.random() < 0.5 ? [a, b] : [b, a];
-      out.push({ from, to, guesses: n + PATH_SPARE[level], story: funStory(name.get(from)!, name.get(to)!) });
+      if ((round < 2 && usedRegions.has(region.id)) || (round === 0 && usedMaps.has(region.map))) continue;
+      const { map, graph, pool } = await candidates(region, level);
+      // Routes share no countries; in the last pass (few regions at this level) only the ends must be new
+      const fresh = pool.filter((c) =>
+        round < 2 ? ![...c.via].some((x) => usedCountries.has(x)) : !usedEnds.has(c.from) && !usedEnds.has(c.to),
+      );
+      if (!fresh.length) continue;
+      const name = new Map(map.items.map((i) => [i.id, i.name]));
+      let pz: PathPuzzle | null = null;
+      // Sometimes a famous journey, when one fits here
+      const hist = pickFresh(
+        HISTORY.filter(
+          (h) => level >= h.levels[0] && level <= h.levels[1] && name.has(h.from) && name.has(h.to) && !usedCountries.has(h.from) && !usedCountries.has(h.to),
+        ),
+        1,
+        (h) => `h:${h.id}`,
+        'path',
+      )[0];
+      if (hist && rec(`h:${hist.id}`) < 0.5 && Math.random() < (theme === 'history' ? 0.9 : theme && theme !== 'geography' ? 0.15 : 0.45)) {
+        const d = distances(graph, hist.from).get(hist.to);
+        if (d !== undefined && d >= 3) {
+          pz = { from: hist.from, to: hist.to, guesses: d - 1 + PATH_SPARE[level], story: `@h:${hist.id}`, history: true };
+          usedCountries.add(hist.from).add(hist.to);
+          usedEnds.add(hist.from).add(hist.to);
+        }
+      }
+      if (!pz) {
+        // Countries seen in recent games count against a route
+        const c = pickFresh(fresh, 1, (x) => `${x.from}-${x.to}`, 'path', (x) => Math.max(rec(x.from), rec(x.to)) * 4)[0];
+        const [from, to] = Math.random() < 0.5 ? [c.from, c.to] : [c.to, c.from];
+        pz = { from, to, guesses: c.n + PATH_SPARE[level], story: funKey(theme) };
+        c.via.forEach((x) => usedCountries.add(x));
+        usedEnds.add(c.from).add(c.to);
+      }
+      // A famous journey is named by its story, not by the area it happens to be in
+      out.push({ ...pz, map: map.id, region: pz.history ? undefined : region.name });
+      usedRegions.add(region.id);
+      usedMaps.add(region.map);
     }
-    if (out.length >= PATH_PUZZLES) return { map, region, puzzles: shuffle(out) };
   }
-  throw new Error('Could not build Border Hop routes. Please try again.');
+  if (out.length < PATH_PUZZLES) throw new Error('Could not build Border Hop routes. Please try again.');
+  return out;
 }
 
 // ---------------- Maps & capitals ----------------
@@ -138,6 +193,10 @@ interface Capital {
   capital: string;
   region: string;
   area: number;
+  /** German / Spanish display names of the country; a missing language means the English name is used. */
+  names?: { de?: string; es?: string };
+  /** German / Spanish display names of the capital (exonyms like Wien / Viena). */
+  capitalNames?: { de?: string; es?: string };
 }
 const loadCapitals = () => fetchJson<Capital[]>('data/capitals.json');
 
@@ -203,43 +262,62 @@ async function capitalsRound(cat: Category, level: Level): Promise<RoundSpec> {
   const picks = shuffle(pool).slice(0, CHOICE_COUNT);
   const questions: ChoiceQuestion[] = picks.map((c) => {
     const others = shuffle(region.filter((o) => o.id !== c.id)).slice(0, 3);
-    const reverse = Math.random() < 0.35;
-    const right = reverse ? c.country : c.capital;
-    const options = shuffle([right, ...others.map((o) => (reverse ? o.country : o.capital))]);
-    return {
-      text: reverse ? `${c.capital} is the capital of…` : `What is the capital of ${c.country}?`,
-      options,
-      answer: options.indexOf(right),
-    };
+    const opts = shuffle([c, ...others]);
+    return capitalQuestion(c, Math.random() < 0.35, opts);
   });
   return { type: 'choice', category: cat.id, level, region: label, questions, perQuestion: CHOICE_TIME[level] };
 }
 
-// ---------------- Trivia (The Trivia API, free, no key) ----------------
-async function triviaRound(catId: string, slugs: string[], level: Level): Promise<RoundSpec> {
-  const diff = level <= 2 ? 'easy' : level === 3 ? 'medium' : 'hard';
-  const res = await fetch(
-    `https://the-trivia-api.com/v2/questions?limit=${CHOICE_COUNT}&categories=${slugs.join(',')}&difficulties=${diff}`,
-  );
-  if (!res.ok) throw new Error('Could not load trivia questions. Please try again.');
-  const data: { question: { text: string }; correctAnswer: string; incorrectAnswers: string[] }[] = await res.json();
-  if (!data.length) throw new Error('No trivia questions available right now.');
-  const questions = data.map((q) => {
-    const options = shuffle([q.correctAnswer, ...q.incorrectAnswers.slice(0, 3)]);
-    return { text: q.question.text, options, answer: options.indexOf(q.correctAnswer) };
-  });
-  return { type: 'choice', category: catId, level, questions, perQuestion: CHOICE_TIME[level] + (level >= 5 ? 0 : 5) };
+/** A capitals question in the current language. */
+function capitalQuestion(c: Capital, rev: boolean, opts: Capital[]): ChoiceQuestion {
+  const country = (x: Capital) => nameOf({ name: x.country, names: x.names });
+  const capital = (x: Capital) => nameOf({ name: x.capital, names: x.capitalNames });
+  return {
+    text: rev ? t('{city} is the capital of…', { city: capital(c) }) : t('What is the capital of {country}?', { country: country(c) }),
+    options: opts.map((o) => (rev ? country(o) : capital(o))),
+    answer: opts.indexOf(c),
+    cap: { id: c.id, rev, opts: opts.map((o) => o.id) },
+  };
 }
 
-/** Trivia questions drawn from every trivia category except the vetoed ones. */
+/** Shows a round's questions in the viewer's language (a duel partner may have built it in another). */
+export async function localizeChoice(qs: ChoiceQuestion[]): Promise<ChoiceQuestion[]> {
+  qs = await localizeQuestions(qs);
+  if (!qs.some((q) => q.cap)) return qs;
+  const caps = await loadCapitals().catch(() => null);
+  if (!caps) return qs;
+  const byId = new Map(caps.map((c) => [c.id, c]));
+  return qs.map((q) => {
+    if (!q.cap) return q;
+    const c = byId.get(q.cap.id);
+    const opts = q.cap.opts.map((id) => byId.get(id));
+    if (!c || opts.some((o) => !o)) return q;
+    return capitalQuestion(c, q.cap.rev, opts as Capital[]);
+  });
+}
+
+// ---------------- Trivia (our own bank, in three languages) ----------------
+const TRIVIA_COUNT = 10;
+const triviaTime = (level: Level) => CHOICE_TIME[level] + (level >= 5 ? 2 : 5);
+
+async function triviaRound(catId: string, themes: string[], level: Level): Promise<RoundSpec> {
+  const questions = await pickTrivia(themes, level, TRIVIA_COUNT);
+  return { type: 'choice', category: catId, level, questions, perQuestion: triviaTime(level) };
+}
+
+/** Every trivia theme players can pick or strike. */
+export const TRIVIA_THEMES = CATEGORIES.filter((c) => c.kind === 'trivia' && c.trivia && !c.hidden);
+
+/** Trivia questions drawn from every theme except the vetoed ones. */
 export const triviaMixRound = (vetoed: string[], level: Level) =>
   triviaRound(
     'tr-mix',
-    CATEGORIES.filter((c) => c.kind === 'trivia' && c.trivia && !vetoed.includes(c.id)).map((c) => c.trivia!),
+    TRIVIA_THEMES.filter((c) => !vetoed.includes(c.id)).map((c) => c.trivia!),
     level,
   );
 
-export async function generateRound(categoryId: string, level: Level, forceType?: MapSpec['type']): Promise<RoundSpec> {
+/** theme: an arcade theme (trivia slug), so Border Hop missions match it. */
+export async function generateRound(categoryId: string, level: Level, forceType?: MapSpec['type'], theme?: string): Promise<RoundSpec> {
   const cat = catById(categoryId);
   if (cat.kind === 'map') return mapRound(cat, level, forceType);
   if (cat.kind === 'capitals') return capitalsRound(cat, level);
@@ -248,9 +326,9 @@ export async function generateRound(categoryId: string, level: Level, forceType?
     return { type: 'chrono', category: cat.id, level, events, perCard: CHRONO_TIME[level] };
   }
   if (cat.kind === 'path') {
-    const { map, region, puzzles } = await pathRound(level);
-    return { type: 'path', category: cat.id, level, map: map.id, region: region.name, puzzles, timeLimit: PATH_TIME[level] };
+    const puzzles = await pathRound(level, theme);
+    return { type: 'path', category: cat.id, level, map: puzzles[0].map!, puzzles, timeLimit: PATH_TIME[level] };
   }
-  if (cat.id === 'tr-mix') return triviaMixRound([], level);
-  return triviaRound(cat.id, [cat.trivia!], level);
+  if (cat.id === 'tr-mix' || !cat.trivia) return triviaMixRound([], level);
+  return triviaRound(cat.id, [cat.trivia], level);
 }

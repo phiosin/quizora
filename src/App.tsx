@@ -7,9 +7,12 @@ import Play from './screens/Play';
 import Practice from './screens/Practice';
 import Arcade from './screens/Arcade';
 import Solo from './screens/Solo';
+import Language from './screens/Language';
+import { hasLang } from './lib/i18n';
 
 export default function App() {
   const [a, b, c, d] = useRoute();
+  if (!hasLang() || a === 'lang') return <Language />;
   if (a === 'new') return <NewMatch />;
   if (a === 'join') return <Join />;
   if (a === 'practice') return <Practice />;

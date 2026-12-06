@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import MapView, { type ItemState } from '../components/MapView';
-import { distances, loadGraph } from '../lib/generate';
+import { distances, loadGraph, loadMap } from '../lib/generate';
+import { nameOf, t } from '../lib/i18n';
+import { markSeen } from '../lib/seen';
+import { storyText } from '../lib/stories';
 import { sfx } from '../lib/sound';
 import { fuzzyMatch } from '../lib/text';
 import type { MapData, PathSpec, RoundResult } from '../lib/types';
@@ -35,7 +38,20 @@ function offBy(id: string, dFrom: Map<string, number>, dTo: Map<string, number>,
   return a + b - best;
 }
 const STATE_FOR = (off: number): ItemState => (off === 0 ? 'found' : off === 1 ? 'partial' : off === 2 ? 'wrong' : 'missed');
-const NOTE_FOR = (off: number) => (off === 0 ? 'on a shortest route!' : off === 1 ? 'close, a small detour' : off === 2 ? 'a big detour' : 'way off');
+const NOTE_FOR = (off: number) =>
+  off === 0 ? t('on a shortest route!') : off === 1 ? t('close, a small detour') : off === 2 ? t('a big detour') : t('way off');
+
+/** Puts `node` where `ph` is in a translated sentence (keeps the emphasis inside whole sentences). */
+const emph = (s: string, ph: string, node: React.ReactNode) => {
+  const [a, b = ''] = s.split(ph);
+  return (
+    <>
+      {a}
+      {node}
+      {b}
+    </>
+  );
+};
 
 /** Are `from` and `to` joined using only these countries? */
 function connected(graph: Graph, from: string, to: string, allowed: Set<string>) {
@@ -62,8 +78,9 @@ function shortestRoute(graph: Graph, from: string, dTo: Map<string, number>): st
 }
 
 /** Type countries to build a land route between two countries. */
-export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
+export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Props) {
   const [graph, setGraph] = useState<Graph | null>(null);
+  const [maps, setMaps] = useState<Record<string, MapData>>({ [firstMap.id]: firstMap });
   const [pi, setPi] = useState(0);
   const [guesses, setGuesses] = useState<string[]>([]);
   const [done, setDone] = useState<Outcome[]>([]);
@@ -73,16 +90,32 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
   const [result, setResult] = useState<RoundResult | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
+  const pz = spec.puzzles[pi];
+  const map = maps[pz.map ?? spec.map] ?? null;
+
+  // Each route can be on its own map
   useEffect(() => {
-    loadGraph(map).then(setGraph);
+    let alive = true;
+    const ids = [...new Set(spec.puzzles.map((p) => p.map ?? spec.map))];
+    Promise.all(ids.map((id) => loadMap(id))).then((ms) => alive && setMaps(Object.fromEntries(ms.map((m) => [m.id, m]))));
+    markSeen('path', spec.puzzles.flatMap((p) => [p.from, p.to, `${p.from}-${p.to}`, `${p.to}-${p.from}`, ...(p.story?.startsWith('@h:') ? [`h:${p.story.slice(3)}`] : [])]));
+    return () => {
+      alive = false;
+    };
+  }, [spec]);
+  useEffect(() => {
+    setGraph(null);
+    if (map) loadGraph(map).then(setGraph);
   }, [map]);
 
-  const pz = spec.puzzles[pi];
-  const byId = useMemo(() => new Map(map.items.map((i) => [i.id, i])), [map]);
-  const name = (id: string) => byId.get(id)?.name ?? id;
+  const byId = useMemo(() => new Map(Object.values(maps).flatMap((m) => m.items.map((i) => [i.id, i] as const))), [maps]);
+  const name = (id: string) => {
+    const it = byId.get(id);
+    return it ? nameOf(it) : id;
+  };
 
   const info = useMemo(() => {
-    if (!graph) return null;
+    if (!graph || !graph.has(pz.from) || !graph.has(pz.to)) return null;
     const dFrom = distances(graph, pz.from);
     const dTo = distances(graph, pz.to);
     const best = dFrom.get(pz.to) ?? 0;
@@ -119,8 +152,11 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
     else sfx.wrong();
     setMsg(
       solved
-        ? { text: `🎉 Connected! +${o.score}`, kind: 'ok' }
-        : { text: `${gaveUp ? "" : "Out of guesses. "}One shortest route is shown in red.${o.score ? ` +${o.score}` : ''}`, kind: 'bad' },
+        ? { text: t('🎉 Connected! +{n}', { n: o.score }), kind: 'ok' }
+        : {
+            text: `${gaveUp ? '' : t('Out of guesses.') + ' '}${t('One shortest route is shown in red.')}${o.score ? ` +${o.score}` : ''}`,
+            kind: 'bad',
+          },
     );
     inputRef.current?.blur();
   };
@@ -145,18 +181,18 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
 
   const submit = () => {
     if (!info || over || !input.trim()) return;
-    const hit = fuzzyMatch(input, map.items);
+    const hit = fuzzyMatch(input, map!.items);
     setInput('');
     if (!hit) {
-      setMsg({ text: `“${input.trim()}” isn't a country on this map`, kind: 'info' });
+      setMsg({ text: t('“{input}” isn’t a country on this map', { input: input.trim() }), kind: 'info' });
       return;
     }
     if (hit.id === pz.from || hit.id === pz.to) {
-      setMsg({ text: `${hit.name} is where you start or finish`, kind: 'info' });
+      setMsg({ text: t('{name} is where you start or finish', { name: name(hit.id) }), kind: 'info' });
       return;
     }
     if (guesses.includes(hit.id)) {
-      setMsg({ text: `You already have ${hit.name}`, kind: 'info' });
+      setMsg({ text: t('You already have {name}', { name: name(hit.id) }), kind: 'info' });
       return;
     }
     const g = [...guesses, hit.id];
@@ -166,7 +202,7 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
     if (g.length >= pz.guesses) return endRoute(false, g);
     if (off === 0) sfx.correct();
     else sfx.click();
-    setMsg({ text: `${hit.name}: ${NOTE_FOR(off)}`, kind: off === 0 ? 'ok' : off <= 1 ? 'info' : 'bad' });
+    setMsg({ text: `${name(hit.id)}: ${NOTE_FOR(off)}`, kind: off === 0 ? 'ok' : off <= 1 ? 'info' : 'bad' });
   };
 
   // ---- map colours ----
@@ -184,14 +220,19 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
   const focus = info ? info.route : [pz.from, pz.to];
 
   if (result) {
+    const pct = Math.round((100 * result.score) / (PATH_MAX * spec.puzzles.length));
     return (
       <div className="round">
         <div className="card center">
           <div className="big-score">{result.score}</div>
-          <div className="muted">points</div>
-          <p>
-            {result.correct} of {result.total} routes connected
-          </p>
+          <div className="muted">{t('points')}</div>
+          <div className="pct-best">
+            <div className="pct-bar">
+              <div style={{ width: `${pct}%` }} />
+            </div>
+            {emph(t('{pct} of the best possible score'), '{pct}', <strong>{pct}%</strong>)}
+          </div>
+          <p>{t('{correct} of {total} routes connected', { correct: result.correct, total: result.total })}</p>
           <div className="path-summary">
             {spec.puzzles.map((p, i) => (
               <div key={i} className={`path-sum-row ${done[i]?.solved ? 'ok' : 'bad'}`}>
@@ -203,7 +244,7 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
             ))}
           </div>
           <button className="btn primary wide" onClick={onContinue}>
-            Continue
+            {t('Continue')}
           </button>
         </div>
       </div>
@@ -216,27 +257,26 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
     <div className="round path">
       <div className="round-bar">
         <span className={`timer ${timeLeft < 15 ? 'low' : ''}`}>⏱ {fmtTime(timeLeft)}</span>
-        <span className="pill">
-          Route {pi + 1}/{left}
-        </span>
-        <span className="pill">{done.reduce((s, o) => s + o.score, 0) + (over?.score ?? 0)} pts</span>
+        <span className="pill">{t('Route {n}/{total}', { n: pi + 1, total: left })}</span>
+        <span className="pill">{t('{n} pts', { n: done.reduce((s, o) => s + o.score, 0) + (over?.score ?? 0) })}</span>
         {!over && info && (
           <button className="btn small ghost" onClick={() => endRoute(false, guesses, true)}>
-            Give up
+            {t('Give up')}
           </button>
         )}
       </div>
 
       <div className="path-body">
+        {pz.region && <div className="path-region">📍 {t(pz.region)}</div>}
         <div className="path-map">
-          <MapView key={pi} map={map} states={states} labels={labels} focus={focus} focusPad={0.45} />
+          {map && <MapView key={pi} map={map} states={states} labels={labels} focus={focus} focusPad={0.45} />}
         </div>
 
         <div className="path-panel">
           {pz.story && (
             <div key={pi} className={`path-story ${pz.history ? 'history' : ''}`}>
-              <span className="path-story-tag">{pz.history ? '📜 From history' : '🎲 Mission'}</span>
-              {pz.story}
+              <span className="path-story-tag">{pz.history ? t('📜 From history') : t('🎲 Mission')}</span>
+              {storyText(pz.story, name(pz.from), name(pz.to))}
             </div>
           )}
           <div className="path-goal">
@@ -247,11 +287,20 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
           <div className="muted small center">
             {info ? (
               <>
-                Shortest route: <strong>{need}</strong> {need === 1 ? 'country' : 'countries'} in between ·{' '}
-                <strong className={guessesLeft <= 1 ? 'warn' : ''}>{guessesLeft}</strong> guesses left
+                {emph(
+                  t(need === 1 ? 'Shortest route: {n} country in between' : 'Shortest route: {n} countries in between'),
+                  '{n}',
+                  <strong>{need}</strong>,
+                )}{' '}
+                ·{' '}
+                {emph(
+                  t(guessesLeft === 1 ? '{n} guess left' : '{n} guesses left'),
+                  '{n}',
+                  <strong className={guessesLeft <= 1 ? 'warn' : ''}>{guessesLeft}</strong>,
+                )}
               </>
             ) : (
-              'Loading borders…'
+              t('Loading borders…')
             )}
           </div>
 
@@ -270,12 +319,12 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
           </div>
 
           <div className={`feedback ${msg?.kind ?? ''}`}>
-            {msg?.text ?? 'Name countries that join the two purple ones over land.'}
+            {msg?.text ?? t('Name countries that join the two purple ones over land.')}
           </div>
 
           {over ? (
             <button className="btn primary wide" onClick={next}>
-              {pi + 1 >= left ? 'See results' : 'Next route →'}
+              {pi + 1 >= left ? t('See results') : t('Next route →')}
             </button>
           ) : (
             <form
@@ -290,7 +339,7 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
                 autoFocus
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Country…"
+                placeholder={t('Country…')}
                 autoComplete="off"
                 autoCorrect="off"
                 autoCapitalize="off"
@@ -304,10 +353,10 @@ export default function PathRound({ spec, map, onEnd, onContinue }: Props) {
             </form>
           )}
           <div className="path-legend">
-            <span className="off-0">on route</span>
-            <span className="off-1">close</span>
-            <span className="off-2">detour</span>
-            <span className="off-3">far</span>
+            <span className="off-0">{t('on route')}</span>
+            <span className="off-1">{t('close')}</span>
+            <span className="off-2">{t('detour')}</span>
+            <span className="off-3">{t('far')}</span>
           </div>
         </div>
       </div>

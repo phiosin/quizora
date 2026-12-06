@@ -1,0 +1,223 @@
+# Euro football: European clubs, leagues, Euros and national teams
+1 How many players does a football team have on the pitch? | 11 | 10 | 12 | 9
+  Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?
+  ¿Cuántos jugadores tiene un equipo de fútbol en el campo?
+1 Which club plays at the Santiago Bernabéu? | Real Madrid | Atlético Madrid | FC Barcelona | Sevilla FC
+  Welcher Verein spielt im Santiago Bernabéu?
+  ¿Qué club juega en el Santiago Bernabéu?
+1 Which club's stadium is Camp Nou? | FC Barcelona | Real Madrid | Valencia CF | Espanyol
+  Wessen Stadion ist das Camp Nou?
+  ¿De qué club es el Camp Nou?
+1 In which country is the Bundesliga played? | Germany | Austria | Switzerland | Netherlands
+  In welchem Land wird die Bundesliga gespielt? | Deutschland | Österreich | Schweiz | Niederlande
+  ¿En qué país se juega la Bundesliga? | Alemania | Austria | Suiza | Países Bajos
+1 Which country's league is La Liga? | Spain | Italy | Portugal | Argentina
+  Aus welchem Land ist La Liga? | Spanien | Italien | Portugal | Argentinien
+  ¿De qué país es La Liga? | España | Italia | Portugal | Argentina
+1 Which Portuguese star is famous for the "Siuuu" celebration? | Cristiano Ronaldo | Luís Figo | Bruno Fernandes | Eusébio
+  Welcher portugiesische Star ist für den "Siuuu"-Jubel bekannt?
+  ¿Qué estrella portuguesa es famosa por la celebración "Siuuu"?
+1 What colour card means a player is sent off? | Red | Yellow | Green | Blue
+  Welche Karte bedeutet Platzverweis? | Rot | Gelb | Grün | Blau
+  ¿Qué tarjeta significa expulsión? | Roja | Amarilla | Verde | Azul
+1 How long is a normal football match? | 90 minutes | 60 minutes | 80 minutes | 120 minutes
+  Wie lange dauert ein normales Fußballspiel? | 90 Minuten | 60 Minuten | 80 Minuten | 120 Minuten
+  ¿Cuánto dura un partido normal de fútbol? | 90 minutos | 60 minutos | 80 minutos | 120 minutos
+1 Which club is nicknamed "the Red Devils"? | Manchester United | Liverpool | Arsenal | AC Milan
+  Welcher Verein trägt den Spitznamen "Red Devils"?
+  ¿Qué club es apodado "los Diablos Rojos"?
+1 Which Argentine played most of his career at FC Barcelona? | Lionel Messi | Diego Maradona | Sergio Agüero | Ángel Di María
+  Welcher Argentinier spielte die meiste Zeit seiner Karriere beim FC Barcelona?
+  ¿Qué argentino jugó la mayor parte de su carrera en el FC Barcelona?
+1 What is the top European club competition called? | Champions League | Europa League | Super Cup | Nations League
+  Wie heißt der wichtigste europäische Vereinswettbewerb?
+  ¿Cómo se llama la principal competición europea de clubes?
+1 Which country won Euro 2024? | Spain | England | Germany | France
+  Wer gewann die EM 2024? | Spanien | England | Deutschland | Frankreich
+  ¿Quién ganó la Eurocopa 2024? | España | Inglaterra | Alemania | Francia
+1 Which German club plays in the Allianz Arena? | Bayern Munich | Borussia Dortmund | RB Leipzig | Schalke 04
+  Welcher Verein spielt in der Allianz Arena? | FC Bayern München | = | = | =
+  ¿Qué club alemán juega en el Allianz Arena? | Bayern de Múnich | = | = | =
+1 Who may touch the ball with their hands inside their own penalty area? | The goalkeeper | The captain | Any defender | Nobody
+  Wer darf im eigenen Strafraum den Ball mit der Hand spielen? | Der Torwart | Der Kapitän | Jeder Verteidiger | Niemand
+  ¿Quién puede tocar el balón con la mano en su propia área? | El portero | El capitán | Cualquier defensa | Nadie
+1 Which country is the Premier League from? | England | Scotland | Ireland | Wales
+  Aus welchem Land ist die Premier League? | England | Schottland | Irland | Wales
+  ¿De qué país es la Premier League? | Inglaterra | Escocia | Irlanda | Gales
+1 Which Italian city has the clubs Inter and AC Milan? | Milan | Turin | Rome | Naples
+  In welcher Stadt spielen Inter und AC Mailand? | Mailand | Turin | Rom | Neapel
+  ¿En qué ciudad juegan el Inter y el AC Milan? | Milán | Turín | Roma | Nápoles
+1 What is it called when a player scores three goals in one game? | Hat-trick | Triple | Treble | Golden goal
+  Wie nennt man drei Tore eines Spielers in einem Spiel? | Hattrick | Triple | Triple (Titel) | Golden Goal
+  ¿Cómo se llama marcar tres goles en un partido? | Hat-trick (triplete) | Triple | Póker | Gol de oro
+1 Which club is from Dortmund? | Borussia Dortmund | Schalke 04 | Bayer Leverkusen | Eintracht Frankfurt
+  Welcher Verein kommt aus Dortmund?
+  ¿Qué club es de Dortmund?
+1 Which Norwegian striker joined Manchester City in 2022? | Erling Haaland | Martin Ødegaard | Alexander Sørloth | Ole Gunnar Solskjær
+  Welcher norwegische Stürmer kam 2022 zu Manchester City?
+  ¿Qué delantero noruego fichó por el Manchester City en 2022?
+1 What does VAR stand for? | Video Assistant Referee | Very Accurate Replay | Video Action Review | Virtual Area Referee
+  Wofür steht VAR? | Video-Assistent | Sehr genaue Wiederholung | Video-Aktionsprüfung | Virtueller Bereichsschiedsrichter
+  ¿Qué significa VAR? | Videoarbitraje (asistente de vídeo) | Repetición muy exacta | Revisión de acción en vídeo | Árbitro de área virtual
+1 Which French star of Real Madrid won the 2018 World Cup? | Kylian Mbappé | Karim Benzema | Zinedine Zidane | Thierry Henry
+  Welcher französische Real-Madrid-Star wurde 2018 Weltmeister?
+  ¿Qué estrella francesa del Real Madrid ganó el Mundial 2018?
+1 Which Madrid club plays in red and white stripes? | Atlético Madrid | Real Madrid | Rayo Vallecano | Getafe
+  Welcher Madrider Verein spielt in Rot-Weiß gestreift?
+  ¿Qué club madrileño viste a rayas rojiblancas?
+1 Which English club plays at Anfield? | Liverpool | Everton | Manchester City | Chelsea
+  Welcher englische Verein spielt an der Anfield Road?
+  ¿Qué club inglés juega en Anfield?
+1 What do you get when the ball goes over the goal line off a defender? | Corner kick | Goal kick | Throw-in | Penalty
+  Was gibt es, wenn ein Verteidiger den Ball zuletzt über die Torauslinie spielt? | Eckball | Abstoß | Einwurf | Elfmeter
+  ¿Qué se pita si el balón sale por la línea de fondo tocado por un defensa? | Córner | Saque de puerta | Saque de banda | Penalti
+2 Which club has won the most Champions League / European Cup titles? | Real Madrid | AC Milan | Bayern Munich | Liverpool
+  Welcher Verein hat die meisten Titel im Europapokal der Landesmeister / Champions League? | Real Madrid | AC Mailand | FC Bayern | Liverpool
+  ¿Qué club tiene más Copas de Europa? | Real Madrid | AC Milan | Bayern de Múnich | Liverpool
+2 Which country has won the most European Championships (Euros)? | Spain | Germany | France | Italy
+  Welches Land hat die meisten Europameisterschaften gewonnen? | Spanien | Deutschland | Frankreich | Italien
+  ¿Qué país ha ganado más Eurocopas? | España | Alemania | Francia | Italia
+2 Which surprise team won Euro 2004? | Greece | Portugal | Denmark | Czech Republic
+  Welche Überraschungsmannschaft gewann die EM 2004? | Griechenland | Portugal | Dänemark | Tschechien
+  ¿Qué selección sorpresa ganó la Eurocopa 2004? | Grecia | Portugal | Dinamarca | República Checa
+2 Which country won Euro 1992 after only joining as a late replacement? | Denmark | Netherlands | Sweden | Germany
+  Wer gewann die EM 1992, obwohl er nur nachgerückt war? | Dänemark | Niederlande | Schweden | Deutschland
+  ¿Quién ganó la Eurocopa 1992 tras entrar como sustituto? | Dinamarca | Países Bajos | Suecia | Alemania
+2 Which Italian club is nicknamed "the Old Lady"? | Juventus | AC Milan | AS Roma | Lazio
+  Welcher italienische Verein heißt "die alte Dame"?
+  ¿Qué club italiano es apodado "la Vecchia Signora"?
+2 Who has scored the most Champions League goals? | Cristiano Ronaldo | Lionel Messi | Robert Lewandowski | Raúl
+  Wer hat die meisten Champions-League-Tore erzielt?
+  ¿Quién ha marcado más goles en la Champions League?
+2 Which club won the Premier League unbeaten in 2003/04? | Arsenal | Manchester United | Chelsea | Liverpool
+  Welcher Verein wurde 2003/04 ungeschlagen englischer Meister?
+  ¿Qué club ganó la Premier League invicto en 2003/04?
+2 Which Polish striker scored 41 Bundesliga goals in 2020/21? | Robert Lewandowski | Arkadiusz Milik | Krzysztof Piątek | Jakub Błaszczykowski
+  Welcher polnische Stürmer schoss 2020/21 41 Bundesliga-Tore?
+  ¿Qué delantero polaco marcó 41 goles en la Bundesliga 2020/21?
+2 Which Dutch club is famous for its youth academy and "total football"? | Ajax | PSV | Feyenoord | AZ Alkmaar
+  Welcher niederländische Verein ist für seine Jugendakademie und "totalen Fußball" berühmt?
+  ¿Qué club neerlandés es famoso por su cantera y el "fútbol total"?
+2 Which English club is owned by Abu Dhabi's City Football Group? | Manchester City | Chelsea | Newcastle United | Tottenham
+  Welcher englische Verein gehört der City Football Group aus Abu Dhabi?
+  ¿Qué club inglés pertenece al City Football Group de Abu Dabi?
+2 Who coached Barcelona to the 2009 treble? | Pep Guardiola | Luis Enrique | Frank Rijkaard | Johan Cruyff
+  Wer führte Barcelona 2009 als Trainer zum Triple?
+  ¿Quién entrenó al Barça en el triplete de 2009?
+2 Which Turkish city has the clubs Galatasaray and Fenerbahçe? | Istanbul | Ankara | Izmir | Trabzon
+  In welcher türkischen Stadt spielen Galatasaray und Fenerbahçe?
+  ¿En qué ciudad turca juegan el Galatasaray y el Fenerbahçe? | Estambul | = | Esmirna | =
+2 Who won the 2014 World Cup final against Argentina with a Götze goal? | Germany | Netherlands | Brazil | Spain
+  Wer gewann das WM-Finale 2014 gegen Argentinien durch ein Götze-Tor? | Deutschland | Niederlande | Brasilien | Spanien
+  ¿Quién ganó la final del Mundial 2014 a Argentina con gol de Götze? | Alemania | Países Bajos | Brasil | España
+2 Which club is known as "Los Che"? | Valencia CF | Real Betis | Villarreal | Athletic Bilbao
+  Welcher Verein wird "Los Che" genannt?
+  ¿Qué club es conocido como "los Che"?
+2 Which Basque club only fields players with Basque roots? | Athletic Club (Bilbao) | Real Sociedad | Osasuna | Eibar
+  Welcher baskische Verein setzt nur Spieler mit baskischen Wurzeln ein?
+  ¿Qué club vasco solo alinea jugadores de raíces vascas? | Athletic Club | = | = | =
+2 Which country hosted Euro 2024? | Germany | France | England | Spain
+  Wo fand die EM 2024 statt? | Deutschland | Frankreich | England | Spanien
+  ¿Dónde se jugó la Eurocopa 2024? | Alemania | Francia | Inglaterra | España
+2 How many teams played at Euro 2024? | 24 | 16 | 32 | 20
+  Wie viele Teams spielten bei der EM 2024?
+  ¿Cuántas selecciones jugaron la Eurocopa 2024?
+2 Which club won the 2005 Champions League final after being 3–0 down at half-time? | Liverpool | AC Milan | Chelsea | Porto
+  Wer gewann das CL-Finale 2005 nach einem 0:3 zur Pause?
+  ¿Quién ganó la final de Champions de 2005 tras ir 3-0 abajo al descanso?
+2 Which Croatian midfielder won the 2018 Ballon d'Or? | Luka Modrić | Ivan Rakitić | Mateo Kovačić | Ivan Perišić
+  Welcher Kroate gewann 2018 den Ballon d'Or?
+  ¿Qué centrocampista croata ganó el Balón de Oro 2018?
+2 Which English club was nicknamed "the Foxes" when it won the 2016 league? | Leicester City | Norwich City | West Ham | Southampton
+  Welcher Klub, "die Füchse", wurde 2016 sensationell englischer Meister?
+  ¿Qué club, "los Zorros", ganó la liga inglesa por sorpresa en 2016?
+2 Which German team became the first to go a whole Bundesliga season unbeaten (2023/24)? | Bayer Leverkusen | Bayern Munich | Borussia Dortmund | VfB Stuttgart
+  Wer blieb 2023/24 als erstes Team eine ganze Bundesliga-Saison ungeschlagen? | Bayer Leverkusen | FC Bayern | = | =
+  ¿Qué equipo fue el primero en ganar la Bundesliga invicto (2023/24)? | Bayer Leverkusen | Bayern de Múnich | = | =
+2 Which national team is nicknamed "Oranje"? | Netherlands | Ivory Coast | Belgium | Ireland
+  Welche Nationalmannschaft wird "Oranje" genannt? | Niederlande | Elfenbeinküste | Belgien | Irland
+  ¿Qué selección es conocida como "la Oranje"? | Países Bajos | Costa de Marfil | Bélgica | Irlanda
+2 Which Spanish club won the Europa League a record number of times? | Sevilla | Atlético Madrid | Villarreal | Valencia
+  Welcher spanische Verein gewann die Europa League am häufigsten?
+  ¿Qué club español ha ganado más veces la Europa League?
+2 Which Portuguese coach is known as "The Special One"? | José Mourinho | Fernando Santos | André Villas-Boas | Rui Vitória
+  Welcher portugiesische Trainer nennt sich "The Special One"?
+  ¿Qué entrenador portugués es "The Special One"?
+2 How far from the goal is the penalty spot? | 11 metres | 9 metres | 16 metres | 7 metres
+  Wie weit ist der Elfmeterpunkt vom Tor entfernt? | 11 Meter | 9 Meter | 16 Meter | 7 Meter
+  ¿A qué distancia de la portería está el punto de penalti? | 11 metros | 9 metros | 16 metros | 7 metros
+2 Which club does the Ruhr derby pit against Borussia Dortmund? | Schalke 04 | Bayern Munich | VfL Bochum | MSV Duisburg
+  Gegen wen spielt Borussia Dortmund im Revierderby? | Schalke 04 | FC Bayern | VfL Bochum | MSV Duisburg
+  ¿Contra quién juega el Dortmund el derbi del Ruhr? | Schalke 04 | Bayern de Múnich | VfL Bochum | MSV Duisburgo
+3 Who scored the winning goal in the Euro 2016 final for Portugal? | Éder | Cristiano Ronaldo | Nani | Renato Sanches
+  Wer schoss Portugal 2016 im EM-Finale zum Sieg?
+  ¿Quién marcó el gol de la victoria de Portugal en la final de 2016?
+3 Which country won the first European Championship in 1960? | Soviet Union | Spain | Yugoslavia | France
+  Wer gewann 1960 die erste Europameisterschaft? | Sowjetunion | Spanien | Jugoslawien | Frankreich
+  ¿Quién ganó la primera Eurocopa en 1960? | Unión Soviética | España | Yugoslavia | Francia
+3 Which Czech player's chipped penalty won Euro 1976? | Antonín Panenka | Pavel Nedvěd | Tomáš Rosický | Josef Masopust
+  Wessen gelupfter Elfmeter entschied die EM 1976?
+  ¿El penalti a lo "picado" de quién decidió la Eurocopa 1976?
+3 Who was the first player to win the Ballon d'Or three years in a row? | Michel Platini | Johan Cruyff | Marco van Basten | Lionel Messi
+  Wer gewann als Erster dreimal in Folge den Ballon d'Or?
+  ¿Quién fue el primero en ganar tres Balones de Oro seguidos?
+3 Which Scottish club was the first British team to win the European Cup (1967)? | Celtic | Rangers | Aberdeen | Hearts
+  Welcher schottische Verein gewann 1967 als erstes britisches Team den Europapokal der Landesmeister?
+  ¿Qué club escocés fue el primer británico en ganar la Copa de Europa (1967)?
+3 Which club won the first European Cup in 1956? | Real Madrid | Benfica | AC Milan | Stade de Reims
+  Wer gewann 1956 den ersten Europapokal der Landesmeister?
+  ¿Quién ganó la primera Copa de Europa en 1956?
+3 Which country did Germany beat 7–1 at the 2014 World Cup? | Brazil | Argentina | Portugal | Spain
+  Wen schlug Deutschland bei der WM 2014 mit 7:1? | Brasilien | Argentinien | Portugal | Spanien
+  ¿A quién goleó Alemania 7-1 en el Mundial 2014? | Brasil | Argentina | Portugal | España
+3 Who is the all-time top scorer of the Bundesliga? | Gerd Müller | Robert Lewandowski | Klaus Fischer | Jupp Heynckes
+  Wer ist Rekordtorschütze der Bundesliga?
+  ¿Quién es el máximo goleador histórico de la Bundesliga?
+3 Which Spanish player scored the winning goal in the 2010 World Cup final? | Andrés Iniesta | Fernando Torres | David Villa | Xavi
+  Welcher Spanier schoss im WM-Finale 2010 das Siegtor?
+  ¿Qué español marcó el gol de la victoria en la final del Mundial 2010?
+3 Which club did Johan Cruyff win three European Cups with? | Ajax | Barcelona | Feyenoord | PSV
+  Mit welchem Verein gewann Johan Cruyff drei Europapokale der Landesmeister?
+  ¿Con qué club ganó Johan Cruyff tres Copas de Europa?
+3 Which city hosted the Euro 2024 final? | Berlin | Munich | Dortmund | Gelsenkirchen
+  Wo fand das EM-Finale 2024 statt? | Berlin | München | = | =
+  ¿Dónde se jugó la final de la Eurocopa 2024? | Berlín | Múnich | = | =
+3 Who scored England's goal in the Euro 2024 final? | Cole Palmer | Harry Kane | Jude Bellingham | Bukayo Saka
+  Wer schoss Englands Tor im EM-Finale 2024?
+  ¿Quién marcó el gol de Inglaterra en la final de la Eurocopa 2024?
+3 Which Spanish teenager starred for Spain at Euro 2024 aged 16 and 17? | Lamine Yamal | Pedri | Gavi | Nico Williams
+  Welcher spanische Teenager glänzte mit 16 und 17 Jahren bei der EM 2024?
+  ¿Qué adolescente español brilló con 16 y 17 años en la Eurocopa 2024?
+3 Which Italian club is the only one never relegated from Serie A? | Inter Milan | Juventus | AC Milan | AS Roma
+  Welcher italienische Verein ist nie aus der Serie A abgestiegen? | Inter Mailand | Juventus | AC Mailand | AS Rom
+  ¿Qué club italiano nunca ha descendido de la Serie A? | Inter de Milán | Juventus | AC Milan | AS Roma
+3 In which year did the Bundesliga start? | 1963 | 1949 | 1954 | 1974
+  In welchem Jahr startete die Bundesliga?
+  ¿En qué año empezó la Bundesliga?
+3 What is the Clásico? | Real Madrid vs Barcelona | Atlético vs Real Madrid | Sevilla vs Betis | Barcelona vs Espanyol
+  Was ist der Clásico? | Real Madrid gegen Barcelona | Atlético gegen Real Madrid | Sevilla gegen Betis | Barcelona gegen Espanyol
+  ¿Qué es el Clásico? | Real Madrid contra Barcelona | Atlético contra Real Madrid | Sevilla contra Betis | Barcelona contra Espanyol
+3 Which German legend was nicknamed "Der Kaiser"? | Franz Beckenbauer | Gerd Müller | Lothar Matthäus | Karl-Heinz Rummenigge
+  Welche deutsche Legende wurde "der Kaiser" genannt?
+  ¿Qué leyenda alemana era apodada "el Káiser"?
+3 Who coached Liverpool to the 2019 Champions League and 2020 league titles? | Jürgen Klopp | Rafael Benítez | Brendan Rodgers | Arne Slot
+  Wer führte Liverpool 2019 zur Champions League und 2020 zur Meisterschaft?
+  ¿Quién llevó al Liverpool a la Champions 2019 y la liga 2020?
+3 Which country reached the Euro 2004 final as host and lost? | Portugal | Greece | Netherlands | Czech Republic
+  Welcher Gastgeber verlor 2004 das EM-Finale? | Portugal | Griechenland | Niederlande | Tschechien
+  ¿Qué anfitrión perdió la final de la Eurocopa 2004? | Portugal | Grecia | Países Bajos | República Checa
+3 Which Dutch striker scored a famous volley in the Euro 1988 final? | Marco van Basten | Ruud Gullit | Frank Rijkaard | Dennis Bergkamp
+  Welcher Niederländer schoss im EM-Finale 1988 einen legendären Volleytreffer?
+  ¿Qué delantero neerlandés marcó una famosa volea en la final de 1988?
+3 Which French club is based in the capital and plays at the Parc des Princes? | Paris Saint-Germain | Olympique Marseille | Olympique Lyon | AS Monaco
+  Welcher Pariser Verein spielt im Parc des Princes?
+  ¿Qué club de París juega en el Parque de los Príncipes?
+3 Which keeper won the World Cup with Spain in 2010 as captain? | Iker Casillas | Víctor Valdés | Pepe Reina | David de Gea
+  Welcher Torwart wurde 2010 als Kapitän mit Spanien Weltmeister?
+  ¿Qué portero ganó el Mundial 2010 como capitán de España?
+3 Which nation knocked England out of Euro 2016 in a shock? | Iceland | Wales | Slovakia | Russia
+  Wer warf England bei der EM 2016 sensationell raus? | Island | Wales | Slowakei | Russland
+  ¿Quién eliminó por sorpresa a Inglaterra en la Eurocopa 2016? | Islandia | Gales | Eslovaquia | Rusia
+3 Which Swedish striker scored a famous bicycle kick against England in 2012? | Zlatan Ibrahimović | Henrik Larsson | Alexander Isak | Marcus Berg
+  Welcher Schwede erzielte 2012 gegen England einen berühmten Fallrückzieher?
+  ¿Qué sueco marcó una famosa chilena a Inglaterra en 2012?

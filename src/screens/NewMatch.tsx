@@ -9,12 +9,14 @@ import { ARCADE_ROUNDS } from '../lib/arcade';
 import { LevelPicker } from './Arcade';
 import { cannotOpen } from '../lib/limits';
 import { Logo } from './Home';
+import { t, tn } from '../lib/i18n';
 
 export const DIFFICULTY_OPTIONS: { label: string; value: DifficultySetting }[] = [
   ...LEVELS.map((l) => ({ label: `${LEVEL_ICONS[l]} ${LEVEL_NAMES[l]}`, value: { kind: 'fixed', level: l } as DifficultySetting })),
-  { label: 'Rising ↗ Bronze→Gold', value: { kind: 'rising', start: 1 } },
-  { label: 'Rising ↗ Gold→Diamond', value: { kind: 'rising', start: 3 } },
-  { label: 'Rising ↗ Platinum→Champion', value: { kind: 'rising', start: 4 } },
+  ...([1, 3, 4] as Level[]).map((start) => ({
+    label: t('Rising ↗ {a}→{b}', { a: LEVEL_NAMES[start], b: LEVEL_NAMES[(start + 2) as Level] }),
+    value: { kind: 'rising', start } as DifficultySetting,
+  })),
 ];
 
 export function CategoryChip({ id, vetoed, onClick, note }: { id: string; vetoed?: boolean; onClick?: () => void; note?: string }) {
@@ -55,7 +57,7 @@ export default function NewMatch() {
         await backend.createGame({
           id: code,
           host_id: p.id,
-          host_name: p.name || 'Player',
+          host_name: p.name || t('Player'),
           guest_id: null,
           guest_name: null,
           settings:
@@ -83,33 +85,33 @@ export default function NewMatch() {
     <div className="screen">
       <Logo />
       <button className="back" onClick={() => go('/')}>
-        ← Back
+        {t('← Back')}
       </button>
-      <h2>Online game</h2>
-      <p className="muted small">Your game shows up under Open games for everyone. The first to join plays you.</p>
+      <h2>{t('Online game')}</h2>
+      <p className="muted small">{t('Your game shows up under Open games for everyone. The first to join plays you.')}</p>
 
       <div className="mode-pick">
         <button className={`mode-tile ${mode === 'arcade' ? 'on' : ''}`} onClick={() => setMode('arcade')}>
           <span className="menu-emoji">🕹️</span>
-          <strong>Arcade</strong>
-          <small>A random mix of {ARCADE_ROUNDS} games. Just pick a level.</small>
+          <strong>{t('Arcade')}</strong>
+          <small>{t('A random mix of {n} games. Just pick a level.', { n: ARCADE_ROUNDS })}</small>
         </button>
         <button className={`mode-tile ${mode === 'custom' ? 'on' : ''}`} onClick={() => setMode('custom')}>
           <span className="menu-emoji">🎛️</span>
-          <strong>Custom</strong>
-          <small>You and your opponent pick the categories.</small>
+          <strong>{t('Custom')}</strong>
+          <small>{t('You and your opponent pick the categories.')}</small>
         </button>
       </div>
 
       {mode === 'arcade' ? (
         <div className="card">
-          <h3>Level</h3>
+          <h3>{t('Level')}</h3>
           <LevelPicker value={level} onChange={setLevel} />
         </div>
       ) : (
       <>
       <div className="card">
-        <h3>1 · Length</h3>
+        <h3>{t('1 · Length')}</h3>
         <div className="seg">
           {FORMATS.map((f) => (
             <button
@@ -126,13 +128,13 @@ export default function NewMatch() {
         </div>
         <p className="muted small">
           {format.presets === 0
-            ? 'Fair: nothing random. You each pick 2 categories, taking turns.'
-            : `${format.presets} random ${format.presets === 1 ? 'category' : 'categories'}, then you each pick 1.`}
+            ? t('Fair: nothing random. You each pick 2 categories, taking turns.')
+            : tn(format.presets, '{n} random category, then you each pick 1.', '{n} random categories, then you each pick 1.')}
         </p>
       </div>
 
       <div className="card">
-        <h3>2 · Difficulty</h3>
+        <h3>{t('2 · Difficulty')}</h3>
         <div className="seg">
           {DIFFICULTY_OPTIONS.map((o, i) => (
             <button key={o.label} className={i === diff ? 'on' : ''} onClick={() => setDiff(i)}>
@@ -145,7 +147,7 @@ export default function NewMatch() {
       {format.presets > 0 && (
       <div className="card">
         <div className="row-between">
-          <h3>3 · Starting {format.presets === 1 ? 'category' : 'categories'}</h3>
+          <h3>{format.presets === 1 ? t('3 · Starting category') : t('3 · Starting categories')}</h3>
           <button
             className="btn small ghost"
             disabled={rerolls === 0}
@@ -154,12 +156,13 @@ export default function NewMatch() {
               setRerolls(rerolls - 1);
             }}
           >
-            🎲 Reroll ({rerolls})
+            {t('🎲 Reroll ({n})', { n: rerolls })}
           </button>
         </div>
         <p className="muted">
-          Picked at random. Once your opponent joins, you each add one category of your choice, so the match has{' '}
-          {roundsFor(format.presets, format.picks)} rounds.
+          {t('Picked at random. Once your opponent joins, you each add one category of your choice, so the match has {n} rounds.', {
+            n: roundsFor(format.presets, format.picks),
+          })}
         </p>
         <div className="cat-list">
           {offer.map((id) => (
@@ -173,7 +176,7 @@ export default function NewMatch() {
 
       {err && <p className="error">{err}</p>}
       <button className="btn primary wide big" disabled={busy} onClick={create}>
-        {busy ? 'Creating…' : 'Open game'}
+        {busy ? t('Creating…') : t('Open game')}
       </button>
     </div>
   );

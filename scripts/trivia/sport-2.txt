@@ -1,0 +1,211 @@
+# Sports, part 2 (everything except club football)
+1 In which sport do you score a "try"? | Rugby | Cricket | Hockey | Handball
+  In welcher Sportart legt man einen "Versuch"? | Rugby | Cricket | Hockey | Handball
+  ¿En qué deporte se marca un "ensayo"? | Rugby | Críquet | Hockey | Balonmano
+1 How many holes are played in a standard round of golf? | 18 | 9 | 12 | 21
+  Wie viele Löcher spielt man bei einer normalen Runde Golf?
+  ¿Cuántos hoyos se juegan en una vuelta normal de golf?
+1 Which sport is also called "ping-pong"? | Table tennis | Badminton | Squash | Padel
+  Welche Sportart nennt man auch "Ping-Pong"? | Tischtennis | Badminton | Squash | Padel
+  ¿Qué deporte se llama también "pimpón"? | Tenis de mesa | Bádminton | Squash | Pádel
+1 What colour is the centre of an archery target? | Yellow | Red | Black | Blue
+  Welche Farbe hat die Mitte einer Zielscheibe beim Bogenschießen? | Gelb | Rot | Schwarz | Blau
+  ¿De qué color es el centro de una diana de tiro con arco? | Amarillo | Rojo | Negro | Azul
+1 In which game can you win by "checkmate"? | Chess | Checkers | Poker | Go
+  In welchem Spiel gewinnt man durch "Schachmatt"? | Schach | Dame | Poker | Go
+  ¿En qué juego se gana con un "jaque mate"? | Ajedrez | Damas | Póquer | Go
+1 Which sport is played in the NBA? | Basketball | American football | Baseball | Ice hockey
+  Welche Sportart wird in der NBA gespielt? | Basketball | American Football | Baseball | Eishockey
+  ¿Qué deporte se juega en la NBA? | Baloncesto | Fútbol americano | Béisbol | Hockey sobre hielo
+1 What is a race in which runners pass a baton called? | Relay | Sprint | Hurdles | Steeplechase
+  Wie heißt ein Rennen, bei dem die Läufer einen Stab übergeben? | Staffellauf | Sprint | Hürdenlauf | Hindernislauf
+  ¿Cómo se llama la carrera en la que los atletas se pasan un testigo? | Relevos | Velocidad | Vallas | Obstáculos
+1 Which country hosted the 2008 Summer Olympics? | China | Japan | South Korea | Greece
+  Welches Land war 2008 Gastgeber der Olympischen Sommerspiele? | China | Japan | Südkorea | Griechenland
+  ¿Qué país organizó los Juegos Olímpicos de verano de 2008? | China | Japón | Corea del Sur | Grecia
+1 On which surface is Wimbledon played? | Grass | Clay | Hard court | Carpet
+  Auf welchem Belag wird in Wimbledon gespielt? | Rasen | Sand | Hartplatz | Teppich
+  ¿Sobre qué superficie se juega Wimbledon? | Hierba | Tierra batida | Pista dura | Moqueta
+1 In which sport do players "spike" the ball over a high net? | Volleyball | Basketball | Tennis | Handball
+  In welcher Sportart schmettert man den Ball über ein hohes Netz? | Volleyball | Basketball | Tennis | Handball
+  ¿En qué deporte se remata el balón por encima de una red alta? | Voleibol | Baloncesto | Tenis | Balonmano
+1 Which medal is given for third place at the Olympics? | Bronze | Silver | Copper | Iron
+  Welche Medaille bekommt man bei Olympia für Platz drei? | Bronze | Silber | Kupfer | Eisen
+  ¿Qué medalla se da al tercer clasificado en los Juegos Olímpicos? | Bronce | Plata | Cobre | Hierro
+1 In which winter sport do teams slide stones towards a target on ice? | Curling | Bobsleigh | Biathlon | Luge
+  In welchem Wintersport schieben Teams Steine auf ein Ziel auf dem Eis? | Curling | Bob | Biathlon | Rodeln
+  ¿En qué deporte de invierno se deslizan piedras hacia una diana sobre hielo? | Curling | Bobsleigh | Biatlón | Luge
+1 Which sport combines cross-country skiing and rifle shooting? | Biathlon | Nordic combined | Triathlon | Ski jumping
+  Welche Sportart verbindet Skilanglauf und Schießen? | Biathlon | Nordische Kombination | Triathlon | Skispringen
+  ¿Qué deporte combina esquí de fondo y tiro con rifle? | Biatlón | Combinada nórdica | Triatlón | Saltos de esquí
+1 Which three sports make up a triathlon? | Swimming, cycling, running | Running, shooting, skiing | Swimming, rowing, running | Cycling, running, climbing
+  Aus welchen drei Disziplinen besteht ein Triathlon? | Schwimmen, Radfahren, Laufen | Laufen, Schießen, Skifahren | Schwimmen, Rudern, Laufen | Radfahren, Laufen, Klettern
+  ¿Qué tres deportes forman un triatlón? | Natación, ciclismo y carrera | Carrera, tiro y esquí | Natación, remo y carrera | Ciclismo, carrera y escalada
+1 In which sport do you hit balls with a "cue"? | Billiards | Golf | Hockey | Cricket
+  Bei welchem Sport stößt man Kugeln mit einem "Queue"? | Billard | Golf | Hockey | Cricket
+  ¿En qué deporte se golpean bolas con un "taco"? | Billar | Golf | Hockey | Críquet
+1 In which sport do athletes ride waves on a board? | Surfing | Sailing | Rowing | Diving
+  In welcher Sportart reitet man auf einem Brett über Wellen? | Surfen | Segeln | Rudern | Wasserspringen
+  ¿En qué deporte se cabalgan olas sobre una tabla? | Surf | Vela | Remo | Saltos
+1 How many points is a basket from behind the arc worth in basketball? | 3 | 2 | 4 | 1
+  Wie viele Punkte zählt im Basketball ein Korb von hinter der Dreierlinie? | 3 | 2 | 4 | 1
+  ¿Cuántos puntos vale en baloncesto una canasta desde detrás del arco? | 3 | 2 | 4 | 1
+1 In which sport is the "pommel horse" used? | Gymnastics | Equestrian | Polo | Rodeo
+  In welcher Sportart turnt man am "Pauschenpferd"? | Turnen | Reiten | Polo | Rodeo
+  ¿En qué deporte se usa el "caballo con arcos"? | Gimnasia | Hípica | Polo | Rodeo
+1 Which country does the "All Blacks" rugby team represent? | New Zealand | Australia | South Africa | England
+  Welches Land vertritt die Rugbymannschaft "All Blacks"? | Neuseeland | Australien | Südafrika | England
+  ¿Qué país representa la selección de rugby "All Blacks"? | Nueva Zelanda | Australia | Sudáfrica | Inglaterra
+1 Which sport do the Harlem Globetrotters play? | Basketball | Baseball | Volleyball | Ice hockey
+  Welche Sportart spielen die Harlem Globetrotters? | Basketball | Baseball | Volleyball | Eishockey
+  ¿A qué deporte juegan los Harlem Globetrotters? | Baloncesto | Béisbol | Voleibol | Hockey sobre hielo
+1 Which city hosted the 2016 Summer Olympics? | Rio de Janeiro | London | Tokyo | Beijing
+  Welche Stadt war 2016 Gastgeber der Olympischen Sommerspiele? | Rio de Janeiro | London | Tokio | Peking
+  ¿Qué ciudad organizó los Juegos Olímpicos de verano de 2016? | Río de Janeiro | Londres | Tokio | Pekín
+1 Which sport made Michael Jordan famous? | Basketball | American football | Ice hockey | Tennis
+  Mit welcher Sportart wurde Michael Jordan berühmt? | Basketball | American Football | Eishockey | Tennis
+  ¿Con qué deporte se hizo famoso Michael Jordan? | Baloncesto | Fútbol americano | Hockey sobre hielo | Tenis
+1 Which flag is waved at the end of a Formula 1 race? | Chequered | Red | Yellow | Green
+  Welche Flagge wird am Ende eines Formel-1-Rennens geschwenkt? | Karierte Flagge | Rote Flagge | Gelbe Flagge | Grüne Flagge
+  ¿Qué bandera se agita al final de una carrera de Fórmula 1? | Bandera a cuadros | Bandera roja | Bandera amarilla | Bandera verde
+1 Which famous Italian Formula 1 team races in red? | Ferrari | Maserati | Alfa Romeo | Lamborghini
+  Welches berühmte italienische Formel-1-Team fährt in Rot?
+  ¿Qué famosa escudería italiana de Fórmula 1 corre de rojo?
+2 How many players per team are on the ice in ice hockey (incl. goalie)? | 6 | 5 | 7 | 11
+  Wie viele Spieler pro Team stehen beim Eishockey auf dem Eis (mit Torwart)?
+  ¿Cuántos jugadores por equipo hay en la pista en hockey sobre hielo (con el portero)?
+2 How many players per team are on court in handball (incl. goalkeeper)? | 7 | 6 | 5 | 11
+  Wie viele Spieler pro Team stehen beim Handball auf dem Feld (mit Torwart)?
+  ¿Cuántos jugadores por equipo hay en la pista en balonmano (con el portero)?
+2 How many players does a baseball team have on the field when defending? | 9 | 11 | 7 | 10
+  Wie viele Spieler hat ein Baseballteam in der Verteidigung auf dem Feld?
+  ¿Cuántos jugadores tiene un equipo de béisbol en el campo cuando defiende?
+2 Which racket sport, played in doubles with glass walls, is huge in Spain? | Padel | Squash | Badminton | Pickleball
+  Welcher Schlägersport mit Glaswänden, im Doppel gespielt, ist in Spanien riesig? | Padel | Squash | Badminton | Pickleball
+  ¿Qué deporte de raqueta, jugado por parejas entre paredes de cristal, arrasa en España? | Pádel | Squash | Bádminton | Pickleball
+2 In which sport is the America's Cup contested? | Sailing | Rowing | Golf | Polo
+  In welcher Sportart wird der America's Cup ausgetragen? | Segeln | Rudern | Golf | Polo
+  ¿En qué deporte se disputa la America's Cup? | Vela | Remo | Golf | Polo
+2 Which German driver won four F1 titles in a row with Red Bull (2010–2013)? | Sebastian Vettel | Nico Rosberg | Michael Schumacher | Nico Hülkenberg
+  Welcher deutsche Fahrer wurde 2010–2013 viermal in Folge Formel-1-Weltmeister mit Red Bull?
+  ¿Qué piloto alemán ganó cuatro títulos seguidos de F1 con Red Bull (2010-2013)?
+2 Which Spanish driver was Formula 1 world champion in 2005 and 2006? | Fernando Alonso | Carlos Sainz | Pedro de la Rosa | Jaime Alguersuari
+  Welcher spanische Fahrer war 2005 und 2006 Formel-1-Weltmeister?
+  ¿Qué piloto español fue campeón del mundo de Fórmula 1 en 2005 y 2006?
+2 Which German won the 2016 Formula 1 world title? | Nico Rosberg | Sebastian Vettel | Ralf Schumacher | Timo Glock
+  Welcher Deutsche wurde 2016 Formel-1-Weltmeister?
+  ¿Qué alemán ganó el título mundial de Fórmula 1 en 2016?
+2 Which country hosted the 2006 Winter Olympics? | Italy | Austria | Switzerland | Canada
+  Welches Land war 2006 Gastgeber der Olympischen Winterspiele? | Italien | Österreich | Schweiz | Kanada
+  ¿Qué país organizó los Juegos Olímpicos de invierno de 2006? | Italia | Austria | Suiza | Canadá
+2 Which German city hosted the 1972 Summer Olympics? | Munich | Berlin | Hamburg | Stuttgart
+  Welche deutsche Stadt war 1972 Gastgeber der Olympischen Sommerspiele? | München | Berlin | Hamburg | Stuttgart
+  ¿Qué ciudad alemana organizó los Juegos Olímpicos de verano de 1972? | Múnich | Berlín | Hamburgo | Stuttgart
+2 Which US athlete won four gold medals at the 1936 Berlin Olympics? | Jesse Owens | Carl Lewis | Jim Thorpe | Ralph Metcalfe
+  Welcher US-Athlet gewann bei den Olympischen Spielen 1936 in Berlin vier Goldmedaillen?
+  ¿Qué atleta estadounidense ganó cuatro oros en los Juegos de Berlín 1936?
+2 Which team sport is played on horseback with mallets? | Polo | Cricket | Croquet | Lacrosse
+  Welcher Mannschaftssport wird zu Pferd mit Schlägern gespielt? | Polo | Cricket | Krocket | Lacrosse
+  ¿Qué deporte de equipo se juega a caballo con mazos? | Polo | Críquet | Cróquet | Lacrosse
+2 Which Swede won Wimbledon five times in a row from 1976 to 1980? | Björn Borg | Stefan Edberg | Mats Wilander | John McEnroe
+  Welcher Schwede gewann von 1976 bis 1980 fünfmal in Folge Wimbledon?
+  ¿Qué sueco ganó Wimbledon cinco veces seguidas entre 1976 y 1980?
+2 How many Grand Slam tournaments are there in tennis each year? | 4 | 3 | 5 | 6
+  Wie viele Grand-Slam-Turniere gibt es im Tennis pro Jahr?
+  ¿Cuántos torneos de Grand Slam hay cada año en el tenis?
+2 Which German won the Australian Open and the US Open in 2016? | Angelique Kerber | Andrea Petkovic | Sabine Lisicki | Julia Görges
+  Welche Deutsche gewann 2016 die Australian Open und die US Open?
+  ¿Qué alemana ganó el Abierto de Australia y el US Open en 2016?
+2 In which sport is the Davis Cup contested by national teams? | Tennis | Golf | Sailing | Cricket
+  In welcher Sportart spielen Nationalteams um den Davis Cup? | Tennis | Golf | Segeln | Cricket
+  ¿En qué deporte compiten las selecciones por la Copa Davis? | Tenis | Golf | Vela | Críquet
+2 How long is one lap of a standard athletics track? | 400 m | 200 m | 500 m | 800 m
+  Wie lang ist eine Runde auf einer normalen Leichtathletikbahn?
+  ¿Cuánto mide una vuelta a una pista de atletismo estándar?
+2 In which sport does the "libero" wear a different-coloured shirt? | Volleyball | Handball | Water polo | Ice hockey
+  In welcher Sportart trägt der "Libero" ein andersfarbiges Trikot? | Volleyball | Handball | Wasserball | Eishockey
+  ¿En qué deporte el "líbero" lleva una camiseta de otro color? | Voleibol | Balonmano | Waterpolo | Hockey sobre hielo
+2 In which sliding sport do athletes go down head-first on a small sled? | Skeleton | Luge | Bobsleigh | Curling
+  In welcher Sportart rast man bäuchlings und kopfüber auf einem kleinen Schlitten ins Tal? | Skeleton | Rodeln | Bob | Curling
+  ¿En qué deporte se baja boca abajo y de cabeza sobre un pequeño trineo? | Skeleton | Luge | Bobsleigh | Curling
+2 What does "NBA" stand for? | National Basketball Association | National Basketball Alliance | North American Basketball Association | National Ball Association
+  Wofür steht "NBA"?
+  ¿Qué significa "NBA"?
+2 Which of these is NOT one of the three Olympic fencing weapons? | Rapier | Foil | Épée | Sabre
+  Welche dieser Waffen gehört NICHT zu den drei olympischen Fechtwaffen? | Rapier | Florett | Degen | Säbel
+  ¿Cuál de estas NO es una de las tres armas de la esgrima olímpica? | Ropera | Florete | Espada | Sable
+2 How many points do you need to win a game in table tennis (normally)? | 11 | 21 | 15 | 10
+  Wie viele Punkte braucht man normalerweise, um einen Satz im Tischtennis zu gewinnen?
+  ¿Cuántos puntos hacen falta normalmente para ganar un set en tenis de mesa?
+2 How many minutes does a quarter last in the NBA? | 12 | 10 | 15 | 20
+  Wie viele Minuten dauert ein Viertel in der NBA?
+  ¿Cuántos minutos dura un cuarto en la NBA?
+2 Which country, home of Haile Gebrselassie, is a long-distance running powerhouse? | Ethiopia | Uganda | Morocco | Tanzania
+  Welches Land, Heimat von Haile Gebrselassie, ist eine Langstrecken-Großmacht? | Äthiopien | Uganda | Marokko | Tansania
+  ¿Qué país, patria de Haile Gebrselassie, es una potencia en carreras de fondo? | Etiopía | Uganda | Marruecos | Tanzania
+2 In which sport is the Four Hills Tournament held? | Ski jumping | Alpine skiing | Biathlon | Cross-country skiing
+  In welcher Sportart wird die Vierschanzentournee ausgetragen? | Skispringen | Ski alpin | Biathlon | Skilanglauf
+  ¿En qué deporte se disputa el Torneo de los Cuatro Trampolines? | Saltos de esquí | Esquí alpino | Biatlón | Esquí de fondo
+3 Which Spanish golfer won the Masters in 1980 and 1983? | Seve Ballesteros | José María Olazábal | Sergio García | Miguel Ángel Jiménez
+  Welcher spanische Golfer gewann 1980 und 1983 das Masters?
+  ¿Qué golfista español ganó el Masters de Augusta en 1980 y 1983?
+3 Which Spanish woman won the Wimbledon singles title in 1994? | Conchita Martínez | Arantxa Sánchez Vicario | Garbiñe Muguruza | Carla Suárez Navarro
+  Welche Spanierin gewann 1994 das Dameneinzel in Wimbledon?
+  ¿Qué española ganó el individual femenino de Wimbledon en 1994?
+3 Which country hosted the first Winter Olympics in 1924? | France | Switzerland | Norway | Austria
+  Welches Land war 1924 Gastgeber der ersten Olympischen Winterspiele? | Frankreich | Schweiz | Norwegen | Österreich
+  ¿Qué país organizó los primeros Juegos Olímpicos de invierno en 1924? | Francia | Suiza | Noruega | Austria
+3 Which German cyclist won the Tour de France in 1997? | Jan Ullrich | Erik Zabel | Andreas Klöden | Jens Voigt
+  Welcher deutsche Radprofi gewann 1997 die Tour de France?
+  ¿Qué ciclista alemán ganó el Tour de Francia en 1997?
+3 Which Spanish cyclist won the Tour de France in 2008? | Carlos Sastre | Alberto Contador | Óscar Pereiro | Alejandro Valverde
+  Welcher spanische Radprofi gewann 2008 die Tour de France?
+  ¿Qué ciclista español ganó el Tour de Francia en 2008?
+3 What does the best climber's jersey in the Tour de France look like? | White with red dots | Green | Plain white | Pink
+  Wie sieht das Trikot des besten Bergfahrers der Tour de France aus? | Weiß mit roten Punkten | Grün | Ganz weiß | Rosa
+  ¿Cómo es el maillot del mejor escalador del Tour de Francia? | Blanco con lunares rojos | Verde | Blanco liso | Rosa
+3 In which year were the Olympics first held in Asia, in Tokyo? | 1964 | 1956 | 1972 | 1988
+  In welchem Jahr fanden in Tokio erstmals Olympische Spiele in Asien statt?
+  ¿En qué año se celebraron por primera vez unos Juegos Olímpicos en Asia, en Tokio?
+3 Which Czech runner won the 5,000 m, 10,000 m and marathon at the 1952 Olympics? | Emil Zátopek | Paavo Nurmi | Lasse Virén | Abebe Bikila
+  Welcher tschechische Läufer gewann 1952 bei Olympia 5000 m, 10.000 m und Marathon?
+  ¿Qué atleta checo ganó los 5000 m, los 10 000 m y el maratón en los Juegos de 1952?
+3 Which Ethiopian won the 1960 Olympic marathon running barefoot? | Abebe Bikila | Haile Gebrselassie | Kenenisa Bekele | Miruts Yifter
+  Welcher Äthiopier gewann 1960 den olympischen Marathon barfuß?
+  ¿Qué etíope ganó descalzo el maratón olímpico de 1960?
+3 Which US high jumper gave his name to the back-first jumping technique? | Dick Fosbury | Carl Lewis | Bob Beamon | Edwin Moses
+  Welcher US-Hochspringer gab der Rückwärts-Sprungtechnik seinen Namen?
+  ¿Qué saltador de altura estadounidense dio nombre a la técnica de saltar de espaldas?
+3 Which Olympic track event includes a water jump? | 3,000 m steeplechase | 400 m hurdles | 10,000 m | 1,500 m
+  Bei welchem olympischen Laufwettbewerb gibt es einen Wassergraben? | 3000 m Hindernis | 400 m Hürden | 10.000 m | 1500 m
+  ¿Qué prueba olímpica de pista incluye una ría? | 3000 m obstáculos | 400 m vallas | 10 000 m | 1500 m
+3 How high above the floor is a basketball hoop? | 3.05 m | 2.75 m | 3.25 m | 3.50 m
+  Wie hoch hängt ein Basketballkorb? | 3,05 m | 2,75 m | 3,25 m | 3,50 m
+  ¿A qué altura está una canasta de baloncesto? | 3,05 m | 2,75 m | 3,25 m | 3,50 m
+3 In cricket, how many balls are bowled in a standard over? | 6 | 5 | 8 | 10
+  Wie viele Würfe hat im Cricket ein normales Over?
+  En el críquet, ¿cuántos lanzamientos tiene un over normal?
+3 Which country won the first Rugby World Cup in 1987? | New Zealand | Australia | South Africa | France
+  Welches Land gewann 1987 die erste Rugby-Weltmeisterschaft? | Neuseeland | Australien | Südafrika | Frankreich
+  ¿Qué país ganó la primera Copa del Mundo de rugby en 1987? | Nueva Zelanda | Australia | Sudáfrica | Francia
+3 Which three-time F1 champion died at Imola in 1994? | Ayrton Senna | Alain Prost | Niki Lauda | Nelson Piquet
+  Welcher dreifache Formel-1-Weltmeister starb 1994 in Imola?
+  ¿Qué tricampeón de Fórmula 1 murió en Imola en 1994?
+3 Which Austrian returned to F1 weeks after a fiery crash at the Nürburgring in 1976? | Niki Lauda | Jochen Rindt | Gerhard Berger | Alexander Wurz
+  Welcher Österreicher kehrte 1976 nur Wochen nach seinem Feuerunfall am Nürburgring in die Formel 1 zurück?
+  ¿Qué austriaco volvió a la F1 semanas después de su terrible accidente en Nürburgring en 1976?
+3 With which NBA team did Michael Jordan win six titles? | Chicago Bulls | Los Angeles Lakers | Boston Celtics | Washington Wizards
+  Mit welchem NBA-Team gewann Michael Jordan sechs Titel?
+  ¿Con qué equipo de la NBA ganó Michael Jordan seis títulos?
+3 Who won Spain's first Winter Olympic gold medal, in 1972? | Francisco Fernández Ochoa | Blanca Fernández Ochoa | Javier Fernández | Johann Mühlegg
+  Wer gewann 1972 Spaniens erste Goldmedaille bei Olympischen Winterspielen?
+  ¿Quién ganó el primer oro de España en unos Juegos Olímpicos de invierno, en 1972?
+3 Which East German figure skater won Olympic gold in 1984 and 1988? | Katarina Witt | Anett Pötzsch | Tanja Szewczenko | Aljona Savchenko
+  Welche DDR-Eiskunstläuferin gewann 1984 und 1988 olympisches Gold?
+  ¿Qué patinadora de la RDA ganó el oro olímpico en 1984 y 1988?
+3 In which year did the US ice hockey team beat the USSR in the "Miracle on Ice"? | 1980 | 1976 | 1984 | 1972
+  In welchem Jahr besiegte das US-Eishockeyteam die UdSSR beim "Miracle on Ice"?
+  ¿En qué año venció la selección de hockey de EE. UU. a la URSS en el "Milagro sobre hielo"?
+3 What is the highest possible score in a single frame of ten-pin bowling? | 30 | 10 | 20 | 300
+  Wie viele Punkte kann man in einem einzigen Frame beim Bowling höchstens holen?
+  ¿Cuál es la puntuación máxima posible en una sola entrada (frame) de bolos?

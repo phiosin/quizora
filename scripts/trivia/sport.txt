@@ -1,0 +1,199 @@
+# Sports (everything except club football)
+1 How often are the Summer Olympics held? | Every 4 years | Every 2 years | Every year | Every 5 years
+  Wie oft finden die Olympischen Sommerspiele statt? | Alle 4 Jahre | Alle 2 Jahre | Jedes Jahr | Alle 5 Jahre
+  ¿Cada cuánto se celebran los Juegos Olímpicos de verano? | Cada 4 años | Cada 2 años | Cada año | Cada 5 años
+1 How many rings are on the Olympic flag? | 5 | 4 | 6 | 7
+  Wie viele Ringe hat die olympische Flagge?
+  ¿Cuántos anillos tiene la bandera olímpica?
+1 In which sport do you hit a shuttlecock? | Badminton | Tennis | Squash | Volleyball
+  In welcher Sportart schlägt man einen Federball?
+  ¿En qué deporte se golpea un volante?
+1 Which Jamaican sprinter holds the 100 m world record? | Usain Bolt | Yohan Blake | Asafa Powell | Carl Lewis
+  Welcher jamaikanische Sprinter hält den 100-m-Weltrekord?
+  ¿Qué velocista jamaicano tiene el récord mundial de 100 m?
+1 How many points is a touchdown worth in American football? | 6 | 3 | 7 | 2
+  Wie viele Punkte zählt ein Touchdown?
+  ¿Cuántos puntos vale un touchdown?
+1 Which Spanish tennis player is famous for winning the French Open 14 times? | Rafael Nadal | Carlos Alcaraz | David Ferrer | Feliciano López
+  Welcher spanische Tennisspieler gewann 14-mal die French Open?
+  ¿Qué tenista español ganó 14 veces Roland Garros?
+1 In which sport is the Tour de France? | Cycling | Running | Sailing | Motor racing
+  Welche Sportart ist die Tour de France? | Radsport | Laufen | Segeln | Motorsport
+  ¿De qué deporte es el Tour de Francia? | Ciclismo | Atletismo | Vela | Automovilismo
+1 How many players are on a basketball team on court? | 5 | 6 | 7 | 4
+  Wie viele Spieler hat ein Basketballteam auf dem Feld?
+  ¿Cuántos jugadores tiene un equipo de baloncesto en la pista?
+1 What sport is played at Wimbledon? | Tennis | Golf | Cricket | Rugby
+  Welche Sportart wird in Wimbledon gespielt? | Tennis | Golf | Cricket | Rugby
+  ¿Qué deporte se juega en Wimbledon? | Tenis | Golf | Críquet | Rugby
+1 In which sport would you do a slam dunk? | Basketball | Volleyball | Handball | Tennis
+  In welcher Sportart macht man einen Slam Dunk?
+  ¿En qué deporte se hace un mate (slam dunk)? | Baloncesto | Voleibol | Balonmano | Tenis
+1 How long is a marathon? | 42.195 km | 40 km | 21.1 km | 50 km
+  Wie lang ist ein Marathon? | 42,195 km | 40 km | 21,1 km | 50 km
+  ¿Cuánto mide un maratón? | 42,195 km | 40 km | 21,1 km | 50 km
+1 Which country invented judo? | Japan | China | Korea | Brazil
+  Aus welchem Land stammt Judo? | Japan | China | Korea | Brasilien
+  ¿De qué país es el judo? | Japón | China | Corea | Brasil
+1 Which sport uses a puck? | Ice hockey | Curling | Field hockey | Lacrosse
+  In welcher Sportart spielt man mit einem Puck? | Eishockey | Curling | Feldhockey | Lacrosse
+  ¿Qué deporte usa un disco (puck)? | Hockey sobre hielo | Curling | Hockey hierba | Lacrosse
+1 What colour jersey does the leader of the Tour de France wear? | Yellow | Green | Red | Pink
+  Welche Farbe hat das Trikot des Führenden der Tour de France? | Gelb | Grün | Rot | Rosa
+  ¿De qué color es el maillot del líder del Tour? | Amarillo | Verde | Rojo | Rosa
+1 Which sport has strikes and spares? | Bowling | Baseball | Darts | Snooker
+  In welcher Sportart gibt es Strikes und Spares?
+  ¿En qué deporte hay strikes y spares? | Bolos | Béisbol | Dardos | Snooker
+1 How many players are on a volleyball team on court? | 6 | 5 | 7 | 4
+  Wie viele Spieler hat ein Volleyballteam auf dem Feld?
+  ¿Cuántos jugadores tiene un equipo de voleibol en la pista?
+1 In which sport is Lewis Hamilton a champion? | Formula 1 | MotoGP | Rally | Cycling
+  In welchem Sport ist Lewis Hamilton Weltmeister? | Formel 1 | MotoGP | Rallye | Radsport
+  ¿En qué deporte es campeón Lewis Hamilton? | Fórmula 1 | MotoGP | Rally | Ciclismo
+1 What is the highest score with three darts? | 180 | 150 | 200 | 120
+  Was ist die Höchstpunktzahl mit drei Darts?
+  ¿Cuál es la máxima puntuación con tres dardos?
+1 Which swimming stroke is the fastest? | Freestyle (front crawl) | Breaststroke | Backstroke | Butterfly
+  Welcher Schwimmstil ist der schnellste? | Freistil (Kraul) | Brust | Rücken | Schmetterling
+  ¿Qué estilo de natación es el más rápido? | Libre (crol) | Braza | Espalda | Mariposa
+1 Which US swimmer won 23 Olympic gold medals? | Michael Phelps | Mark Spitz | Ryan Lochte | Caeleb Dressel
+  Welcher US-Schwimmer gewann 23 olympische Goldmedaillen?
+  ¿Qué nadador estadounidense ganó 23 oros olímpicos?
+1 In which sport do you try to get a hole-in-one? | Golf | Billiards | Mini-baseball | Croquet
+  In welcher Sportart versucht man ein Hole-in-One? | Golf | Billard | Minibaseball | Krocket
+  ¿En qué deporte se busca un hoyo en uno? | Golf | Billar | Minibéisbol | Cróquet
+1 What do you call a score of zero in tennis? | Love | Nil | Duck | Zero point
+  Wie nennt man null Punkte im Tennis (englisch)? | Love | Nil | Duck | Zero point
+  ¿Cómo se dice cero en el tenis en inglés? | Love | Nil | Duck | Zero point
+2 Which city hosted the 2024 Summer Olympics? | Paris | Los Angeles | Tokyo | London
+  Wo fanden die Olympischen Sommerspiele 2024 statt? | Paris | Los Angeles | Tokio | London
+  ¿Dónde se celebraron los Juegos Olímpicos de 2024? | París | Los Ángeles | Tokio | Londres
+2 Which Spanish city hosted the 1992 Olympics? | Barcelona | Madrid | Seville | Valencia
+  Welche spanische Stadt richtete 1992 die Olympischen Spiele aus? | Barcelona | Madrid | Sevilla | Valencia
+  ¿Qué ciudad española organizó los Juegos Olímpicos de 1992? | Barcelona | Madrid | Sevilla | Valencia
+2 Which German driver won seven Formula 1 titles? | Michael Schumacher | Sebastian Vettel | Nico Rosberg | Ralf Schumacher
+  Welcher deutsche Fahrer wurde siebenmal Formel-1-Weltmeister?
+  ¿Qué piloto alemán ganó siete títulos de Fórmula 1?
+2 Which tennis tournament is played on clay in Paris? | French Open (Roland Garros) | Wimbledon | US Open | Australian Open
+  Welches Tennisturnier wird in Paris auf Sand gespielt? | French Open (Roland Garros) | Wimbledon | US Open | Australian Open
+  ¿Qué torneo de tenis se juega en tierra batida en París? | Roland Garros | Wimbledon | US Open | Abierto de Australia
+2 Which NBA star is nicknamed "King James"? | LeBron James | James Harden | Michael Jordan | Kobe Bryant
+  Welcher NBA-Star heißt "King James"?
+  ¿Qué estrella de la NBA es "King James"?
+2 Which country has won the most Rugby World Cups? | South Africa | New Zealand | Australia | England
+  Welches Land gewann die meisten Rugby-Weltmeisterschaften? | Südafrika | Neuseeland | Australien | England
+  ¿Qué país ha ganado más Mundiales de rugby? | Sudáfrica | Nueva Zelanda | Australia | Inglaterra
+2 Which German basketball player won the NBA title with Dallas in 2011? | Dirk Nowitzki | Dennis Schröder | Detlef Schrempf | Franz Wagner
+  Welcher Deutsche wurde 2011 mit Dallas NBA-Champion?
+  ¿Qué alemán ganó el anillo de la NBA con Dallas en 2011?
+2 Which Spanish motorcycle racer won many MotoGP titles with Honda and has the number 93? | Marc Márquez | Jorge Lorenzo | Dani Pedrosa | Álex Rins
+  Welcher spanische Motorradfahrer mit der Nummer 93 gewann viele MotoGP-Titel für Honda?
+  ¿Qué piloto español con el 93 ganó muchos títulos de MotoGP con Honda?
+2 Which sport uses the terms "birdie" and "eagle"? | Golf | Badminton | Archery | Bowling
+  In welchem Sport gibt es "Birdie" und "Eagle"?
+  ¿En qué deporte se usan "birdie" y "eagle"?
+2 In which country was basketball invented? | USA | Canada | United Kingdom | Germany
+  In welchem Land wurde Basketball erfunden? | USA | Kanada | Großbritannien | Deutschland
+  ¿En qué país se inventó el baloncesto? | EE. UU. | Canadá | Reino Unido | Alemania
+2 How many sets must a man win to take a Grand Slam match? | 3 | 2 | 4 | 5
+  Wie viele Sätze muss ein Mann für einen Sieg bei einem Grand Slam gewinnen?
+  ¿Cuántos sets debe ganar un hombre para vencer en un Grand Slam?
+2 Which Serbian holds the record for most Grand Slam men's singles titles? | Novak Djokovic | Roger Federer | Rafael Nadal | Pete Sampras
+  Welcher Serbe hält den Rekord an Grand-Slam-Einzeltiteln bei den Herren?
+  ¿Qué serbio tiene el récord de Grand Slams individuales masculinos?
+2 What is the maximum break in snooker (normally)? | 147 | 155 | 180 | 100
+  Was ist das Maximum Break im Snooker (normalerweise)?
+  ¿Cuál es la tacada máxima en snooker (normalmente)?
+2 Which Swiss player won Wimbledon eight times? | Roger Federer | Stan Wawrinka | Martina Hingis | Marc Rosset
+  Welcher Schweizer gewann achtmal Wimbledon?
+  ¿Qué suizo ganó Wimbledon ocho veces?
+2 Which country hosts the cycling race "La Vuelta"? | Spain | Italy | France | Portugal
+  In welchem Land findet die Vuelta statt? | Spanien | Italien | Frankreich | Portugal
+  ¿En qué país se corre La Vuelta? | España | Italia | Francia | Portugal
+2 What colour is the Giro d'Italia leader's jersey? | Pink | Yellow | Red | Green
+  Welche Farbe hat das Trikot des Führenden beim Giro d'Italia? | Rosa | Gelb | Rot | Grün
+  ¿De qué color es la maglia del líder del Giro? | Rosa | Amarilla | Roja | Verde
+2 Which German tennis player won Wimbledon at 17 in 1985? | Boris Becker | Michael Stich | Steffi Graf | Alexander Zverev
+  Welcher Deutsche gewann 1985 mit 17 Jahren Wimbledon?
+  ¿Qué alemán ganó Wimbledon con 17 años en 1985?
+2 Which German woman won the "Golden Slam" in tennis in 1988? | Steffi Graf | Angelique Kerber | Anke Huber | Andrea Petkovic
+  Welche Deutsche gewann 1988 den "Golden Slam"?
+  ¿Qué alemana ganó el "Golden Slam" en 1988?
+2 What is the national sport of Japan? | Sumo | Karate | Baseball | Judo
+  Was ist der Nationalsport Japans? | Sumo | Karate | Baseball | Judo
+  ¿Cuál es el deporte nacional de Japón? | Sumo | Kárate | Béisbol | Judo
+2 In which sport is the Stanley Cup awarded? | Ice hockey | Baseball | Basketball | American football
+  In welcher Sportart wird der Stanley Cup vergeben? | Eishockey | Baseball | Basketball | American Football
+  ¿En qué deporte se entrega la Copa Stanley? | Hockey sobre hielo | Béisbol | Baloncesto | Fútbol americano
+2 Which country has won the most Olympic medals overall? | USA | Soviet Union | Germany | China
+  Welches Land hat insgesamt die meisten olympischen Medaillen? | USA | Sowjetunion | Deutschland | China
+  ¿Qué país tiene más medallas olímpicas en total? | EE. UU. | Unión Soviética | Alemania | China
+2 Which Spanish tennis player won Wimbledon in 2023 and 2024? | Carlos Alcaraz | Rafael Nadal | Pablo Carreño | Alejandro Davidovich
+  Welcher Spanier gewann 2023 und 2024 Wimbledon?
+  ¿Qué español ganó Wimbledon en 2023 y 2024?
+2 What is the final of the NFL season called? | Super Bowl | World Series | Final Four | Grey Cup
+  Wie heißt das Finale der NFL-Saison?
+  ¿Cómo se llama la final de la NFL?
+2 Which Dutch driver won his first F1 title in 2021? | Max Verstappen | Jos Verstappen | Nyck de Vries | Giedo van der Garde
+  Welcher Niederländer wurde 2021 erstmals Formel-1-Weltmeister?
+  ¿Qué neerlandés ganó su primer título de F1 en 2021?
+3 Which city hosted the first modern Olympics in 1896? | Athens | Paris | London | Olympia
+  Wo fanden 1896 die ersten modernen Olympischen Spiele statt? | Athen | Paris | London | Olympia
+  ¿Dónde se celebraron los primeros Juegos modernos en 1896? | Atenas | París | Londres | Olimpia
+3 Who was the first gymnast to score a perfect 10 at the Olympics? | Nadia Comăneci | Olga Korbut | Simone Biles | Larisa Latynina
+  Wer turnte als Erste eine perfekte 10 bei Olympia?
+  ¿Quién fue la primera gimnasta en sacar un 10 perfecto en unos Juegos?
+3 What is the length of an Olympic swimming pool? | 50 m | 25 m | 100 m | 33 m
+  Wie lang ist ein olympisches Schwimmbecken?
+  ¿Cuánto mide una piscina olímpica?
+3 Which Spanish cyclist won the Tour de France five times in a row (1991–1995)? | Miguel Induráin | Alberto Contador | Pedro Delgado | Carlos Sastre
+  Welcher Spanier gewann die Tour de France fünfmal in Folge (1991–1995)?
+  ¿Qué ciclista español ganó cinco Tours seguidos (1991–1995)?
+3 Which country invented the sport of handball as we know it? | Denmark / Germany | Spain | USA | Hungary
+  Woher stammt der moderne Handball? | Dänemark / Deutschland | Spanien | USA | Ungarn
+  ¿De dónde viene el balonmano moderno? | Dinamarca / Alemania | España | EE. UU. | Hungría
+3 Which boxer was known as "The Greatest"? | Muhammad Ali | Mike Tyson | Joe Frazier | George Foreman
+  Welcher Boxer nannte sich "The Greatest"?
+  ¿Qué boxeador era conocido como "El más grande"?
+3 In which year did the first Formula 1 World Championship take place? | 1950 | 1946 | 1960 | 1955
+  In welchem Jahr fand die erste Formel-1-Weltmeisterschaft statt?
+  ¿En qué año se disputó el primer Mundial de Fórmula 1?
+3 How many hurdles are in a 110 m hurdles race? | 10 | 8 | 12 | 11
+  Wie viele Hürden gibt es beim 110-m-Hürdenlauf?
+  ¿Cuántas vallas hay en los 110 m vallas?
+3 Which country won the most medals at the Winter Olympics overall? | Norway | USA | Germany | Russia
+  Welches Land hat bei Winterspielen insgesamt die meisten Medaillen? | Norwegen | USA | Deutschland | Russland
+  ¿Qué país tiene más medallas en los Juegos de Invierno? | Noruega | EE. UU. | Alemania | Rusia
+3 What is the weight of a men's Olympic shot put? | 7.26 kg | 5 kg | 10 kg | 4 kg
+  Wie schwer ist die Kugel der Männer beim Kugelstoßen? | 7,26 kg | 5 kg | 10 kg | 4 kg
+  ¿Cuánto pesa la bala masculina de lanzamiento de peso? | 7,26 kg | 5 kg | 10 kg | 4 kg
+3 Which US gymnast has the most World and Olympic medals in gymnastics? | Simone Biles | Gabby Douglas | Shannon Miller | Aly Raisman
+  Welche US-Turnerin hat die meisten WM- und Olympiamedaillen?
+  ¿Qué gimnasta estadounidense tiene más medallas mundiales y olímpicas?
+3 Which Spanish basketball player won two NBA titles with the Lakers? | Pau Gasol | Marc Gasol | Ricky Rubio | Rudy Fernández
+  Welcher Spanier gewann zwei NBA-Titel mit den Lakers?
+  ¿Qué español ganó dos anillos de la NBA con los Lakers?
+3 In which sport is the Ryder Cup played between Europe and the USA? | Golf | Tennis | Sailing | Polo
+  In welcher Sportart spielen Europa und die USA um den Ryder Cup?
+  ¿En qué deporte se disputa la Ryder Cup entre Europa y EE. UU.? | Golf | Tenis | Vela | Polo
+3 Which Kenyan ran the first marathon under two hours (unofficial, 2019)? | Eliud Kipchoge | Kenenisa Bekele | Haile Gebrselassie | Kelvin Kiptum
+  Welcher Kenianer lief 2019 den ersten Marathon unter zwei Stunden (inoffiziell)?
+  ¿Qué keniano corrió el primer maratón en menos de dos horas (no oficial, 2019)?
+3 How many players are on a rugby union team on the pitch? | 15 | 13 | 11 | 12
+  Wie viele Spieler hat ein Rugby-Union-Team auf dem Platz?
+  ¿Cuántos jugadores tiene un equipo de rugby a XV en el campo?
+3 Which ski racer from Austria is nicknamed "the Herminator"? | Hermann Maier | Marcel Hirscher | Franz Klammer | Benjamin Raich
+  Welcher österreichische Skirennfahrer hieß "Herminator"?
+  ¿Qué esquiador austriaco era apodado "el Herminator"?
+3 Which sport's Grand Tour is the Giro d'Italia? | Cycling | Sailing | Motorbike racing | Running
+  Zu welcher Sportart gehört der Giro d'Italia? | Radsport | Segeln | Motorradrennen | Laufen
+  ¿De qué deporte es el Giro de Italia? | Ciclismo | Vela | Motociclismo | Atletismo
+3 Which Norwegian is the most successful Winter Olympian in biathlon? | Ole Einar Bjørndalen | Johannes Thingnes Bø | Marit Bjørgen | Bjørn Dæhlie
+  Welcher Norweger ist der erfolgreichste Biathlet bei Winterspielen?
+  ¿Qué noruego es el biatleta más exitoso de los Juegos de Invierno?
+3 How many squares are on a chessboard? | 64 | 81 | 49 | 100
+  Wie viele Felder hat ein Schachbrett?
+  ¿Cuántas casillas tiene un tablero de ajedrez?
+3 Which Norwegian has been world number one in chess for over a decade? | Magnus Carlsen | Garry Kasparov | Viswanathan Anand | Hikaru Nakamura
+  Welcher Norweger war über ein Jahrzehnt Nummer eins im Schach?
+  ¿Qué noruego fue número uno del ajedrez durante más de una década?

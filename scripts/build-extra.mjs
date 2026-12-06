@@ -2,7 +2,15 @@
 // Run with: npm run data:extra
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
-import { EVENTS } from './chrono-events.mjs';
+import { EVENTS as BASE_EVENTS } from './chrono-events.mjs';
+import { I18N } from './chrono-i18n.mjs';
+// Themed timelines (health, gaming, …) carry their German and Spanish texts inline
+const THEMED = fs.existsSync(new URL('./chrono-themes.mjs', import.meta.url)) ? (await import('./chrono-themes.mjs')).THEMED : [];
+/** [set, year, tier, title, sub, wiki, approx, {de: [title, sub], es: [title, sub]}] */
+const EVENTS = [
+  ...BASE_EVENTS.map((e) => [e[0], e[1], e[2], e[3], e[4], e[5], e[6], I18N[`${e[0]}|${e[3]}`]]),
+  ...THEMED.map((e) => [e[0], e[1], e[2], e[3], e[4], e[5], e[6], { de: [e[7], e[8]], es: [e[9], e[10]] }]),
+];
 
 const require = createRequire(import.meta.url);
 const countries = require('world-countries');
@@ -54,6 +62,58 @@ async function thumbs(titles) {
 
 // Fallback articles when the main one has no free image (posters, logos, TV stills are copyrighted)
 const PHOTO_ALT = {
+  // themed timelines: games, films and songs rarely have free images, so show a person, machine or place
+  "Hippocratic Oath": "Hippocrates",
+  "Joseph Murray": "Kidney transplantation",
+  "Louise Brown": "In vitro fertilisation",
+  "AlphaGo versus Lee Sedol": "Lee Sedol",
+  "Solidarity (Polish trade union)": "Lech Wałęsa",
+  "Good Friday Agreement": "Belfast",
+  "1872 Scotland versus England football match": "Hamilton Crescent",
+  "1960 European Nations' Cup": "Parc des Princes",
+  "Bundesliga": "Meisterschale",
+  "1967 European Cup final": "Jock Stein",
+  "1991 FIFA Women's World Cup": "Women's association football",
+  "Premier League": "Old Trafford",
+  "Bosman ruling": "Jean-Marc Bosman",
+  "1999 UEFA Champions League final": "Camp Nou",
+  "2005 UEFA Champions League final": "Atatürk Olympic Stadium",
+  "Space Invaders": "Tomohiro Nishikado",
+  "Pac-Man": "Toru Iwatani",
+  "Donkey Kong (1981 video game)": "Arcade cabinet",
+  "Video game crash of 1983": "Alamogordo, New Mexico",
+  "Super Mario Bros.": "Nintendo Entertainment System",
+  "The Legend of Zelda (video game)": "Shigeru Miyamoto",
+  "Sonic the Hedgehog (1991 video game)": "Sega Genesis",
+  "Street Fighter II": "Arcade game",
+  "Doom (1993 video game)": "John Carmack",
+  "Pokémon Red, Blue, and Yellow": "Game Boy",
+  "The Legend of Zelda: Ocarina of Time": "Nintendo 64",
+  "The Sims (video game)": "Will Wright (game designer)",
+  "World of Warcraft": "Blizzard Entertainment",
+  "Minecraft": "Markus Persson",
+  "Grand Theft Auto V": "Los Angeles",
+  "Pokémon Go": "Smartphone",
+  "Fortnite Battle Royale": "Tim Sweeney (game developer)",
+  "Animal Crossing: New Horizons": "Katsuya Eguchi",
+  "Superman": "Jerry Siegel",
+  "Dr. No (film)": "Sean Connery",
+  "99 Luftballons": "Nena (singer)",
+  "Nevermind": "Kurt Cobain",
+  "Friends": "Jennifer Aniston",
+  "Toy Story": "Pixar",
+  "Titanic (1997 film)": "Leonardo DiCaprio",
+  "Netflix": "Reed Hastings",
+  "Gangnam Style": "Psy",
+  "TikTok": "Mobile app",
+  "Despacito": "Luis Fonsi",
+  "The Championships, Wimbledon": "Centre Court",
+  "The Rumble in the Jungle": "Muhammad Ali",
+  "The Hobbit": "J. R. R. Tolkien",
+  "The Diary of a Young Girl": "Anne Frank",
+  "One Hundred Years of Solitude": "Gabriel García Márquez",
+  "Love Is in the Bin": "Sotheby's",
+  "Willem Janszoon": "Duyfken",
   'Guernica (Picasso)': 'Museo Reina Sofía',
   'Cultural Revolution': 'Mao Zedong',
   'Star Wars (film)': 'George Lucas',
@@ -112,11 +172,12 @@ const img = {
   get: (w) => (PHOTO_FORCE[w] ? found.get(PHOTO_FORCE[w]) : undefined) ?? found.get(w) ?? (PHOTO_ALT[w] ? found.get(PHOTO_ALT[w]) : undefined),
 };
 const seen = new Set();
-const events = EVENTS.map(([set, year, tier, title, sub, wiki, approx]) => {
+const events = EVENTS.map(([set, year, tier, title, sub, wiki, approx, tr]) => {
   let id = `${set}-${slug(title)}`;
   while (seen.has(id)) id += 'x';
   seen.add(id);
-  return { id, set, year, tier, title, sub, img: img.get(wiki) ?? null, ...(approx ? { approx: true } : {}) };
+  if (!tr) console.warn('no translation:', set, title);
+  return { id, set, year, tier, title, sub, img: img.get(wiki) ?? null, ...(approx ? { approx: true } : {}), ...(tr ? { tr } : {}) };
 });
 const missing = EVENTS.filter((e) => !img.get(e[5])).map((e) => e[5]);
 fs.writeFileSync(`${OUT}/chrono.json`, JSON.stringify(events));

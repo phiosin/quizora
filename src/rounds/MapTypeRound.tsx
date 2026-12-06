@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { nameOf, t, tn } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import MapView, { type ItemState } from '../components/MapView';
 import { exactMatch, fuzzyMatch } from '../lib/text';
@@ -51,7 +52,7 @@ export default function MapTypeRound({ spec, map, onEnd, onContinue }: Props) {
     sfx.correct();
     setFound(next);
     setInput('');
-    setMsg({ text: `✓ ${targets.find((t) => t.id === id)!.name}`, kind: 'ok' });
+    setMsg({ text: `✓ ${nameOf(targets.find((x) => x.id === id)!)}`, kind: 'ok' });
     if (next.length === targets.length) finish(next, errors, left);
   };
 
@@ -68,32 +69,30 @@ export default function MapTypeRound({ spec, map, onEnd, onContinue }: Props) {
     const hit = fuzzyMatch(input, remaining);
     if (hit) return accept(hit.id);
     if (fuzzyMatch(input, targets)) {
-      setMsg({ text: 'Already found that one', kind: 'info' });
+      setMsg({ text: t('Already found that one'), kind: 'info' });
       setInput('');
       return;
     }
     sfx.wrong();
     setErrors((e) => e + 1);
-    setMsg({ text: `✗ “${input.trim()}” isn't one of the red ones`, kind: 'bad' });
+    setMsg({ text: t('✗ “{input}” isn’t one of the red ones', { input: input.trim() }), kind: 'bad' });
     setInput('');
   };
 
   const states: Record<string, ItemState> = {};
-  for (const t of targets) states[t.id] = found.includes(t.id) ? 'found' : result ? 'missed' : 'target';
+  for (const x of targets) states[x.id] = found.includes(x.id) ? 'found' : result ? 'missed' : 'target';
   const labels: Record<string, boolean> = {};
-  for (const t of targets) if (found.includes(t.id) || result) labels[t.id] = true;
+  for (const x of targets) if (found.includes(x.id) || result) labels[x.id] = true;
 
   return (
     <div className="round">
       <div className="round-bar">
         <span className={`timer ${left < 10 && !result ? 'low' : ''}`}>⏱ {fmtTime(left)}</span>
-        <span className="pill">
-          {found.length}/{targets.length} found
-        </span>
+        <span className="pill">{t('{found}/{total} found', { found: found.length, total: targets.length })}</span>
         <span className="pill bad">{errors} ✗</span>
         {!result && (
           <button className="btn small ghost" onClick={() => finish(found, errors, left, true)}>
-            Give up
+            {t('Give up')}
           </button>
         )}
       </div>
@@ -101,15 +100,16 @@ export default function MapTypeRound({ spec, map, onEnd, onContinue }: Props) {
       {result ? (
         <div className="round-foot">
           <div className="result-line">
-            <strong>{result.score} pts</strong> · {result.correct}/{result.total} · {result.errors} errors
+            <strong>{t('{n} pts', { n: result.score })}</strong> · {result.correct}/{result.total} ·{' '}
+            {tn(result.errors, '{n} error', '{n} errors')}
           </div>
           <button className="btn primary" onClick={onContinue}>
-            Continue
+            {t('Continue')}
           </button>
         </div>
       ) : (
         <div className="round-foot">
-          <div className={`feedback ${msg?.kind ?? ''}`}>{msg?.text ?? 'Type the names of the red ones (English, German or Spanish)'}</div>
+          <div className={`feedback ${msg?.kind ?? ''}`}>{msg?.text ?? t('Type the names of the red ones (English, German or Spanish)')}</div>
           <form
             className="type-row"
             onSubmit={(e) => {
@@ -122,7 +122,7 @@ export default function MapTypeRound({ spec, map, onEnd, onContinue }: Props) {
               autoFocus
               value={input}
               onChange={(e) => onChange(e.target.value)}
-              placeholder={map.kind === 'line' ? 'River name…' : 'Name…'}
+              placeholder={map.kind === 'line' ? t('River name…') : t('Name…')}
               autoComplete="off"
               autoCorrect="off"
               autoCapitalize="off"

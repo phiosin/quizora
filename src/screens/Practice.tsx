@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { CATEGORY_GROUPS, LEVEL_NAMES, LEVELS, PICKABLE } from '../lib/categories';
 import { generateRound } from '../lib/generate';
+import { t } from '../lib/i18n';
 import { go } from '../lib/router';
 import type { Level, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
@@ -34,7 +35,7 @@ export default function Practice() {
       <RoundPlayer
         key={run}
         spec={spec}
-        title="Practice"
+        title={t('Practice')}
         onEnd={() => {}}
         onContinue={() => setSpec(null)}
         onBack={() => setSpec(null)}
@@ -45,11 +46,11 @@ export default function Practice() {
     <div className="screen">
       <Logo />
       <button className="back" onClick={() => go('/')}>
-        ← Back
+        {t('← Back')}
       </button>
-      <h2>Practice</h2>
+      <h2>{t('Practice')}</h2>
       <div className="card">
-        <h3>Difficulty</h3>
+        <h3>{t('Difficulty')}</h3>
         <div className="seg">
           {LEVELS.map((l) => (
             <button key={l} className={l === level ? 'on' : ''} onClick={() => setLevel(l)}>
@@ -57,13 +58,13 @@ export default function Practice() {
             </button>
           ))}
         </div>
-        <h3>Map mode</h3>
+        <h3>{t('Map mode')}</h3>
         <div className="seg">
           {(
             [
-              ['random', 'Mixed'],
-              ['map-type', 'Name the red ones'],
-              ['map-locate', 'Find on map'],
+              ['random', t('Mixed')],
+              ['map-type', t('Name the red ones')],
+              ['map-locate', t('Find on map')],
             ] as const
           ).map(([v, label]) => (
             <button key={v} className={v === mode ? 'on' : ''} onClick={() => setMode(v)}>
@@ -78,7 +79,7 @@ export default function Practice() {
           <h3 className="section-title">{gr.title}</h3>
           <div className="cat-grid">
             {PICKABLE.filter((c) => c.kind === gr.kind).map((c) => (
-              <CategoryChip key={c.id} id={c.id} onClick={() => start(c.id)} note={busy === c.id ? 'loading…' : undefined} />
+              <CategoryChip key={c.id} id={c.id} onClick={() => start(c.id)} note={busy === c.id ? t('loading…') : undefined} />
             ))}
           </div>
         </div>

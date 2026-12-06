@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import type { ChronoEvent, ChronoSpec, RoundResult } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
@@ -19,8 +20,10 @@ interface Placed {
   ok: boolean | null;
 }
 
-export const fmtYear = (e: Pick<ChronoEvent, 'year' | 'approx'>) =>
-  `${e.approx ? 'c. ' : ''}${e.year < 0 ? `${-e.year} BC` : e.year}`;
+export const fmtYear = (e: Pick<ChronoEvent, 'year' | 'approx'>) => {
+  const y = e.year < 0 ? t('{n} BC', { n: -e.year }) : String(e.year);
+  return e.approx ? t('c. {year}', { year: y }) : y;
+};
 
 /** Can `ev` go into gap `g` (before placed[g])? Equal years fit either way. */
 const fits = (line: Placed[], g: number, ev: ChronoEvent) =>
@@ -156,12 +159,10 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
       <div className="round chrono">
         <div className="card center chrono-result">
           <div className="big-score">{result.score}</div>
-          <div className="muted">points</div>
-          <p>
-            {result.correct} of {result.total} in the right place
-          </p>
+          <div className="muted">{t('points')}</div>
+          <p>{t('{correct} of {total} in the right place', { correct: result.correct, total: result.total })}</p>
           <button className="btn primary wide" onClick={onContinue}>
-            Continue
+            {t('Continue')}
           </button>
         </div>
         <div className="tl tl-final">
@@ -178,12 +179,8 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
   return (
     <div className="round chrono">
       <div className="round-bar">
-        <span className="pill">
-          Card {Math.min(idx, totalCards)}/{totalCards}
-        </span>
-        <span className="pill">
-          {correct}/{placedCount} right
-        </span>
+        <span className="pill">{t('Card {n}/{total}', { n: Math.min(idx, totalCards), total: totalCards })}</span>
+        <span className="pill">{t('{correct}/{total} right', { correct, total: placedCount })}</span>
         <span className={`timer ${left <= 5 && !busy ? 'low' : ''}`}>{Math.ceil(left)}s</span>
       </div>
       <div className="qbar">
@@ -206,7 +203,7 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
                   <strong>{card.title}</strong>
                   <span>{card.sub}</span>
                 </div>
-                <div className="ev-hint">✋ Drag onto the timeline</div>
+                <div className="ev-hint">{t('✋ Drag onto the timeline')}</div>
               </div>
               <button
                 className="btn primary wide"
@@ -214,7 +211,7 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
                 data-sfx="off"
                 onClick={() => place(chosen)}
               >
-                {chosen === null ? 'Or tap a gap ➜' : 'Place it here ✓'}
+                {chosen === null ? t('Or tap a gap ➜') : t('Place it here ✓')}
               </button>
             </>
           ) : (
@@ -222,7 +219,7 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
               {flash && (
                 <>
                   <div className="ev-verdict-big">{flash.ok ? '✓' : '✗'}</div>
-                  <div>{flash.ok ? 'Right!' : 'Not quite: it goes here'}</div>
+                  <div>{flash.ok ? t('Right!') : t('Not quite: it goes here')}</div>
                 </>
               )}
             </div>
@@ -230,7 +227,7 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
         </div>
 
         <div className="tl" ref={listRef}>
-          <div className="tl-end">older ▲</div>
+          <div className="tl-end">{t('older ▲')}</div>
           {line.map((p, i) => (
             <Gapped key={p.ev.id} gap={i} active={activeGap} canTap={!busy && !drag} onTap={setChosen}>
               <TimelineItem
@@ -242,7 +239,7 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
             </Gapped>
           ))}
           <GapSlot gap={line.length} active={activeGap} canTap={!busy && !drag} onTap={setChosen} />
-          <div className="tl-end">▼ newer</div>
+          <div className="tl-end">{t('▼ newer')}</div>
         </div>
       </div>
 
@@ -272,7 +269,7 @@ function GapSlot({ gap, active, canTap, onTap }: { gap: number; active: number |
       disabled={!canTap}
       data-sfx="off"
       onClick={() => onTap(gap)}
-      aria-label="Put it here"
+      aria-label={t('Put it here')}
     >
       <span />
     </button>

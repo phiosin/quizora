@@ -1,0 +1,196 @@
+# Football (set 2)
+1 How often is the men's World Cup normally held? | Every 4 years | Every 2 years | Every 3 years | Every 5 years
+  Wie oft findet die Weltmeisterschaft der Männer normalerweise statt? | Alle 4 Jahre | Alle 2 Jahre | Alle 3 Jahre | Alle 5 Jahre
+  ¿Cada cuánto se celebra normalmente el Mundial masculino? | Cada 4 años | Cada 2 años | Cada 3 años | Cada 5 años
+1 Which country won the 2022 World Cup in Qatar? | Argentina | France | Croatia | Brazil
+  Wer gewann die WM 2022 in Katar? | Argentinien | Frankreich | Kroatien | Brasilien
+  ¿Qué selección ganó el Mundial 2022 de Catar? | Argentina | Francia | Croacia | Brasil
+1 What colour card does a referee show as a warning? | Yellow | Red | Green | Blue
+  Welche Karte zeigt der Schiedsrichter als Verwarnung? | Gelb | Rot | Grün | Blau
+  ¿Qué tarjeta muestra el árbitro como amonestación? | Amarilla | Roja | Verde | Azul
+1 In which country does FC Porto play? | Portugal | Spain | Brazil | Italy
+  In welchem Land spielt der FC Porto? | Portugal | Spanien | Brasilien | Italien
+  ¿En qué país juega el Oporto? | Portugal | España | Brasil | Italia
+1 Which Brazilian is often called "the King of Football"? | Pelé | Ronaldinho | Neymar | Romário
+  Welcher Brasilianer wird oft „König des Fußballs“ genannt?
+  ¿Qué brasileño es conocido como «el Rey del fútbol»?
+1 Which Argentine scored the "Hand of God" goal in 1986? | Diego Maradona | Lionel Messi | Gabriel Batistuta | Mario Kempes
+  Welcher Argentinier erzielte 1986 das Tor durch die „Hand Gottes“?
+  ¿Qué argentino marcó el gol de «la mano de Dios» en 1986?
+1 Which Spanish club is nicknamed "Los Blancos"? | Real Madrid | Valencia CF | Sevilla FC | Real Betis
+  Welcher spanische Verein trägt den Spitznamen „Los Blancos“?
+  ¿Qué club español es conocido como «los blancos»?
+1 How many points does a team get for a league win? | 3 | 2 | 1 | 4
+  Wie viele Punkte gibt es in der Liga für einen Sieg?
+  ¿Cuántos puntos se consiguen por una victoria en liga?
+1 What are the main colours of FC Barcelona's home shirt? | Blue and red | White | Red and white | Yellow and blue
+  Welche Hauptfarben hat das Heimtrikot des FC Barcelona? | Blau und Rot | Weiß | Rot und Weiß | Gelb und Blau
+  ¿Cuáles son los colores principales de la camiseta local del Barça? | Azul y grana | Blanco | Rojo y blanco | Amarillo y azul
+1 Which London club is nicknamed "the Gunners"? | Arsenal | Chelsea | Tottenham Hotspur | West Ham United
+  Welcher Londoner Verein trägt den Spitznamen „the Gunners“?
+  ¿Qué club londinense es conocido como «los Gunners»?
+1 Which Egyptian forward became a Liverpool star from 2017? | Mohamed Salah | Mohamed Elneny | Riyad Mahrez | Sadio Mané
+  Welcher ägyptische Stürmer wurde ab 2017 ein Star beim FC Liverpool?
+  ¿Qué delantero egipcio se convirtió en estrella del Liverpool desde 2017?
+1 How is a drawn knockout match decided if extra time doesn't help? | Penalty shoot-out | Coin toss | Replay the next day | Corner count
+  Wie wird ein K.-o.-Spiel entschieden, wenn auch die Verlängerung nichts bringt? | Elfmeterschießen | Münzwurf | Wiederholung am nächsten Tag | Anzahl der Ecken
+  ¿Cómo se decide un partido eliminatorio empatado tras la prórroga? | Tanda de penaltis | Lanzando una moneda | Repitiéndolo al día siguiente | Por número de córners
+1 Which goalkeeper won the 2014 World Cup with Germany? | Manuel Neuer | Oliver Kahn | Marc-André ter Stegen | Jens Lehmann
+  Welcher Torwart wurde 2014 mit Deutschland Weltmeister?
+  ¿Qué portero ganó el Mundial 2014 con Alemania?
+1 Which national team did Kevin De Bruyne play for? | Belgium | Netherlands | Denmark | Germany
+  Für welche Nationalmannschaft spielte Kevin De Bruyne? | Belgien | Niederlande | Dänemark | Deutschland
+  ¿Con qué selección jugó Kevin De Bruyne? | Bélgica | Países Bajos | Dinamarca | Alemania
+1 Which country hosted the 2006 World Cup? | Germany | France | Spain | Italy
+  Welches Land war Gastgeber der WM 2006? | Deutschland | Frankreich | Spanien | Italien
+  ¿Qué país organizó el Mundial 2006? | Alemania | Francia | España | Italia
+1 What is the nickname of Spain's national team? | La Roja | La Albiceleste | Les Bleus | Oranje
+  Wie lautet der Spitzname der spanischen Nationalmannschaft?
+  ¿Cuál es el apodo de la selección española?
+1 In which city is Juventus based? | Turin | Milan | Rome | Naples
+  In welcher Stadt ist Juventus zu Hause? | Turin | Mailand | Rom | Neapel
+  ¿En qué ciudad tiene su sede la Juventus? | Turín | Milán | Roma | Nápoles
+1 Which country did Zinedine Zidane play for? | France | Algeria | Spain | Italy
+  Für welches Land spielte Zinédine Zidane? | Frankreich | Algerien | Spanien | Italien
+  ¿Con qué selección jugó Zinedine Zidane? | Francia | Argelia | España | Italia
+1 Which smiling Brazilian won the 2005 Ballon d'Or while at Barcelona? | Ronaldinho | Neymar | Rivaldo | Kaká
+  Welcher stets lächelnde Brasilianer gewann 2005 als Barça-Spieler den Ballon d’Or?
+  ¿Qué sonriente brasileño ganó el Balón de Oro de 2005 jugando en el Barça?
+1 How long is the half-time break in football? | 15 minutes | 5 minutes | 10 minutes | 30 minutes
+  Wie lang ist die Halbzeitpause im Fußball? | 15 Minuten | 5 Minuten | 10 Minuten | 30 Minuten
+  ¿Cuánto dura el descanso en un partido de fútbol? | 15 minutos | 5 minutos | 10 minutos | 30 minutos
+1 What does the referee blow to stop play? | A whistle | A horn | A trumpet | A bell
+  Worein bläst der Schiedsrichter, um das Spiel zu unterbrechen? | Eine Pfeife | Ein Horn | Eine Trompete | Eine Glocke
+  ¿Qué toca el árbitro para detener el juego? | Un silbato | Una bocina | Una trompeta | Una campana
+1 Who do Manchester United play in the Manchester derby? | Manchester City | Liverpool | Leeds United | Everton
+  Gegen wen spielt Manchester United im Manchester-Derby?
+  ¿Contra quién juega el Manchester United el derbi de Mánchester?
+2 Which London club plays at Stamford Bridge? | Chelsea | Arsenal | Tottenham Hotspur | Fulham
+  Welcher Londoner Verein spielt an der Stamford Bridge?
+  ¿Qué club londinense juega en Stamford Bridge?
+2 What is the German national team often called? | Die Mannschaft | Die Adler | Die Elf Freunde | Die Panzer
+  Wie wird die deutsche Nationalmannschaft oft genannt?
+  ¿Cómo se suele llamar a la selección alemana?
+2 Who scored Real Madrid's stoppage-time equaliser in the 2014 Champions League final? | Sergio Ramos | Raphaël Varane | Pepe | Marcelo
+  Welcher Verteidiger von Real Madrid glich im Champions-League-Finale 2014 in der Nachspielzeit aus?
+  ¿Qué defensa del Real Madrid empató en el descuento la final de la Champions de 2014?
+2 Which country won the 2006 World Cup? | Italy | France | Germany | Brazil
+  Wer wurde 2006 Weltmeister? | Italien | Frankreich | Deutschland | Brasilien
+  ¿Qué selección ganó el Mundial 2006? | Italia | Francia | Alemania | Brasil
+2 Which Dutch club plays at De Kuip stadium? | Feyenoord | PSV Eindhoven | Ajax | AZ Alkmaar
+  Welcher niederländische Verein spielt im Stadion De Kuip?
+  ¿Qué club neerlandés juega en el estadio De Kuip?
+2 Which country hosted the 1982 World Cup? | Spain | Italy | Argentina | Mexico
+  Welches Land war Gastgeber der WM 1982? | Spanien | Italien | Argentinien | Mexiko
+  ¿Qué país organizó el Mundial 1982? | España | Italia | Argentina | México
+2 Who beat Borussia Dortmund in the 2013 Champions League final at Wembley? | Bayern Munich | Real Madrid | Barcelona | Chelsea
+  Wer besiegte Borussia Dortmund im Champions-League-Finale 2013 in Wembley? | FC Bayern München | = | FC Barcelona | =
+  ¿Quién venció al Borussia Dortmund en la final de la Champions de 2013 en Wembley? | Bayern de Múnich | = | FC Barcelona | =
+2 Which country won Euro 2020, played in 2021? | Italy | England | Spain | Denmark
+  Wer gewann die EM 2020, die 2021 ausgetragen wurde? | Italien | England | Spanien | Dänemark
+  ¿Qué selección ganó la Eurocopa 2020, disputada en 2021? | Italia | Inglaterra | España | Dinamarca
+2 Which country won Euro 2000 with a golden goal in the final? | France | Italy | Netherlands | Portugal
+  Wer gewann die EM 2000 durch ein Golden Goal im Finale? | Frankreich | Italien | Niederlande | Portugal
+  ¿Qué selección ganó la Eurocopa 2000 con un gol de oro en la final? | Francia | Italia | Países Bajos | Portugal
+2 Which German striker reached 16 World Cup goals in 2014, a new record? | Miroslav Klose | Thomas Müller | Gerd Müller | Jürgen Klinsmann
+  Welcher deutsche Stürmer kam 2014 auf 16 WM-Tore, einen neuen Rekord?
+  ¿Qué delantero alemán llegó en 2014 a 16 goles en Mundiales, un nuevo récord?
+2 With which Italian club did Diego Maradona win two Serie A titles? | Napoli | Juventus | Inter Milan | AS Roma
+  Mit welchem italienischen Verein gewann Diego Maradona zweimal die Serie A? | SSC Neapel | Juventus Turin | Inter Mailand | AS Rom
+  ¿Con qué club italiano ganó Diego Maradona dos ligas? | Nápoles | Juventus | Inter de Milán | Roma
+2 What is the Bundesliga trophy nicknamed? | The Salad Bowl | Big Ears | The Silver Jug | The Iron Plate
+  Welchen Spitznamen hat die Meistertrophäe der Bundesliga? | Salatschüssel | Henkelpott | Silberkrug | Eiserner Teller
+  ¿Cómo se apoda el trofeo de la Bundesliga? | La Ensaladera | La Orejona | La Jarra de Plata | El Plato de Hierro
+2 How many clubs play in a Bundesliga season? | 18 | 20 | 16 | 22
+  Wie viele Vereine spielen in einer Bundesliga-Saison?
+  ¿Cuántos clubes juegan una temporada de la Bundesliga?
+2 Which club are Liverpool's Merseyside derby rivals? | Everton | Manchester United | Tranmere Rovers | Leeds United
+  Wer ist Liverpools Gegner im Merseyside-Derby?
+  ¿Quién es el rival del Liverpool en el derbi de Merseyside?
+2 Which AC Milan playmaker won the 2007 Ballon d'Or? | Kaká | Andrea Pirlo | Andriy Shevchenko | Clarence Seedorf
+  Welcher Spielmacher des AC Mailand gewann 2007 den Ballon d’Or? | Kaká | Andrea Pirlo | Andrij Schewtschenko | Clarence Seedorf
+  ¿Qué mediapunta del AC Milan ganó el Balón de Oro de 2007?
+2 Which country won Euro 1996 at Wembley? | Germany | Czech Republic | England | Italy
+  Wer gewann die EM 1996 im Wembley-Stadion? | Deutschland | Tschechien | England | Italien
+  ¿Qué selección ganó la Eurocopa 1996 en Wembley? | Alemania | República Checa | Inglaterra | Italia
+2 In a 4-4-2 formation, how many strikers are there? | 2 | 4 | 1 | 3
+  Wie viele Stürmer gibt es in einem 4-4-2-System?
+  ¿Cuántos delanteros hay en un sistema 4-4-2?
+2 Which club did David Beckham join from Manchester United in 2003? | Real Madrid | AC Milan | LA Galaxy | Paris Saint-Germain
+  Zu welchem Verein wechselte David Beckham 2003 von Manchester United? | Real Madrid | AC Mailand | LA Galaxy | Paris Saint-Germain
+  ¿A qué club fichó David Beckham desde el Manchester United en 2003?
+2 Which club is based in San Sebastián? | Real Sociedad | Athletic Club | Osasuna | Deportivo Alavés
+  Welcher Verein ist in San Sebastián beheimatet?
+  ¿Qué club tiene su sede en San Sebastián?
+2 Which club won the 2010 Champions League under José Mourinho? | Inter Milan | AC Milan | Chelsea | Real Madrid
+  Welcher Verein gewann 2010 unter José Mourinho die Champions League? | Inter Mailand | AC Mailand | FC Chelsea | Real Madrid
+  ¿Qué club ganó la Champions de 2010 con José Mourinho? | Inter de Milán | AC Milan | Chelsea | Real Madrid
+2 Which Brazilian striker was nicknamed "O Fenômeno"? | Ronaldo | Romário | Rivaldo | Adriano
+  Welcher brasilianische Stürmer bekam den Spitznamen „O Fenômeno“?
+  ¿Qué delantero brasileño era apodado «el Fenómeno»?
+2 Which team did Spain beat 4–0 in the Euro 2012 final? | Italy | Germany | Portugal | France
+  Wen besiegte Spanien im EM-Finale 2012 mit 4:0? | Italien | Deutschland | Portugal | Frankreich
+  ¿A quién ganó España 4-0 en la final de la Eurocopa 2012? | Italia | Alemania | Portugal | Francia
+2 Which country won the 2023 Women's World Cup? | Spain | England | USA | Sweden
+  Wer gewann die Frauen-WM 2023? | Spanien | England | USA | Schweden
+  ¿Qué selección ganó el Mundial femenino de 2023? | España | Inglaterra | EE. UU. | Suecia
+3 Which Spanish club plays at the Benito Villamarín? | Real Betis | Sevilla FC | Málaga CF | Cádiz CF
+  Welcher spanische Verein spielt im Estadio Benito Villamarín?
+  ¿Qué club juega en el Benito Villamarín?
+3 Who scored the only goal of the Euro 2008 final for Spain? | Fernando Torres | David Villa | Xavi | Cesc Fàbregas
+  Wer erzielte im EM-Finale 2008 das einzige Tor für Spanien?
+  ¿Quién marcó el único gol de España en la final de la Eurocopa 2008?
+3 Who coached Barcelona to their first European Cup in 1992? | Johan Cruyff | Louis van Gaal | Rinus Michels | Frank Rijkaard
+  Wer führte Barcelona 1992 als Trainer zum ersten Europapokal der Landesmeister?
+  ¿Qué entrenador dio al Barça su primera Copa de Europa en 1992?
+3 Which club won the 1999 Champions League final with two stoppage-time goals? | Manchester United | Bayern Munich | Juventus | Real Madrid
+  Welcher Verein gewann das Champions-League-Finale 1999 mit zwei Toren in der Nachspielzeit? | Manchester United | FC Bayern München | Juventus Turin | Real Madrid
+  ¿Qué club ganó la final de la Champions de 1999 con dos goles en el descuento? | Manchester United | Bayern de Múnich | Juventus | Real Madrid
+3 Which club beat Juventus in the 1997 Champions League final? | Borussia Dortmund | Ajax | Bayern Munich | Real Madrid
+  Wer besiegte Juventus im Champions-League-Finale 1997? | Borussia Dortmund | Ajax Amsterdam | FC Bayern München | Real Madrid
+  ¿Quién venció a la Juventus en la final de la Champions de 1997? | Borussia Dortmund | Ajax | Bayern de Múnich | Real Madrid
+3 Which club won the 2004 Champions League under José Mourinho? | FC Porto | AS Monaco | Chelsea | Benfica
+  Welcher Verein gewann 2004 unter José Mourinho die Champions League? | FC Porto | AS Monaco | FC Chelsea | Benfica Lissabon
+  ¿Qué club ganó la Champions de 2004 con José Mourinho? | Oporto | Mónaco | Chelsea | Benfica
+3 Who won the Golden Ball at the 2006 World Cup despite a red card in the final? | Zinedine Zidane | Fabio Cannavaro | Andrea Pirlo | Gianluigi Buffon
+  Wer wurde bei der WM 2006 trotz Roter Karte im Finale bester Spieler des Turniers? | Zinédine Zidane | = | = | =
+  ¿Quién ganó el Balón de Oro del Mundial 2006 pese a ver la roja en la final?
+3 Which Italian defender won the 2006 Ballon d'Or? | Fabio Cannavaro | Alessandro Nesta | Paolo Maldini | Alessandro Del Piero
+  Welcher italienische Verteidiger gewann 2006 den Ballon d’Or?
+  ¿Qué defensa italiano ganó el Balón de Oro de 2006?
+3 Which country hosted and won the first World Cup in 1930? | Uruguay | Brazil | Argentina | Italy
+  Welches Land richtete 1930 die erste WM aus und gewann sie? | Uruguay | Brasilien | Argentinien | Italien
+  ¿Qué país organizó y ganó el primer Mundial en 1930? | Uruguay | Brasil | Argentina | Italia
+3 Which Real Madrid legend scored four goals in the 1960 European Cup final? | Ferenc Puskás | Alfredo Di Stéfano | Francisco Gento | Raymond Kopa
+  Welche Real-Legende erzielte im Europapokalfinale 1960 vier Tore?
+  ¿Qué leyenda del Real Madrid marcó cuatro goles en la final de la Copa de Europa de 1960?
+3 Which club lost the 2014 and 2016 Champions League finals to Real Madrid? | Atlético Madrid | Juventus | Liverpool | Bayern Munich
+  Welcher Verein verlor die Champions-League-Finals 2014 und 2016 gegen Real Madrid? | Atlético Madrid | Juventus Turin | FC Liverpool | FC Bayern München
+  ¿Qué club perdió las finales de la Champions de 2014 y 2016 ante el Real Madrid? | Atlético de Madrid | Juventus | Liverpool | Bayern de Múnich
+3 What is Spain's main national cup competition called? | Copa del Rey | Supercopa | Copa de la Liga | Trofeo Teresa Herrera
+  Wie heißt der wichtigste nationale Pokalwettbewerb Spaniens?
+  ¿Cómo se llama la principal competición de copa en España?
+3 Which German won the Ballon d'Or in 1996? | Matthias Sammer | Jürgen Klinsmann | Lothar Matthäus | Oliver Bierhoff
+  Welcher Deutsche gewann 1996 den Ballon d’Or?
+  ¿Qué alemán ganó el Balón de Oro en 1996?
+3 Which English club won the European Cup in 1979 and 1980? | Nottingham Forest | Liverpool | Aston Villa | Manchester United
+  Welcher englische Verein gewann 1979 und 1980 den Europapokal der Landesmeister? | Nottingham Forest | FC Liverpool | Aston Villa | Manchester United
+  ¿Qué club inglés ganó la Copa de Europa en 1979 y 1980?
+3 Which coach led Greece to the Euro 2004 title? | Otto Rehhagel | Berti Vogts | Ottmar Hitzfeld | Jupp Heynckes
+  Welcher Trainer führte Griechenland zum EM-Titel 2004?
+  ¿Qué entrenador llevó a Grecia al título de la Eurocopa 2004?
+3 Which club beat Juventus in the 1983 European Cup final? | Hamburger SV | Bayern Munich | Liverpool | Nottingham Forest
+  Wer besiegte Juventus im Finale des Europapokals der Landesmeister 1983? | Hamburger SV | FC Bayern München | FC Liverpool | Nottingham Forest
+  ¿Quién venció a la Juventus en la final de la Copa de Europa de 1983? | Hamburgo | Bayern de Múnich | Liverpool | Nottingham Forest
+3 Who coached Spain to the 2010 World Cup title? | Vicente del Bosque | Luis Aragonés | Javier Clemente | Luis Enrique
+  Wer war 2010 Trainer des Weltmeisters Spanien?
+  ¿Quién era el seleccionador de España en el Mundial ganado en 2010?
+3 Who coached Germany to the 2014 World Cup title? | Joachim Löw | Jürgen Klinsmann | Hansi Flick | Rudi Völler
+  Wer war 2014 Trainer des Weltmeisters Deutschland?
+  ¿Quién era el seleccionador de Alemania en el Mundial ganado en 2014?
+3 Which Dutch club won the European Cup in 1988? | PSV Eindhoven | Ajax | Feyenoord | AZ Alkmaar
+  Welcher niederländische Verein gewann 1988 den Europapokal der Landesmeister? | PSV Eindhoven | Ajax Amsterdam | Feyenoord | AZ Alkmaar
+  ¿Qué club neerlandés ganó la Copa de Europa en 1988?
+3 Who beat the Netherlands in the 1974 World Cup final? | West Germany | Brazil | Argentina | Italy
+  Wer besiegte die Niederlande im WM-Finale 1974? | BR Deutschland | Brasilien | Argentinien | Italien
+  ¿Quién venció a los Países Bajos en la final del Mundial 1974? | Alemania Federal | Brasil | Argentina | Italia

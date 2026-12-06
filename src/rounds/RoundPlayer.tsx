@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
 import { catById, LEVEL_ICONS, LEVEL_NAMES } from '../lib/categories';
-import { loadChrono, loadMap } from '../lib/generate';
+import { loadChrono, loadMap, localizeChoice } from '../lib/generate';
+import { markSeen } from '../lib/seen';
 import type { ChronoEvent, MapData, RoundResult, RoundSpec } from '../lib/types';
 import { sfx } from '../lib/sound';
+import { t, tn } from '../lib/i18n';
 import ChoiceRound from './ChoiceRound';
 import ChronoRound, { CHRONO_POINTS } from './ChronoRound';
 import MapLocateRound from './MapLocateRound';
@@ -19,25 +21,30 @@ interface Props {
 }
 
 const HOW: Record<RoundSpec['type'], string> = {
-  'map-type': 'Some places are highlighted in red. Type their names in English, German or Spanish: typos are mostly forgiven. Wrong guesses cost points; finishing early earns a time bonus.',
-  'map-locate': 'A name appears. Tap it on the map (pinch or use +/− to zoom). Three tries per place: the first try scores most.',
-  choice: 'Pick the right answer. Faster answers score more.',
-  chrono: `Events appear one at a time. Drag each card onto the timeline (or tap a gap, then "Place it here") where you think it belongs. Once placed, its year is shown to help with the next ones. ${CHRONO_POINTS} points for every card in the right place.`,
-  path: `Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). Guesses turn green when they are on a shortest route. Up to ${PATH_MAX} points per route, minus a little for every extra guess.`,
+  'map-type': t('Some places are highlighted in red. Type their names in English, German or Spanish: typos are mostly forgiven. Wrong guesses cost points; finishing early earns a time bonus.'),
+  'map-locate': t('A name appears. Tap it on the map (pinch or use +/− to zoom). Three tries per place: the first try scores most.'),
+  choice: t('Pick the right answer. Faster answers score more.'),
+  chrono: t('Events appear one at a time. Drag each card onto the timeline (or tap a gap, then "Place it here") where you think it belongs. Once placed, its year is shown to help with the next ones. {points} points for every card in the right place.', { points: CHRONO_POINTS }),
+  path: t('Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). Guesses turn green when they are on a shortest route. Up to {points} points per route, minus a little for every extra guess.', { points: PATH_MAX }),
 };
 
 function headline(spec: RoundSpec, map: MapData | null) {
+  const line = map?.kind === 'line';
   switch (spec.type) {
     case 'choice':
-      return `${spec.questions.length} questions`;
+      return tn(spec.questions.length, '{n} question', '{n} questions');
     case 'chrono':
-      return `Put ${spec.events.length - 1} events in order`;
+      return tn(spec.events.length - 1, 'Put {n} event in order', 'Put {n} events in order');
     case 'path':
-      return `Connect ${spec.puzzles.length} pairs of countries`;
+      return tn(spec.puzzles.length, 'Connect {n} pair of countries', 'Connect {n} pairs of countries');
     case 'map-type':
-      return `Name ${spec.items.length} highlighted ${map?.kind === 'line' ? 'rivers' : 'places'}`;
+      return line
+        ? tn(spec.items.length, 'Name {n} highlighted river', 'Name {n} highlighted rivers')
+        : tn(spec.items.length, 'Name {n} highlighted place', 'Name {n} highlighted places');
     default:
-      return `Find ${spec.items.length} ${map?.kind === 'line' ? 'rivers' : 'places'} on the map`;
+      return line
+        ? tn(spec.items.length, 'Find {n} river on the map', 'Find {n} rivers on the map')
+        : tn(spec.items.length, 'Find {n} place on the map', 'Find {n} places on the map');
   }
 }
 
@@ -46,21 +53,23 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
   const [map, setMap] = useState<MapData | null>(null);
   const [events, setEvents] = useState<ChronoEvent[] | null>(null);
   const [err, setErr] = useState('');
+  const [choice, setChoice] = useState<Extract<RoundSpec, { type: 'choice' }> | null>(null);
   const [started, setStarted] = useState(false);
 
   useEffect(() => {
     const fail = (e: Error) => setErr(String(e.message ?? e));
-    if (spec.type === 'chrono') loadChrono().then(setEvents, fail);
-    else if (spec.type !== 'choice') loadMap(spec.map).then(setMap, fail);
+    if (spec.type === 'choice') localizeChoice(spec.questions).then((questions) => setChoice({ ...spec, questions }), fail);
+    else if (spec.type === 'chrono') loadChrono().then(setEvents, fail);
+    else loadMap(spec.map).then(setMap, fail);
   }, [spec]);
 
-  const ready = spec.type === 'choice' || (spec.type === 'chrono' ? !!events : !!map);
+  const ready = spec.type === 'choice' ? !!choice : spec.type === 'chrono' ? !!events : !!map;
 
   if (!started) {
     return (
       <div className="screen">
         <button className="back" onClick={onBack}>
-          ← Back
+          {t('← Back')}
         </button>
         <div className="card center intro">
           {title && <div className="muted">{title}</div>}
@@ -69,7 +78,7 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
           <div className={`level-badge l${spec.level}`}>
             {LEVEL_ICONS[spec.level]} {LEVEL_NAMES[spec.level]}
           </div>
-          {'region' in spec && spec.region && <div className="intro-region">📍 {spec.region}</div>}
+          {'region' in spec && spec.region && <div className="intro-region">📍 {t(spec.region)}</div>}
           <p className="how">
             <strong>{headline(spec, map)}</strong>
             <br />
@@ -77,13 +86,13 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
             {spec.type === 'chrono' && (
               <>
                 <br />
-                {spec.perCard} seconds per card
+                {t('{n} seconds per card', { n: spec.perCard })}
               </>
             )}
             {spec.type !== 'choice' && spec.type !== 'chrono' && (
               <>
                 <br />
-                Time limit: {Math.round((spec.timeLimit / 60) * 10) / 10} min
+                {t('Time limit: {n} min', { n: Math.round((spec.timeLimit / 60) * 10) / 10 })}
               </>
             )}
           </p>
@@ -95,18 +104,20 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
             onClick={() => {
               sfx.start();
               onStart?.();
+              if (spec.type === 'choice') markSeen('trivia', spec.questions.flatMap((q) => (q.t ? [q.t] : [])));
+              if (spec.type === 'chrono') markSeen('chrono', spec.events);
               setStarted(true);
             }}
           >
-            {ready ? 'Start!' : 'Loading…'}
+            {ready ? t('Start!') : t('Loading…')}
           </button>
-          {onStart && <p className="muted small">You can only play each round once: once you start, it counts.</p>}
+          {onStart && <p className="muted small">{t('You can only play each round once: once you start, it counts.')}</p>}
         </div>
       </div>
     );
   }
 
-  if (spec.type === 'choice') return <ChoiceRound spec={spec} onEnd={onEnd} onContinue={onContinue} />;
+  if (spec.type === 'choice') return <ChoiceRound spec={choice!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'chrono') return <ChronoRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'path') return <PathRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'map-type') return <MapTypeRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;

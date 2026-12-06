@@ -15,13 +15,14 @@ import { VetoPicker } from './Arcade';
 import { Logo, NameCard } from './Home';
 import { matchStatus, total } from './matchStatus';
 import { CategoryChip } from './NewMatch';
+import { t, tn } from '../lib/i18n';
 
 const TYPE_LABEL: Record<string, string> = {
-  'map-type': 'name it',
-  'map-locate': 'find it',
-  choice: 'quiz',
-  chrono: 'timeline',
-  path: 'route',
+  'map-type': t('name it'),
+  'map-locate': t('find it'),
+  choice: t('quiz'),
+  chrono: t('timeline'),
+  path: t('route'),
 };
 
 /** Seconds each player gets to pick a category. */
@@ -65,15 +66,15 @@ export default function Match({ code }: { code: string }) {
   }, [g, me.id]);
 
   if (err) return <Shell><p className="error">{err}</p></Shell>;
-  if (g === undefined) return <Shell><p className="muted center">Loading…</p></Shell>;
+  if (g === undefined) return <Shell><p className="muted center">{t('Loading…')}</p></Shell>;
   if (g === null)
     return (
       <Shell>
         <div className="card center">
-          <h3>No duel found</h3>
-          <p className="muted">Check the code “{code}”: maybe a typo?</p>
+          <h3>{t('No duel found')}</h3>
+          <p className="muted">{t('Check the code “{code}”: maybe a typo?', { code })}</p>
           <button className="btn primary" onClick={() => go('/join')}>
-            Try another code
+            {t('Try another code')}
           </button>
         </div>
       </Shell>
@@ -87,10 +88,10 @@ export default function Match({ code }: { code: string }) {
       return (
         <Shell>
           <div className="card center">
-            <h3>Old duel</h3>
-            <p className="muted">This duel was set up with the old veto rules. Please open a new game.</p>
+            <h3>{t('Old duel')}</h3>
+            <p className="muted">{t('This duel was set up with the old veto rules. Please open a new game.')}</p>
             <button className="btn primary" onClick={() => go('/new')}>
-              Open a game
+              {t('Open a game')}
             </button>
           </div>
         </Shell>
@@ -107,7 +108,7 @@ function Shell({ children }: { children: React.ReactNode }) {
     <div className="screen">
       <Logo />
       <button className="back" onClick={() => go('/')}>
-        ← Menu
+        {t('← Menu')}
       </button>
       {children}
     </div>
@@ -121,7 +122,7 @@ function Players({ g, turn }: { g: GameRow; turn?: 'host' | 'guest' | null }) {
         <span className="lp-dot ok" />
         {g.host_name}
       </div>
-      <div className="vs">VS</div>
+      <div className="vs">{t('VS')}</div>
       <div className={`lp ${turn === 'guest' ? 'on' : ''}`}>
         {g.guest_id ? (
           <>
@@ -131,7 +132,7 @@ function Players({ g, turn }: { g: GameRow; turn?: 'host' | 'guest' | null }) {
         ) : (
           <>
             <span className="pulse" />
-            <span className="muted">waiting…</span>
+            <span className="muted">{t('waiting…')}</span>
           </>
         )}
       </div>
@@ -147,11 +148,11 @@ function Lobby({ g }: { g: GameRow }) {
   useEffect(() => {
     const beat = () => void backend.touchGame(g.id, { ...settings.current, seenAt: Date.now() }).catch(() => {});
     beat();
-    const t = setInterval(beat, 10_000);
+    const timer = setInterval(beat, 10_000);
     const onVis = () => document.visibilityState === 'visible' && beat();
     document.addEventListener('visibilitychange', onVis);
     return () => {
-      clearInterval(t);
+      clearInterval(timer);
       document.removeEventListener('visibilitychange', onVis);
       // Leaving the lobby takes the game off the list (unless someone just joined)
       void backend.touchGame(g.id, { ...settings.current, seenAt: 0 }).catch(() => {});
@@ -170,42 +171,46 @@ function Lobby({ g }: { g: GameRow }) {
   };
   const share = () =>
     navigator.share
-      ? navigator.share({ title: 'Quizora duel', text: `Duel me on Quizora! Code: ${g.id}`, url: link }).catch(() => {})
+      ? navigator
+          .share({ title: t('Quizora duel'), text: t('Duel me on Quizora! Code: {code}', { code: g.id }), url: link })
+          .catch(() => {})
       : copy(link, 'link');
 
   return (
     <Shell>
       <div className="card center">
         <div className="intro-emoji">📣</div>
-        <h3>Your game is open</h3>
+        <h3>{t('Your game is open')}</h3>
         <p className="muted small">
-          It shows up under <strong>Open games</strong> on everyone's menu. The first person to join plays you.
+          {t("It shows up under Open games on everyone's menu. The first person to join plays you.")}
         </p>
       </div>
       <div className="card center">
-        <div className="muted small">Or send a friend the code</div>
+        <div className="muted small">{t('Or send a friend the code')}</div>
         <div className="big-code" onClick={() => copy(g.id, 'code')}>
           {g.id}
         </div>
         <div className="row-gap">
           <button className="btn primary" onClick={share}>
-            📤 Share link
+            {t('📤 Share link')}
           </button>
           <button className="btn ghost" onClick={() => copy(link, 'link')}>
-            {copied === 'link' ? '✓ Copied' : '🔗 Copy link'}
+            {copied === 'link' ? t('✓ Copied') : t('🔗 Copy link')}
           </button>
         </div>
-        {copied === 'code' && <p className="muted small">Code copied</p>}
+        {copied === 'code' && <p className="muted small">{t('Code copied')}</p>}
       </div>
       <div className="card">
-        <h3>Lobby</h3>
+        <h3>{t('Lobby')}</h3>
         <Players g={g} />
         <p className="muted small center">
-          Stay on this screen: if you leave, your game disappears from the list.
+          {t('Stay on this screen: if you leave, your game disappears from the list.')}
         </p>
       </div>
       <div className="card" style={{ display: g.offered.length ? undefined : 'none' }}>
-        <h3>Starting with · {describeDifficulty(g.settings.difficulty)}</h3>
+        <h3>
+          {t('Starting with')} · {describeDifficulty(g.settings.difficulty)}
+        </h3>
         <div className="cat-list">
           {g.offered.map((id) => (
             <CategoryChip key={id} id={id} />
@@ -224,9 +229,7 @@ function JoinView({ g, onJoined }: { g: GameRow; onJoined: () => Promise<void> }
   if (!named)
     return (
       <Shell>
-        <p className="center">
-          <strong>{g.host_name}</strong> challenged you!
-        </p>
+        <p className="center">{t('{name} challenged you!', { name: g.host_name })}</p>
         <NameCard onDone={() => setNamed(true)} />
       </Shell>
     );
@@ -242,9 +245,9 @@ function JoinView({ g, onJoined }: { g: GameRow; onJoined: () => Promise<void> }
         setBusy(false);
         return;
       }
-      const ok = await backend.joinGame(g.id, { guest_id: me.id, guest_name: me.name || 'Player' });
+      const ok = await backend.joinGame(g.id, { guest_id: me.id, guest_name: me.name || t('Player') });
       if (!ok) {
-        setErr('Someone else already joined this duel.');
+        setErr(t('Someone else already joined this duel.'));
         setBusy(false);
         return;
       }
@@ -260,15 +263,15 @@ function JoinView({ g, onJoined }: { g: GameRow; onJoined: () => Promise<void> }
     <Shell>
       <div className="card center">
         <div className="intro-emoji">{isArcade(g) ? '🕹️' : '⚔️'}</div>
-        <h2>{g.host_name} challenges you!</h2>
+        <h2>{t('{name} challenges you!', { name: g.host_name })}</h2>
         <p className="muted">
-          {isArcade(g) ? 'Arcade · ' : ''}
-          {describeDifficulty(g.settings.difficulty)} · {roundCount(g)} rounds
+          {isArcade(g) ? `${t('Arcade')} · ` : ''}
+          {describeDifficulty(g.settings.difficulty)} · {tn(roundCount(g), '{n} round', '{n} rounds')}
         </p>
       </div>
       <div className="card" style={{ display: g.offered.length ? undefined : 'none' }}>
-        <h3>Starting with</h3>
-        <p className="muted small">After joining you each add one category of your choice.</p>
+        <h3>{t('Starting with')}</h3>
+        <p className="muted small">{t('After joining you each add one category of your choice.')}</p>
         <div className="cat-list">
           {g.offered.map((id) => (
             <CategoryChip key={id} id={id} />
@@ -277,7 +280,7 @@ function JoinView({ g, onJoined }: { g: GameRow; onJoined: () => Promise<void> }
       </div>
       {err && <p className="error">{err}</p>}
       <button className="btn primary wide big" disabled={busy} onClick={join}>
-        {busy ? 'Joining…' : '⚔️ Join duel'}
+        {busy ? t('Joining…') : t('⚔️ Join duel')}
       </button>
     </Shell>
   );
@@ -306,7 +309,7 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
     }
   };
 
-  const tick = (on: boolean) => <span className={`ready-mark ${on ? 'on' : ''}`}>{on ? '✓ Ready' : '…'}</span>;
+  const tick = (on: boolean) => <span className={`ready-mark ${on ? 'on' : ''}`}>{on ? t('✓ Ready') : '…'}</span>;
 
   return (
     <Shell>
@@ -315,52 +318,65 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
           <div className={`lp ${hostReady ? 'on' : ''}`}>
             {g.host_name} {tick(hostReady)}
           </div>
-          <div className="vs">VS</div>
+          <div className="vs">{t('VS')}</div>
           <div className={`lp ${guestReady ? 'on' : ''}`}>
             {g.guest_name} {tick(guestReady)}
           </div>
         </div>
       </div>
       <div className="card rules">
-        <h3>How this duel works</h3>
+        <h3>{t('How this duel works')}</h3>
         <ol>
           {isArcade(g) ? (
             <li>
-              <strong>Arcade:</strong> a Chrono order, a Border Hop, a trivia mix and one more geography game, in
-              random order. First you each strike one trivia category you don't want ({PICK_SECONDS} seconds).
+              <strong>{t('Arcade:')}</strong>{' '}
+              {t(
+                "a Chrono order, a Border Hop, a trivia mix and one more geography game, in random order. First you each veto one trivia topic you don't want ({n} seconds).",
+                { n: PICK_SECONDS },
+              )}
             </li>
           ) : (
           <li>
-            <strong>Pick:</strong>{' '}
+            <strong>{t('Pick:')}</strong>{' '}
             {g.offered.length === 0
-              ? `nothing is random: you take turns picking ${picksEach(g)} categories each, ${g.host_name} first.`
-              : `the match starts with ${g.offered.length === 1 ? '1 random category' : `${g.offered.length} random categories`}. Then ${g.host_name} adds one of their choice, then ${g.guest_name}.`}{' '}
-            {PICK_SECONDS} seconds per pick, or a random one is added.
+              ? tn(
+                  picksEach(g),
+                  'nothing is random: you take turns picking {n} category each, {host} first.',
+                  'nothing is random: you take turns picking {n} categories each, {host} first.',
+                  { host: g.host_name },
+                )
+              : tn(
+                  g.offered.length,
+                  'the match starts with {n} random category. Then {host} adds one of their choice, then {guest}.',
+                  'the match starts with {n} random categories. Then {host} adds one of their choice, then {guest}.',
+                  { host: g.host_name, guest: g.guest_name ?? '' },
+                )}{' '}
+            {t('{n} seconds per pick, or a random one is added.', { n: PICK_SECONDS })}
           </li>
           )}
           <li>
-            <strong>{roundCount(g)} rounds</strong> · {describeDifficulty(g.settings.difficulty)}. Both of you get
-            exactly the same questions.
+            <strong>{tn(roundCount(g), '{n} round', '{n} rounds')}</strong> · {describeDifficulty(g.settings.difficulty)}.{' '}
+            {t('Both of you get exactly the same questions.')}
+          </li>
+          <li>{t('Play whenever you like, but each round only once: as soon as you press Start, it counts.')}</li>
+          <li>
+            <strong>{t('Maps:')}</strong>{' '}
+            {t(
+              'type the names (English, German or Spanish, one wrong letter is fine) or tap the place. Wrong guesses cost points, finishing fast earns a bonus.',
+            )}
           </li>
           <li>
-            <strong>Play whenever you like</strong>, but each round only once: as soon as you press Start, it counts.
+            <strong>{t('Quizzes:')}</strong> {t('faster right answers score more.')}
           </li>
           <li>
-            <strong>Maps:</strong> type the names (English, German or Spanish, one wrong letter is fine) or tap the
-            place. Wrong guesses cost points, finishing fast earns a bonus.
+            <strong>{t('Chrono order:')}</strong> {t('drag events onto the timeline.')}{' '}
+            <strong>{t('Border Hop:')}</strong> {t('name the countries that join two countries over land.')}
           </li>
-          <li>
-            <strong>Quizzes:</strong> faster right answers score more.
-          </li>
-          <li>
-            <strong>Chrono order:</strong> drag events onto the timeline. <strong>Border Hop:</strong> name the countries
-            that join two countries over land.
-          </li>
-          <li>You only see your opponent's score for a round after playing it yourself. Most points wins!</li>
+          <li>{t("You only see your opponent's score for a round after playing it yourself. Most points wins!")}</li>
         </ol>
       </div>
       <div className="card" style={{ display: g.offered.length ? undefined : 'none' }}>
-        <h3>Starting with</h3>
+        <h3>{t('Starting with')}</h3>
         <div className="cat-list">
           {g.offered.map((id) => (
             <CategoryChip key={id} id={id} />
@@ -370,11 +386,11 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
       {st.role !== 'none' &&
         (iAmReady ? (
           <p className="waiting center">
-            <span className="pulse" /> Waiting for {st.opponent} to get ready…
+            <span className="pulse" /> {t('Waiting for {name} to get ready…', { name: st.opponent ?? '' })}
           </p>
         ) : (
           <button className="btn primary wide big sticky-cta" disabled={busy} onClick={ready} data-sfx="off">
-            ✋ I'm ready
+            {t("✋ I'm ready")}
           </button>
         ))}
     </Shell>
@@ -482,10 +498,10 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
         if (!cancelled) setGenErr(String((e as Error).message));
       }
     };
-    const t = setTimeout(build, role === 'guest' ? 0 : 6000);
+    const timer = setTimeout(build, role === 'guest' ? 0 : 6000);
     return () => {
       cancelled = true;
-      clearTimeout(t);
+      clearTimeout(timer);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [turn, g.rounds, role, genErr === '']);
@@ -493,13 +509,13 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
   const whose = (id: string) =>
     picksOf(g.host_veto).includes(id)
       ? role === 'host'
-        ? 'your pick'
-        : `${g.host_name}'s pick`
+        ? t('your pick')
+        : t("{name}'s pick", { name: g.host_name })
       : picksOf(g.guest_veto).includes(id)
         ? role === 'guest'
-          ? 'your pick'
-          : `${g.guest_name}'s pick`
-        : 'random';
+          ? t('your pick')
+          : t("{name}'s pick", { name: g.guest_name ?? '' })
+        : t('random');
 
   const groups = CATEGORY_GROUPS;
 
@@ -510,16 +526,18 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
       </div>
 
       <div className="card">
-        <h3>
-          The match · {chosen.length}/{totalRounds} rounds
-        </h3>
+        <h3>{t('The match · {done}/{total} rounds', { done: chosen.length, total: totalRounds })}</h3>
         <div className="cat-list">
           {chosen.map((id) => (
             <CategoryChip key={id} id={id} note={whose(id)} />
           ))}
           {Array.from({ length: totalRounds - chosen.length }, (_, i) => (
             <div key={`slot-${i}`} className="cat-slot">
-              {i === 0 && turn ? `${myTurn ? 'Your' : `${turnName}'s`} pick…` : 'Next pick…'}
+              {i === 0 && turn
+                ? myTurn
+                  ? t('Your pick…')
+                  : t("{name}'s pick…", { name: turnName ?? '' })
+                : t('Next pick…')}
             </div>
           ))}
         </div>
@@ -529,7 +547,7 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
         {turn ? (
           <>
             <div className="veto-head">
-              <h3>{myTurn ? 'Pick a category!' : `${turnName} is picking…`}</h3>
+              <h3>{myTurn ? t('Pick a category!') : t('{name} is picking…', { name: turnName ?? '' })}</h3>
               <span className={`veto-timer ${shown <= 3 ? 'low' : ''}`}>{shown}s</span>
             </div>
             <div className="veto-bar">
@@ -537,10 +555,10 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
             </div>
             <p className="muted small">
               {myTurn
-                ? 'Tap the category you want to add. If time runs out, a random one is added.'
+                ? t('Tap the category you want to add. If time runs out, a random one is added.')
                 : shown === 0
-                  ? `${turnName} seems away, picking a random one…`
-                  : `Wait for ${turnName} to choose.`}
+                  ? t('{name} seems away, picking a random one…', { name: turnName ?? '' })
+                  : t('Wait for {name} to choose.', { name: turnName ?? '' })}
             </p>
             {myTurn &&
               groups.map((grp) => (
@@ -558,34 +576,34 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
           </>
         ) : (
           <div className="center">
-            <h3>Preparing questions…</h3>
+            <h3>{t('Preparing questions…')}</h3>
             {genErr ? (
               <>
                 <p className="error">{genErr}</p>
                 <button className="btn primary" onClick={() => setGenErr('')}>
-                  Try again
+                  {t('Try again')}
                 </button>
               </>
             ) : (
               <p className="waiting">
-                <span className="pulse" /> Getting the {totalRounds} rounds ready
+                <span className="pulse" /> {t('Getting the {n} rounds ready', { n: totalRounds })}
               </p>
             )}
           </div>
         )}
       </div>
       <p className="muted center small">
-        {describeDifficulty(g.settings.difficulty)} · Code: {g.id}
+        {describeDifficulty(g.settings.difficulty)} · {t('Code: {code}', { code: g.id })}
       </p>
       {myTurn && pending && (
         <div className="confirm-backdrop" onClick={() => setPending(null)}>
           <div className="confirm" onClick={(e) => e.stopPropagation()}>
             <div className="intro-emoji">{catById(pending).emoji}</div>
-            <h3>Add {catById(pending).name}?</h3>
+            <h3>{t('Add {name}?', { name: catById(pending).name })}</h3>
             <span className={`veto-timer ${shown <= 3 ? 'low' : ''}`}>{shown}s</span>
             <div className="row-gap">
               <button className="btn ghost" onClick={() => setPending(null)}>
-                Back
+                {t('Back')}
               </button>
               <button
                 className="btn primary"
@@ -593,7 +611,7 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
                 disabled={sending}
                 onClick={() => void pick(role as 'host' | 'guest', pending)}
               >
-                ✓ Add it
+                {t('✓ Add it')}
               </button>
             </div>
           </div>
@@ -608,7 +626,7 @@ function Scoreboard({ g }: { g: GameRow }) {
   const st = matchStatus(g, me.id);
   const spectator = st.role === 'none';
   const rounds = g.rounds ?? [];
-  const leftName = spectator ? g.host_name : 'You';
+  const leftName = spectator ? g.host_name : t('You');
   const rightName = spectator ? g.guest_name : st.opponent;
   const mine = spectator ? g.host_results : st.mine;
   const theirs = spectator ? g.guest_results : st.theirs;
@@ -641,21 +659,25 @@ function Scoreboard({ g }: { g: GameRow }) {
     <Shell>
       {raceRound !== null && (
         <BoatRace
-          title={`After round ${raceRound + 1} of ${rounds.length}`}
-          me={{ name: 'You', before: sumExcept(mine, raceRound), after: myTotal, color: 'var(--teal)' }}
+          title={t('After round {n} of {total}', { n: raceRound + 1, total: rounds.length })}
+          me={{ name: t('You'), before: sumExcept(mine, raceRound), after: myTotal, color: 'var(--teal)' }}
           them={{
-            name: rightName ?? 'Opponent',
+            name: rightName ?? t('Opponent'),
             before: sumExcept(theirs, raceRound),
             after: visibleTheirs,
             color: 'var(--pink)',
           }}
-          note={theirs[raceRound]?.status === 'done' ? undefined : `${rightName} hasn't played round ${raceRound + 1} yet.`}
+          note={
+            theirs[raceRound]?.status === 'done'
+              ? undefined
+              : t("{name} hasn't played round {n} yet.", { name: rightName ?? '', n: raceRound + 1 })
+          }
           onClose={() => setRaceRound(null)}
         />
       )}
       {st.finished && !spectator && (
         <div className={`banner ${st.tone}`}>
-          {st.label === 'You won!' ? '🏆 You won!' : st.label === 'Draw' ? '🤝 Draw!' : `😅 ${rightName} won`}
+          {st.tone === 'win' ? t('🏆 You won!') : st.tone === 'wait' ? t('🤝 Draw!') : t('😅 {name} won', { name: rightName ?? '' })}
         </div>
       )}
       <div className="versus card">
@@ -663,7 +685,7 @@ function Scoreboard({ g }: { g: GameRow }) {
           <div className="vs-name">{leftName}</div>
           <div className="vs-score">{myTotal}</div>
         </div>
-        <div className="vs">VS</div>
+        <div className="vs">{t('VS')}</div>
         <div className="side">
           <div className="vs-name">{rightName}</div>
           <div className="vs-score">{visibleTheirs}</div>
@@ -683,7 +705,7 @@ function Scoreboard({ g }: { g: GameRow }) {
                 <div>
                   <strong>{c.name}</strong>
                   <small>
-                    Round {i + 1} · {LEVEL_NAMES[r.level]} · {TYPE_LABEL[r.type]}
+                    {t('Round {n}', { n: i + 1 })} · {LEVEL_NAMES[r.level]} · {TYPE_LABEL[r.type]}
                   </small>
                 </div>
               </div>
@@ -700,24 +722,24 @@ function Scoreboard({ g }: { g: GameRow }) {
 
       {!spectator && nextRound >= 0 && (
         <button className="btn primary wide big" onClick={() => go(`/m/${g.id}/play/${nextRound}`)}>
-          ▶ Play round {nextRound + 1}
+          {t('▶ Play round {n}', { n: nextRound + 1 })}
         </button>
       )}
       {!spectator && nextRound < 0 && !st.theirDone && (
         <p className="waiting center">
-          <span className="pulse" /> You're done! Waiting for {rightName}…
+          <span className="pulse" /> {t("You're done! Waiting for {name}…", { name: rightName ?? '' })}
         </p>
       )}
       {st.finished && (
         <button className="btn ghost wide" onClick={() => go('/new')}>
-          ⚔️ New duel
+          {t('⚔️ New duel')}
         </button>
       )}
       {!spectator && !st.myDone && (
         <button
           className="link center forfeit"
           onClick={async () => {
-            if (!confirm('Forfeit this duel? Your remaining rounds count as 0 points.')) return;
+            if (!confirm(t('Forfeit this duel? Your remaining rounds count as 0 points.'))) return;
             const res = { ...mine };
             rounds.forEach((_, i) => {
               if (!res[i]) res[i] = { status: 'done', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0, gaveUp: true };
@@ -726,11 +748,11 @@ function Scoreboard({ g }: { g: GameRow }) {
             go('/');
           }}
         >
-          🏳️ Forfeit duel
+          {t('🏳️ Forfeit duel')}
         </button>
       )}
-      {spectator && <p className="muted center">This duel already has two players. You're watching.</p>}
-      <p className="muted center small">Code: {g.id}</p>
+      {spectator && <p className="muted center">{t("This duel already has two players. You're watching.")}</p>}
+      <p className="muted center small">{t('Code: {code}', { code: g.id })}</p>
     </Shell>
   );
 }
@@ -794,15 +816,15 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
         if (!cancelled) setGenErr(String((e as Error).message));
       }
     };
-    const t = setTimeout(build, role === 'guest' ? 0 : 6000);
+    const timer = setTimeout(build, role === 'guest' ? 0 : 6000);
     return () => {
       cancelled = true;
-      clearTimeout(t);
+      clearTimeout(timer);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [both, g.rounds, role, genErr === '']);
 
-  const label = (v: string | null) => (v === null ? '…' : v === 'none' ? 'nothing' : catById(v).name);
+  const label = (v: string | null) => (v === null ? '…' : v === 'none' ? t('nothing') : catById(v).name);
 
   return (
     <Shell>
@@ -812,15 +834,16 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
       {both ? (
         <div className="card center">
           <div className="intro-emoji">🎲</div>
-          <h3>Building your arcade game…</h3>
+          <h3>{t('Building your arcade game…')}</h3>
           <p className="muted small">
-            You struck <strong>{label(mine)}</strong>, {opponent} struck <strong>{label(theirs)}</strong>.
+            {t('Your veto: {veto}.', { veto: label(mine) })}{' '}
+            {t("{name}'s veto: {veto}.", { name: opponent ?? '', veto: label(theirs) })}
           </p>
           {genErr && (
             <>
               <p className="error">{genErr}</p>
               <button className="btn primary" onClick={() => setGenErr('')}>
-                Try again
+                {t('Try again')}
               </button>
             </>
           )}
@@ -828,7 +851,7 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
       ) : (
         <div className={`card veto-card ${mine === null ? 'mine' : ''}`}>
           <div className="veto-head">
-            <h3>{mine === null ? 'Strike a trivia category' : `Waiting for ${opponent}…`}</h3>
+            <h3>{mine === null ? t('🚫 Veto a trivia topic') : t('Waiting for {name}…', { name: opponent ?? '' })}</h3>
             <span className={`veto-timer ${myLeft <= 3 ? 'low' : ''}`}>{myLeft}s</span>
           </div>
           <div className="veto-bar">
@@ -837,16 +860,21 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
           {mine === null ? (
             <>
               <p className="muted small">
-                One round is a trivia mix. Strike the category you're worst at: no questions will come from it (for both of you).
+                {t(
+                  "One round is a trivia mix. Veto the topic you're worst at: no questions will come from it (for both of you).",
+                )}
               </p>
               <VetoPicker value={choice} onChange={setChoice} disabled={sending} />
               <button className="btn primary wide" disabled={sending} onClick={() => void send(role as 'host' | 'guest', choice ?? 'none')}>
-                {choice ? `Strike ${catById(choice).name}` : 'Strike nothing'}
+                {choice ? t('Veto {name}', { name: catById(choice).name }) : t('No veto')}
               </button>
             </>
           ) : (
             <p className="muted center">
-              You struck <strong>{label(mine)}</strong>. {opponent} is choosing{theirs !== null ? '' : '…'}
+              {t('Your veto: {veto}.', { veto: label(mine) })}{' '}
+              {theirs !== null
+                ? t('{name} has chosen.', { name: opponent ?? '' })
+                : t('{name} is choosing…', { name: opponent ?? '' })}
             </p>
           )}
         </div>

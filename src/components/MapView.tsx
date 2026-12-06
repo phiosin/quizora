@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { nameOf, t } from '../lib/i18n';
 import type { MapData } from '../lib/types';
 
 export type ItemState = 'idle' | 'target' | 'found' | 'partial' | 'missed' | 'wrong' | 'hint' | 'end';
@@ -279,20 +280,20 @@ export default function MapView({ map, states, showIdle = true, labels, onTap, t
                   fontSize={12 * unit}
                   strokeWidth={3 * unit}
                 >
-                  {it.name}
+                  {nameOf(it)}
                 </text>
               ))}
         </g>
       </svg>
       <div className="zoom-buttons">
-        <button aria-label="Zoom in" onClick={() => zoomAt(1.6, w / 2, h / 2)}>
+        <button aria-label={t('Zoom in')} onClick={() => zoomAt(1.6, w / 2, h / 2)}>
           +
         </button>
-        <button aria-label="Zoom out" onClick={() => zoomAt(1 / 1.6, w / 2, h / 2)}>
+        <button aria-label={t('Zoom out')} onClick={() => zoomAt(1 / 1.6, w / 2, h / 2)}>
           −
         </button>
         {view.k > 1 && (
-          <button aria-label="Reset zoom" onClick={() => setView(clamp({ k: 1, x: 0, y: 0 }))}>
+          <button aria-label={t('Reset zoom')} onClick={() => setView(clamp({ k: 1, x: 0, y: 0 }))}>
             ⤢
           </button>
         )}

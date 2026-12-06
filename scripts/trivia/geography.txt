@@ -1,0 +1,271 @@
+# Geography
+1 What is the largest ocean on Earth? | Pacific Ocean | Atlantic Ocean | Indian Ocean | Arctic Ocean
+  Welcher ist der größte Ozean der Erde? | Pazifik | Atlantik | Indischer Ozean | Arktischer Ozean
+  ¿Cuál es el océano más grande de la Tierra? | Océano Pacífico | Océano Atlántico | Océano Índico | Océano Ártico
+1 What is the capital of Japan? | Tokyo | Kyoto | Osaka | Seoul
+  Was ist die Hauptstadt von Japan? | Tokio | = | = | Seoul
+  ¿Cuál es la capital de Japón? | Tokio | = | = | Seúl
+1 Which is the largest country in the world by area? | Russia | Canada | China | USA
+  Welches ist das flächenmäßig größte Land der Welt? | Russland | Kanada | = | =
+  ¿Cuál es el país más grande del mundo por superficie? | Rusia | Canadá | = | EE. UU.
+1 On which continent is Egypt? | Africa | Asia | Europe | South America
+  Auf welchem Kontinent liegt Ägypten? | Afrika | Asien | Europa | Südamerika
+  ¿En qué continente está Egipto? | África | Asia | Europa | Sudamérica
+1 What is the highest mountain in the world? | Mount Everest | K2 | Kilimanjaro | Mont Blanc
+  Welcher ist der höchste Berg der Welt? | Mount Everest | K2 | Kilimandscharo | Montblanc
+  ¿Cuál es la montaña más alta del mundo? | Everest | K2 | Kilimanjaro | Mont Blanc
+1 Which river flows through Paris? | Seine | Loire | Rhine | Thames
+  Welcher Fluss fließt durch Paris? | Seine | Loire | Rhein | Themse
+  ¿Qué río pasa por París? | Sena | Loira | Rin | Támesis
+1 What is the capital of Italy? | Rome | Milan | Venice | Naples
+  Was ist die Hauptstadt von Italien? | Rom | Mailand | Venedig | Neapel
+  ¿Cuál es la capital de Italia? | Roma | Milán | Venecia | Nápoles
+1 Which desert is the largest hot desert in the world? | Sahara | Gobi | Kalahari | Atacama
+  Welche ist die größte heiße Wüste der Welt?
+  ¿Cuál es el mayor desierto cálido del mundo?
+1 Which country is shaped like a boot? | Italy | Greece | Portugal | Chile
+  Welches Land hat die Form eines Stiefels? | Italien | Griechenland | Portugal | Chile
+  ¿Qué país tiene forma de bota? | Italia | Grecia | Portugal | Chile
+1 How many continents are there (the usual count)? | 7 | 5 | 6 | 8
+  Wie viele Kontinente gibt es (übliche Zählung)?
+  ¿Cuántos continentes hay (según el recuento habitual)?
+1 What is the capital of Spain? | Madrid | Barcelona | Seville | Lisbon
+  Was ist die Hauptstadt von Spanien? | = | = | Sevilla | Lissabon
+  ¿Cuál es la capital de España? | = | = | Sevilla | Lisboa
+1 In which country are the kangaroos native? | Australia | South Africa | Brazil | India
+  Aus welchem Land stammen Kängurus? | Australien | Südafrika | Brasilien | Indien
+  ¿De qué país son originarios los canguros? | Australia | Sudáfrica | Brasil | India
+1 Which is the longest river in South America? | Amazon | Paraná | Orinoco | Magdalena
+  Welcher ist der längste Fluss Südamerikas? | Amazonas | = | = | =
+  ¿Cuál es el río más largo de Sudamérica? | Amazonas | = | = | =
+1 What is the capital of Germany? | Berlin | Munich | Hamburg | Frankfurt
+  Was ist die Hauptstadt von Deutschland? | = | München | = | =
+  ¿Cuál es la capital de Alemania? | Berlín | Múnich | Hamburgo | Fráncfort
+1 Which country has the most people? | India | China | USA | Indonesia
+  Welches Land hat die meisten Einwohner? | Indien | = | = | Indonesien
+  ¿Qué país tiene más habitantes? | India | = | EE. UU. | =
+1 Which ocean lies between Europe and America? | Atlantic | Pacific | Indian | Arctic
+  Welcher Ozean liegt zwischen Europa und Amerika? | Atlantik | Pazifik | Indischer Ozean | Arktischer Ozean
+  ¿Qué océano está entre Europa y América? | Atlántico | Pacífico | Índico | Ártico
+1 Which city is known as the Big Apple? | New York | Los Angeles | Chicago | Boston
+  Welche Stadt wird "Big Apple" genannt?
+  ¿Qué ciudad se conoce como la Gran Manzana? | Nueva York | = | = | =
+1 What is the capital of France? | Paris | Lyon | Marseille | Brussels
+  Was ist die Hauptstadt von Frankreich? | = | = | = | Brüssel
+  ¿Cuál es la capital de Francia? | París | = | Marsella | Bruselas
+1 Which country has the city of Rio de Janeiro? | Brazil | Argentina | Portugal | Mexico
+  In welchem Land liegt Rio de Janeiro? | Brasilien | Argentinien | = | Mexiko
+  ¿En qué país está Río de Janeiro? | Brasil | = | = | México
+1 What is the largest island in the world? | Greenland | Australia | Madagascar | Borneo
+  Was ist die größte Insel der Welt? | Grönland | Australien | = | =
+  ¿Cuál es la isla más grande del mundo? | Groenlandia | = | = | =
+1 Which mountains separate France from Spain? | Pyrenees | Alps | Carpathians | Apennines
+  Welches Gebirge trennt Frankreich von Spanien? | Pyrenäen | Alpen | Karpaten | Apennin
+  ¿Qué montañas separan Francia de España? | Pirineos | Alpes | Cárpatos | Apeninos
+1 What is the capital of the United Kingdom? | London | Manchester | Edinburgh | Dublin
+  Was ist die Hauptstadt des Vereinigten Königreichs? | London | = | = | =
+  ¿Cuál es la capital del Reino Unido? | Londres | Mánchester | Edimburgo | Dublín
+1 In which country is the Eiffel Tower? | France | Belgium | Italy | Switzerland
+  In welchem Land steht der Eiffelturm? | Frankreich | Belgien | Italien | Schweiz
+  ¿En qué país está la Torre Eiffel? | Francia | Bélgica | Italia | Suiza
+1 Which country is famous for tulips and windmills? | Netherlands | Denmark | Belgium | Sweden
+  Welches Land ist für Tulpen und Windmühlen bekannt? | Niederlande | Dänemark | Belgien | Schweden
+  ¿Qué país es famoso por sus tulipanes y molinos? | Países Bajos | Dinamarca | Bélgica | Suecia
+1 What is the coldest continent? | Antarctica | Asia | Europe | North America
+  Welcher ist der kälteste Kontinent? | Antarktika | Asien | Europa | Nordamerika
+  ¿Cuál es el continente más frío? | Antártida | Asia | Europa | Norteamérica
+1 Which US state is made up of islands in the Pacific? | Hawaii | Alaska | Florida | California
+  Welcher US-Bundesstaat besteht aus Inseln im Pazifik? | Hawaii | = | = | Kalifornien
+  ¿Qué estado de EE. UU. está formado por islas del Pacífico? | Hawái | = | = | California
+1 What is the capital of Russia? | Moscow | Saint Petersburg | Kyiv | Minsk
+  Was ist die Hauptstadt Russlands? | Moskau | Sankt Petersburg | Kiew | =
+  ¿Cuál es la capital de Rusia? | Moscú | San Petersburgo | Kiev | =
+1 In which city are the Brandenburg Gate and the Reichstag? | Berlin | Munich | Vienna | Hamburg
+  In welcher Stadt stehen das Brandenburger Tor und der Reichstag? | Berlin | München | Wien | Hamburg
+  ¿En qué ciudad están la Puerta de Brandeburgo y el Reichstag? | Berlín | Múnich | Viena | Hamburgo
+2 What is the capital of Australia? | Canberra | Sydney | Melbourne | Perth
+  Was ist die Hauptstadt Australiens?
+  ¿Cuál es la capital de Australia?
+2 What is the capital of Canada? | Ottawa | Toronto | Vancouver | Montreal
+  Was ist die Hauptstadt Kanadas?
+  ¿Cuál es la capital de Canadá? | = | = | = | Montreal
+2 Which is the longest river in Europe? | Volga | Danube | Rhine | Dnieper
+  Welcher ist der längste Fluss Europas? | Wolga | Donau | Rhein | Dnepr
+  ¿Cuál es el río más largo de Europa? | Volga | Danubio | Rin | Dniéper
+2 Which country has the most islands, around 220,000? | Sweden | Indonesia | Philippines | Greece
+  Welches Land hat mit rund 220.000 die meisten Inseln? | Schweden | Indonesien | Philippinen | Griechenland
+  ¿Qué país tiene más islas, unas 220.000? | Suecia | Indonesia | Filipinas | Grecia
+2 Which strait separates Europe from Africa at Spain? | Strait of Gibraltar | Bosphorus | Strait of Dover | Strait of Messina
+  Welche Meerenge trennt bei Spanien Europa von Afrika? | Straße von Gibraltar | Bosporus | Straße von Dover | Straße von Messina
+  ¿Qué estrecho separa Europa de África junto a España? | Estrecho de Gibraltar | Bósforo | Paso de Calais | Estrecho de Mesina
+2 What is the capital of Turkey? | Ankara | Istanbul | Izmir | Antalya
+  Was ist die Hauptstadt der Türkei?
+  ¿Cuál es la capital de Turquía? | Ankara | Estambul | Esmirna | Antalya
+2 What is the smallest country in the world? | Vatican City | Monaco | San Marino | Liechtenstein
+  Welches ist das kleinste Land der Welt? | Vatikanstadt | = | = | =
+  ¿Cuál es el país más pequeño del mundo? | Ciudad del Vaticano | Mónaco | = | =
+2 Which African country has the most people? | Nigeria | Egypt | Ethiopia | South Africa
+  Welches afrikanische Land hat die meisten Einwohner? | Nigeria | Ägypten | Äthiopien | Südafrika
+  ¿Qué país africano tiene más habitantes? | Nigeria | Egipto | Etiopía | Sudáfrica
+2 Which lake is the largest in Africa? | Lake Victoria | Lake Tanganyika | Lake Chad | Lake Malawi
+  Welcher ist der größte See Afrikas? | Victoriasee | Tanganjikasee | Tschadsee | Malawisee
+  ¿Cuál es el lago más grande de África? | Lago Victoria | Lago Tanganica | Lago Chad | Lago Malaui
+2 What is the capital of Brazil? | Brasília | Rio de Janeiro | São Paulo | Salvador
+  Was ist die Hauptstadt Brasiliens?
+  ¿Cuál es la capital de Brasil?
+2 Which sea is so salty that you float easily in it? | Dead Sea | Red Sea | Black Sea | Caspian Sea
+  In welchem Meer treibt man wegen des vielen Salzes leicht? | Totes Meer | Rotes Meer | Schwarzes Meer | Kaspisches Meer
+  ¿En qué mar se flota fácilmente por tanta sal? | Mar Muerto | Mar Rojo | Mar Negro | Mar Caspio
+2 Through how many countries does the Danube flow? | 10 | 6 | 4 | 14
+  Durch wie viele Länder fließt die Donau?
+  ¿Por cuántos países pasa el Danubio?
+2 Which country has the longest coastline in the world? | Canada | Russia | Australia | Norway
+  Welches Land hat die längste Küste der Welt? | Kanada | Russland | Australien | Norwegen
+  ¿Qué país tiene la costa más larga del mundo? | Canadá | Rusia | Australia | Noruega
+2 Which city is built on 118 small islands in a lagoon? | Venice | Amsterdam | Stockholm | Bruges
+  Welche Stadt ist auf 118 kleinen Inseln in einer Lagune gebaut? | Venedig | = | = | Brügge
+  ¿Qué ciudad está construida sobre 118 islotes en una laguna? | Venecia | Ámsterdam | Estocolmo | Brujas
+2 What is the capital of Norway? | Oslo | Stockholm | Copenhagen | Bergen
+  Was ist die Hauptstadt Norwegens? | = | = | Kopenhagen | =
+  ¿Cuál es la capital de Noruega? | = | Estocolmo | Copenhague | =
+2 Which waterfall lies on the border of Zambia and Zimbabwe? | Victoria Falls | Niagara Falls | Iguazu Falls | Angel Falls
+  Welcher Wasserfall liegt an der Grenze von Sambia und Simbabwe? | Victoriafälle | Niagarafälle | Iguaçu-Wasserfälle | Salto Ángel
+  ¿Qué catarata está en la frontera de Zambia y Zimbabue? | Cataratas Victoria | Cataratas del Niágara | Cataratas del Iguazú | Salto Ángel
+2 Which country is both in Europe and Asia and has Istanbul? | Turkey | Greece | Georgia | Iran
+  Welches Land liegt in Europa und Asien und hat Istanbul? | Türkei | Griechenland | Georgien | Iran
+  ¿Qué país está en Europa y Asia y tiene Estambul? | Turquía | Grecia | Georgia | Irán
+2 In which mountain range is Mount Everest? | Himalayas | Andes | Alps | Rockies
+  In welchem Gebirge liegt der Mount Everest? | Himalaya | Anden | Alpen | Rocky Mountains
+  ¿En qué cordillera está el Everest? | Himalaya | Andes | Alpes | Montañas Rocosas
+2 Which country does Greenland belong to? | Denmark | Norway | Canada | Iceland
+  Zu welchem Land gehört Grönland? | Dänemark | Norwegen | Kanada | Island
+  ¿A qué país pertenece Groenlandia? | Dinamarca | Noruega | Canadá | Islandia
+2 What is the capital of Egypt? | Cairo | Alexandria | Luxor | Giza
+  Was ist die Hauptstadt Ägyptens? | Kairo | Alexandria | = | Gizeh
+  ¿Cuál es la capital de Egipto? | El Cairo | Alejandría | = | Guiza
+2 What is the longest mountain range in the world above sea level? | Andes | Himalayas | Rocky Mountains | Alps
+  Welches ist das längste Gebirge der Welt über dem Meer? | Anden | Himalaya | Rocky Mountains | Alpen
+  ¿Cuál es la cordillera más larga del mundo sobre el mar? | Andes | Himalaya | Montañas Rocosas | Alpes
+2 Which European capital lies on the Danube with Buda and Pest? | Budapest | Vienna | Belgrade | Bratislava
+  Welche Hauptstadt an der Donau besteht aus Buda und Pest? | Budapest | Wien | Belgrad | Bratislava
+  ¿Qué capital del Danubio está formada por Buda y Pest? | Budapest | Viena | Belgrado | Bratislava
+2 What is the capital of Argentina? | Buenos Aires | Santiago | Montevideo | Córdoba
+  Was ist die Hauptstadt Argentiniens?
+  ¿Cuál es la capital de Argentina?
+2 Which canal links the Mediterranean and the Red Sea? | Suez Canal | Panama Canal | Kiel Canal | Corinth Canal
+  Welcher Kanal verbindet Mittelmeer und Rotes Meer? | Sueskanal | Panamakanal | Nord-Ostsee-Kanal | Kanal von Korinth
+  ¿Qué canal une el Mediterráneo con el mar Rojo? | Canal de Suez | Canal de Panamá | Canal de Kiel | Canal de Corinto
+2 What is the highest mountain in Africa? | Kilimanjaro | Mount Kenya | Atlas | Mount Cameroon
+  Welcher ist der höchste Berg Afrikas? | Kilimandscharo | Mount Kenya | Atlas | Kamerunberg
+  ¿Cuál es la montaña más alta de África? | Kilimanjaro | Monte Kenia | Atlas | Monte Camerún
+2 Which country has the most time zones (with overseas lands)? | France | Russia | USA | China
+  Welches Land hat (mit Überseegebieten) die meisten Zeitzonen? | Frankreich | Russland | = | =
+  ¿Qué país tiene más husos horarios (con sus territorios de ultramar)? | Francia | Rusia | EE. UU. | =
+2 Which river flows through Baghdad? | Tigris | Euphrates | Nile | Jordan
+  Welcher Fluss fließt durch Bagdad? | Tigris | Euphrat | Nil | Jordan
+  ¿Qué río pasa por Bagdad? | Tigris | Éufrates | Nilo | Jordán
+2 What is the capital of South Korea? | Seoul | Busan | Pyongyang | Incheon
+  Was ist die Hauptstadt Südkoreas? | Seoul | = | Pjöngjang | =
+  ¿Cuál es la capital de Corea del Sur? | Seúl | = | Pionyang | =
+2 Which island country lies south of India? | Sri Lanka | Maldives | Madagascar | Mauritius
+  Welcher Inselstaat liegt südlich von Indien? | Sri Lanka | Malediven | Madagaskar | Mauritius
+  ¿Qué país insular está al sur de la India? | Sri Lanka | Maldivas | Madagascar | Mauricio
+2 What is the capital of Switzerland? | Bern | Zurich | Geneva | Basel
+  Was ist die Hauptstadt der Schweiz? | Bern | Zürich | Genf | Basel
+  ¿Cuál es la capital de Suiza? | Berna | Zúrich | Ginebra | Basilea
+2 Which is the largest lake in the world by area? | Caspian Sea | Lake Superior | Lake Victoria | Lake Baikal
+  Welches ist der flächenmäßig größte See der Welt? | Kaspisches Meer | Oberer See | Victoriasee | Baikalsee
+  ¿Cuál es el lago más grande del mundo por superficie? | Mar Caspio | Lago Superior | Lago Victoria | Lago Baikal
+2 What is the capital of Portugal? | Lisbon | Porto | Madrid | Coimbra
+  Was ist die Hauptstadt Portugals? | Lissabon | = | = | =
+  ¿Cuál es la capital de Portugal? | Lisboa | Oporto | = | Coímbra
+2 Which country is home to the ancient city of Petra? | Jordan | Egypt | Israel | Lebanon
+  In welchem Land liegt die antike Felsenstadt Petra? | Jordanien | Ägypten | Israel | Libanon
+  ¿En qué país está la antigua ciudad de Petra? | Jordania | Egipto | Israel | Líbano
+3 What is the capital of Kazakhstan? | Astana | Almaty | Tashkent | Bishkek
+  Was ist die Hauptstadt Kasachstans? | = | = | Taschkent | Bischkek
+  ¿Cuál es la capital de Kazajistán? | = | = | Taskent | Biskek
+3 Which is the deepest lake in the world? | Lake Baikal | Lake Tanganyika | Caspian Sea | Lake Titicaca
+  Welcher ist der tiefste See der Welt? | Baikalsee | Tanganjikasee | Kaspisches Meer | Titicacasee
+  ¿Cuál es el lago más profundo del mundo? | Lago Baikal | Lago Tanganica | Mar Caspio | Lago Titicaca
+3 What is the capital of Nigeria? | Abuja | Lagos | Kano | Ibadan
+  Was ist die Hauptstadt Nigerias?
+  ¿Cuál es la capital de Nigeria?
+3 Which country is completely surrounded by South Africa? | Lesotho | Eswatini | Botswana | Namibia
+  Welches Land ist komplett von Südafrika umgeben? | Lesotho | Eswatini | Botswana | Namibia
+  ¿Qué país está totalmente rodeado por Sudáfrica? | Lesoto | Esuatini | Botsuana | Namibia
+3 Which is the driest non-polar desert in the world? | Atacama | Sahara | Gobi | Namib
+  Welche ist die trockenste nicht-polare Wüste der Welt?
+  ¿Cuál es el desierto no polar más seco del mundo?
+3 What is the capital of Myanmar? | Naypyidaw | Yangon | Mandalay | Bangkok
+  Was ist die Hauptstadt von Myanmar? | Naypyidaw | Rangun | Mandalay | Bangkok
+  ¿Cuál es la capital de Myanmar? | Naipyidó | Rangún | Mandalay | Bangkok
+3 Which two countries share the world's longest land border? | Canada and USA | Russia and China | Chile and Argentina | Russia and Kazakhstan
+  Welche zwei Länder teilen sich die längste Landgrenze der Welt? | Kanada und USA | Russland und China | Chile und Argentinien | Russland und Kasachstan
+  ¿Qué dos países comparten la frontera terrestre más larga del mundo? | Canadá y EE. UU. | Rusia y China | Chile y Argentina | Rusia y Kazajistán
+3 Which is the highest capital city in the world (seat of government)? | La Paz | Quito | Bogotá | Kathmandu
+  Welche Hauptstadt (Regierungssitz) liegt am höchsten?
+  ¿Qué capital (sede de gobierno) es la más alta del mundo?
+3 What is the capital of Morocco? | Rabat | Casablanca | Marrakesh | Fez
+  Was ist die Hauptstadt Marokkos? | Rabat | Casablanca | Marrakesch | Fès
+  ¿Cuál es la capital de Marruecos? | Rabat | Casablanca | Marrakech | Fez
+3 In which country is the source of the Blue Nile (Lake Tana)? | Ethiopia | Sudan | Uganda | Kenya
+  In welchem Land entspringt der Blaue Nil (Tanasee)? | Äthiopien | Sudan | Uganda | Kenia
+  ¿En qué país nace el Nilo Azul (lago Tana)? | Etiopía | Sudán | Uganda | Kenia
+3 Which country has the most active volcanoes? | Indonesia | Japan | Iceland | Italy
+  Welches Land hat die meisten aktiven Vulkane? | Indonesien | Japan | Island | Italien
+  ¿Qué país tiene más volcanes activos? | Indonesia | Japón | Islandia | Italia
+3 What is the capital of New Zealand? | Wellington | Auckland | Christchurch | Queenstown
+  Was ist die Hauptstadt Neuseelands?
+  ¿Cuál es la capital de Nueva Zelanda?
+3 Which country has both Pacific and Caribbean coasts and no army? | Costa Rica | Panama | Nicaragua | Honduras
+  Welches Land hat Küsten an Pazifik und Karibik und keine Armee? | Costa Rica | Panama | Nicaragua | Honduras
+  ¿Qué país tiene costa en el Pacífico y el Caribe y no tiene ejército? | Costa Rica | Panamá | Nicaragua | Honduras
+3 What is the capital of Vietnam? | Hanoi | Ho Chi Minh City | Da Nang | Hue
+  Was ist die Hauptstadt Vietnams? | Hanoi | Ho-Chi-Minh-Stadt | = | =
+  ¿Cuál es la capital de Vietnam? | Hanói | Ciudad Ho Chi Minh | = | =
+3 Which river forms much of the border between the USA and Mexico? | Rio Grande | Colorado | Mississippi | Pecos
+  Welcher Fluss bildet große Teile der Grenze zwischen USA und Mexiko?
+  ¿Qué río forma gran parte de la frontera entre EE. UU. y México? | Río Bravo | = | Misisipi | =
+3 What is the capital of Pakistan? | Islamabad | Karachi | Lahore | Kabul
+  Was ist die Hauptstadt Pakistans?
+  ¿Cuál es la capital de Pakistán? | Islamabad | Karachi | Lahore | Kabul
+3 Which country has the highest waterfall in the world, Angel Falls? | Venezuela | Brazil | Colombia | Guyana
+  In welchem Land liegt Salto Ángel, der höchste Wasserfall der Welt? | Venezuela | Brasilien | Kolumbien | Guyana
+  ¿En qué país está el Salto Ángel, la catarata más alta del mundo? | Venezuela | Brasil | Colombia | Guyana
+3 Which sea lies between Italy and the Balkans? | Adriatic Sea | Aegean Sea | Ionian Sea | Tyrrhenian Sea
+  Welches Meer liegt zwischen Italien und dem Balkan? | Adria | Ägäis | Ionisches Meer | Tyrrhenisches Meer
+  ¿Qué mar está entre Italia y los Balcanes? | Mar Adriático | Mar Egeo | Mar Jónico | Mar Tirreno
+3 What is the capital of Ethiopia? | Addis Ababa | Nairobi | Asmara | Khartoum
+  Was ist die Hauptstadt Äthiopiens? | Addis Abeba | Nairobi | Asmara | Khartum
+  ¿Cuál es la capital de Etiopía? | Adís Abeba | Nairobi | Asmara | Jartum
+3 Which country has the southernmost city in the world, Ushuaia? | Argentina | Chile | New Zealand | South Africa
+  In welchem Land liegt Ushuaia, die südlichste Stadt der Welt? | Argentinien | Chile | Neuseeland | Südafrika
+  ¿En qué país está Ushuaia, la ciudad más austral del mundo? | Argentina | Chile | Nueva Zelanda | Sudáfrica
+3 Which landlocked country lies between Spain and France? | Andorra | Monaco | San Marino | Liechtenstein
+  Welcher Binnenstaat liegt zwischen Spanien und Frankreich? | Andorra | Monaco | San Marino | Liechtenstein
+  ¿Qué país sin mar está entre España y Francia? | Andorra | Mónaco | San Marino | Liechtenstein
+3 What is the capital of Mongolia? | Ulaanbaatar | Astana | Bishkek | Hohhot
+  Was ist die Hauptstadt der Mongolei? | Ulaanbaatar | Astana | Bischkek | Hohhot
+  ¿Cuál es la capital de Mongolia? | Ulán Bator | Astaná | Biskek | Hohhot
+3 Which country contains most of the Amazon rainforest? | Brazil | Peru | Colombia | Bolivia
+  In welchem Land liegt der größte Teil des Amazonas-Regenwalds? | Brasilien | Peru | Kolumbien | Bolivien
+  ¿En qué país está la mayor parte de la selva amazónica? | Brasil | Perú | Colombia | Bolivia
+3 Which island is the fourth largest in the world? | Madagascar | Borneo | Sumatra | Great Britain
+  Welche Insel ist die viertgrößte der Welt? | Madagaskar | Borneo | Sumatra | Großbritannien
+  ¿Qué isla es la cuarta más grande del mundo? | Madagascar | Borneo | Sumatra | Gran Bretaña
+3 What is the capital of Canada's province Quebec? | Quebec City | Montreal | Ottawa | Toronto
+  Was ist die Hauptstadt der kanadischen Provinz Québec? | Québec (Stadt) | Montreal | Ottawa | Toronto
+  ¿Cuál es la capital de la provincia canadiense de Quebec? | Ciudad de Quebec | Montreal | Ottawa | Toronto
+3 In which country do the Atlantic and Indian Oceans meet at Cape Agulhas? | South Africa | Namibia | Mozambique | Madagascar
+  An welchem Land treffen sich am Kap Agulhas Atlantik und Indischer Ozean? | Südafrika | Namibia | Mosambik | Madagaskar
+  ¿En qué país se encuentran el Atlántico y el Índico en el cabo de las Agujas? | Sudáfrica | Namibia | Mozambique | Madagascar
+3 What is the capital of Iceland? | Reykjavík | Akureyri | Oslo | Tórshavn
+  Was ist die Hauptstadt Islands?
+  ¿Cuál es la capital de Islandia?
+3 Which country is the Gobi desert mostly in? | Mongolia and China | Kazakhstan | Iran | India
+  In welchen Ländern liegt die Wüste Gobi? | Mongolei und China | Kasachstan | Iran | Indien
+  ¿En qué países está el desierto de Gobi? | Mongolia y China | Kazajistán | Irán | India
+3 Which river flows through the most capital cities? | Danube | Rhine | Nile | Volga
+  Welcher Fluss fließt durch die meisten Hauptstädte? | Donau | Rhein | Nil | Wolga
+  ¿Qué río pasa por más capitales? | Danubio | Rin | Nilo | Volga

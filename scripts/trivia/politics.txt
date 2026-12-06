@@ -1,0 +1,205 @@
+# World politics: institutions, systems, famous events and people (no "who is in office now")
+1 In which city is the headquarters of the United Nations? | New York | Geneva | Paris | Brussels
+  Wo ist der Hauptsitz der Vereinten Nationen? | New York | Genf | Paris | Brüssel
+  ¿Dónde está la sede de las Naciones Unidas? | Nueva York | Ginebra | París | Bruselas
+1 What is the official residence of the US President? | The White House | The Pentagon | The Capitol | Camp David
+  Wie heißt der Amtssitz des US-Präsidenten? | Das Weiße Haus | Das Pentagon | Das Kapitol | Camp David
+  ¿Cuál es la residencia oficial del presidente de EE. UU.? | La Casa Blanca | El Pentágono | El Capitolio | Camp David
+1 Which currency is used in most EU countries? | Euro | Pound | Franc | Dollar
+  Welche Währung haben die meisten EU-Länder? | Euro | Pfund | Franken | Dollar
+  ¿Qué moneda usan la mayoría de los países de la UE? | Euro | Libra | Franco | Dólar
+1 What is the address of the British Prime Minister? | 10 Downing Street | Buckingham Palace | 221B Baker Street | Westminster Abbey
+  Wie lautet die Adresse des britischen Premierministers?
+  ¿Cuál es la dirección del primer ministro británico? | 10 de Downing Street | Palacio de Buckingham | 221B de Baker Street | Abadía de Westminster
+1 How many stars are on the EU flag? | 12 | 27 | 15 | 10
+  Wie viele Sterne hat die EU-Flagge?
+  ¿Cuántas estrellas tiene la bandera de la UE?
+1 What does "democracy" roughly mean? | Rule by the people | Rule by one king | Rule by the army | Rule by priests
+  Was bedeutet "Demokratie" ungefähr? | Herrschaft des Volkes | Herrschaft eines Königs | Herrschaft der Armee | Herrschaft der Priester
+  ¿Qué significa más o menos "democracia"? | Gobierno del pueblo | Gobierno de un rey | Gobierno del ejército | Gobierno de los sacerdotes
+1 In which city does the European Parliament mainly meet? | Strasbourg | Berlin | Rome | Vienna
+  Wo tagt das Europäische Parlament hauptsächlich? | Straßburg | Berlin | Rom | Wien
+  ¿Dónde se reúne principalmente el Parlamento Europeo? | Estrasburgo | Berlín | Roma | Viena
+1 Who is the head of the Catholic Church? | The Pope | The Dalai Lama | The Archbishop of Canterbury | The Patriarch
+  Wer ist das Oberhaupt der katholischen Kirche? | Der Papst | Der Dalai Lama | Der Erzbischof von Canterbury | Der Patriarch
+  ¿Quién es el jefe de la Iglesia católica? | El papa | El dalái lama | El arzobispo de Canterbury | El patriarca
+1 Which country left the European Union in 2020? | United Kingdom | Greece | Norway | Switzerland
+  Welches Land verließ 2020 die EU? | Großbritannien | Griechenland | Norwegen | Schweiz
+  ¿Qué país salió de la UE en 2020? | Reino Unido | Grecia | Noruega | Suiza
+1 What do we call the vote where citizens decide a single question directly? | Referendum | Election | Census | Veto
+  Wie nennt man eine Abstimmung, bei der Bürger direkt über eine Frage entscheiden? | Volksabstimmung | Wahl | Volkszählung | Veto
+  ¿Cómo se llama la votación en que los ciudadanos deciden una cuestión directamente? | Referéndum | Elecciones | Censo | Veto
+1 What colour are the "helmets" of UN peacekeepers? | Blue | Green | White | Red
+  Welche Farbe haben die Helme der UN-Friedenstruppen? | Blau | Grün | Weiß | Rot
+  ¿De qué color son los cascos de las tropas de paz de la ONU? | Azules | Verdes | Blancos | Rojos
+1 What is the German parliament called? | Bundestag | Reichsrat | Landtag | Kongress
+  Wie heißt das deutsche Parlament? | Bundestag | Reichsrat | Landtag | Kongress
+  ¿Cómo se llama el parlamento alemán? | Bundestag | Reichsrat | Landtag | Congreso
+1 What is the parliament of Spain called? | Cortes Generales | Bundestag | Assemblée | Duma
+  Wie heißt das spanische Parlament?
+  ¿Cómo se llama el parlamento de España?
+1 Which country has a king, a parliament and the city of Stockholm? | Sweden | Norway | Finland | Denmark
+  Welches Land hat einen König, ein Parlament und die Hauptstadt Stockholm? | Schweden | Norwegen | Finnland | Dänemark
+  ¿Qué país tiene rey, parlamento y capital en Estocolmo? | Suecia | Noruega | Finlandia | Dinamarca
+1 In which city does the EU Commission sit? | Brussels | Luxembourg | Strasbourg | The Hague
+  Wo sitzt die EU-Kommission? | Brüssel | Luxemburg | Straßburg | Den Haag
+  ¿Dónde tiene su sede la Comisión Europea? | Bruselas | Luxemburgo | Estrasburgo | La Haya
+1 What is the military alliance of North America and Europe called? | NATO | OPEC | ASEAN | G7
+  Wie heißt das Militärbündnis von Nordamerika und Europa? | NATO | OPEC | ASEAN | G7
+  ¿Cómo se llama la alianza militar de Norteamérica y Europa? | OTAN | OPEP | ASEAN | G7
+1 How often are US presidential elections held? | Every 4 years | Every 5 years | Every 2 years | Every 6 years
+  Wie oft wird der US-Präsident gewählt? | Alle 4 Jahre | Alle 5 Jahre | Alle 2 Jahre | Alle 6 Jahre
+  ¿Cada cuánto se elige al presidente de EE. UU.? | Cada 4 años | Cada 5 años | Cada 2 años | Cada 6 años
+1 Which country's leader lives in the Kremlin? | Russia | China | Turkey | Ukraine
+  Wessen Staatschef residiert im Kreml? | Russlands | Chinas | Der Türkei | Der Ukraine
+  ¿El líder de qué país reside en el Kremlin? | Rusia | China | Turquía | Ucrania
+1 What is the main job of a parliament? | Making laws | Running the army | Judging criminals | Printing money
+  Was ist die Hauptaufgabe eines Parlaments? | Gesetze beschließen | Die Armee führen | Verbrecher verurteilen | Geld drucken
+  ¿Cuál es la tarea principal de un parlamento? | Hacer leyes | Dirigir el ejército | Juzgar delitos | Imprimir dinero
+1 Which two parties have dominated US politics for 150 years? | Democrats and Republicans | Labour and Conservatives | Liberals and Greens | Socialists and Federalists
+  Welche zwei Parteien prägen seit 150 Jahren die US-Politik? | Demokraten und Republikaner | Labour und Konservative | Liberale und Grüne | Sozialisten und Föderalisten
+  ¿Qué dos partidos dominan la política de EE. UU. desde hace 150 años? | Demócratas y republicanos | Laboristas y conservadores | Liberales y verdes | Socialistas y federalistas
+1 What is the title of the head of government in Germany? | Chancellor | President | Prime Minister | Premier
+  Wie heißt der Regierungschef in Deutschland? | Bundeskanzler | Bundespräsident | Premierminister | Ministerpräsident
+  ¿Cómo se llama el jefe de gobierno de Alemania? | Canciller | Presidente | Primer ministro | Premier
+1 Who was the first Black President of the USA? | Barack Obama | Joe Biden | Colin Powell | Kamala Harris
+  Wer war der erste schwarze Präsident der USA?
+  ¿Quién fue el primer presidente negro de EE. UU.?
+1 What is Spain's system of government? | Parliamentary monarchy | Republic with a president | Dictatorship | Federal republic
+  Welche Staatsform hat Spanien? | Parlamentarische Monarchie | Präsidialrepublik | Diktatur | Bundesrepublik
+  ¿Qué forma de gobierno tiene España? | Monarquía parlamentaria | República presidencialista | Dictadura | República federal
+2 How many member states does the EU have (since 2020)? | 27 | 28 | 25 | 30
+  Wie viele Mitgliedstaaten hat die EU (seit 2020)?
+  ¿Cuántos estados miembros tiene la UE (desde 2020)?
+2 Which five countries are permanent members of the UN Security Council? | USA, UK, France, Russia, China | USA, UK, Germany, Russia, China | USA, France, Japan, Russia, India | USA, UK, France, Germany, Japan
+  Welche fünf Staaten sind ständige Mitglieder im UN-Sicherheitsrat? | USA, GB, Frankreich, Russland, China | USA, GB, Deutschland, Russland, China | USA, Frankreich, Japan, Russland, Indien | USA, GB, Frankreich, Deutschland, Japan
+  ¿Qué cinco países son miembros permanentes del Consejo de Seguridad? | EE. UU., RU, Francia, Rusia, China | EE. UU., RU, Alemania, Rusia, China | EE. UU., Francia, Japón, Rusia, India | EE. UU., RU, Francia, Alemania, Japón
+2 Which treaty created the European Union in 1992? | Maastricht Treaty | Treaty of Rome | Lisbon Treaty | Schengen Agreement
+  Welcher Vertrag gründete 1992 die Europäische Union? | Vertrag von Maastricht | Römische Verträge | Vertrag von Lissabon | Schengener Abkommen
+  ¿Qué tratado creó la Unión Europea en 1992? | Tratado de Maastricht | Tratado de Roma | Tratado de Lisboa | Acuerdo de Schengen
+2 What does the Schengen Agreement allow? | Travel without border checks | A common currency | A shared army | Free university
+  Was ermöglicht das Schengener Abkommen? | Reisen ohne Grenzkontrollen | Eine gemeinsame Währung | Eine gemeinsame Armee | Kostenloses Studium
+  ¿Qué permite el Acuerdo de Schengen? | Viajar sin controles fronterizos | Una moneda común | Un ejército común | Universidad gratis
+2 Where is the International Court of Justice? | The Hague | Geneva | Vienna | New York
+  Wo sitzt der Internationale Gerichtshof? | Den Haag | Genf | Wien | New York
+  ¿Dónde está la Corte Internacional de Justicia? | La Haya | Ginebra | Viena | Nueva York
+2 What do the G7 countries have in common? | Large advanced economies | They are all in Europe | They have kings | They are all islands
+  Was haben die G7-Staaten gemeinsam? | Große Industrieländer | Alle liegen in Europa | Alle haben Könige | Alle sind Inseln
+  ¿Qué tienen en común los países del G7? | Grandes economías avanzadas | Todos están en Europa | Todos tienen rey | Todos son islas
+2 Which woman was the first female Chancellor of Germany? | Angela Merkel | Ursula von der Leyen | Annalena Baerbock | Heide Simonis
+  Wer war die erste Bundeskanzlerin Deutschlands?
+  ¿Quién fue la primera canciller de Alemania?
+2 Who was the first female Prime Minister of the UK? | Margaret Thatcher | Theresa May | Liz Truss | Queen Elizabeth II
+  Wer war die erste Premierministerin Großbritanniens? | = | = | = | Königin Elisabeth II.
+  ¿Quién fue la primera mujer primera ministra del Reino Unido? | = | = | = | La reina Isabel II
+2 Which NATO article says an attack on one member is an attack on all? | Article 5 | Article 1 | Article 10 | Article 51
+  Welcher NATO-Artikel besagt, dass ein Angriff auf einen ein Angriff auf alle ist? | Artikel 5 | Artikel 1 | Artikel 10 | Artikel 51
+  ¿Qué artículo de la OTAN dice que un ataque a uno es un ataque a todos? | Artículo 5 | Artículo 1 | Artículo 10 | Artículo 51
+2 Which organisation, based in Vienna, groups major oil-exporting countries? | OPEC | OECD | WTO | IMF
+  Welche Organisation mit Sitz in Wien vereint große Erdölexporteure? | OPEC | OECD | WTO | IWF
+  ¿Qué organización con sede en Viena agrupa a grandes exportadores de petróleo? | OPEP | OCDE | OMC | FMI
+2 Which country has the world's largest democracy by voters? | India | USA | Indonesia | Brazil
+  Welches Land ist nach Wählern die größte Demokratie der Welt? | Indien | USA | Indonesien | Brasilien
+  ¿Qué país es la mayor democracia del mundo por votantes? | India | EE. UU. | Indonesia | Brasil
+2 What is the name of the US parliament? | Congress | Senate only | Parliament | Assembly
+  Wie heißt das US-Parlament? | Kongress | Nur Senat | Parlament | Versammlung
+  ¿Cómo se llama el parlamento de EE. UU.? | Congreso | Solo el Senado | Parlamento | Asamblea
+2 How many US senators does each state have? | 2 | 1 | 4 | It depends on population
+  Wie viele Senatoren hat jeder US-Bundesstaat? | 2 | 1 | 4 | Je nach Einwohnerzahl
+  ¿Cuántos senadores tiene cada estado de EE. UU.? | 2 | 1 | 4 | Según la población
+2 Which South African policy of racial separation ended in the early 1990s? | Apartheid | Segregation laws | Colonialism | Commonwealth
+  Welche Politik der Rassentrennung endete Anfang der 1990er in Südafrika? | Apartheid | Rassentrennungsgesetze | Kolonialismus | Commonwealth
+  ¿Qué política de separación racial terminó en Sudáfrica a principios de los 90? | Apartheid | Leyes de segregación | Colonialismo | Commonwealth
+2 Who was the first Secretary-General of the UN from Africa south of the Sahara? | Kofi Annan | Boutros Boutros-Ghali | Ban Ki-moon | António Guterres
+  Wer war der erste UN-Generalsekretär aus Subsahara-Afrika?
+  ¿Quién fue el primer secretario general de la ONU del África subsahariana?
+2 Which Portuguese politician became UN Secretary-General in 2017? | António Guterres | José Manuel Barroso | Mário Soares | António Costa
+  Welcher portugiesische Politiker wurde 2017 UN-Generalsekretär?
+  ¿Qué político portugués fue elegido secretario general de la ONU en 2017?
+2 Which country is not a member of the EU? | Norway | Ireland | Austria | Finland
+  Welches Land ist kein EU-Mitglied? | Norwegen | Irland | Österreich | Finnland
+  ¿Qué país no es miembro de la UE? | Noruega | Irlanda | Austria | Finlandia
+2 Which famous wall divided Berlin from 1961 to 1989? | Berlin Wall | Iron Curtain Wall | Great Wall | Peace Wall
+  Welche Mauer teilte Berlin von 1961 bis 1989? | Die Berliner Mauer | Die Eiserne Mauer | Die Große Mauer | Die Friedensmauer
+  ¿Qué muro dividió Berlín de 1961 a 1989? | El Muro de Berlín | El Muro del Telón | La Gran Muralla | El Muro de la Paz
+2 What is the name of the Russian parliament's lower house? | State Duma | Politburo | Supreme Soviet | Bundesrat
+  Wie heißt das Unterhaus des russischen Parlaments? | Staatsduma | Politbüro | Oberster Sowjet | Bundesrat
+  ¿Cómo se llama la cámara baja del parlamento ruso? | Duma Estatal | Politburó | Sóviet Supremo | Bundesrat
+2 Which country has a President and a Prime Minister and the Élysée Palace? | France | Italy | Spain | Belgium
+  In welchem Land residiert der Präsident im Élysée-Palast? | Frankreich | Italien | Spanien | Belgien
+  ¿En qué país vive el presidente en el Palacio del Elíseo? | Francia | Italia | España | Bélgica
+2 Which international prize is awarded in Oslo, not Stockholm? | Nobel Peace Prize | Nobel Prize in Literature | Nobel Prize in Physics | Nobel Prize in Medicine
+  Welcher Nobelpreis wird in Oslo statt in Stockholm verliehen? | Friedensnobelpreis | Literaturnobelpreis | Physiknobelpreis | Medizinnobelpreis
+  ¿Qué Premio Nobel se entrega en Oslo y no en Estocolmo? | Nobel de la Paz | Nobel de Literatura | Nobel de Física | Nobel de Medicina
+2 What is the name of the agreement on climate change signed in 2015? | Paris Agreement | Kyoto Protocol | Rio Declaration | Glasgow Pact
+  Wie heißt das Klimaabkommen von 2015? | Pariser Abkommen | Kyoto-Protokoll | Rio-Erklärung | Glasgow-Pakt
+  ¿Cómo se llama el acuerdo sobre el clima firmado en 2015? | Acuerdo de París | Protocolo de Kioto | Declaración de Río | Pacto de Glasgow
+3 How many countries signed the Treaty of Rome in 1957 to found the EEC? | 6 | 12 | 9 | 4
+  Wie viele Länder unterzeichneten 1957 die Römischen Verträge? | 6 | 12 | 9 | 4
+  ¿Cuántos países firmaron el Tratado de Roma en 1957? | 6 | 12 | 9 | 4
+3 Which country joined NATO in 2023 after decades of neutrality? | Finland | Sweden | Austria | Switzerland
+  Welches Land trat 2023 nach Jahrzehnten der Neutralität der NATO bei? | Finnland | Schweden | Österreich | Schweiz
+  ¿Qué país entró en la OTAN en 2023 tras décadas de neutralidad? | Finlandia | Suecia | Austria | Suiza
+3 In which year was the United Nations founded? | 1945 | 1919 | 1950 | 1939
+  In welchem Jahr wurden die Vereinten Nationen gegründet?
+  ¿En qué año se fundaron las Naciones Unidas?
+3 Which organisation came before the UN after World War I? | League of Nations | Council of Europe | Warsaw Pact | Holy Alliance
+  Welche Organisation gab es vor der UNO nach dem Ersten Weltkrieg? | Völkerbund | Europarat | Warschauer Pakt | Heilige Allianz
+  ¿Qué organización precedió a la ONU tras la Primera Guerra Mundial? | Sociedad de Naciones | Consejo de Europa | Pacto de Varsovia | Santa Alianza
+3 Which Polish trade union led by Lech Wałęsa helped end communism? | Solidarity | Freedom | Unity | Workers' Front
+  Welche polnische Gewerkschaft unter Lech Wałęsa half, den Kommunismus zu beenden? | Solidarność | Freiheit | Einheit | Arbeiterfront
+  ¿Qué sindicato polaco de Lech Wałęsa ayudó a acabar con el comunismo? | Solidaridad | Libertad | Unidad | Frente Obrero
+3 How many judges sit on the US Supreme Court? | 9 | 7 | 12 | 15
+  Wie viele Richter hat der Oberste Gerichtshof der USA?
+  ¿Cuántos jueces tiene el Tribunal Supremo de EE. UU.?
+3 Which country is governed under a constitution called the "Basic Law"? | Germany | Austria | Italy | Japan
+  Welches Land hat als Verfassung das "Grundgesetz"? | Deutschland | Österreich | Italien | Japan
+  ¿Qué país tiene como constitución la "Ley Fundamental"? | Alemania | Austria | Italia | Japón
+3 Which Spanish king gave a key TV speech against the 1981 coup attempt? | Juan Carlos I | Felipe VI | Alfonso XIII | Carlos III
+  Welcher spanische König hielt 1981 eine wichtige TV-Rede gegen den Putschversuch?
+  ¿Qué rey español habló en televisión contra el intento de golpe de 1981?
+3 Which Chilean president died during the 1973 coup? | Salvador Allende | Augusto Pinochet | Michelle Bachelet | Eduardo Frei
+  Welcher chilenische Präsident starb beim Putsch 1973?
+  ¿Qué presidente chileno murió durante el golpe de 1973?
+3 Which organisation has its headquarters in Geneva and deals with world trade? | WTO | IMF | World Bank | OECD
+  Welche Organisation in Genf kümmert sich um den Welthandel? | WTO | IWF | Weltbank | OECD
+  ¿Qué organización con sede en Ginebra se ocupa del comercio mundial? | OMC | FMI | Banco Mundial | OCDE
+3 Which document begins "We the People"? | US Constitution | Magna Carta | Declaration of the Rights of Man | UN Charter
+  Welches Dokument beginnt mit "We the People"? | US-Verfassung | Magna Carta | Erklärung der Menschenrechte | UN-Charta
+  ¿Qué documento empieza con "We the People"? | Constitución de EE. UU. | Carta Magna | Declaración de Derechos del Hombre | Carta de la ONU
+3 Which country was led by Fidel Castro for nearly 50 years? | Cuba | Venezuela | Nicaragua | Bolivia
+  Welches Land führte Fidel Castro fast 50 Jahre lang? | Kuba | Venezuela | Nicaragua | Bolivien
+  ¿Qué país dirigió Fidel Castro durante casi 50 años? | Cuba | Venezuela | Nicaragua | Bolivia
+3 Which eastern bloc military alliance was dissolved in 1991? | Warsaw Pact | Comecon | Cominform | Visegrád Group
+  Welches Militärbündnis des Ostblocks wurde 1991 aufgelöst? | Warschauer Pakt | RGW | Kominform | Visegrád-Gruppe
+  ¿Qué alianza militar del bloque del Este se disolvió en 1991? | Pacto de Varsovia | Comecon | Kominform | Grupo de Visegrado
+3 Which German Chancellor knelt at the Warsaw Ghetto memorial in 1970? | Willy Brandt | Helmut Schmidt | Konrad Adenauer | Helmut Kohl
+  Welcher Kanzler kniete 1970 in Warschau am Ghetto-Denkmal?
+  ¿Qué canciller alemán se arrodilló ante el monumento del gueto de Varsovia en 1970?
+3 What is the upper house of the UK Parliament called? | House of Lords | House of Commons | Senate | Privy Council
+  Wie heißt das Oberhaus des britischen Parlaments? | House of Lords | House of Commons | Senat | Kronrat
+  ¿Cómo se llama la cámara alta del Parlamento británico? | Cámara de los Lores | Cámara de los Comunes | Senado | Consejo Privado
+3 Which leader of the Soviet Union started "glasnost" and "perestroika"? | Mikhail Gorbachev | Boris Yeltsin | Leonid Brezhnev | Nikita Khrushchev
+  Welcher Sowjetführer startete "Glasnost" und "Perestroika"? | Michail Gorbatschow | Boris Jelzin | Leonid Breschnew | Nikita Chruschtschow
+  ¿Qué líder soviético inició la "glásnost" y la "perestroika"? | Mijaíl Gorbachov | Borís Yeltsin | Leonid Brézhnev | Nikita Jrushchov
+3 Which city hosts the UN's European headquarters? | Geneva | Vienna | Brussels | Paris
+  Welche Stadt beherbergt den europäischen Sitz der UNO? | Genf | Wien | Brüssel | Paris
+  ¿Qué ciudad alberga la sede europea de la ONU? | Ginebra | Viena | Bruselas | París
+3 In which year did the euro cash (coins and notes) come into use? | 2002 | 1999 | 1992 | 2005
+  In welchem Jahr kam das Euro-Bargeld?
+  ¿En qué año llegaron las monedas y billetes de euro?
+3 Which country uses the euro but is not in the EU? | Montenegro | Switzerland | Norway | Denmark
+  Welches Land nutzt den Euro, ist aber nicht in der EU? | Montenegro | Schweiz | Norwegen | Dänemark
+  ¿Qué país usa el euro pero no está en la UE? | Montenegro | Suiza | Noruega | Dinamarca
+3 Which leader is famous for the 1990s "Velvet Revolution" in Czechoslovakia? | Václav Havel | Alexander Dubček | Lech Wałęsa | Václav Klaus
+  Wer ist das Gesicht der "Samtenen Revolution" in der Tschechoslowakei?
+  ¿Quién es el rostro de la "Revolución de Terciopelo" en Checoslovaquia?
+3 Which country's parliament is called the Knesset? | Israel | Iran | Turkey | Greece
+  Welches Parlament heißt Knesset? | Israel | Iran | Türkei | Griechenland
+  ¿De qué país es el parlamento llamado Knéset? | Israel | Irán | Turquía | Grecia
+3 What is the name of the EU's top court, based in Luxembourg? | Court of Justice of the EU | European Court of Human Rights | International Criminal Court | Court of Auditors
+  Wie heißt das oberste EU-Gericht in Luxemburg? | Europäischer Gerichtshof | Europäischer Gerichtshof für Menschenrechte | Internationaler Strafgerichtshof | Rechnungshof
+  ¿Cómo se llama el tribunal supremo de la UE en Luxemburgo? | Tribunal de Justicia de la UE | Tribunal Europeo de Derechos Humanos | Corte Penal Internacional | Tribunal de Cuentas
+3 Which country has the most UNESCO World Heritage Sites? | Italy | China | France | Spain
+  Welches Land hat die meisten UNESCO-Welterbestätten? | Italien | China | Frankreich | Spanien
+  ¿Qué país tiene más sitios del Patrimonio Mundial? | Italia | China | Francia | España

@@ -1,0 +1,196 @@
+# Geography (set 2)
+1 What is the capital of Austria? | Vienna | Salzburg | Graz | Innsbruck
+  Was ist die Hauptstadt von Österreich? | Wien | = | = | =
+  ¿Cuál es la capital de Austria? | Viena | Salzburgo | = | =
+1 What is the capital of Ireland? | Dublin | Cork | Belfast | Galway
+  Was ist die Hauptstadt von Irland?
+  ¿Cuál es la capital de Irlanda? | Dublín | = | = | =
+1 Which river flows through London? | Thames | Seine | Rhine | Danube
+  Welcher Fluss fließt durch London? | Themse | Seine | Rhein | Donau
+  ¿Qué río atraviesa Londres? | Támesis | Sena | Rin | Danubio
+1 In which country is the Taj Mahal? | India | Pakistan | Iran | Egypt
+  In welchem Land steht das Taj Mahal? | Indien | = | = | Ägypten
+  ¿En qué país está el Taj Mahal? | India | Pakistán | Irán | Egipto
+1 On which continent is Chile? | South America | Africa | Asia | North America
+  Auf welchem Kontinent liegt Chile? | Südamerika | Afrika | Asien | Nordamerika
+  ¿En qué continente está Chile? | América del Sur | África | Asia | América del Norte
+1 Off the coast of which country is the Great Barrier Reef? | Australia | Indonesia | Mexico | South Africa
+  Vor der Küste welches Landes liegt das Große Barriereriff? | Australien | Indonesien | Mexiko | Südafrika
+  ¿Frente a la costa de qué país está la Gran Barrera de Coral? | Australia | Indonesia | México | Sudáfrica
+1 In which city is the Sagrada Família? | Barcelona | Madrid | Seville | Valencia
+  In welcher Stadt steht die Sagrada Família? | Barcelona | Madrid | Sevilla | Valencia
+  ¿En qué ciudad está la Sagrada Familia? | Barcelona | Madrid | Sevilla | Valencia
+1 Which is the largest continent? | Asia | Africa | North America | Europe
+  Welcher ist der größte Kontinent? | Asien | Afrika | Nordamerika | Europa
+  ¿Cuál es el continente más grande? | Asia | África | América del Norte | Europa
+1 In which country is Mount Fuji? | Japan | China | South Korea | Indonesia
+  In welchem Land liegt der Fuji? | = | = | Südkorea | Indonesien
+  ¿En qué país está el monte Fuji? | Japón | = | Corea del Sur | =
+1 Which country lies directly north of the USA? | Canada | Mexico | Greenland | Russia
+  Welches Land liegt direkt nördlich der USA? | Kanada | Mexiko | Grönland | Russland
+  ¿Qué país está justo al norte de EE. UU.? | Canadá | México | Groenlandia | Rusia
+1 What is the capital of Greece? | Athens | Thessaloniki | Sparta | Patras
+  Was ist die Hauptstadt von Griechenland? | Athen | = | = | =
+  ¿Cuál es la capital de Grecia? | Atenas | Salónica | Esparta | Patras
+1 Which is the smallest continent? | Australia (Oceania) | Europe | Antarctica | South America
+  Welcher ist der kleinste Kontinent? | Australien (Ozeanien) | Europa | Antarktis | Südamerika
+  ¿Cuál es el continente más pequeño? | Australia (Oceanía) | Europa | Antártida | América del Sur
+1 Which ocean lies to the east of Africa? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Arctic Ocean
+  Welcher Ozean liegt östlich von Afrika? | Indischer Ozean | Atlantischer Ozean | Pazifischer Ozean | Arktischer Ozean
+  ¿Qué océano está al este de África? | Océano Índico | Océano Atlántico | Océano Pacífico | Océano Ártico
+1 In which US city is the Golden Gate Bridge? | San Francisco | Los Angeles | Seattle | New York
+  In welcher US-Stadt steht die Golden Gate Bridge?
+  ¿En qué ciudad de EE. UU. está el puente Golden Gate? | San Francisco | Los Ángeles | Seattle | Nueva York
+1 What is the capital of China? | Beijing | Shanghai | Hong Kong | Guangzhou
+  Was ist die Hauptstadt von China? | Peking | Shanghai | Hongkong | Guangzhou
+  ¿Cuál es la capital de China? | Pekín | Shanghái | Hong Kong | Cantón
+1 Which country lies directly south of the USA? | Mexico | Guatemala | Cuba | Colombia
+  Welches Land liegt direkt südlich der USA? | Mexiko | Guatemala | Kuba | Kolumbien
+  ¿Qué país está justo al sur de EE. UU.? | México | Guatemala | Cuba | Colombia
+1 To which island group does Tenerife belong? | Canary Islands | Balearic Islands | Azores | Madeira
+  Zu welcher Inselgruppe gehört Teneriffa? | Kanarische Inseln | Balearen | Azoren | Madeira
+  ¿A qué archipiélago pertenece Tenerife? | Islas Canarias | Islas Baleares | Azores | Madeira
+1 Which is the largest country in South America by area? | Brazil | Argentina | Peru | Colombia
+  Welches ist das flächenmäßig größte Land Südamerikas? | Brasilien | Argentinien | = | Kolumbien
+  ¿Cuál es el país más grande de América del Sur? | Brasil | = | Perú | =
+1 Palma is the capital of which island? | Mallorca | Ibiza | Menorca | Gran Canaria
+  Palma ist die Hauptstadt welcher Insel?
+  ¿De qué isla es capital Palma?
+1 Which sea lies between southern Europe and North Africa? | Mediterranean Sea | Black Sea | Red Sea | Baltic Sea
+  Welches Meer liegt zwischen Südeuropa und Nordafrika? | Mittelmeer | Schwarzes Meer | Rotes Meer | Ostsee
+  ¿Qué mar está entre el sur de Europa y el norte de África? | Mar Mediterráneo | Mar Negro | Mar Rojo | Mar Báltico
+1 What is the capital of Poland? | Warsaw | Kraków | Gdańsk | Wrocław
+  Was ist die Hauptstadt von Polen? | Warschau | Krakau | Danzig | Breslau
+  ¿Cuál es la capital de Polonia? | Varsovia | Cracovia | Gdansk | Breslavia
+1 On which continent is Kenya? | Africa | Asia | South America | Oceania
+  Auf welchem Kontinent liegt Kenia? | Afrika | Asien | Südamerika | Ozeanien
+  ¿En qué continente está Kenia? | África | Asia | América del Sur | Oceanía
+2 What is the capital of the Netherlands? | Amsterdam | Rotterdam | The Hague | Utrecht
+  Was ist die Hauptstadt der Niederlande? | Amsterdam | Rotterdam | Den Haag | Utrecht
+  ¿Cuál es la capital de los Países Bajos? | Ámsterdam | Róterdam | La Haya | Utrecht
+2 Which river flows through Cologne? | Rhine | Elbe | Danube | Main
+  Welcher Fluss fließt durch Köln? | Rhein | Elbe | Donau | Main
+  ¿Qué río atraviesa Colonia? | Rin | Elba | Danubio | Meno
+2 In which country is Machu Picchu? | Peru | Mexico | Chile | Bolivia
+  In welchem Land liegt Machu Picchu? | = | Mexiko | = | Bolivien
+  ¿En qué país está Machu Picchu? | Perú | México | = | =
+2 In which country is the holy city of Mecca? | Saudi Arabia | Iran | Egypt | Turkey
+  In welchem Land liegt die heilige Stadt Mekka? | Saudi-Arabien | Iran | Ägypten | Türkei
+  ¿En qué país está la ciudad santa de La Meca? | Arabia Saudí | Irán | Egipto | Turquía
+2 What is the capital of Denmark? | Copenhagen | Aarhus | Odense | Malmö
+  Was ist die Hauptstadt von Dänemark? | Kopenhagen | = | = | =
+  ¿Cuál es la capital de Dinamarca? | Copenhague | = | = | =
+2 What is the capital of Finland? | Helsinki | Oslo | Tallinn | Turku
+  Was ist die Hauptstadt von Finnland?
+  ¿Cuál es la capital de Finlandia?
+2 What is the capital of Croatia? | Zagreb | Split | Belgrade | Ljubljana
+  Was ist die Hauptstadt von Kroatien? | Zagreb | Split | Belgrad | Ljubljana
+  ¿Cuál es la capital de Croacia? | Zagreb | Split | Belgrado | Liubliana
+2 What is the capital of Chile? | Santiago | Valparaíso | Lima | Bogotá
+  Was ist die Hauptstadt von Chile? | Santiago de Chile | = | = | =
+  ¿Cuál es la capital de Chile? | Santiago de Chile | = | = | =
+2 What is the capital of India? | New Delhi | Mumbai | Kolkata | Bangalore
+  Was ist die Hauptstadt von Indien? | Neu-Delhi | Mumbai | Kalkutta | Bangalore
+  ¿Cuál es la capital de la India? | Nueva Delhi | Bombay | Calcuta | Bangalore
+2 Which is the longest river in Africa? | Nile | Congo | Niger | Zambezi
+  Welcher ist der längste Fluss Afrikas? | Nil | Kongo | Niger | Sambesi
+  ¿Cuál es el río más largo de África? | Nilo | Congo | Níger | Zambeze
+2 Which mountain range runs through Switzerland and Austria? | Alps | Pyrenees | Carpathians | Apennines
+  Welches Gebirge erstreckt sich durch die Schweiz und Österreich? | Alpen | Pyrenäen | Karpaten | Apennin
+  ¿Qué cordillera atraviesa Suiza y Austria? | Alpes | Pirineos | Cárpatos | Apeninos
+2 Which river flows through Hamburg? | Elbe | Rhine | Weser | Oder
+  Welcher Fluss fließt durch Hamburg? | Elbe | Rhein | Weser | Oder
+  ¿Qué río atraviesa Hamburgo? | Elba | Rin | Weser | Óder
+2 What is the highest mountain in the Alps? | Mont Blanc | Matterhorn | Zugspitze | Eiger
+  Welcher ist der höchste Berg der Alpen?
+  ¿Cuál es la montaña más alta de los Alpes? | Mont Blanc | Cervino | Zugspitze | Eiger
+2 What is the highest mountain in Germany? | Zugspitze | Watzmann | Brocken | Feldberg
+  Welcher ist der höchste Berg Deutschlands?
+  ¿Cuál es la montaña más alta de Alemania?
+2 What is the highest mountain in Spain? | Teide | Mulhacén | Aneto | Veleta
+  Welcher ist der höchste Berg Spaniens?
+  ¿Cuál es la montaña más alta de España?
+2 Which river flows through Seville? | Guadalquivir | Ebro | Tagus | Douro
+  Welcher Fluss fließt durch Sevilla? | Guadalquivir | Ebro | Tajo | Duero
+  ¿Qué río atraviesa Sevilla? | Guadalquivir | Ebro | Tajo | Duero
+2 In which country is the city of Marrakesh? | Morocco | Algeria | Tunisia | Egypt
+  In welchem Land liegt die Stadt Marrakesch? | Marokko | Algerien | Tunesien | Ägypten
+  ¿En qué país está la ciudad de Marrakech? | Marruecos | Argelia | Túnez | Egipto
+2 Which city lies at the foot of Table Mountain? | Cape Town | Johannesburg | Nairobi | Durban
+  Welche Stadt liegt am Fuß des Tafelbergs? | Kapstadt | = | = | =
+  ¿Qué ciudad está al pie de la Montaña de la Mesa? | Ciudad del Cabo | = | = | =
+2 Which strait runs through Istanbul? | Bosphorus | Dardanelles | Strait of Gibraltar | Strait of Hormuz
+  Welche Meerenge verläuft durch Istanbul? | Bosporus | Dardanellen | Straße von Gibraltar | Straße von Hormus
+  ¿Qué estrecho atraviesa Estambul? | Bósforo | Dardanelos | Estrecho de Gibraltar | Estrecho de Ormuz
+2 Which is the largest country in Africa by area? | Algeria | DR Congo | Libya | Egypt
+  Welches ist das flächenmäßig größte Land Afrikas? | Algerien | DR Kongo | Libyen | Ägypten
+  ¿Cuál es el país más grande de África por superficie? | Argelia | RD del Congo | Libia | Egipto
+2 Which is the largest US state by area? | Alaska | Texas | California | Montana
+  Welcher ist der flächenmäßig größte US-Bundesstaat? | Alaska | Texas | Kalifornien | Montana
+  ¿Cuál es el estado más grande de EE. UU. por superficie? | Alaska | Texas | California | Montana
+2 Which is the smallest of the world's five oceans? | Arctic Ocean | Indian Ocean | Southern Ocean | Atlantic Ocean
+  Welcher ist der kleinste der fünf Ozeane? | Arktischer Ozean | Indischer Ozean | Südlicher Ozean | Atlantischer Ozean
+  ¿Cuál es el más pequeño de los cinco océanos? | Océano Ártico | Océano Índico | Océano Austral | Océano Atlántico
+2 What is the capital of the Czech Republic? | Prague | Brno | Bratislava | Vienna
+  Was ist die Hauptstadt von Tschechien? | Prag | Brünn | Bratislava | Wien
+  ¿Cuál es la capital de la República Checa? | Praga | Brno | Bratislava | Viena
+3 Which is the longest river that flows entirely within Spain? | Ebro | Tagus | Guadiana | Douro
+  Welcher ist der längste Fluss, der ganz in Spanien verläuft? | Ebro | Tajo | Guadiana | Duero
+  ¿Cuál es el río más largo que discurre íntegramente por España? | Ebro | Tajo | Guadiana | Duero
+3 What is the capital of Slovenia? | Ljubljana | Bratislava | Zagreb | Maribor
+  Was ist die Hauptstadt von Slowenien?
+  ¿Cuál es la capital de Eslovenia? | Liubliana | Bratislava | Zagreb | Maribor
+3 What is the capital of Albania? | Tirana | Skopje | Podgorica | Pristina
+  Was ist die Hauptstadt von Albanien?
+  ¿Cuál es la capital de Albania? | Tirana | Skopie | Podgorica | Pristina
+3 What is the capital of Uruguay? | Montevideo | Asunción | Buenos Aires | Punta del Este
+  Was ist die Hauptstadt von Uruguay?
+  ¿Cuál es la capital de Uruguay?
+3 What is the capital of the Philippines? | Manila | Cebu | Davao | Jakarta
+  Was ist die Hauptstadt der Philippinen?
+  ¿Cuál es la capital de Filipinas? | Manila | Cebú | Dávao | Yakarta
+3 What is the capital of Malta? | Valletta | Mdina | Sliema | Nicosia
+  Was ist die Hauptstadt von Malta? | Valletta | Mdina | Sliema | Nikosia
+  ¿Cuál es la capital de Malta? | La Valeta | Mdina | Sliema | Nicosia
+3 What is the capital of Lithuania? | Vilnius | Riga | Tallinn | Kaunas
+  Was ist die Hauptstadt von Litauen?
+  ¿Cuál es la capital de Lituania?
+3 Which river flows through Warsaw? | Vistula | Oder | Elbe | Dnieper
+  Welcher Fluss fließt durch Warschau? | Weichsel | Oder | Elbe | Dnepr
+  ¿Qué río atraviesa Varsovia? | Vístula | Óder | Elba | Dniéper
+3 Which river forms much of the border between Germany and Poland? | Oder | Elbe | Vistula | Danube
+  Welcher Fluss bildet einen großen Teil der Grenze zwischen Deutschland und Polen? | Oder | Elbe | Weichsel | Donau
+  ¿Qué río forma gran parte de la frontera entre Alemania y Polonia? | Óder | Elba | Vístula | Danubio
+3 What is the highest mountain in South America? | Aconcagua | Chimborazo | Huascarán | Illimani
+  Welcher ist der höchste Berg Südamerikas?
+  ¿Cuál es la montaña más alta de América del Sur?
+3 What is the highest mountain in North America? | Denali | Mount Whitney | Mount Logan | Popocatépetl
+  Welcher ist der höchste Berg Nordamerikas?
+  ¿Cuál es la montaña más alta de América del Norte? | Denali | Monte Whitney | Monte Logan | Popocatépetl
+3 Which is the longest river in Asia? | Yangtze | Yellow River | Mekong | Ganges
+  Welcher ist der längste Fluss Asiens? | Jangtsekiang | Gelber Fluss | Mekong | Ganges
+  ¿Cuál es el río más largo de Asia? | Yangtsé | Río Amarillo | Mekong | Ganges
+3 Which strait separates Asia from North America? | Bering Strait | Strait of Malacca | Strait of Hormuz | Strait of Magellan
+  Welche Meerenge trennt Asien von Nordamerika? | Beringstraße | Straße von Malakka | Straße von Hormus | Magellanstraße
+  ¿Qué estrecho separa Asia de América del Norte? | Estrecho de Bering | Estrecho de Malaca | Estrecho de Ormuz | Estrecho de Magallanes
+3 In which country is the historic city of Timbuktu? | Mali | Niger | Chad | Mauritania
+  In welchem Land liegt die historische Stadt Timbuktu? | Mali | Niger | Tschad | Mauretanien
+  ¿En qué país está la histórica ciudad de Tombuctú? | Malí | Níger | Chad | Mauritania
+3 Which desert covers most of Botswana? | Kalahari | Namib | Gobi | Sahara
+  Welche Wüste bedeckt den Großteil Botswanas?
+  ¿Qué desierto cubre la mayor parte de Botsuana?
+3 Vaduz is the capital of which country? | Liechtenstein | Luxembourg | Andorra | San Marino
+  Vaduz ist die Hauptstadt welches Landes? | Liechtenstein | Luxemburg | Andorra | San Marino
+  ¿De qué país es capital Vaduz? | Liechtenstein | Luxemburgo | Andorra | San Marino
+3 In which country is the temple complex of Angkor Wat? | Cambodia | Thailand | Vietnam | Laos
+  In welchem Land liegt die Tempelanlage Angkor Wat? | Kambodscha | = | = | =
+  ¿En qué país está el complejo de templos de Angkor Wat? | Camboya | Tailandia | = | =
+3 Which lake lies on the border of Peru and Bolivia? | Titicaca | Maracaibo | Nicaragua | Poopó
+  Welcher See liegt an der Grenze zwischen Peru und Bolivien? | Titicacasee | Maracaibo-See | Nicaraguasee | Poopó-See
+  ¿Qué lago está en la frontera entre Perú y Bolivia? | Titicaca | Maracaibo | Nicaragua | Poopó
+3 Which is the largest island in the Mediterranean? | Sicily | Sardinia | Cyprus | Crete
+  Welches ist die größte Insel im Mittelmeer? | Sizilien | Sardinien | Zypern | Kreta
+  ¿Cuál es la isla más grande del Mediterráneo? | Sicilia | Cerdeña | Chipre | Creta
+3 The Matterhorn lies on the border of Switzerland and which country? | Italy | France | Austria | Germany
+  Das Matterhorn liegt an der Grenze der Schweiz zu welchem Land? | Italien | Frankreich | Österreich | Deutschland
+  ¿El Cervino está en la frontera de Suiza con qué país? | Italia | Francia | Austria | Alemania

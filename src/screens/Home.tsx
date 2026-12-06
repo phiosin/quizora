@@ -10,6 +10,8 @@ import { sfx } from '../lib/sound';
 import { go } from '../lib/router';
 import type { GameRow } from '../lib/types';
 import { matchStatus } from './matchStatus';
+import { lang, t } from '../lib/i18n';
+import Flag from '../components/Flag';
 
 export function NameCard({ onDone }: { onDone: () => void }) {
   const [name, setN] = useState(getProfile().name);
@@ -30,14 +32,13 @@ export function NameCard({ onDone }: { onDone: () => void }) {
         onDone();
       }}
     >
-      <h3>What should we call you?</h3>
+      <h3>{t('What should we call you?')}</h3>
       <p className="muted">
-        Your opponent sees this name. Used it before on another phone? Type the same name and your profile and stats
-        come along.
+        {t('Your opponent sees this name. Used it before on another phone? Type the same name and your profile and stats come along.')}
       </p>
-      <input value={name} onChange={(e) => setN(e.target.value)} placeholder="Nickname" maxLength={20} autoFocus />
+      <input value={name} onChange={(e) => setN(e.target.value)} placeholder={t('Nickname')} maxLength={20} autoFocus />
       <button className="btn primary wide" disabled={!name.trim() || busy}>
-        {busy ? 'One moment…' : "Let's go"}
+        {busy ? t('One moment…') : t("Let's go")}
       </button>
     </form>
   );
@@ -119,24 +120,24 @@ export default function Home() {
     <div className="screen">
       <Logo />
       <div className="hello">
-        {hello === 'welcome-back' ? 'Welcome back' : 'Hi'} <strong>{profile.name}</strong>{' '}
+        {hello === 'welcome-back' ? t('Welcome back') : t('Hi')} <strong>{profile.name}</strong>{' '}
         <button className="link" onClick={() => setEditing(true)}>
-          change
+          {t('change')}
         </button>
       </div>
       <div className="menu">
         <button className="menu-btn teal" onClick={() => go('/solo')}>
           <span className="menu-emoji">🎮</span>
           <span>
-            <strong>Solo</strong>
-            <small>Arcade or practice on your own</small>
+            <strong>{t('Solo')}</strong>
+            <small>{t('Arcade or practice on your own')}</small>
           </span>
         </button>
         <button className="menu-btn pink" onClick={() => go('/new')}>
           <span className="menu-emoji">🌐</span>
           <span>
-            <strong>Online</strong>
-            <small>Open a game: Arcade or Custom</small>
+            <strong>{t('Online')}</strong>
+            <small>{t('Open a game: Arcade or Custom')}</small>
           </span>
         </button>
       </div>
@@ -146,9 +147,9 @@ export default function Home() {
       {games.some((g) => g.guest_id && !hidden.has(g.id)) && (
         <>
           <h3 className="section-title">
-            Your duels{' '}
+            {t('Your duels')}{' '}
             <span className="muted small">
-              · {games.filter((g) => isActiveFor(g, profile.id)).length}/{MAX_ACTIVE} active
+              · {t('{n}/{max} active', { n: games.filter((g) => isActiveFor(g, profile.id)).length, max: MAX_ACTIVE })}
             </span>
           </h3>
           <div className="game-list">
@@ -157,13 +158,13 @@ export default function Home() {
               return (
                 <div key={g.id} className="game-row" onClick={() => go(`/m/${g.id}`)}>
                   <div>
-                    <strong>vs {st.opponent ?? '…'}</strong>
+                    <strong>{t('vs {name}', { name: st.opponent ?? '…' })}</strong>
                     <small className="code">{g.id}</small>
                   </div>
                   <span className={`status ${st.tone}`}>{st.label}</span>
                   <button
                     className="x"
-                    aria-label="Remove from list"
+                    aria-label={t('Remove from list')}
                     onClick={(e) => {
                       e.stopPropagation();
                       forgetGame(g.id);
@@ -184,15 +185,15 @@ export default function Home() {
 
       <p className="center small">
         <button className="link" onClick={() => go('/join')}>
-          Got a code from a friend?
+          {t('Got a code from a friend?')}
         </button>
       </p>
 
       {backend.mode === 'local' && (
-        <p className="notice">Local mode: no server configured, so duels only work inside this browser.</p>
+        <p className="notice">{t('Local mode: no server configured, so duels only work inside this browser.')}</p>
       )}
       <footer className="foot">
-        No ads. No tracking. Just quizzing.
+        {t('No ads. No tracking. Just quizzing.')}
         <br />
         <small>build {buildTag()}</small>
       </footer>
@@ -250,30 +251,31 @@ function Leaderboard({ myId }: { myId: string }) {
         <div className="card me-card">
           <div className="me-stat">
             <strong>{me.played}</strong>
-            <small>played</small>
+            <small>{t('played')}</small>
           </div>
           <div className="me-stat win">
             <strong>{me.wins}</strong>
-            <small>won</small>
+            <small>{t('won')}</small>
           </div>
           <div className="me-stat lose">
             <strong>{me.losses}</strong>
-            <small>lost</small>
+            <small>{t('lost')}</small>
           </div>
           <div className="me-stat">
             <strong>{me.best}</strong>
-            <small>best score</small>
+            <small>{t('best score')}</small>
           </div>
         </div>
       )}
-      <h3 className="section-title">Leaderboard</h3>
+      <h3 className="section-title">{t('Leaderboard')}</h3>
       <div className="card board">
         {rows.slice(0, 20).map((r, i) => (
           <div key={r.id} className={'board-row ' + (r.id === myId ? 'me' : '')}>
             <span className="board-rank">{medal(i, r)}</span>
             <span className="board-name">{r.name}</span>
             <span className="board-rec">
-              {r.wins}W {r.losses}L{r.draws ? ' ' + r.draws + 'D' : ''}
+              {t('{w}W {l}L', { w: r.wins, l: r.losses })}
+              {r.draws ? ' ' + t('{d}D', { d: r.draws }) : ''}
             </span>
           </div>
         ))}
@@ -322,7 +324,7 @@ function OpenGames({ myId }: { myId: string }) {
       }
       const ok = await backend.joinGame(g.id, { guest_id: me.id, guest_name: me.name || 'Player' });
       if (!ok) {
-        setErr('Too late, someone else joined that one.');
+        setErr(t('Too late, someone else joined that one.'));
         setJoining('');
         return;
       }
@@ -337,29 +339,29 @@ function OpenGames({ myId }: { myId: string }) {
   return (
     <>
       <h3 className="section-title">
-        Open games <span className="live-dot" />
+        {t('Open games')} <span className="live-dot" />
       </h3>
       <div className="game-list">
-        {list === null && <p className="muted small center">Looking for games…</p>}
+        {list === null && <p className="muted small center">{t('Looking for games…')}</p>}
         {list?.length === 0 && (
-          <p className="muted small center open-empty">No one is waiting right now. Open a game and it appears here for others.</p>
+          <p className="muted small center open-empty">{t('No one is waiting right now. Open a game and it appears here for others.')}</p>
         )}
         {list?.map((g) => {
           const mine = g.host_id === myId;
           return (
             <div key={g.id} className={`game-row open-row ${mine ? 'mine' : ''}`} onClick={() => mine && go(`/m/${g.id}`)}>
               <div>
-                <strong>{mine ? 'Your game' : g.host_name}</strong>
+                <strong>{mine ? t('Your game') : g.host_name}</strong>
                 <small>
-                  {g.settings.mode === 'arcade' ? '🕹️ Arcade · ' : '🎛️ Custom · '}
-                  {describeDifficulty(g.settings.difficulty)} · {roundsFor(g.settings.presets ?? 1, g.settings.picks ?? 1)} rounds
+                  {g.settings.mode === 'arcade' ? '🕹️ Arcade · ' : `🎛️ ${t('Custom')} · `}
+                  {describeDifficulty(g.settings.difficulty)} · {t('{n} rounds', { n: roundsFor(g.settings.presets ?? 1, g.settings.picks ?? 1) })}
                 </small>
               </div>
               {mine ? (
-                <span className="status wait">Waiting…</span>
+                <span className="status wait">{t('Waiting…')}</span>
               ) : (
                 <button className="btn small primary" disabled={!!joining} onClick={() => void join(g)}>
-                  {joining === g.id ? 'Joining…' : 'Join'}
+                  {joining === g.id ? t('Joining…') : t('Join')}
                 </button>
               )}
             </div>
@@ -380,13 +382,16 @@ export function Logo() {
       </div>
       <button
         className="mute"
-        aria-label={muted ? 'Turn sound on' : 'Turn sound off'}
+        aria-label={muted ? t('Turn sound on') : t('Turn sound off')}
         onClick={() => {
           setMuted(!muted);
           setM(!muted);
         }}
       >
         {muted ? '🔇' : '🔊'}
+      </button>
+      <button className="mute lang-flag-btn" aria-label={t('Language')} onClick={() => go('/lang')}>
+        <Flag lang={lang()} size={24} />
       </button>
     </div>
   );

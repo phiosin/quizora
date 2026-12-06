@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 
 export interface Racer {
@@ -48,16 +49,16 @@ export default function BoatRace({ title, me, them, note, onClose }: Props) {
   const diff = Math.abs(me.after - them.after);
   const verdict =
     me.after === them.after
-      ? 'Neck and neck!'
+      ? t('Neck and neck!')
       : me.after > them.after
-        ? `You're ahead by ${diff}!`
-        : `${them.name} leads by ${diff}`;
+        ? t("You're ahead by {n}!", { n: diff })
+        : t('{name} leads by {n}', { name: them.name, n: diff });
 
   return (
     <div className="race" onClick={done ? onClose : undefined}>
       <div className="race-head">
         <div className="muted small">{title}</div>
-        <h2 className={done ? 'race-verdict show' : 'race-verdict'}>{done ? verdict : 'Race!'}</h2>
+        <h2 className={done ? 'race-verdict show' : 'race-verdict'}>{done ? verdict : t('Race!')}</h2>
       </div>
       <div className="river">
         <div className="waves" />
@@ -89,7 +90,7 @@ export default function BoatRace({ title, me, them, note, onClose }: Props) {
       </div>
       {note && <p className="muted small center race-note">{note}</p>}
       <button className="btn primary wide big" onClick={onClose} disabled={!done}>
-        Continue
+        {t('Continue')}
       </button>
     </div>
   );

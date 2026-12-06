@@ -1,3 +1,4 @@
+import { t } from './i18n';
 import type { DifficultySetting, Level } from './types';
 
 export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia';
@@ -9,49 +10,69 @@ export interface Category {
   kind: CategoryKind;
   map?: string; // map file id
   region?: string; // capitals region filter
-  trivia?: string; // the-trivia-api category slug
+  /** Trivia theme in the question bank (legacy ids point at a new one, or none for a mix). */
+  trivia?: string;
   chrono?: string; // event set for chronology rounds
   /** Not offered in pickers (kept so older games still display). */
   hidden?: boolean;
+  /** Tile colour for trivia themes. */
+  color?: string;
 }
 
 export const CATEGORIES: Category[] = [
-  { id: 'map', name: 'Countries Map', emoji: '🌍', kind: 'map' },
-  { id: 'map-us', name: 'US States', emoji: '🦅', kind: 'map', map: 'us-states' },
-  { id: 'map-europe', name: 'European Countries', emoji: '🏰', kind: 'map', map: 'europe-countries', hidden: true },
-  { id: 'map-world', name: 'World Countries', emoji: '🌍', kind: 'map', map: 'world-countries', hidden: true },
-  { id: 'map-africa', name: 'African Countries', emoji: '🦁', kind: 'map', map: 'africa-countries', hidden: true },
-  { id: 'map-asia', name: 'Asian Countries', emoji: '🏯', kind: 'map', map: 'asia-countries', hidden: true },
-  { id: 'map-americas', name: 'Countries of the Americas', emoji: '🌎', kind: 'map', map: 'americas-countries', hidden: true },
-  { id: 'map-rivers', name: 'European Rivers', emoji: '🌊', kind: 'map', map: 'europe-rivers' },
-  { id: 'path', name: 'Border Hop', emoji: '🧭', kind: 'path' },
-  { id: 'path-europe', name: 'Border Hop: Europe', emoji: '🧭', kind: 'path', hidden: true },
-  { id: 'path-africa', name: 'Border Hop: Africa', emoji: '🐘', kind: 'path', hidden: true },
-  { id: 'path-asia', name: 'Border Hop: Asia', emoji: '🐉', kind: 'path', hidden: true },
-  { id: 'path-americas', name: 'Border Hop: Americas', emoji: '🦙', kind: 'path', hidden: true },
-  { id: 'path-world', name: 'Border Hop: World', emoji: '🛤️', kind: 'path', hidden: true },
-  { id: 'chr-world', name: 'Chrono: World', emoji: '⏳', kind: 'chrono', chrono: 'world' },
-  { id: 'chr-de', name: 'Chrono: Germany', emoji: '🇩🇪', kind: 'chrono', chrono: 'de' },
-  { id: 'chr-us', name: 'Chrono: USA', emoji: '🇺🇸', kind: 'chrono', chrono: 'us' },
-  { id: 'chr-uk', name: 'Chrono: UK', emoji: '🇬🇧', kind: 'chrono', chrono: 'uk' },
-  { id: 'chr-es', name: 'Chrono: Spain', emoji: '🇪🇸', kind: 'chrono', chrono: 'es' },
-  { id: 'chr-fr', name: 'Chrono: France', emoji: '🇫🇷', kind: 'chrono', chrono: 'fr' },
-  { id: 'cap-world', name: 'Capitals', emoji: '🏛️', kind: 'capitals' },
-  { id: 'cap-europe', name: 'European Capitals', emoji: '🗼', kind: 'capitals', region: 'Europe', hidden: true },
-  { id: 'cap-asia', name: 'Asian Capitals', emoji: '🏮', kind: 'capitals', region: 'Asia', hidden: true },
-  { id: 'cap-africa', name: 'African Capitals', emoji: '🌅', kind: 'capitals', region: 'Africa', hidden: true },
-  { id: 'cap-americas', name: 'Capitals of the Americas', emoji: '🗽', kind: 'capitals', region: 'Americas', hidden: true },
-  { id: 'tr-general', name: 'General Knowledge', emoji: '💡', kind: 'trivia', trivia: 'general_knowledge' },
-  { id: 'tr-science', name: 'Science', emoji: '🔬', kind: 'trivia', trivia: 'science' },
-  { id: 'tr-history', name: 'History', emoji: '📜', kind: 'trivia', trivia: 'history' },
-  { id: 'tr-geography', name: 'Geography', emoji: '🗺️', kind: 'trivia', trivia: 'geography' },
-  { id: 'tr-film', name: 'Film & TV', emoji: '🎬', kind: 'trivia', trivia: 'film_and_tv' },
-  { id: 'tr-music', name: 'Music', emoji: '🎵', kind: 'trivia', trivia: 'music' },
-  { id: 'tr-sport', name: 'Sport & Leisure', emoji: '⚽', kind: 'trivia', trivia: 'sport_and_leisure' },
-  { id: 'tr-arts', name: 'Arts & Literature', emoji: '🎨', kind: 'trivia', trivia: 'arts_and_literature' },
-  { id: 'tr-food', name: 'Food & Drink', emoji: '🍕', kind: 'trivia', trivia: 'food_and_drink' },
-  { id: 'tr-society', name: 'Society & Culture', emoji: '🎭', kind: 'trivia', trivia: 'society_and_culture' },
-  { id: 'tr-mix', name: 'Trivia Mix', emoji: '🎲', kind: 'trivia', hidden: true },
+  { id: 'map', name: t('Countries Map'), emoji: '🌍', kind: 'map' },
+  { id: 'map-us', name: t('US States'), emoji: '🦅', kind: 'map', map: 'us-states' },
+  { id: 'map-europe', name: t('European Countries'), emoji: '🏰', kind: 'map', map: 'europe-countries', hidden: true },
+  { id: 'map-world', name: t('World Countries'), emoji: '🌍', kind: 'map', map: 'world-countries', hidden: true },
+  { id: 'map-africa', name: t('African Countries'), emoji: '🦁', kind: 'map', map: 'africa-countries', hidden: true },
+  { id: 'map-asia', name: t('Asian Countries'), emoji: '🏯', kind: 'map', map: 'asia-countries', hidden: true },
+  { id: 'map-americas', name: t('Countries of the Americas'), emoji: '🌎', kind: 'map', map: 'americas-countries', hidden: true },
+  { id: 'map-rivers', name: t('European Rivers'), emoji: '🌊', kind: 'map', map: 'europe-rivers' },
+  { id: 'path', name: t('Border Hop'), emoji: '🧭', kind: 'path' },
+  { id: 'path-europe', name: t('Border Hop: Europe'), emoji: '🧭', kind: 'path', hidden: true },
+  { id: 'path-africa', name: t('Border Hop: Africa'), emoji: '🐘', kind: 'path', hidden: true },
+  { id: 'path-asia', name: t('Border Hop: Asia'), emoji: '🐉', kind: 'path', hidden: true },
+  { id: 'path-americas', name: t('Border Hop: Americas'), emoji: '🦙', kind: 'path', hidden: true },
+  { id: 'path-world', name: t('Border Hop: World'), emoji: '🛤️', kind: 'path', hidden: true },
+  { id: 'chr-world', name: t('Chrono: World'), emoji: '⏳', kind: 'chrono', chrono: 'world' },
+  { id: 'chr-de', name: t('Chrono: Germany'), emoji: '🇩🇪', kind: 'chrono', chrono: 'de' },
+  { id: 'chr-us', name: t('Chrono: USA'), emoji: '🇺🇸', kind: 'chrono', chrono: 'us' },
+  { id: 'chr-uk', name: t('Chrono: UK'), emoji: '🇬🇧', kind: 'chrono', chrono: 'uk' },
+  { id: 'chr-es', name: t('Chrono: Spain'), emoji: '🇪🇸', kind: 'chrono', chrono: 'es' },
+  { id: 'chr-fr', name: t('Chrono: France'), emoji: '🇫🇷', kind: 'chrono', chrono: 'fr' },
+  // Themed timelines, used by themed arcade games
+  { id: 'chr-health', name: t('Chrono: Health'), emoji: '🩺', kind: 'chrono', chrono: 'health', hidden: true },
+  { id: 'chr-mint', name: t('Chrono: Science'), emoji: '🔬', kind: 'chrono', chrono: 'mint', hidden: true },
+  { id: 'chr-politics', name: t('Chrono: World politics'), emoji: '🏛️', kind: 'chrono', chrono: 'politics', hidden: true },
+  { id: 'chr-football', name: t('Chrono: Football'), emoji: '⚽', kind: 'chrono', chrono: 'football', hidden: true },
+  { id: 'chr-gaming', name: t('Chrono: Gaming'), emoji: '🎮', kind: 'chrono', chrono: 'gaming', hidden: true },
+  { id: 'chr-pop', name: t('Chrono: Pop culture'), emoji: '🎤', kind: 'chrono', chrono: 'pop', hidden: true },
+  { id: 'chr-sport', name: t('Chrono: Sports'), emoji: '🏅', kind: 'chrono', chrono: 'sport', hidden: true },
+  { id: 'chr-arts', name: t('Chrono: Art & Literature'), emoji: '🎨', kind: 'chrono', chrono: 'arts', hidden: true },
+  { id: 'chr-geography', name: t('Chrono: Explorers'), emoji: '🧭', kind: 'chrono', chrono: 'geography', hidden: true },
+  { id: 'cap-world', name: t('Capitals'), emoji: '🏛️', kind: 'capitals' },
+  { id: 'cap-europe', name: t('European Capitals'), emoji: '🗼', kind: 'capitals', region: 'Europe', hidden: true },
+  { id: 'cap-asia', name: t('Asian Capitals'), emoji: '🏮', kind: 'capitals', region: 'Asia', hidden: true },
+  { id: 'cap-africa', name: t('African Capitals'), emoji: '🌅', kind: 'capitals', region: 'Africa', hidden: true },
+  { id: 'cap-americas', name: t('Capitals of the Americas'), emoji: '🗽', kind: 'capitals', region: 'Americas', hidden: true },
+  { id: 'tr-history', name: t('History'), emoji: '📜', kind: 'trivia', trivia: 'history', color: '#c98a3c' },
+  { id: 'tr-health', name: t('Health'), emoji: '🩺', kind: 'trivia', trivia: 'health', color: '#e0567a' },
+  { id: 'tr-mint', name: t('Science'), emoji: '🔬', kind: 'trivia', trivia: 'mint', color: '#3fa7e0' },
+  { id: 'tr-politics', name: t('World politics'), emoji: '🏛️', kind: 'trivia', trivia: 'politics', color: '#6c7ae0' },
+  { id: 'tr-football', name: t('Euro football'), emoji: '⚽', kind: 'trivia', trivia: 'football', color: '#2fb36b' },
+  { id: 'tr-gaming', name: t('Gaming'), emoji: '🎮', kind: 'trivia', trivia: 'gaming', color: '#9b59e0' },
+  { id: 'tr-geography', name: t('Geography'), emoji: '🗺️', kind: 'trivia', trivia: 'geography', color: '#1fb5a8' },
+  { id: 'tr-pop', name: t('Pop culture'), emoji: '🎤', kind: 'trivia', trivia: 'pop', color: '#ff5fa2' },
+  { id: 'tr-sport', name: t('Sports'), emoji: '🏅', kind: 'trivia', trivia: 'sport', color: '#f08a24' },
+  { id: 'tr-arts', name: t('Art & Literature'), emoji: '🎨', kind: 'trivia', trivia: 'arts', color: '#d4a017' },
+  { id: 'tr-mix', name: t('Trivia Mix'), emoji: '🎲', kind: 'trivia', hidden: true },
+  // older categories, kept so old games still show; new rounds use the bank
+  { id: 'tr-general', name: t('General Knowledge'), emoji: '💡', kind: 'trivia', hidden: true },
+  { id: 'tr-science', name: t('Science'), emoji: '🔬', kind: 'trivia', trivia: 'mint', hidden: true },
+  { id: 'tr-film', name: t('Film & TV'), emoji: '🎬', kind: 'trivia', trivia: 'pop', hidden: true },
+  { id: 'tr-music', name: t('Music'), emoji: '🎵', kind: 'trivia', trivia: 'pop', hidden: true },
+  { id: 'tr-food', name: t('Food & Drink'), emoji: '🍕', kind: 'trivia', hidden: true },
+  { id: 'tr-society', name: t('Society & Culture'), emoji: '🎭', kind: 'trivia', trivia: 'politics', hidden: true },
 ];
 
 /** Categories players can choose. */
@@ -61,15 +82,22 @@ export const catById = (id: string) => CATEGORIES.find((c) => c.id === id)!;
 
 /** Groups for category pickers. */
 export const CATEGORY_GROUPS: { kind: CategoryKind; title: string }[] = [
-  { kind: 'map', title: '🗺️ Maps' },
-  { kind: 'path', title: '🧭 Border Hop' },
-  { kind: 'chrono', title: '⏳ Chrono order' },
-  { kind: 'capitals', title: '🏛️ Capitals' },
-  { kind: 'trivia', title: '💡 Trivia' },
+  { kind: 'map', title: t('🗺️ Maps') },
+  { kind: 'path', title: t('🧭 Border Hop') },
+  { kind: 'chrono', title: t('⏳ Chrono order') },
+  { kind: 'capitals', title: t('🏛️ Capitals') },
+  { kind: 'trivia', title: t('💡 Trivia') },
 ];
 
 export const LEVELS: Level[] = [1, 2, 3, 4, 5, 6];
-export const LEVEL_NAMES: Record<Level, string> = { 1: 'Bronze', 2: 'Silver', 3: 'Gold', 4: 'Platinum', 5: 'Diamond', 6: 'Champion' };
+export const LEVEL_NAMES: Record<Level, string> = {
+  1: t('Bronze'),
+  2: t('Silver'),
+  3: t('Gold'),
+  4: t('Platinum'),
+  5: t('Diamond'),
+  6: t('Champion'),
+};
 export const LEVEL_ICONS: Record<Level, string> = { 1: '🥉', 2: '🥈', 3: '🥇', 4: '💠', 5: '💎', 6: '👑' };
 
 export const ROUNDS_PER_MATCH = 3;
@@ -99,9 +127,9 @@ export interface Format {
   picks: number;
 }
 export const FORMATS: Format[] = [
-  { id: 'fair', label: 'Fair · 4 rounds', presets: 0, picks: 2 },
-  { id: 'short', label: 'Short · 3 rounds', presets: 1, picks: 1 },
-  { id: 'long', label: 'Long · 5 rounds', presets: 3, picks: 1 },
+  { id: 'fair', label: t('Fair · 4 rounds'), presets: 0, picks: 2 },
+  { id: 'short', label: t('Short · 3 rounds'), presets: 1, picks: 1 },
+  { id: 'long', label: t('Long · 5 rounds'), presets: 3, picks: 1 },
 ];
 export const roundsFor = (presets: number, picks = 1) => presets + 2 * picks;
 
@@ -123,5 +151,5 @@ export function levelForRound(setting: DifficultySetting, round: number, total =
 
 export function describeDifficulty(s: DifficultySetting): string {
   if (s.kind === 'fixed') return `${LEVEL_ICONS[s.level]} ${LEVEL_NAMES[s.level]}`;
-  return `Rising: ${LEVEL_NAMES[s.start as Level]} → ${LEVEL_NAMES[Math.min(6, s.start + 2) as Level]}`;
+  return t('Rising: {a} → {b}', { a: LEVEL_NAMES[s.start as Level], b: LEVEL_NAMES[Math.min(6, s.start + 2) as Level] });
 }

@@ -1,0 +1,196 @@
+# Science (set 2)
+1 How many sides does a pentagon have? | 5 | 4 | 6 | 8
+  Wie viele Seiten hat ein Fünfeck?
+  ¿Cuántos lados tiene un pentágono?
+1 What is 12 × 12? | 144 | 124 | 132 | 154
+  Wie viel ist 12 × 12?
+  ¿Cuánto es 12 × 12?
+1 What do we call animals that eat only plants? | Herbivores | Carnivores | Omnivores | Insectivores
+  Wie nennt man Tiere, die nur Pflanzen fressen? | Pflanzenfresser | Fleischfresser | Allesfresser | Insektenfresser
+  ¿Cómo se llaman los animales que solo comen plantas? | Herbívoros | Carnívoros | Omnívoros | Insectívoros
+1 Which planet is third from the Sun? | Earth | Venus | Mars | Mercury
+  Welcher Planet ist der dritte von der Sonne aus? | Erde | Venus | Mars | Merkur
+  ¿Qué planeta es el tercero desde el Sol? | La Tierra | Venus | Marte | Mercurio
+1 How many minutes are there in 3 hours? | 180 | 120 | 160 | 300
+  Wie viele Minuten haben 3 Stunden?
+  ¿Cuántos minutos hay en 3 horas?
+1 Which direction does a compass needle point to? | North | South | East | West
+  In welche Richtung zeigt eine Kompassnadel? | Norden | Süden | Osten | Westen
+  ¿Hacia dónde apunta la aguja de una brújula? | Al norte | Al sur | Al este | Al oeste
+1 What causes day and night? | Earth spinning on its axis | Earth orbiting the Sun | The Moon blocking the Sun | The Sun circling Earth
+  Wodurch entstehen Tag und Nacht? | Die Drehung der Erde um ihre Achse | Den Umlauf der Erde um die Sonne | Den Mond, der die Sonne verdeckt | Die Sonne, die um die Erde kreist
+  ¿Qué provoca el día y la noche? | La rotación de la Tierra sobre su eje | La órbita de la Tierra alrededor del Sol | La Luna que tapa el Sol | El Sol que gira alrededor de la Tierra
+1 What is a baby frog called? | Tadpole | Larva | Cub | Chick
+  Wie nennt man ein Froschbaby? | Kaulquappe | Larve | Junges | Küken
+  ¿Cómo se llama la cría de la rana? | Renacuajo | Larva | Cachorro | Polluelo
+1 How many centimetres are in a metre? | 100 | 10 | 1000 | 50
+  Wie viele Zentimeter hat ein Meter?
+  ¿Cuántos centímetros tiene un metro?
+1 What is the largest animal on Earth? | Blue whale | African elephant | Sperm whale | Giraffe
+  Welches ist das größte Tier der Erde? | Blauwal | Afrikanischer Elefant | Pottwal | Giraffe
+  ¿Cuál es el animal más grande de la Tierra? | Ballena azul | Elefante africano | Cachalote | Jirafa
+1 What happens when you hold two magnets' north poles together? | They push apart | They pull together | They stick tightly | They lose their magnetism
+  Was passiert, wenn man die Nordpole zweier Magnete zusammenhält? | Sie stoßen sich ab | Sie ziehen sich an | Sie kleben fest | Sie verlieren ihren Magnetismus
+  ¿Qué pasa si juntas los polos norte de dos imanes? | Se repelen | Se atraen | Se quedan pegados | Pierden su magnetismo
+1 In computing, what is a "bug"? | An error in a program | A tiny computer | A type of virus scanner | A fast processor
+  Was ist in der Informatik ein „Bug“? | Ein Fehler in einem Programm | Ein winziger Computer | Ein Virenscanner | Ein schneller Prozessor
+  En informática, ¿qué es un «bug»? | Un error en un programa | Un ordenador diminuto | Un antivirus | Un procesador rápido
+1 How long does Earth take to orbit the Sun? | About 365 days | About 30 days | 24 hours | About 100 days
+  Wie lange braucht die Erde für eine Runde um die Sonne? | Etwa 365 Tage | Etwa 30 Tage | 24 Stunden | Etwa 100 Tage
+  ¿Cuánto tarda la Tierra en dar la vuelta al Sol? | Unos 365 días | Unos 30 días | 24 horas | Unos 100 días
+1 What is 100 divided by 4? | 25 | 20 | 40 | 24
+  Wie viel ist 100 geteilt durch 4?
+  ¿Cuánto es 100 entre 4?
+1 What do fish use to breathe? | Gills | Lungs | Fins | Scales
+  Womit atmen Fische? | Kiemen | Lungen | Flossen | Schuppen
+  ¿Con qué respiran los peces? | Branquias | Pulmones | Aletas | Escamas
+1 What colour do you get by mixing blue and yellow paint? | Green | Purple | Orange | Brown
+  Welche Farbe entsteht, wenn man blaue und gelbe Farbe mischt? | Grün | Lila | Orange | Braun
+  ¿Qué color sale al mezclar pintura azul y amarilla? | Verde | Morado | Naranja | Marrón
+1 How many colours are in a rainbow, in the traditional count? | 7 | 5 | 6 | 9
+  Wie viele Farben hat ein Regenbogen nach klassischer Zählung?
+  ¿Cuántos colores tiene el arcoíris según la cuenta tradicional?
+1 Which instrument do astronomers use to look at distant stars? | Telescope | Microscope | Periscope | Stethoscope
+  Mit welchem Instrument betrachten Astronomen ferne Sterne? | Teleskop | Mikroskop | Periskop | Stethoskop
+  ¿Qué instrumento usan los astrónomos para mirar estrellas lejanas? | Telescopio | Microscopio | Periscopio | Estetoscopio
+1 Which shape has every point the same distance from its centre? | Circle | Square | Oval | Triangle
+  Bei welcher Form ist jeder Punkt gleich weit vom Mittelpunkt entfernt? | Kreis | Quadrat | Oval | Dreieck
+  ¿En qué figura todos los puntos están a la misma distancia del centro? | Círculo | Cuadrado | Óvalo | Triángulo
+1 What is it called when liquid water turns into vapour? | Evaporation | Condensation | Melting | Freezing
+  Wie nennt man es, wenn flüssiges Wasser zu Dampf wird? | Verdunstung | Kondensation | Schmelzen | Gefrieren
+  ¿Cómo se llama el paso del agua líquida a vapor? | Evaporación | Condensación | Fusión | Congelación
+1 How many legs does an insect have? | 6 | 8 | 4 | 10
+  Wie viele Beine hat ein Insekt?
+  ¿Cuántas patas tiene un insecto?
+1 What does a magnifying glass make things look? | Bigger | Smaller | Darker | Further away
+  Wie lässt eine Lupe Dinge aussehen? | Größer | Kleiner | Dunkler | Weiter entfernt
+  ¿Cómo hace ver las cosas una lupa? | Más grandes | Más pequeñas | Más oscuras | Más lejanas
+2 Which planet has a giant storm called the Great Red Spot? | Jupiter | Mars | Saturn | Neptune
+  Auf welchem Planeten tobt der riesige Sturm „Großer Roter Fleck“? | Jupiter | Mars | Saturn | Neptun
+  ¿Qué planeta tiene una tormenta gigante llamada la Gran Mancha Roja? | Júpiter | Marte | Saturno | Neptuno
+2 What do we call animals without a backbone? | Invertebrates | Vertebrates | Mammals | Amphibians
+  Wie nennt man Tiere ohne Wirbelsäule? | Wirbellose | Wirbeltiere | Säugetiere | Amphibien
+  ¿Cómo se llaman los animales sin columna vertebral? | Invertebrados | Vertebrados | Mamíferos | Anfibios
+2 What does USB stand for? | Universal Serial Bus | Universal System Bus | United Serial Bridge | Unified Storage Base
+  Wofür steht USB?
+  ¿Qué significa USB?
+2 What is the chemical symbol for silver? | Ag | Si | Sr | Al
+  Was ist das chemische Symbol für Silber?
+  ¿Cuál es el símbolo químico de la plata?
+2 Which is the hottest planet in our solar system? | Venus | Mercury | Mars | Jupiter
+  Welcher ist der heißeste Planet unseres Sonnensystems? | Venus | Merkur | Mars | Jupiter
+  ¿Cuál es el planeta más caliente del sistema solar? | Venus | Mercurio | Marte | Júpiter
+2 Which part of the cell is known as its "powerhouse"? | Mitochondria | Ribosome | Nucleus | Chloroplast
+  Welcher Zellbestandteil gilt als „Kraftwerk der Zelle“? | Mitochondrien | Ribosom | Zellkern | Chloroplast
+  ¿Qué parte de la célula se conoce como su «central energética»? | Mitocondrias | Ribosoma | Núcleo | Cloroplasto
+2 What is the unit of electric current? | Ampere | Volt | Watt | Ohm
+  Was ist die Einheit der elektrischen Stromstärke?
+  ¿Cuál es la unidad de la intensidad de corriente eléctrica? | Amperio | Voltio | Vatio | Ohmio
+2 What is 3 cubed (3³)? | 27 | 9 | 18 | 81
+  Wie viel ist 3 hoch 3 (3³)?
+  ¿Cuánto es 3 al cubo (3³)?
+2 How many degrees are there in a full circle? | 360 | 180 | 400 | 100
+  Wie viele Grad hat ein Vollkreis?
+  ¿Cuántos grados tiene una circunferencia completa?
+2 Which force slows down an object sliding across a surface? | Friction | Gravity | Inertia | Magnetism
+  Welche Kraft bremst einen Gegenstand, der über eine Fläche rutscht? | Reibung | Schwerkraft | Trägheit | Magnetismus
+  ¿Qué fuerza frena un objeto que se desliza sobre una superficie? | Rozamiento | Gravedad | Inercia | Magnetismo
+2 Which is the nearest large spiral galaxy to the Milky Way? | Andromeda | Triangulum | Sombrero | Whirlpool
+  Welche große Spiralgalaxie ist der Milchstraße am nächsten? | Andromeda | Dreiecksnebel | Sombrerogalaxie | Whirlpool-Galaxie
+  ¿Cuál es la gran galaxia espiral más cercana a la Vía Láctea? | Andrómeda | Triángulo | Sombrero | Remolino
+2 What does RAM stand for? | Random Access Memory | Read And Modify | Rapid Access Module | Remote Access Memory
+  Wofür steht RAM?
+  ¿Qué significa RAM?
+2 What does DNA stand for? | Deoxyribonucleic acid | Dinitrogen acid | Deoxyribose nitrate | Double nucleic acid
+  Wofür steht DNA (DNS)? | Desoxyribonukleinsäure | Distickstoffsäure | Desoxyribosenitrat | Doppelnukleinsäure
+  ¿Qué significa ADN? | Ácido desoxirribonucleico | Ácido dinitrogenado | Nitrato de desoxirribosa | Ácido nucleico doble
+2 What is the chemical formula of carbon dioxide? | CO₂ | CO | CH₄ | O₃
+  Wie lautet die chemische Formel von Kohlendioxid?
+  ¿Cuál es la fórmula química del dióxido de carbono?
+2 How many bits are in a byte? | 8 | 4 | 16 | 10
+  Wie viele Bits hat ein Byte?
+  ¿Cuántos bits tiene un byte?
+2 On which planet is the giant volcano Olympus Mons? | Mars | Venus | Jupiter | Mercury
+  Auf welchem Planeten liegt der Riesenvulkan Olympus Mons? | Mars | Venus | Jupiter | Merkur
+  ¿En qué planeta está el volcán gigante Olympus Mons? | Marte | Venus | Júpiter | Mercurio
+2 What comes next in the Fibonacci sequence 1, 1, 2, 3, 5, 8…? | 13 | 11 | 12 | 16
+  Wie geht die Fibonacci-Folge 1, 1, 2, 3, 5, 8… weiter?
+  ¿Qué número sigue en la sucesión de Fibonacci 1, 1, 2, 3, 5, 8…?
+2 What is a triangle with three equal sides called? | Equilateral | Isosceles | Scalene | Right-angled
+  Wie heißt ein Dreieck mit drei gleich langen Seiten? | Gleichseitig | Gleichschenklig | Ungleichseitig | Rechtwinklig
+  ¿Cómo se llama un triángulo con tres lados iguales? | Equilátero | Isósceles | Escaleno | Rectángulo
+2 Which company created the Windows operating system? | Microsoft | Apple | IBM | Google
+  Welches Unternehmen hat das Betriebssystem Windows entwickelt?
+  ¿Qué empresa creó el sistema operativo Windows?
+2 Which apes are the closest living relatives of humans? | Chimpanzees and bonobos | Gorillas | Orangutans | Gibbons
+  Welche Affen sind die nächsten lebenden Verwandten des Menschen? | Schimpansen und Bonobos | Gorillas | Orang-Utans | Gibbons
+  ¿Qué simios son los parientes vivos más cercanos del ser humano? | Chimpancés y bonobos | Gorilas | Orangutanes | Gibones
+2 How many hearts does an octopus have? | 3 | 1 | 2 | 8
+  Wie viele Herzen hat ein Oktopus?
+  ¿Cuántos corazones tiene un pulpo?
+2 Who proposed in 1543 that the Earth moves around the Sun? | Nicolaus Copernicus | Johannes Kepler | Ptolemy | Tycho Brahe
+  Wer vertrat 1543, dass sich die Erde um die Sonne bewegt? | Nikolaus Kopernikus | Johannes Kepler | Ptolemäus | Tycho Brahe
+  ¿Quién propuso en 1543 que la Tierra gira alrededor del Sol? | Nicolás Copérnico | Johannes Kepler | Ptolomeo | Tycho Brahe
+2 At what temperature does water boil in Fahrenheit, at sea level? | 212 °F | 100 °F | 180 °F | 32 °F
+  Bei wie viel Grad Fahrenheit kocht Wasser auf Meereshöhe?
+  ¿A cuántos grados Fahrenheit hierve el agua al nivel del mar?
+3 What is the chemical symbol for lead? | Pb | Le | Ld | Li
+  Was ist das chemische Symbol für Blei?
+  ¿Cuál es el símbolo químico del plomo?
+3 What is the atomic number of carbon? | 6 | 12 | 8 | 14
+  Welche Ordnungszahl hat Kohlenstoff?
+  ¿Cuál es el número atómico del carbono?
+3 Which particle in an atom has no electric charge? | Neutron | Proton | Electron | Positron
+  Welches Teilchen im Atom ist elektrisch neutral? | Neutron | Proton | Elektron | Positron
+  ¿Qué partícula del átomo no tiene carga eléctrica? | Neutrón | Protón | Electrón | Positrón
+3 Who discovered radioactivity in 1896? | Henri Becquerel | Marie Curie | Ernest Rutherford | Wilhelm Röntgen
+  Wer entdeckte 1896 die Radioaktivität?
+  ¿Quién descubrió la radiactividad en 1896?
+3 Who discovered X-rays in 1895? | Wilhelm Röntgen | Henri Becquerel | Heinrich Hertz | Max Planck
+  Wer entdeckte 1895 die X-Strahlen? | Wilhelm Conrad Röntgen | = | = | =
+  ¿Quién descubrió los rayos X en 1895?
+3 What is the value of Euler's number e, roughly? | 2.718 | 3.142 | 1.618 | 1.414
+  Wie groß ist die eulersche Zahl e ungefähr? | 2,718 | 3,142 | 1,618 | 1,414
+  ¿Cuánto vale aproximadamente el número e? | 2,718 | 3,142 | 1,618 | 1,414
+3 What is the golden ratio, roughly? | 1.618 | 2.718 | 1.414 | 1.732
+  Wie groß ist der Goldene Schnitt ungefähr? | 1,618 | 2,718 | 1,414 | 1,732
+  ¿Cuánto vale aproximadamente el número áureo? | 1,618 | 2,718 | 1,414 | 1,732
+3 Which planet has the shortest day in our solar system? | Jupiter | Mercury | Earth | Mars
+  Welcher Planet hat den kürzesten Tag im Sonnensystem? | Jupiter | Merkur | Erde | Mars
+  ¿Qué planeta tiene el día más corto del sistema solar? | Júpiter | Mercurio | La Tierra | Marte
+3 What is the SI unit of force? | Newton | Joule | Pascal | Watt
+  Was ist die SI-Einheit der Kraft?
+  ¿Cuál es la unidad de fuerza en el SI? | Newton | Julio | Pascal | Vatio
+3 Which is the most common element in Earth's crust? | Oxygen | Silicon | Iron | Aluminium
+  Welches Element ist in der Erdkruste am häufigsten? | Sauerstoff | Silizium | Eisen | Aluminium
+  ¿Cuál es el elemento más abundante en la corteza terrestre? | Oxígeno | Silicio | Hierro | Aluminio
+3 What does "HTTP" stand for? | HyperText Transfer Protocol | High Tech Transfer Program | HyperText Terminal Process | Host Transfer Text Protocol
+  Wofür steht „HTTP“?
+  ¿Qué significa «HTTP»?
+3 Which physicist formulated the uncertainty principle in 1927? | Werner Heisenberg | Niels Bohr | Max Planck | Albert Einstein
+  Welcher Physiker formulierte 1927 die Unschärferelation?
+  ¿Qué físico formuló el principio de incertidumbre en 1927?
+3 Which is the closest star system to the Sun? | Alpha Centauri | Sirius | Betelgeuse | Vega
+  Welches Sternsystem ist der Sonne am nächsten?
+  ¿Cuál es el sistema estelar más cercano al Sol? | Alfa Centauri | Sirio | Betelgeuse | Vega
+3 What is a polygon with 12 sides called? | Dodecagon | Decagon | Icosagon | Nonagon
+  Wie nennt man ein Vieleck mit 12 Seiten? | Zwölfeck | Zehneck | Zwanzigeck | Neuneck
+  ¿Cómo se llama un polígono de 12 lados? | Dodecágono | Decágono | Icoságono | Eneágono
+3 Which noble gas glows red-orange in classic advertising signs? | Neon | Argon | Xenon | Krypton
+  Welches Edelgas leuchtet in klassischen Leuchtreklamen rot-orange?
+  ¿Qué gas noble brilla en rojo anaranjado en los rótulos luminosos clásicos? | Neón | Argón | Xenón | Kriptón
+3 What is the base-10 logarithm of 1000? | 3 | 10 | 100 | 30
+  Wie groß ist der Zehnerlogarithmus von 1000?
+  ¿Cuál es el logaritmo en base 10 de 1000?
+3 Which physicist imagined a cat that is both alive and dead? | Erwin Schrödinger | Werner Heisenberg | Niels Bohr | Max Planck
+  Welcher Physiker dachte sich eine Katze aus, die zugleich lebendig und tot ist?
+  ¿Qué físico imaginó un gato que está vivo y muerto a la vez?
+3 Who proved Fermat's Last Theorem in the 1990s? | Andrew Wiles | Grigori Perelman | Terence Tao | Paul Erdős
+  Wer bewies in den 1990er-Jahren den Großen Fermatschen Satz?
+  ¿Quién demostró el último teorema de Fermat en los años noventa?
+3 What is the chemical symbol for tungsten? | W | Tu | Tg | Ts
+  Was ist das chemische Symbol für Wolfram?
+  ¿Cuál es el símbolo químico del wolframio?
+3 Which planet does Titan, a moon with a thick atmosphere, orbit? | Saturn | Jupiter | Uranus | Neptune
+  Um welchen Planeten kreist Titan, ein Mond mit dichter Atmosphäre? | Saturn | Jupiter | Uranus | Neptun
+  ¿Alrededor de qué planeta gira Titán, una luna con una atmósfera densa? | Saturno | Júpiter | Urano | Neptuno
