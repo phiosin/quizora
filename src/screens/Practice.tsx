@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CATEGORIES, LEVEL_NAMES, type CategoryKind } from '../lib/categories';
+import { CATEGORIES, CATEGORY_GROUPS, LEVEL_NAMES } from '../lib/categories';
 import { generateRound } from '../lib/generate';
 import { go } from '../lib/router';
 import type { Level, RoundSpec } from '../lib/types';
@@ -7,11 +7,7 @@ import RoundPlayer from '../rounds/RoundPlayer';
 import { Logo } from './Home';
 import { CategoryChip } from './NewMatch';
 
-const GROUPS: { kind: CategoryKind; title: string }[] = [
-  { kind: 'map', title: '🗺️ Maps' },
-  { kind: 'capitals', title: '🏛️ Capitals' },
-  { kind: 'trivia', title: '💡 Trivia' },
-];
+const GROUPS = CATEGORY_GROUPS;
 
 export default function Practice() {
   const [level, setLevel] = useState<Level>(1);

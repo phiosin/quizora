@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { backend } from '../lib/backend';
-import { CATEGORIES, catById, describeDifficulty, LEVEL_NAMES, levelForRound, roundsFor } from '../lib/categories';
+import { CATEGORIES, CATEGORY_GROUPS, catById, describeDifficulty, LEVEL_NAMES, levelForRound, roundsFor } from '../lib/categories';
 import { shareLink } from '../lib/codes';
 import { generateRound } from '../lib/generate';
 import { getProfile, rememberGame } from '../lib/profile';
@@ -13,6 +13,14 @@ import { cannotJoin } from '../lib/limits';
 import { Logo, NameCard } from './Home';
 import { matchStatus, total } from './matchStatus';
 import { CategoryChip } from './NewMatch';
+
+const TYPE_LABEL: Record<string, string> = {
+  'map-type': 'name it',
+  'map-locate': 'find it',
+  choice: 'quiz',
+  chrono: 'timeline',
+  path: 'route',
+};
 
 /** Seconds each player gets to pick a category. */
 const PICK_SECONDS = 20;
@@ -477,11 +485,7 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
           : `${g.guest_name}'s pick`
         : 'random';
 
-  const groups: { title: string; kind: string }[] = [
-    { title: '🗺️ Maps', kind: 'map' },
-    { title: '🏛️ Capitals', kind: 'capitals' },
-    { title: '❓ Trivia', kind: 'trivia' },
-  ];
+  const groups = CATEGORY_GROUPS;
 
   return (
     <Shell>
@@ -663,7 +667,7 @@ function Scoreboard({ g }: { g: GameRow }) {
                 <div>
                   <strong>{c.name}</strong>
                   <small>
-                    Round {i + 1} · {LEVEL_NAMES[r.level]} · {r.type === 'map-type' ? 'name it' : r.type === 'map-locate' ? 'find it' : 'quiz'}
+                    Round {i + 1} · {LEVEL_NAMES[r.level]} · {TYPE_LABEL[r.type]}
                   </small>
                 </div>
               </div>

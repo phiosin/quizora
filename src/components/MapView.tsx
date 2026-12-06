@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { MapData } from '../lib/types';
 
-export type ItemState = 'idle' | 'target' | 'found' | 'partial' | 'missed' | 'wrong' | 'hint';
+export type ItemState = 'idle' | 'target' | 'found' | 'partial' | 'missed' | 'wrong' | 'hint' | 'end';
 
 interface Props {
   map: MapData;
@@ -14,6 +14,8 @@ interface Props {
   tappable?: (id: string) => boolean;
   /** Zoom to these items when the map first shows. */
   focus?: string[];
+  /** Extra room around the focus items, as a share of their size. */
+  focusPad?: number;
 }
 
 const FILL: Record<ItemState, string> = {
@@ -24,8 +26,9 @@ const FILL: Record<ItemState, string> = {
   missed: 'var(--red)',
   wrong: 'var(--orange)',
   hint: 'var(--red)',
+  end: '#8b6dff',
 };
-const ORDER: ItemState[] = ['idle', 'found', 'partial', 'missed', 'target', 'wrong', 'hint'];
+const ORDER: ItemState[] = ['idle', 'found', 'partial', 'missed', 'target', 'wrong', 'hint', 'end'];
 
 interface View {
   k: number;
@@ -33,7 +36,7 @@ interface View {
   y: number;
 }
 
-export default function MapView({ map, states, showIdle = true, labels, onTap, tappable, focus }: Props) {
+export default function MapView({ map, states, showIdle = true, labels, onTap, tappable, focus, focusPad = 0.12 }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<View>({ k: 1, x: 0, y: 0 });
   const viewRef = useRef(view);
@@ -94,7 +97,7 @@ export default function MapView({ map, states, showIdle = true, labels, onTap, t
     }
     if (!isFinite(x0)) return;
     const { vw, vh } = visible();
-    const pad = 0.12;
+    const pad = focusPad;
     const bw = Math.max(x1 - x0, w * 0.08) * (1 + pad * 2),
       bh = Math.max(y1 - y0, h * 0.08) * (1 + pad * 2);
     const k = Math.min(8, Math.max(1, Math.min(vw / bw, vh / bh)));

@@ -25,7 +25,42 @@ export type RoundSpec =
       level: Level;
       questions: ChoiceQuestion[];
       perQuestion: number;
+    }
+  | {
+      /** Put events in chronological order. events[0] starts on the timeline. */
+      type: 'chrono';
+      category: string;
+      level: Level;
+      events: string[];
+      perCard: number;
+    }
+  | {
+      /** Connect two countries through neighbouring countries. */
+      type: 'path';
+      category: string;
+      level: Level;
+      map: string;
+      puzzles: PathPuzzle[];
+      timeLimit: number;
     };
+
+export interface PathPuzzle {
+  from: string;
+  to: string;
+  /** Guesses allowed (shortest route + spare). */
+  guesses: number;
+}
+
+export interface ChronoEvent {
+  id: string;
+  set: string;
+  year: number;
+  tier: 1 | 2 | 3;
+  title: string;
+  sub: string;
+  img: string | null;
+  approx?: boolean;
+}
 
 export interface RoundResult {
   /** 'ready' is only used under the "ready" key, before the veto phase. */
@@ -88,5 +123,7 @@ export interface MapData {
   items: MapItem[];
 }
 
-export type MapSpec = Extract<RoundSpec, { map: string }>;
+export type MapSpec = Extract<RoundSpec, { type: 'map-type' | 'map-locate' }>;
+export type ChronoSpec = Extract<RoundSpec, { type: 'chrono' }>;
+export type PathSpec = Extract<RoundSpec, { type: 'path' }>;
 export type ChoiceSpec = Extract<RoundSpec, { type: 'choice' }>;

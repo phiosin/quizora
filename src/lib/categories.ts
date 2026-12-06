@@ -1,6 +1,6 @@
 import type { DifficultySetting, Level } from './types';
 
-export type CategoryKind = 'map' | 'capitals' | 'trivia';
+export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia';
 
 export interface Category {
   id: string;
@@ -10,6 +10,7 @@ export interface Category {
   map?: string; // map file id
   region?: string; // capitals region filter
   trivia?: string; // the-trivia-api category slug
+  chrono?: string; // event set for chronology rounds
 }
 
 export const CATEGORIES: Category[] = [
@@ -20,6 +21,17 @@ export const CATEGORIES: Category[] = [
   { id: 'map-asia', name: 'Asian Countries', emoji: '🏯', kind: 'map', map: 'asia-countries' },
   { id: 'map-americas', name: 'Countries of the Americas', emoji: '🌎', kind: 'map', map: 'americas-countries' },
   { id: 'map-rivers', name: 'European Rivers', emoji: '🌊', kind: 'map', map: 'europe-rivers' },
+  { id: 'path-europe', name: 'Border Hop: Europe', emoji: '🧭', kind: 'path', map: 'europe-countries' },
+  { id: 'path-africa', name: 'Border Hop: Africa', emoji: '🐘', kind: 'path', map: 'africa-countries' },
+  { id: 'path-asia', name: 'Border Hop: Asia', emoji: '🐉', kind: 'path', map: 'asia-countries' },
+  { id: 'path-americas', name: 'Border Hop: Americas', emoji: '🦙', kind: 'path', map: 'americas-countries' },
+  { id: 'path-world', name: 'Border Hop: World', emoji: '🛤️', kind: 'path', map: 'world-countries' },
+  { id: 'chr-world', name: 'Chrono: World', emoji: '⏳', kind: 'chrono', chrono: 'world' },
+  { id: 'chr-de', name: 'Chrono: Germany', emoji: '🇩🇪', kind: 'chrono', chrono: 'de' },
+  { id: 'chr-us', name: 'Chrono: USA', emoji: '🇺🇸', kind: 'chrono', chrono: 'us' },
+  { id: 'chr-uk', name: 'Chrono: UK', emoji: '🇬🇧', kind: 'chrono', chrono: 'uk' },
+  { id: 'chr-es', name: 'Chrono: Spain', emoji: '🇪🇸', kind: 'chrono', chrono: 'es' },
+  { id: 'chr-fr', name: 'Chrono: France', emoji: '🇫🇷', kind: 'chrono', chrono: 'fr' },
   { id: 'cap-world', name: 'World Capitals', emoji: '🏛️', kind: 'capitals' },
   { id: 'cap-europe', name: 'European Capitals', emoji: '🗼', kind: 'capitals', region: 'Europe' },
   { id: 'cap-asia', name: 'Asian Capitals', emoji: '🏮', kind: 'capitals', region: 'Asia' },
@@ -38,6 +50,15 @@ export const CATEGORIES: Category[] = [
 ];
 
 export const catById = (id: string) => CATEGORIES.find((c) => c.id === id)!;
+
+/** Groups for category pickers. */
+export const CATEGORY_GROUPS: { kind: CategoryKind; title: string }[] = [
+  { kind: 'map', title: '🗺️ Maps' },
+  { kind: 'path', title: '🧭 Border Hop' },
+  { kind: 'chrono', title: '⏳ Chrono order' },
+  { kind: 'capitals', title: '🏛️ Capitals' },
+  { kind: 'trivia', title: '💡 Trivia' },
+];
 
 export const LEVEL_NAMES: Record<Level, string> = { 1: 'Easy', 2: 'Medium', 3: 'Hard', 4: 'Very hard' };
 
