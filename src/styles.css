@@ -2091,3 +2091,11 @@ input:focus {
   border: 1px solid rgba(230, 70, 90, 0.45);
   font-size: 0.9rem;
 }
+
+.map-exclave {
+  pointer-events: none;
+  stroke: rgba(255, 255, 255, 0.5);
+  stroke-width: 0.6;
+  stroke-dasharray: 2 1.5;
+  vector-effect: non-scaling-stroke;
+}

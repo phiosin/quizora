@@ -192,6 +192,13 @@ function countryMap({ id, title, topoData, keep, projection, extentGeo, easy }) 
   for (const f of itemFeats) {
     const c = countryOf(f);
     const it = item(path, f, { id: c.cca3.toLowerCase(), name: c.name.common, names: countryNames(c), aliases: aliasesOf(c) });
+    if (it && it.id === 'rus') {
+      // Kaliningrad, drawn separately so Border Hop can show it as "doesn't count"
+      const polys = f.geometry.type === 'MultiPolygon' ? f.geometry.coordinates : [f.geometry.coordinates];
+      const kgd = polys.filter((p) => p[0].every(([lon, lat]) => lon > 19 && lon < 23.5 && lat > 54 && lat < 56));
+      const ex = kgd.length && path({ type: 'Feature', geometry: { type: 'MultiPolygon', coordinates: kgd } });
+      if (ex) it.ex = ex;
+    }
     if (it) items.push({ ...it, _area: c.area });
   }
   assignTiers(items, easy, (x) => x._area);

@@ -136,6 +136,8 @@ export interface MapItem {
   d: string;
   c: [number, number];
   dot?: [number, number];
+  /** Exclave that doesn't count in Border Hop (Russia: Kaliningrad). */
+  ex?: string;
 }
 
 export interface MapData {

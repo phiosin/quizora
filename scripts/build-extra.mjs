@@ -19,6 +19,13 @@ const OUT = 'public/data';
 // ---------- borders: land neighbours by cca3 (lowercase, same ids as the maps) ----------
 const borders = {};
 for (const c of countries) borders[c.cca3.toLowerCase()] = (c.borders || []).map((b) => b.toLowerCase());
+// Border Hop: Kaliningrad doesn't count, so Russia doesn't border Poland or Lithuania
+const cut = (a, b) => {
+  borders[a] = borders[a].filter((x) => x !== b);
+  borders[b] = borders[b].filter((x) => x !== a);
+};
+cut('rus', 'pol');
+cut('rus', 'ltu');
 fs.writeFileSync(`${OUT}/borders.json`, JSON.stringify(borders));
 console.log('borders.json', Object.keys(borders).length);
 

@@ -293,6 +293,7 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
               focus={focus}
               focusPad={pz.blind ? 0.6 : 0.45}
               showIdle={!blindNow}
+              exclaves
             />
           )}
           {blindNow && <div className="path-blind-tag">{t('🌑 Blind map')}</div>}
@@ -307,6 +308,9 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
           )}
           {pz.avoid && (
             <div className="path-avoid">{emph(t('🚫 Not through {name}'), '{name}', <strong>{name(pz.avoid)}</strong>)}</div>
+          )}
+          {[pz.from, pz.to, pz.avoid, ...guesses].includes('rus') && (
+            <div className="muted small center">{t('ℹ️ Kaliningrad doesn’t count: Russia’s borders start at its main territory.')}</div>
           )}
           {pz.blind && !over && <div className="muted small center">{t('No outlines: only the start and the goal are shown. Find the way from memory!')}</div>}
           <div className="path-goal">

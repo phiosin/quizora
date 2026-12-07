@@ -17,6 +17,8 @@ interface Props {
   focus?: string[];
   /** Extra room around the focus items, as a share of their size. */
   focusPad?: number;
+  /** Grey out exclaves that don't count (Border Hop: Kaliningrad). */
+  exclaves?: boolean;
 }
 
 const FILL: Record<ItemState, string> = {
@@ -38,7 +40,7 @@ interface View {
   y: number;
 }
 
-export default function MapView({ map, states, showIdle = true, labels, onTap, tappable, focus, focusPad = 0.12 }: Props) {
+export default function MapView({ map, states, showIdle = true, labels, onTap, tappable, focus, focusPad = 0.12, exclaves }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<View>({ k: 1, x: 0, y: 0 });
   const viewRef = useRef(view);
@@ -232,6 +234,12 @@ export default function MapView({ map, states, showIdle = true, labels, onTap, t
         onPointerUp={onPointerUp}
         onPointerCancel={onPointerUp}
       >
+        <defs>
+          <pattern id="ex-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <rect width="3" height="3" fill="var(--map-land)" />
+            <line x1="0" y1="0" x2="0" y2="3" stroke="rgba(255,255,255,0.35)" strokeWidth="1.2" />
+          </pattern>
+        </defs>
         <rect width={w} height={h} fill="var(--map-sea)" />
         <g transform={`translate(${view.x} ${view.y}) scale(${view.k})`}>
           {showIdle && <path d={map.base} className="map-base" />}
@@ -269,6 +277,11 @@ export default function MapView({ map, states, showIdle = true, labels, onTap, t
               </g>
             );
           })}
+          {exclaves &&
+            showIdle &&
+            map.items
+              .filter((it) => it.ex)
+              .map((it) => <path key={`ex-${it.id}`} d={it.ex} fill="url(#ex-hatch)" className="map-exclave" />)}
           {labels &&
             map.items
               .filter((it) => labels[it.id])
