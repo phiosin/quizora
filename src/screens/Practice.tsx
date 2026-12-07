@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CATEGORY_GROUPS, LEVEL_NAMES, LEVELS, PICKABLE } from '../lib/categories';
+import { CATEGORIES, CATEGORY_GROUPS, LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { generateRound } from '../lib/generate';
 import { t } from '../lib/i18n';
 import { go } from '../lib/router';
@@ -7,6 +7,10 @@ import type { Level, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
 import { Logo } from './Home';
 import { CategoryChip } from './NewMatch';
+
+/** Everything pickable, plus the themed timelines and the quiz mix (hidden from duel offers). */
+const PRACTICE = CATEGORIES.filter((c) => !c.hidden || (c.kind === 'chrono' && !!c.chrono) || c.id === 'tr-mix');
+
 
 const GROUPS = CATEGORY_GROUPS;
 
@@ -78,7 +82,7 @@ export default function Practice() {
         <div key={gr.kind}>
           <h3 className="section-title">{gr.title}</h3>
           <div className="cat-grid">
-            {PICKABLE.filter((c) => c.kind === gr.kind).map((c) => (
+            {PRACTICE.filter((c) => c.kind === gr.kind).map((c) => (
               <CategoryChip key={c.id} id={c.id} onClick={() => start(c.id)} note={busy === c.id ? t('loading…') : undefined} />
             ))}
           </div>

@@ -25,8 +25,18 @@ export const loadTexts = (l = lang()) => get<Texts>(`data/trivia/${l}.json`);
 
 /** Difficulties per level: the first one is preferred, the second mixed in. */
 const DIFF: [number, number][] = [[1, 1], [1, 1], [1, 2], [2, 1], [2, 3], [3, 2], [3, 3]];
-/** Most questions from one theme in a mix. */
-const MAX_PER_THEME = 3;
+/** A mix is asked in blocks of one theme each: sizes per number of questions. */
+function blockSizes(count: number): number[] {
+  const sizes: number[] = [];
+  let left = count;
+  while (left > 0) {
+    // 3s and 2s, never a lonely 1
+    const s = left === 4 || left === 2 ? 2 : left === 3 || left === 5 ? 3 : Math.random() < 0.5 ? 2 : 3;
+    sizes.push(Math.min(s, left));
+    left -= s;
+  }
+  return sizes;
+}
 
 const shuffled = (n: number) => {
   const a = Array.from({ length: n }, (_, i) => i);
@@ -45,20 +55,23 @@ export async function pickTrivia(themes: string[], level: Level, count: number):
   if (pool.length < count) pool = meta.filter((m) => themes.includes(m[1]));
   // Fresh and right difficulty first; then cap each theme so a mix stays mixed
   const ranked = pickFresh(pool, pool.length, (m) => m[0], 'trivia', (m) => (m[2] === main ? 0 : 0.9));
-  const perTheme = new Map<string, number>();
-  const cap = themes.length > 1 ? MAX_PER_THEME : count;
-  const out: Meta[] = [];
-  for (const m of ranked) {
-    if (out.length >= count) break;
-    if ((perTheme.get(m[1]) ?? 0) >= cap) continue;
-    perTheme.set(m[1], (perTheme.get(m[1]) ?? 0) + 1);
-    out.push(m);
+  let out: Meta[] = [];
+  if (themes.length > 1) {
+    // Blocks: themes in the order their freshest question comes up, each with its best questions
+    const byTheme = new Map<string, Meta[]>();
+    for (const m of ranked) byTheme.set(m[1], [...(byTheme.get(m[1]) ?? []), m]);
+    const order = [...byTheme.keys()];
+    for (const size of blockSizes(count)) {
+      const th = order.find((x) => (byTheme.get(x)?.length ?? 0) >= size && !out.some((m) => m[1] === x));
+      if (!th) break;
+      out.push(...byTheme.get(th)!.slice(0, size));
+    }
   }
-  for (const m of ranked) if (out.length < count && !out.includes(m)) out.push(m);
-  return out.map(([id]) => {
+  if (out.length < count) out = ranked.slice(0, count);
+  return out.map(([id, th]) => {
     const t = texts[id];
     const order = shuffled(4);
-    return { text: t[0], options: order.map((k) => t[1 + k]), answer: order.indexOf(0), t: id, o: order };
+    return { text: t[0], options: order.map((k) => t[1 + k]), answer: order.indexOf(0), t: id, o: order, th };
   });
 }
 

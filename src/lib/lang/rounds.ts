@@ -188,6 +188,8 @@ export const de: Record<string, string> = {
   "🌑 Blind map": "🌑 Blindkarte",
   "No outlines: only the start and the goal are shown. Find the way from memory!": "Keine Umrisse: Nur Start und Ziel sind zu sehen. Finde den Weg aus dem Kopf!",
   "ℹ️ Kaliningrad doesn’t count: Russia’s borders start at its main territory.": "ℹ️ Kaliningrad zählt nicht: Russlands Grenzen beginnen beim Kernland.",
+  "{ok} of {n} right": "{ok} von {n} richtig",
+  "Up next": "Als Nächstes",
 };
 
 export const es: Record<string, string> = {
@@ -379,4 +381,6 @@ export const es: Record<string, string> = {
   "🌑 Blind map": "🌑 Mapa a ciegas",
   "No outlines: only the start and the goal are shown. Find the way from memory!": "Sin contornos: solo se ven la salida y la meta. ¡Encuentra el camino de memoria!",
   "ℹ️ Kaliningrad doesn’t count: Russia’s borders start at its main territory.": "ℹ️ Kaliningrado no cuenta: las fronteras de Rusia empiezan en su territorio principal.",
+  "{ok} of {n} right": "{ok} de {n} bien",
+  "Up next": "A continuación",
 };

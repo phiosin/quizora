@@ -2099,3 +2099,78 @@ input:focus {
   stroke-dasharray: 2 1.5;
   vector-effect: non-scaling-stroke;
 }
+
+/* ---------- Trivia theme blocks ---------- */
+.theme-pill {
+  background: color-mix(in srgb, var(--tc, #8b6dff) 30%, transparent);
+  border: 1px solid var(--tc, #8b6dff);
+  font-weight: 700;
+  animation: pill-pop 0.4s ease-out;
+}
+@keyframes pill-pop {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.segue {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: rgba(10, 8, 24, 0.82);
+  perspective: 900px;
+  animation: fade-in 0.2s ease-out;
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+}
+.segue-card {
+  position: relative;
+  width: min(78vw, 300px);
+  height: 260px;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.4, 0.2, 0.2, 1);
+}
+.segue-card.flipped {
+  transform: rotateY(180deg);
+}
+.segue-card.intro {
+  animation: segue-pop 0.45s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+@keyframes segue-pop {
+  from { transform: rotateY(180deg) scale(0.4); opacity: 0; }
+}
+.segue-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 22px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--tc, #8b6dff) 55%, #1d1838), #1d1838);
+  border: 2px solid var(--tc, #8b6dff);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+.segue-face.back {
+  transform: rotateY(180deg);
+}
+.segue-emoji {
+  font-size: 3.4rem;
+}
+.segue-name {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.segue-score {
+  opacity: 0.85;
+}
+.segue-up {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  opacity: 0.75;
+}

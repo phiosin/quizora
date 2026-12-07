@@ -1,6 +1,7 @@
 import { sfx } from '../lib/sound';
 import { t } from '../lib/i18n';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { CATEGORIES } from '../lib/categories';
 import type { RoundResult, RoundSpec } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
 
@@ -8,6 +9,51 @@ interface Props {
   spec: Extract<RoundSpec, { type: 'choice' }>;
   onEnd: (r: RoundResult) => void;
   onContinue: () => void;
+}
+
+/** Look of a trivia theme (emoji, name, colour). */
+const themeOf = (th?: string) => CATEGORIES.find((c) => c.kind === 'trivia' && c.trivia === th && !c.hidden);
+
+/** Between two theme blocks: the last block's result, then a flip to the next theme. */
+interface Segue {
+  prev?: { th: string; ok: number; n: number };
+  next: string;
+  flipped: boolean;
+}
+
+function SegueCard({ s, count, onSkip }: { s: Segue; count: number; onSkip: () => void }) {
+  const prev = s.prev && themeOf(s.prev.th);
+  const next = themeOf(s.next);
+  return (
+    <div className="segue" onClick={onSkip}>
+      <div className={`segue-card ${s.flipped ? 'flipped' : ''} ${s.prev ? '' : 'intro'}`}>
+        <div className="segue-face front" style={{ '--tc': prev?.color } as React.CSSProperties}>
+          {prev && s.prev && (
+            <>
+              <div className="segue-emoji">{prev.emoji}</div>
+              <div className="segue-name">{prev.name}</div>
+              <div className="segue-score">
+                {t('{ok} of {n} right', { ok: s.prev.ok, n: s.prev.n })}
+              </div>
+              <div className="dots">
+                {Array.from({ length: s.prev.n }, (_, k) => (
+                  <span key={k} className={k < s.prev!.ok ? 'dot-ok' : 'dot-bad'}>
+                    {k < s.prev!.ok ? '✓' : '✗'}
+                  </span>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+        <div className="segue-face back" style={{ '--tc': next?.color } as React.CSSProperties}>
+          <div className="segue-up">{t('Up next')}</div>
+          <div className="segue-emoji">{next?.emoji}</div>
+          <div className="segue-name">{next?.name}</div>
+          <div className="segue-score">{t(count === 1 ? '{n} question' : '{n} questions', { n: count })}</div>
+        </div>
+      </div>
+    </div>
+  );
 }
 
 /** Multiple choice: 50 points per right answer + up to 50 for speed. */
@@ -20,6 +66,24 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   const [timeUsed, setTimeUsed] = useState(0);
   const [result, setResult] = useState<RoundResult | null>(null);
   const q = qs[i];
+  // Mixed trivia comes in theme blocks, each introduced with a little card
+  const blocks = qs.length > 1 && !!q.th && qs.some((x) => x.th !== qs[0].th);
+  const blockLen = (from: number) => {
+    let n = 0;
+    while (from + n < qs.length && qs[from + n].th === qs[from].th) n++;
+    return n;
+  };
+  const [segue, setSegue] = useState<Segue | null>(blocks ? { next: qs[0].th!, flipped: true } : null);
+  useEffect(() => {
+    if (!segue) return;
+    if (!segue.flipped) {
+      const a = setTimeout(() => setSegue((s) => s && { ...s, flipped: true }), 1300);
+      return () => clearTimeout(a);
+    }
+    const b = setTimeout(() => setSegue(null), segue.prev ? 1300 : 1500);
+    return () => clearTimeout(b);
+  }, [segue]);
+  const theme = blocks ? themeOf(q.th) : undefined;
 
   const answer = (choice: number, leftNow: number) => {
     if (picked !== null || result) return;
@@ -48,13 +112,19 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         sfx.finish();
         onEnd(r);
       } else {
+        if (blocks && qs[i + 1].th !== q.th) {
+          let start = i;
+          while (start > 0 && qs[start - 1].th === q.th) start--;
+          const mine = newAnswers.slice(start, i + 1);
+          setSegue({ prev: { th: q.th!, ok: mine.filter(Boolean).length, n: mine.length }, next: qs[i + 1].th!, flipped: false });
+        }
         setI(i + 1);
         setPicked(null);
       }
     }, ok ? 700 : 1400);
   };
 
-  const left = useCountdown(spec.perQuestion, picked === null && !result, () => answer(-1, 0), i);
+  const left = useCountdown(spec.perQuestion, picked === null && !result && !segue, () => answer(-1, 0), i);
 
   if (result) {
     return (
@@ -80,7 +150,13 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
 
   return (
     <div className="round choice">
+      {segue && <SegueCard s={segue} count={blockLen(i)} onSkip={() => setSegue(segue.flipped ? null : { ...segue, flipped: true })} />}
       <div className="round-bar">
+        {theme && (
+          <span key={q.th} className="pill theme-pill" style={{ '--tc': theme.color } as React.CSSProperties}>
+            {theme.emoji} {theme.name}
+          </span>
+        )}
         <span className="pill">{t('Question {n}/{total}', { n: i + 1, total: qs.length })}</span>
         <span className="pill">{t('{n} pts', { n: score })}</span>
       </div>

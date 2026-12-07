@@ -14,6 +14,8 @@ export interface ChoiceQuestion {
   o?: number[];
   /** Capitals question: country id, reversed ("X is the capital of…"), option country ids. */
   cap?: { id: string; rev: boolean; opts: string[] };
+  /** Trivia theme (mixes are asked in blocks of 2–3 per theme). */
+  th?: string;
 }
 
 export type RoundSpec =
