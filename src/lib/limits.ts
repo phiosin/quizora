@@ -14,10 +14,12 @@ export const isOpenFor = (g: GameRow, me: string) => g.host_id === me && isOpen(
 /**
  * A duel with an opponent counts while it's being set up or you still have rounds to play.
  * Once you've played all your rounds it no longer counts, even if your opponent hasn't.
+ * Old-rules duels that never got rounds don't count either.
  */
 export function isActiveFor(g: GameRow, me: string): boolean {
   if (!g.guest_id || (g.host_id !== me && g.guest_id !== me)) return false;
-  if (!g.rounds) return true;
+  // An old-rules duel can't be played any more, so it doesn't block new ones
+  if (!g.rounds) return g.settings.presets !== undefined;
   return !matchStatus(g, me).myDone;
 }
 
