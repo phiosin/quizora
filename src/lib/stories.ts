@@ -1,4 +1,4 @@
-import { pick as pickLang } from './i18n';
+import { lang, pick as pickLang } from './i18n';
 import type { Level } from './types';
 
 /**
@@ -273,7 +273,7 @@ export const FUN_AVOID: Record<string, L[]> = {
     { en: "Not through {avoid}, though: his horse refuses to go there since the carrot incident.", de: "Aber nicht durch {avoid}: Seit dem Karotten-Vorfall weigert sich sein Pferd.", es: "Pero no por {avoid}: desde el incidente de la zanahoria, su caballo se niega a ir." },
   ],
   health: [
-    { en: "But {avoid} is off-limits: the drone is scared of the giant kites flying there!", de: "Aber {avoid} ist tabu: Die Drohne hat Angst vor den Riesendrachen dort!", es: "Pero {avoid} está prohibido: ¡al dron le dan miedo las cometas gigantes de allí!" },
+    { en: "But {avoid} is off-limits: the drone is scared of the giant kites flying there!", de: "Aber {avoid} ist tabu: Die Drohne hat Angst vor den Riesendrachen dort!", es: "Pero nada de pasar por {avoid}: ¡al dron le dan miedo las cometas gigantes de allí!" },
     { en: "But she avoids {avoid}: the hills there gave her blisters last time.", de: "Aber {avoid} meidet sie: Die Hügel dort haben ihr letztes Mal Blasen beschert.", es: "Pero evita {avoid}: la última vez sus cuestas le dieron ampollas." },
     { en: "Steer clear of {avoid}: there's a heatwave there and the cool box can't take it!", de: "Aber umfahr {avoid}: Dort ist Hitzewelle, und das hält die Kühlbox nicht aus!", es: "Pero esquiva {avoid}: hay una ola de calor allí y la nevera no lo aguanta." },
     { en: "But not through {avoid}: her bike chain fell off there three times already.", de: "Aber nicht durch {avoid}: Dort ist ihr schon dreimal die Fahrradkette abgesprungen.", es: "Pero no por {avoid}: allí se le ha salido la cadena de la bici tres veces." },
@@ -355,7 +355,85 @@ export function storyText(story: string | undefined, from: string, to: string, a
     const f = FUN[theme]?.[Number(n)] ?? FUN.mixed[0];
     text = pickLang(f);
     const why = avoid && FUN_AVOID[theme]?.[Number(n)];
-    if (why) text += ' ' + pickLang(why).split('{avoid}').join(avoid);
+    if (why) text += ' ' + pickLang(why);
   }
-  return text.split('{from}').join(from).split('{to}').join(to);
+  text = fillPlace(text, '{from}', from);
+  text = fillPlace(text, '{to}', to);
+  return avoid ? fillPlace(text, '{avoid}', avoid) : text;
+}
+
+// ---------------- Country names with an article ----------------
+// "durch den Sudan", "in der Schweiz", "through the Netherlands", "del Reino Unido"…
+
+type Forms = [nom: string, acc: string, dat: string];
+const DE_ARTICLE: Record<string, Forms> = {};
+for (const n of ['Sudan', 'Südsudan', 'Tschad', 'Irak', 'Iran', 'Jemen', 'Libanon', 'Kosovo', 'Niger', 'Senegal', 'Oman'])
+  DE_ARTICLE[n] = [`der ${n}`, `den ${n}`, `dem ${n}`];
+for (const n of ['Schweiz', 'Türkei', 'Ukraine', 'Slowakei', 'Mongolei', 'Elfenbeinküste', 'Vatikanstadt', 'Republik Kongo'])
+  DE_ARTICLE[n] = [`die ${n}`, `die ${n}`, `der ${n}`];
+for (const n of ['Zentralafrikanische Republik', 'Dominikanische Republik', 'Demokratische Republik Kongo'])
+  DE_ARTICLE[n] = [`die ${n}`, `die ${n}`, `der ${n.replace('ische ', 'ischen ')}`];
+DE_ARTICLE['Vereinigtes Königreich'] = ['das Vereinigte Königreich', 'das Vereinigte Königreich', 'dem Vereinigten Königreich'];
+DE_ARTICLE['Vereinigte Staaten'] = ['die Vereinigten Staaten', 'die Vereinigten Staaten', 'den Vereinigten Staaten'];
+DE_ARTICLE['Vereinigte Arabische Emirate'] = ['die Vereinigten Arabischen Emirate', 'die Vereinigten Arabischen Emirate', 'den Vereinigten Arabischen Emiraten'];
+for (const [n, dat] of [['Bahamas', 'Bahamas'], ['Komoren', 'Komoren'], ['Malediven', 'Malediven'], ['Niederlande', 'Niederlanden'], ['Philippinen', 'Philippinen'], ['Salomonen', 'Salomonen'], ['Seychellen', 'Seychellen']])
+  DE_ARTICLE[n] = [`die ${n}`, `die ${n}`, `den ${dat}`];
+
+const EN_THE = new Set(['United States', 'United Kingdom', 'Netherlands', 'Philippines', 'Bahamas', 'Maldives', 'Comoros', 'Seychelles', 'Solomon Islands', 'Central African Republic', 'Dominican Republic', 'Republic of the Congo', 'DR Congo', 'United Arab Emirates', 'Gambia']);
+const ES_ART: Record<string, string> = {
+  'Reino Unido': 'el', 'Líbano': 'el', 'Países Bajos': 'los', 'Emiratos Árabes Unidos': 'los', 'Islas Salomón': 'las',
+  'República Centroafricana': 'la', 'República Dominicana': 'la', 'República Democrática del Congo': 'la', 'República del Congo': 'la', 'República Checa': 'la', 'Ciudad del Vaticano': 'la',
+};
+
+const DE_ACC = new Set(['durch', 'über', 'für', 'um', 'gegen', 'meide', 'umfahr', 'umfahre', 'umgeh', 'umgehe']);
+const DE_DAT = new Set(['in', 'von', 'aus', 'mit', 'bei', 'zu', 'ab', 'vor']);
+const DE_NOM_NEXT = new Set(['ist', 'fällt', 'war', 'wird', 'bleibt', 'hat', 'liegt']);
+const DE_SHORT: Record<string, string> = { 'in dem': 'im', 'von dem': 'vom', 'zu dem': 'zum', 'zu der': 'zur', 'bei dem': 'beim' };
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+/** Puts a country name in place of `ph`, adding the article some names need in the current language. */
+export function fillPlace(text: string, ph: string, name: string): string {
+  const l = lang();
+  const de = l === 'de' && DE_ARTICLE[name];
+  const en = l === 'en' && EN_THE.has(name);
+  const es = l === 'es' && ES_ART[name];
+  if (!de && !en && !es) return text.split(ph).join(name);
+  let out = '';
+  let rest = text;
+  for (let i = rest.indexOf(ph); i >= 0; i = rest.indexOf(ph)) {
+    let before = rest.slice(0, i);
+    const after = rest.slice(i + ph.length);
+    const start = /(^|[.!?:]\s+)$/.test(out + before);
+    let put: string;
+    if (de) {
+      const m = before.match(/(\p{L}+)\s+$/u);
+      const prep = m?.[1] ?? '';
+      const low = prep.toLowerCase();
+      const next = after.match(/^\s+(\p{L}+)/u)?.[1] ?? '';
+      if (low === 'nach' || low === 'bis') {
+        // "nach Sudan" → "in den Sudan", "bis Sudan" → "bis in den Sudan"
+        before = before.slice(0, before.length - m![0].length) + (low === 'nach' ? (prep === 'Nach' ? 'In ' : 'in ') : prep + ' in ');
+        put = de[1];
+      } else if (DE_DAT.has(low)) {
+        const short = DE_SHORT[`${low} ${de[2].split(' ')[0]}`];
+        if (short) {
+          before = before.slice(0, before.length - m![0].length) + (prep === cap(low) ? cap(short) : short) + ' ';
+          put = de[2].split(' ').slice(1).join(' ');
+        } else put = de[2];
+      } else if (DE_ACC.has(low)) put = de[1];
+      else put = DE_NOM_NEXT.has(next) ? de[0] : de[1];
+    } else if (en) put = `the ${name}`;
+    else {
+      const art = es as string;
+      const m = before.match(/\b(de|a)\s+$/i);
+      if (art === 'el' && m) {
+        // de el → del, a el → al
+        before = before.slice(0, before.length - m[0].length) + (m[1].toLowerCase() === 'de' ? 'del ' : 'al ');
+        put = name;
+      } else put = `${art} ${name}`;
+    }
+    out += before + (start ? cap(put) : put);
+    rest = after;
+  }
+  return out + rest;
 }
