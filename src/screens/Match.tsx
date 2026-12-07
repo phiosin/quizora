@@ -757,13 +757,22 @@ function Scoreboard({ g }: { g: GameRow }) {
   );
 }
 
+/** Arcade veto value: "<category>|none" plus "~snd" when the player can play sound (music rounds). */
+const SND = '~snd';
+const splitVeto = (v: string | null) => ({ veto: v === null ? null : v.replace(SND, ''), sound: !!v?.endsWith(SND) });
+
 /** Arcade: both players strike one trivia category at the same time, then the rounds are built. */
 function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }) {
   const me = getProfile();
   const { role, opponent } = matchStatus(g, me.id);
-  const mine = role === 'host' ? g.host_veto : role === 'guest' ? g.guest_veto : null;
-  const theirs = role === 'host' ? g.guest_veto : g.host_veto;
+  const mineRaw = role === 'host' ? g.host_veto : role === 'guest' ? g.guest_veto : null;
+  const theirsRaw = role === 'host' ? g.guest_veto : g.host_veto;
+  const mine = splitVeto(mineRaw).veto;
+  const theirs = splitVeto(theirsRaw).veto;
   const [choice, setChoice] = useState<string | null>(null);
+  // Can I play sound right now? Music rounds only if both say yes; no answer counts as no
+  const [sound, setSound] = useState<boolean | null>(null);
+  const withSound = (v: string) => (sound ? v + SND : v);
   const [sending, setSending] = useState(false);
   const [genErr, setGenErr] = useState('');
   const both = g.host_veto !== null && g.guest_veto !== null;
@@ -787,13 +796,13 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
     () => {
       if (role === 'none') return;
       const other = role === 'host' ? 'guest' : 'host';
-      if (theirs === null) void send(other, 'none');
+      if (theirsRaw === null) void send(other, 'none');
     },
     'arcade-veto',
   );
   const myLeft = Math.max(0, Math.ceil(left - AWAY_GRACE));
   useEffect(() => {
-    if (mine === null && myLeft === 0 && role !== 'none') void send(role, choice ?? 'none');
+    if (mine === null && myLeft === 0 && role !== 'none') void send(role, withSound(choice ?? 'none'));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [myLeft === 0]);
   useEffect(() => {
@@ -806,8 +815,10 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
     let cancelled = false;
     const build = async () => {
       try {
-        const vetoed = [g.host_veto, g.guest_veto].filter((v): v is string => !!v && v !== 'none');
-        const rounds = await buildArcade(level, vetoed);
+        const h = splitVeto(g.host_veto);
+        const a = splitVeto(g.guest_veto);
+        const vetoed = [h.veto, a.veto].filter((v): v is string => !!v && v !== 'none');
+        const rounds = await buildArcade(level, vetoed, undefined, h.sound && a.sound);
         if (cancelled) return;
         await backend.setRounds(g.id, rounds);
         sfx.start();
@@ -839,6 +850,11 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
             {t('Your veto: {veto}.', { veto: label(mine) })}{' '}
             {t("{name}'s veto: {veto}.", { name: opponent ?? '', veto: label(theirs) })}
           </p>
+          <p className="muted small">
+            {splitVeto(g.host_veto).sound && splitVeto(g.guest_veto).sound
+              ? t('🔊 You can both play sound, so a music round is possible.')
+              : t('🔇 Not both of you can play sound: no music rounds.')}
+          </p>
           {genErr && (
             <>
               <p className="error">{genErr}</p>
@@ -864,9 +880,24 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
                   "One round is a trivia mix. Veto the topic you're worst at: no questions will come from it (for both of you).",
                 )}
               </p>
+              <div className="sound-row">
+                <span>{t('🎧 Can you play sound right now?')}</span>
+                <div className="seg">
+                  <button className={sound === true ? 'on' : ''} onClick={() => setSound(true)}>
+                    {t('🔊 Yes')}
+                  </button>
+                  <button className={sound === false ? 'on' : ''} onClick={() => setSound(false)}>
+                    {t('🔇 No')}
+                  </button>
+                </div>
+              </div>
               <VetoPicker value={choice} onChange={setChoice} disabled={sending} />
-              <button className="btn primary wide" disabled={sending} onClick={() => void send(role as 'host' | 'guest', choice ?? 'none')}>
-                {choice ? t('Veto {name}', { name: catById(choice).name }) : t('No veto')}
+              <button
+                className="btn primary wide"
+                disabled={sending || sound === null}
+                onClick={() => void send(role as 'host' | 'guest', withSound(choice ?? 'none'))}
+              >
+                {sound === null ? t('Answer the sound question first') : choice ? t('Veto {name}', { name: catById(choice).name }) : t('No veto')}
               </button>
             </>
           ) : (

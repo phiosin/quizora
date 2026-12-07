@@ -184,6 +184,12 @@ export const de: Record<string, string> = {
   'You already have {n} duels going. Finish or forfeit one first.':
     'Du hast schon {n} laufende Duelle. Beende oder gib zuerst eins auf.',
   'Code already in use': 'Code wird schon verwendet',
+  "🔊 You can both play sound, so a music round is possible.": "🔊 Ihr könnt beide Ton abspielen, also ist eine Musikrunde möglich.",
+  "🔇 Not both of you can play sound: no music rounds.": "🔇 Nicht ihr beide könnt Ton abspielen: keine Musikrunden.",
+  "🎧 Can you play sound right now?": "🎧 Kannst du gerade Ton abspielen?",
+  "🔊 Yes": "🔊 Ja",
+  "🔇 No": "🔇 Nein",
+  "Answer the sound question first": "Beantworte zuerst die Ton-Frage",
 };
 
 export const es: Record<string, string> = {
@@ -371,4 +377,10 @@ export const es: Record<string, string> = {
   'You already have {n} duels going. Finish or forfeit one first.':
     'Ya tienes {n} duelos en marcha. Termina o abandona uno primero.',
   'Code already in use': 'El código ya está en uso',
+  "🔊 You can both play sound, so a music round is possible.": "🔊 Los dos podéis poner sonido, así que puede haber una ronda de música.",
+  "🔇 Not both of you can play sound: no music rounds.": "🔇 No los dos podéis poner sonido: no habrá rondas de música.",
+  "🎧 Can you play sound right now?": "🎧 ¿Puedes poner sonido ahora?",
+  "🔊 Yes": "🔊 Sí",
+  "🔇 No": "🔇 No",
+  "Answer the sound question first": "Responde primero a la pregunta del sonido",
 };

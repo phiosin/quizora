@@ -2360,3 +2360,19 @@ input:focus {
 .why.bad {
   border-left-color: var(--red);
 }
+
+.sound-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 8px 0 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(139, 109, 255, 0.12);
+  font-weight: 700;
+}
+.sound-row .seg {
+  margin: 0;
+}
