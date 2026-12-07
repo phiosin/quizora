@@ -19,6 +19,8 @@ interface Props {
   focusPad?: number;
   /** Grey out exclaves that don't count (Border Hop: Kaliningrad). */
   exclaves?: boolean;
+  /** Draw only these items (e.g. fewer rivers). */
+  only?: Set<string>;
 }
 
 const FILL: Record<ItemState, string> = {
@@ -40,7 +42,7 @@ interface View {
   y: number;
 }
 
-export default function MapView({ map, states, showIdle = true, labels, onTap, tappable, focus, focusPad = 0.12, exclaves }: Props) {
+export default function MapView({ map, states, showIdle = true, labels, onTap, tappable, focus, focusPad = 0.12, exclaves, only }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<View>({ k: 1, x: 0, y: 0 });
   const viewRef = useRef(view);
@@ -216,9 +218,9 @@ export default function MapView({ map, states, showIdle = true, labels, onTap, t
   });
 
   const drawn = useMemo(() => {
-    const list = map.items.filter((it) => showIdle || states[it.id]);
+    const list = map.items.filter((it) => (showIdle || states[it.id]) && (!only || only.has(it.id)));
     return list.sort((a, b) => ORDER.indexOf(states[a.id] ?? 'idle') - ORDER.indexOf(states[b.id] ?? 'idle'));
-  }, [map, states, showIdle]);
+  }, [map, states, showIdle, only]);
 
   const unit = 1 / (pxPerUnit * view.k); // one screen pixel in map units
   const line = map.kind === 'line';

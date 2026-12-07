@@ -1,0 +1,271 @@
+[
+  {
+    "id": "pop-beatles-members",
+    "diff": 1,
+    "q": { "en": "Members of the Beatles", "de": "Mitglieder der Beatles", "es": "Miembros de los Beatles" },
+    "a": [
+      ["John Lennon", "John Lennon", "John Lennon", "John", "Lennon"],
+      ["Paul McCartney", "Paul McCartney", "Paul McCartney", "Paul", "McCartney"],
+      ["George Harrison", "George Harrison", "George Harrison", "George", "Harrison"],
+      ["Ringo Starr", "Ringo Starr", "Ringo Starr", "Ringo", "Starr"]
+    ]
+  },
+  {
+    "id": "pop-friends-main-characters",
+    "diff": 1,
+    "q": { "en": "Main characters in Friends", "de": "Hauptfiguren in Friends", "es": "Protagonistas de Friends" },
+    "a": [
+      ["Rachel", "Rachel", "Rachel", "Rachel Green"],
+      ["Ross", "Ross", "Ross", "Ross Geller"],
+      ["Monica", "Monica", "Monica", "Monica Geller"],
+      ["Chandler", "Chandler", "Chandler", "Chandler Bing"],
+      ["Joey", "Joey", "Joey", "Joey Tribbiani"],
+      ["Phoebe", "Phoebe", "Phoebe", "Phoebe Buffay"]
+    ]
+  },
+  {
+    "id": "pop-hogwarts-houses",
+    "diff": 1,
+    "q": { "en": "Houses of Hogwarts", "de": "Häuser von Hogwarts", "es": "Casas de Hogwarts" },
+    "a": [
+      ["Gryffindor", "Gryffindor", "Gryffindor"],
+      ["Hufflepuff", "Hufflepuff", "Hufflepuff"],
+      ["Ravenclaw", "Ravenclaw", "Ravenclaw"],
+      ["Slytherin", "Slytherin", "Slytherin"]
+    ]
+  },
+  {
+    "id": "pop-simpson-family",
+    "diff": 1,
+    "q": { "en": "Members of the Simpson family", "de": "Mitglieder der Familie Simpson", "es": "Miembros de la familia Simpson" },
+    "a": [
+      ["Homer", "Homer", "Homer", "Homer Simpson"],
+      ["Marge", "Marge", "Marge", "Marge Simpson"],
+      ["Bart", "Bart", "Bart", "Bart Simpson"],
+      ["Lisa", "Lisa", "Lisa", "Lisa Simpson"],
+      ["Maggie", "Maggie", "Maggie", "Maggie Simpson"],
+      ["Abe", "Abe", "Abe", "Grampa", "Grandpa", "Opa", "Abuelo", "Abraham", "Abe Simpson", "Abuelo Simpson"],
+      ["Mona", "Mona", "Mona", "Mona Simpson"]
+    ]
+  },
+  {
+    "id": "pop-ninja-turtles",
+    "diff": 1,
+    "q": { "en": "Teenage Mutant Ninja Turtles", "de": "Teenage Mutant Ninja Turtles", "es": "Tortugas Ninja" },
+    "a": [
+      ["Leonardo", "Leonardo", "Leonardo", "Leo"],
+      ["Michelangelo", "Michelangelo", "Miguel Ángel", "Mikey"],
+      ["Donatello", "Donatello", "Donatello", "Donnie"],
+      ["Raphael", "Raphael", "Rafael", "Raph"]
+    ]
+  },
+  {
+    "id": "pop-original-avengers",
+    "diff": 1,
+    "q": { "en": "Avengers in the first Avengers film (2012)", "de": "Avengers im ersten Avengers-Film (2012)", "es": "Vengadores de la primera película de Los Vengadores (2012)" },
+    "a": [
+      ["Iron Man", "Iron Man", "Iron Man", "Tony Stark"],
+      ["Captain America", "Captain America", "Capitán América", "Steve Rogers"],
+      ["Thor", "Thor", "Thor"],
+      ["Hulk", "Hulk", "Hulk", "Bruce Banner"],
+      ["Black Widow", "Black Widow", "Viuda Negra", "Natasha Romanoff", "Natasha"],
+      ["Hawkeye", "Hawkeye", "Ojo de Halcón", "Clint Barton"]
+    ]
+  },
+  {
+    "id": "pop-seven-dwarfs",
+    "diff": 1,
+    "q": { "en": "Seven dwarfs in Disney's Snow White", "de": "Die sieben Zwerge in Disneys Schneewittchen", "es": "Los siete enanitos de Blancanieves de Disney" },
+    "a": [
+      ["Doc", "Chef", "Sabio", "Doc"],
+      ["Grumpy", "Brummbär", "Gruñón"],
+      ["Happy", "Happy", "Feliz"],
+      ["Sleepy", "Schlafmütz", "Dormilón"],
+      ["Bashful", "Pimpel", "Tímido"],
+      ["Sneezy", "Hatschi", "Mocoso", "Estornudo"],
+      ["Dopey", "Seppl", "Mudito", "Tontín"]
+    ]
+  },
+  {
+    "id": "pop-harry-potter-books",
+    "diff": 2,
+    "q": { "en": "Harry Potter books", "de": "Harry-Potter-Bücher", "es": "Libros de Harry Potter" },
+    "a": [
+      ["Harry Potter and the Philosopher's Stone", "Harry Potter und der Stein der Weisen", "Harry Potter y la piedra filosofal", "Philosopher's Stone", "Sorcerer's Stone", "Harry Potter and the Sorcerer's Stone", "Stein der Weisen", "Piedra filosofal", "La piedra filosofal"],
+      ["Harry Potter and the Chamber of Secrets", "Harry Potter und die Kammer des Schreckens", "Harry Potter y la cámara secreta", "Chamber of Secrets", "Kammer des Schreckens", "Cámara secreta", "La cámara secreta"],
+      ["Harry Potter and the Prisoner of Azkaban", "Harry Potter und der Gefangene von Askaban", "Harry Potter y el prisionero de Azkaban", "Prisoner of Azkaban", "Gefangene von Askaban", "Der Gefangene von Askaban", "Prisionero de Azkaban", "El prisionero de Azkaban"],
+      ["Harry Potter and the Goblet of Fire", "Harry Potter und der Feuerkelch", "Harry Potter y el cáliz de fuego", "Goblet of Fire", "Feuerkelch", "Der Feuerkelch", "Cáliz de fuego", "El cáliz de fuego"],
+      ["Harry Potter and the Order of the Phoenix", "Harry Potter und der Orden des Phönix", "Harry Potter y la Orden del Fénix", "Order of the Phoenix", "Orden des Phönix", "Der Orden des Phönix", "Orden del Fénix", "La Orden del Fénix"],
+      ["Harry Potter and the Half-Blood Prince", "Harry Potter und der Halbblutprinz", "Harry Potter y el misterio del príncipe", "Half-Blood Prince", "Halbblutprinz", "Der Halbblutprinz", "El misterio del príncipe", "Harry Potter y el príncipe mestizo", "El príncipe mestizo"],
+      ["Harry Potter and the Deathly Hallows", "Harry Potter und die Heiligtümer des Todes", "Harry Potter y las reliquias de la Muerte", "Deathly Hallows", "Heiligtümer des Todes", "Die Heiligtümer des Todes", "Reliquias de la Muerte", "Las reliquias de la Muerte"]
+    ]
+  },
+  {
+    "id": "pop-spice-girls",
+    "diff": 2,
+    "q": { "en": "Spice Girls (nickname or real name)", "de": "Spice Girls (Spitzname oder echter Name)", "es": "Spice Girls (apodo o nombre real)" },
+    "a": [
+      ["Scary Spice", "Scary Spice", "Scary Spice", "Scary", "Mel B", "Melanie Brown"],
+      ["Sporty Spice", "Sporty Spice", "Sporty Spice", "Sporty", "Mel C", "Melanie Chisholm"],
+      ["Baby Spice", "Baby Spice", "Baby Spice", "Baby", "Emma Bunton", "Emma"],
+      ["Ginger Spice", "Ginger Spice", "Ginger Spice", "Ginger", "Geri Halliwell", "Geri", "Geri Horner"],
+      ["Posh Spice", "Posh Spice", "Posh Spice", "Posh", "Victoria Beckham", "Victoria Adams", "Victoria"]
+    ]
+  },
+  {
+    "id": "pop-abba-members",
+    "diff": 2,
+    "q": { "en": "Members of ABBA", "de": "Mitglieder von ABBA", "es": "Miembros de ABBA" },
+    "a": [
+      ["Agnetha Fältskog", "Agnetha Fältskog", "Agnetha Fältskog", "Agnetha", "Fältskog"],
+      ["Björn Ulvaeus", "Björn Ulvaeus", "Björn Ulvaeus", "Björn", "Bjorn", "Ulvaeus"],
+      ["Benny Andersson", "Benny Andersson", "Benny Andersson", "Benny", "Andersson"],
+      ["Anni-Frid Lyngstad", "Anni-Frid Lyngstad", "Anni-Frid Lyngstad", "Frida", "Anni-Frid", "Lyngstad"]
+    ]
+  },
+  {
+    "id": "pop-star-wars-saga",
+    "diff": 2,
+    "q": { "en": "Films of the Star Wars Skywalker saga (Episodes I–IX)", "de": "Filme der Star-Wars-Skywalker-Saga (Episoden I–IX)", "es": "Películas de la saga Skywalker de Star Wars (Episodios I–IX)" },
+    "a": [
+      ["The Phantom Menace", "Die dunkle Bedrohung", "La amenaza fantasma", "Episode I", "Episode 1", "Episodio I"],
+      ["Attack of the Clones", "Angriff der Klonkrieger", "El ataque de los clones", "Episode II", "Episode 2", "Episodio II"],
+      ["Revenge of the Sith", "Die Rache der Sith", "La venganza de los Sith", "Episode III", "Episode 3", "Episodio III"],
+      ["A New Hope", "Eine neue Hoffnung", "Una nueva esperanza", "Episode IV", "Episode 4", "Episodio IV", "Krieg der Sterne"],
+      ["The Empire Strikes Back", "Das Imperium schlägt zurück", "El imperio contraataca", "Episode V", "Episode 5", "Episodio V"],
+      ["Return of the Jedi", "Die Rückkehr der Jedi-Ritter", "El retorno del Jedi", "Episode VI", "Episode 6", "Episodio VI", "Die Rückkehr der Jedi"],
+      ["The Force Awakens", "Das Erwachen der Macht", "El despertar de la Fuerza", "Episode VII", "Episode 7", "Episodio VII"],
+      ["The Last Jedi", "Die letzten Jedi", "Los últimos Jedi", "Episode VIII", "Episode 8", "Episodio VIII"],
+      ["The Rise of Skywalker", "Der Aufstieg Skywalkers", "El ascenso de Skywalker", "Episode IX", "Episode 9", "Episodio IX"]
+    ]
+  },
+  {
+    "id": "pop-fellowship-of-the-ring",
+    "diff": 2,
+    "q": { "en": "Members of the Fellowship of the Ring", "de": "Mitglieder der Gefährten (Herr der Ringe)", "es": "Miembros de la Comunidad del Anillo" },
+    "a": [
+      ["Frodo", "Frodo", "Frodo", "Frodo Baggins", "Frodo Beutlin", "Frodo Bolsón"],
+      ["Sam", "Sam", "Sam", "Samwise", "Samweis", "Samsagaz", "Samwise Gamgee", "Samweis Gamdschie"],
+      ["Merry", "Merry", "Merry", "Meriadoc"],
+      ["Pippin", "Pippin", "Pippin", "Peregrin"],
+      ["Gandalf", "Gandalf", "Gandalf"],
+      ["Aragorn", "Aragorn", "Aragorn", "Strider", "Streicher", "Trancos"],
+      ["Legolas", "Legolas", "Legolas"],
+      ["Gimli", "Gimli", "Gimli"],
+      ["Boromir", "Boromir", "Boromir"]
+    ]
+  },
+  {
+    "id": "pop-scooby-doo-gang",
+    "diff": 2,
+    "q": { "en": "Members of the Scooby-Doo gang", "de": "Mitglieder der Scooby-Doo-Bande", "es": "Miembros de la pandilla de Scooby-Doo" },
+    "a": [
+      ["Scooby-Doo", "Scooby-Doo", "Scooby-Doo", "Scooby"],
+      ["Shaggy", "Shaggy", "Shaggy", "Norville Rogers"],
+      ["Fred", "Fred", "Fred", "Fred Jones"],
+      ["Daphne", "Daphne", "Daphne", "Daphne Blake"],
+      ["Velma", "Velma", "Vilma", "Velma Dinkley", "Vilma Dinkley"]
+    ]
+  },
+  {
+    "id": "pop-winnie-the-pooh-friends",
+    "diff": 2,
+    "q": { "en": "Characters in Winnie-the-Pooh's Hundred Acre Wood", "de": "Figuren aus dem Hundertmorgenwald von Winnie Puuh", "es": "Personajes del Bosque de los Cien Acres de Winnie the Pooh" },
+    "a": [
+      ["Winnie-the-Pooh", "Winnie Puuh", "Winnie the Pooh", "Pooh", "Puuh"],
+      ["Piglet", "Ferkel", "Piglet", "Puerquito"],
+      ["Tigger", "Tigger", "Tigger"],
+      ["Eeyore", "I-Aah", "Igor", "Iaah"],
+      ["Rabbit", "Rabbit", "Conejo", "Kaninchen"],
+      ["Owl", "Eule", "Búho", "Owl"],
+      ["Kanga", "Känga", "Cangu", "Kanga"],
+      ["Roo", "Ruh", "Rito", "Roo"],
+      ["Christopher Robin", "Christopher Robin", "Christopher Robin"]
+    ]
+  },
+  {
+    "id": "pop-james-bond-actors",
+    "diff": 3,
+    "q": { "en": "Actors who played James Bond in the official films", "de": "Darsteller von James Bond in den offiziellen Filmen", "es": "Actores que interpretaron a James Bond en las películas oficiales" },
+    "a": [
+      ["Sean Connery", "Sean Connery", "Sean Connery", "Connery"],
+      ["George Lazenby", "George Lazenby", "George Lazenby", "Lazenby"],
+      ["Roger Moore", "Roger Moore", "Roger Moore", "Moore"],
+      ["Timothy Dalton", "Timothy Dalton", "Timothy Dalton", "Dalton"],
+      ["Pierce Brosnan", "Pierce Brosnan", "Pierce Brosnan", "Brosnan"],
+      ["Daniel Craig", "Daniel Craig", "Daniel Craig", "Craig"]
+    ]
+  },
+  {
+    "id": "pop-pixar-films",
+    "diff": 3,
+    "q": { "en": "Pixar feature films", "de": "Pixar-Kinofilme", "es": "Largometrajes de Pixar" },
+    "a": [
+      ["Toy Story", "Toy Story", "Toy Story"],
+      ["A Bug's Life", "Das große Krabbeln", "Bichos", "Bichos: una aventura en miniatura"],
+      ["Toy Story 2", "Toy Story 2", "Toy Story 2"],
+      ["Monsters, Inc.", "Die Monster AG", "Monstruos, S.A.", "Monsters Inc", "Monster AG", "Monstruos SA"],
+      ["Finding Nemo", "Findet Nemo", "Buscando a Nemo"],
+      ["The Incredibles", "Die Unglaublichen", "Los Increíbles", "Incredibles", "Unglaublichen"],
+      ["Cars", "Cars", "Cars"],
+      ["Ratatouille", "Ratatouille", "Ratatouille"],
+      ["WALL-E", "WALL·E", "WALL-E", "Wall-E", "Walle"],
+      ["Up", "Oben", "Up"],
+      ["Toy Story 3", "Toy Story 3", "Toy Story 3"],
+      ["Cars 2", "Cars 2", "Cars 2"],
+      ["Brave", "Merida – Legende der Highlands", "Brave", "Merida", "Valiente", "Indomable"],
+      ["Monsters University", "Die Monster Uni", "Monstruos University", "Monster Uni"],
+      ["Inside Out", "Alles steht Kopf", "Del revés", "Intensa-Mente", "Intensamente"],
+      ["The Good Dinosaur", "Arlo & Spot", "El viaje de Arlo", "Un gran dinosaurio", "Good Dinosaur", "Arlo und Spot"],
+      ["Finding Dory", "Findet Dorie", "Buscando a Dory"],
+      ["Cars 3", "Cars 3", "Cars 3"],
+      ["Coco", "Coco – Lebendiger als das Leben!", "Coco"],
+      ["Incredibles 2", "Die Unglaublichen 2", "Los Increíbles 2"],
+      ["Toy Story 4", "A Toy Story: Alles hört auf kein Kommando", "Toy Story 4"],
+      ["Onward", "Onward: Keine halben Sachen", "Onward", "Unidos"],
+      ["Soul", "Soul", "Soul"],
+      ["Luca", "Luca", "Luca"],
+      ["Turning Red", "Rot", "Red"],
+      ["Lightyear", "Lightyear", "Lightyear"],
+      ["Elemental", "Elemental", "Elemental"],
+      ["Inside Out 2", "Alles steht Kopf 2", "Del revés 2", "Intensa-Mente 2", "Intensamente 2"],
+      ["Elio", "Elio", "Elio"]
+    ]
+  },
+  {
+    "id": "pop-miyazaki-films",
+    "diff": 3,
+    "q": { "en": "Feature films directed by Hayao Miyazaki", "de": "Spielfilme von Hayao Miyazaki", "es": "Largometrajes dirigidos por Hayao Miyazaki" },
+    "a": [
+      ["The Castle of Cagliostro", "Das Schloss des Cagliostro", "El castillo de Cagliostro", "Lupin III: The Castle of Cagliostro", "Castle of Cagliostro"],
+      ["Nausicaä of the Valley of the Wind", "Nausicaä aus dem Tal der Winde", "Nausicaä del Valle del Viento", "Nausicaä", "Nausicaa"],
+      ["Castle in the Sky", "Das Schloss im Himmel", "El castillo en el cielo", "Laputa", "Laputa: Castle in the Sky", "Laputa: el castillo en el cielo"],
+      ["My Neighbor Totoro", "Mein Nachbar Totoro", "Mi vecino Totoro", "Totoro"],
+      ["Kiki's Delivery Service", "Kikis kleiner Lieferservice", "Nicky, la aprendiz de bruja", "Kiki: entregas a domicilio", "Kiki"],
+      ["Porco Rosso", "Porco Rosso", "Porco Rosso"],
+      ["Princess Mononoke", "Prinzessin Mononoke", "La princesa Mononoke", "Mononoke"],
+      ["Spirited Away", "Chihiros Reise ins Zauberland", "El viaje de Chihiro", "Chihiro"],
+      ["Howl's Moving Castle", "Das wandelnde Schloss", "El castillo ambulante", "Howl"],
+      ["Ponyo", "Ponyo – Das große Abenteuer am Meer", "Ponyo en el acantilado", "Ponyo on the Cliff by the Sea"],
+      ["The Wind Rises", "Wie der Wind sich hebt", "El viento se levanta", "Wind Rises"],
+      ["The Boy and the Heron", "Der Junge und der Reiher", "El chico y la garza", "Boy and the Heron"]
+    ]
+  },
+  {
+    "id": "pop-michael-jackson-albums",
+    "diff": 3,
+    "q": { "en": "Michael Jackson solo studio albums", "de": "Solo-Studioalben von Michael Jackson", "es": "Álbumes de estudio en solitario de Michael Jackson" },
+    "a": [
+      ["Got to Be There", "Got to Be There", "Got to Be There"],
+      ["Ben", "Ben", "Ben"],
+      ["Music & Me", "Music & Me", "Music & Me", "Music and Me"],
+      ["Forever, Michael", "Forever, Michael", "Forever, Michael", "Forever Michael"],
+      ["Off the Wall", "Off the Wall", "Off the Wall"],
+      ["Thriller", "Thriller", "Thriller"],
+      ["Bad", "Bad", "Bad"],
+      ["Dangerous", "Dangerous", "Dangerous"],
+      ["HIStory", "HIStory", "HIStory", "History"],
+      ["Invincible", "Invincible", "Invincible"]
+    ]
+  }
+]

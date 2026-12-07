@@ -9,7 +9,7 @@ import { Logo } from './Home';
 import { CategoryChip } from './NewMatch';
 
 /** Everything pickable, plus the themed timelines and the quiz mix (hidden from duel offers). */
-const PRACTICE = CATEGORIES.filter((c) => !c.hidden || (c.kind === 'chrono' && !!c.chrono) || c.id === 'tr-mix');
+const PRACTICE = CATEGORIES.filter((c) => !c.hidden || (c.kind === 'chrono' && !!c.chrono) || c.id === 'tr-mix' || c.kind === 'cascade');
 
 
 const GROUPS = CATEGORY_GROUPS;

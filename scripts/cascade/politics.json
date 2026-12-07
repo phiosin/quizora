@@ -1,0 +1,288 @@
+[
+  {
+    "id": "politics-unsc-permanent",
+    "diff": 1,
+    "q": { "en": "Permanent members of the UN Security Council", "de": "Ständige Mitglieder des UN-Sicherheitsrats", "es": "Miembros permanentes del Consejo de Seguridad de la ONU" },
+    "a": [
+      ["United States", "Vereinigte Staaten", "Estados Unidos", "USA", "US", "America", "Amerika", "EEUU"],
+      ["United Kingdom", "Vereinigtes Königreich", "Reino Unido", "UK", "Great Britain", "Britain", "Großbritannien", "Gran Bretaña"],
+      ["France", "Frankreich", "Francia"],
+      ["Russia", "Russland", "Rusia"],
+      ["China", "China", "China"]
+    ]
+  },
+  {
+    "id": "politics-g7",
+    "diff": 1,
+    "q": { "en": "G7 countries", "de": "G7-Staaten", "es": "Países del G7" },
+    "a": [
+      ["United States", "Vereinigte Staaten", "Estados Unidos", "USA", "US", "America", "Amerika", "EEUU"],
+      ["United Kingdom", "Vereinigtes Königreich", "Reino Unido", "UK", "Great Britain", "Britain", "Großbritannien", "Gran Bretaña"],
+      ["France", "Frankreich", "Francia"],
+      ["Germany", "Deutschland", "Alemania"],
+      ["Italy", "Italien", "Italia"],
+      ["Japan", "Japan", "Japón"],
+      ["Canada", "Kanada", "Canadá"]
+    ]
+  },
+  {
+    "id": "politics-baltic-states",
+    "diff": 1,
+    "q": { "en": "Baltic states", "de": "Baltische Staaten", "es": "Países bálticos" },
+    "a": [
+      ["Estonia", "Estland", "Estonia"],
+      ["Latvia", "Lettland", "Letonia"],
+      ["Lithuania", "Litauen", "Lituania"]
+    ]
+  },
+  {
+    "id": "politics-nordic-countries",
+    "diff": 1,
+    "q": { "en": "Sovereign Nordic countries", "de": "Souveräne nordische Staaten", "es": "Países nórdicos soberanos" },
+    "a": [
+      ["Denmark", "Dänemark", "Dinamarca"],
+      ["Norway", "Norwegen", "Noruega"],
+      ["Sweden", "Schweden", "Suecia"],
+      ["Finland", "Finnland", "Finlandia"],
+      ["Iceland", "Island", "Islandia"]
+    ]
+  },
+  {
+    "id": "politics-mount-rushmore",
+    "diff": 1,
+    "q": { "en": "US presidents on Mount Rushmore", "de": "US-Präsidenten am Mount Rushmore", "es": "Presidentes de EE. UU. en el monte Rushmore" },
+    "a": [
+      ["Washington", "Washington", "Washington", "George Washington"],
+      ["Jefferson", "Jefferson", "Jefferson", "Thomas Jefferson"],
+      ["Roosevelt", "Roosevelt", "Roosevelt", "Theodore Roosevelt", "Teddy Roosevelt"],
+      ["Lincoln", "Lincoln", "Lincoln", "Abraham Lincoln"]
+    ]
+  },
+  {
+    "id": "politics-uk-countries",
+    "diff": 1,
+    "q": { "en": "Countries of the United Kingdom", "de": "Landesteile des Vereinigten Königreichs", "es": "Naciones del Reino Unido" },
+    "a": [
+      ["England", "England", "Inglaterra"],
+      ["Scotland", "Schottland", "Escocia"],
+      ["Wales", "Wales", "Gales"],
+      ["Northern Ireland", "Nordirland", "Irlanda del Norte"]
+    ]
+  },
+  {
+    "id": "politics-euro-countries",
+    "diff": 1,
+    "q": { "en": "Countries that use the euro", "de": "Länder, die den Euro verwenden", "es": "Países que usan el euro" },
+    "a": [
+      ["Germany", "Deutschland", "Alemania"],
+      ["France", "Frankreich", "Francia"],
+      ["Italy", "Italien", "Italia"],
+      ["Spain", "Spanien", "España"],
+      ["Portugal", "Portugal", "Portugal"],
+      ["Netherlands", "Niederlande", "Países Bajos", "Holland", "Holanda"],
+      ["Belgium", "Belgien", "Bélgica"],
+      ["Luxembourg", "Luxemburg", "Luxemburgo"],
+      ["Austria", "Österreich", "Austria"],
+      ["Ireland", "Irland", "Irlanda"],
+      ["Finland", "Finnland", "Finlandia"],
+      ["Greece", "Griechenland", "Grecia"],
+      ["Slovenia", "Slowenien", "Eslovenia"],
+      ["Slovakia", "Slowakei", "Eslovaquia"],
+      ["Malta", "Malta", "Malta"],
+      ["Cyprus", "Zypern", "Chipre"],
+      ["Estonia", "Estland", "Estonia"],
+      ["Latvia", "Lettland", "Letonia"],
+      ["Lithuania", "Litauen", "Lituania"],
+      ["Croatia", "Kroatien", "Croacia"],
+      ["Bulgaria", "Bulgarien", "Bulgaria"],
+      ["Monaco", "Monaco", "Mónaco"],
+      ["San Marino", "San Marino", "San Marino"],
+      ["Vatican City", "Vatikanstadt", "Ciudad del Vaticano", "Vatican", "Vatikan", "Vaticano"],
+      ["Andorra", "Andorra", "Andorra"],
+      ["Montenegro", "Montenegro", "Montenegro"],
+      ["Kosovo", "Kosovo", "Kosovo"]
+    ]
+  },
+  {
+    "id": "politics-eec-founders",
+    "diff": 2,
+    "q": { "en": "Founding members of the EEC", "de": "Gründungsmitglieder der EWG", "es": "Miembros fundadores de la CEE" },
+    "a": [
+      ["Belgium", "Belgien", "Bélgica"],
+      ["France", "Frankreich", "Francia"],
+      ["West Germany", "Westdeutschland", "Alemania Occidental", "Germany", "Deutschland", "Alemania", "BRD"],
+      ["Italy", "Italien", "Italia"],
+      ["Luxembourg", "Luxemburg", "Luxemburgo"],
+      ["Netherlands", "Niederlande", "Países Bajos", "Holland", "Holanda"]
+    ]
+  },
+  {
+    "id": "politics-nuclear-states",
+    "diff": 2,
+    "q": { "en": "Countries with nuclear weapons", "de": "Länder mit Atomwaffen", "es": "Países con armas nucleares" },
+    "a": [
+      ["United States", "Vereinigte Staaten", "Estados Unidos", "USA", "US", "America", "Amerika", "EEUU"],
+      ["Russia", "Russland", "Rusia"],
+      ["United Kingdom", "Vereinigtes Königreich", "Reino Unido", "UK", "Great Britain", "Britain", "Großbritannien", "Gran Bretaña"],
+      ["France", "Frankreich", "Francia"],
+      ["China", "China", "China"],
+      ["India", "Indien", "India"],
+      ["Pakistan", "Pakistan", "Pakistán"],
+      ["North Korea", "Nordkorea", "Corea del Norte"],
+      ["Israel", "Israel", "Israel"]
+    ]
+  },
+  {
+    "id": "politics-un-languages",
+    "diff": 2,
+    "q": { "en": "Official languages of the United Nations", "de": "Amtssprachen der Vereinten Nationen", "es": "Idiomas oficiales de las Naciones Unidas" },
+    "a": [
+      ["English", "Englisch", "Inglés"],
+      ["French", "Französisch", "Francés"],
+      ["Spanish", "Spanisch", "Español", "Castellano"],
+      ["Russian", "Russisch", "Ruso"],
+      ["Chinese", "Chinesisch", "Chino", "Mandarin"],
+      ["Arabic", "Arabisch", "Árabe"]
+    ]
+  },
+  {
+    "id": "politics-us-presidents-20th-century",
+    "diff": 2,
+    "q": { "en": "US presidents of the 20th century", "de": "US-Präsidenten des 20. Jahrhunderts", "es": "Presidentes de EE. UU. del siglo XX" },
+    "a": [
+      ["McKinley", "McKinley", "McKinley", "William McKinley"],
+      ["Roosevelt", "Roosevelt", "Roosevelt", "Theodore Roosevelt", "Franklin D. Roosevelt", "Franklin Roosevelt", "FDR"],
+      ["Taft", "Taft", "Taft", "William Howard Taft"],
+      ["Wilson", "Wilson", "Wilson", "Woodrow Wilson"],
+      ["Harding", "Harding", "Harding", "Warren Harding"],
+      ["Coolidge", "Coolidge", "Coolidge", "Calvin Coolidge"],
+      ["Hoover", "Hoover", "Hoover", "Herbert Hoover"],
+      ["Truman", "Truman", "Truman", "Harry Truman"],
+      ["Eisenhower", "Eisenhower", "Eisenhower", "Dwight Eisenhower"],
+      ["Kennedy", "Kennedy", "Kennedy", "John F. Kennedy", "JFK"],
+      ["Johnson", "Johnson", "Johnson", "Lyndon B. Johnson", "LBJ"],
+      ["Nixon", "Nixon", "Nixon", "Richard Nixon"],
+      ["Ford", "Ford", "Ford", "Gerald Ford"],
+      ["Carter", "Carter", "Carter", "Jimmy Carter"],
+      ["Reagan", "Reagan", "Reagan", "Ronald Reagan"],
+      ["Bush", "Bush", "Bush", "George H. W. Bush"],
+      ["Clinton", "Clinton", "Clinton", "Bill Clinton"]
+    ]
+  },
+  {
+    "id": "politics-german-chancellors",
+    "diff": 2,
+    "q": { "en": "Chancellors of the Federal Republic of Germany", "de": "Bundeskanzler der Bundesrepublik Deutschland", "es": "Cancilleres de la República Federal de Alemania" },
+    "a": [
+      ["Adenauer", "Adenauer", "Adenauer", "Konrad Adenauer"],
+      ["Erhard", "Erhard", "Erhard", "Ludwig Erhard"],
+      ["Kiesinger", "Kiesinger", "Kiesinger", "Kurt Georg Kiesinger"],
+      ["Brandt", "Brandt", "Brandt", "Willy Brandt"],
+      ["Schmidt", "Schmidt", "Schmidt", "Helmut Schmidt"],
+      ["Kohl", "Kohl", "Kohl", "Helmut Kohl"],
+      ["Schröder", "Schröder", "Schröder", "Gerhard Schröder", "Schroeder"],
+      ["Merkel", "Merkel", "Merkel", "Angela Merkel"],
+      ["Scholz", "Scholz", "Scholz", "Olaf Scholz"],
+      ["Merz", "Merz", "Merz", "Friedrich Merz"]
+    ]
+  },
+  {
+    "id": "politics-european-monarchies",
+    "diff": 2,
+    "q": { "en": "European monarchies", "de": "Monarchien in Europa", "es": "Monarquías de Europa" },
+    "a": [
+      ["United Kingdom", "Vereinigtes Königreich", "Reino Unido", "UK", "Great Britain", "Britain", "Großbritannien", "Gran Bretaña"],
+      ["Spain", "Spanien", "España"],
+      ["Netherlands", "Niederlande", "Países Bajos", "Holland", "Holanda"],
+      ["Belgium", "Belgien", "Bélgica"],
+      ["Luxembourg", "Luxemburg", "Luxemburgo"],
+      ["Denmark", "Dänemark", "Dinamarca"],
+      ["Norway", "Norwegen", "Noruega"],
+      ["Sweden", "Schweden", "Suecia"],
+      ["Monaco", "Monaco", "Mónaco"],
+      ["Liechtenstein", "Liechtenstein", "Liechtenstein"],
+      ["Andorra", "Andorra", "Andorra"],
+      ["Vatican City", "Vatikanstadt", "Ciudad del Vaticano", "Vatican", "Vatikan", "Vaticano"]
+    ]
+  },
+  {
+    "id": "politics-former-yugoslavia",
+    "diff": 2,
+    "q": { "en": "Successor states of Yugoslavia", "de": "Nachfolgestaaten Jugoslawiens", "es": "Estados sucesores de Yugoslavia" },
+    "a": [
+      ["Slovenia", "Slowenien", "Eslovenia"],
+      ["Croatia", "Kroatien", "Croacia"],
+      ["Bosnia and Herzegovina", "Bosnien und Herzegowina", "Bosnia y Herzegovina", "Bosnia", "Bosnien"],
+      ["Serbia", "Serbien", "Serbia"],
+      ["Montenegro", "Montenegro", "Montenegro"],
+      ["North Macedonia", "Nordmazedonien", "Macedonia del Norte", "Macedonia", "Mazedonien"],
+      ["Kosovo", "Kosovo", "Kosovo"]
+    ]
+  },
+  {
+    "id": "politics-five-eyes",
+    "diff": 3,
+    "q": { "en": "Five Eyes intelligence alliance members", "de": "Mitglieder des Geheimdienstbündnisses Five Eyes", "es": "Miembros de la alianza de inteligencia Five Eyes" },
+    "a": [
+      ["United States", "Vereinigte Staaten", "Estados Unidos", "USA", "US", "America", "Amerika", "EEUU"],
+      ["United Kingdom", "Vereinigtes Königreich", "Reino Unido", "UK", "Great Britain", "Britain", "Großbritannien", "Gran Bretaña"],
+      ["Canada", "Kanada", "Canadá"],
+      ["Australia", "Australien", "Australia"],
+      ["New Zealand", "Neuseeland", "Nueva Zelanda"]
+    ]
+  },
+  {
+    "id": "politics-gcc-members",
+    "diff": 3,
+    "q": { "en": "Members of the Gulf Cooperation Council", "de": "Mitglieder des Golf-Kooperationsrats", "es": "Miembros del Consejo de Cooperación del Golfo" },
+    "a": [
+      ["Saudi Arabia", "Saudi-Arabien", "Arabia Saudita", "Arabia Saudí"],
+      ["United Arab Emirates", "Vereinigte Arabische Emirate", "Emiratos Árabes Unidos", "UAE", "VAE", "EAU", "Emirates", "Emirate"],
+      ["Qatar", "Katar", "Catar", "Qatar"],
+      ["Kuwait", "Kuwait", "Kuwait"],
+      ["Bahrain", "Bahrain", "Baréin", "Bahréin"],
+      ["Oman", "Oman", "Omán"]
+    ]
+  },
+  {
+    "id": "politics-nato-founders",
+    "diff": 3,
+    "q": { "en": "Founding members of NATO", "de": "Gründungsmitglieder der NATO", "es": "Miembros fundadores de la OTAN" },
+    "a": [
+      ["United States", "Vereinigte Staaten", "Estados Unidos", "USA", "US", "America", "Amerika", "EEUU"],
+      ["United Kingdom", "Vereinigtes Königreich", "Reino Unido", "UK", "Great Britain", "Britain", "Großbritannien", "Gran Bretaña"],
+      ["Canada", "Kanada", "Canadá"],
+      ["France", "Frankreich", "Francia"],
+      ["Belgium", "Belgien", "Bélgica"],
+      ["Netherlands", "Niederlande", "Países Bajos", "Holland", "Holanda"],
+      ["Luxembourg", "Luxemburg", "Luxemburgo"],
+      ["Denmark", "Dänemark", "Dinamarca"],
+      ["Norway", "Norwegen", "Noruega"],
+      ["Iceland", "Island", "Islandia"],
+      ["Italy", "Italien", "Italia"],
+      ["Portugal", "Portugal", "Portugal"]
+    ]
+  },
+  {
+    "id": "politics-soviet-republics",
+    "diff": 3,
+    "q": { "en": "Republics of the Soviet Union", "de": "Sowjetrepubliken", "es": "Repúblicas de la Unión Soviética" },
+    "a": [
+      ["Russia", "Russland", "Rusia"],
+      ["Ukraine", "Ukraine", "Ucrania"],
+      ["Belarus", "Belarus", "Bielorrusia", "Weißrussland", "Byelorussia"],
+      ["Moldova", "Moldau", "Moldavia", "Moldawien"],
+      ["Estonia", "Estland", "Estonia"],
+      ["Latvia", "Lettland", "Letonia"],
+      ["Lithuania", "Litauen", "Lituania"],
+      ["Georgia", "Georgien", "Georgia"],
+      ["Armenia", "Armenien", "Armenia"],
+      ["Azerbaijan", "Aserbaidschan", "Azerbaiyán"],
+      ["Kazakhstan", "Kasachstan", "Kazajistán"],
+      ["Uzbekistan", "Usbekistan", "Uzbekistán"],
+      ["Turkmenistan", "Turkmenistan", "Turkmenistán"],
+      ["Kyrgyzstan", "Kirgisistan", "Kirguistán", "Kirgistan"],
+      ["Tajikistan", "Tadschikistan", "Tayikistán"]
+    ]
+  }
+]

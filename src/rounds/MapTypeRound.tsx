@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { shownItems } from '../lib/generate';
 import { nameOf, t, tn } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import MapView, { type ItemState } from '../components/MapView';
@@ -79,6 +80,7 @@ export default function MapTypeRound({ spec, map, onEnd, onContinue }: Props) {
     setInput('');
   };
 
+  const only = useMemo(() => shownItems(map, spec), [map, spec]);
   const states: Record<string, ItemState> = {};
   for (const x of targets) states[x.id] = found.includes(x.id) ? 'found' : result ? 'missed' : 'target';
   const labels: Record<string, boolean> = {};
@@ -96,7 +98,7 @@ export default function MapTypeRound({ spec, map, onEnd, onContinue }: Props) {
           </button>
         )}
       </div>
-      <MapView map={map} states={states} labels={labels} focus={spec.items} />
+      <MapView map={map} states={states} labels={labels} focus={spec.items} only={only} />
       {result ? (
         <div className="round-foot">
           <div className="result-line">

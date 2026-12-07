@@ -1,0 +1,247 @@
+[
+  {
+    "id": "sport-tennis-grand-slams",
+    "diff": 1,
+    "q": { "en": "Grand Slam tennis tournaments", "de": "Grand-Slam-Turniere im Tennis", "es": "Torneos de Grand Slam de tenis" },
+    "a": [
+      ["Australian Open", "Australian Open", "Abierto de Australia", "Open de Australia"],
+      ["French Open", "French Open", "Roland Garros", "Roland-Garros", "Abierto de Francia"],
+      ["Wimbledon", "Wimbledon", "Wimbledon"],
+      ["US Open", "US Open", "Abierto de Estados Unidos", "US Open", "Open de Estados Unidos"]
+    ]
+  },
+  {
+    "id": "sport-six-nations-teams",
+    "diff": 1,
+    "q": { "en": "Teams in rugby's Six Nations", "de": "Teams der Six Nations im Rugby", "es": "Selecciones del Seis Naciones de rugby" },
+    "a": [
+      ["England", "England", "Inglaterra"],
+      ["France", "Frankreich", "Francia"],
+      ["Ireland", "Irland", "Irlanda"],
+      ["Italy", "Italien", "Italia"],
+      ["Scotland", "Schottland", "Escocia"],
+      ["Wales", "Wales", "Gales"]
+    ]
+  },
+  {
+    "id": "sport-swimming-strokes",
+    "diff": 1,
+    "q": { "en": "Competitive swimming strokes", "de": "Schwimmstile im Wettkampf", "es": "Estilos de natación de competición" },
+    "a": [
+      ["Freestyle", "Freistil", "Estilo libre", "Crawl", "Kraul", "Crol", "Libre"],
+      ["Backstroke", "Rückenschwimmen", "Espalda", "Rücken"],
+      ["Breaststroke", "Brustschwimmen", "Braza", "Brust"],
+      ["Butterfly", "Schmetterling", "Mariposa", "Delfin", "Delphin"]
+    ]
+  },
+  {
+    "id": "sport-olympic-ring-colours",
+    "diff": 1,
+    "q": { "en": "Colours of the Olympic rings", "de": "Farben der Olympischen Ringe", "es": "Colores de los anillos olímpicos" },
+    "a": [
+      ["Blue", "Blau", "Azul"],
+      ["Yellow", "Gelb", "Amarillo"],
+      ["Black", "Schwarz", "Negro"],
+      ["Green", "Grün", "Verde"],
+      ["Red", "Rot", "Rojo"]
+    ]
+  },
+  {
+    "id": "sport-triathlon-disciplines",
+    "diff": 1,
+    "q": { "en": "Disciplines of a triathlon", "de": "Disziplinen im Triathlon", "es": "Disciplinas del triatlón" },
+    "a": [
+      ["Swimming", "Schwimmen", "Natación", "Swim"],
+      ["Cycling", "Radfahren", "Ciclismo", "Bike", "Rad", "Radsport", "Bici"],
+      ["Running", "Laufen", "Carrera", "Run", "Correr"]
+    ]
+  },
+  {
+    "id": "sport-snooker-ball-colours",
+    "diff": 1,
+    "q": { "en": "Ball colours in snooker", "de": "Ballfarben beim Snooker", "es": "Colores de las bolas de snooker" },
+    "a": [
+      ["Red", "Rot", "Rojo"],
+      ["Yellow", "Gelb", "Amarillo"],
+      ["Green", "Grün", "Verde"],
+      ["Brown", "Braun", "Marrón"],
+      ["Blue", "Blau", "Azul"],
+      ["Pink", "Pink", "Rosa"],
+      ["Black", "Schwarz", "Negro"],
+      ["White", "Weiß", "Blanco", "Weiss"]
+    ]
+  },
+  {
+    "id": "sport-tennis-game-scores",
+    "diff": 1,
+    "q": { "en": "Scores called within a tennis game", "de": "Spielstände innerhalb eines Tennisspiels", "es": "Puntuaciones dentro de un juego de tenis" },
+    "a": [
+      ["Love", "Null", "Cero", "0", "Nada"],
+      ["Fifteen", "Fünfzehn", "Quince", "15"],
+      ["Thirty", "Dreißig", "Treinta", "30", "Dreissig"],
+      ["Forty", "Vierzig", "Cuarenta", "40"],
+      ["Deuce", "Einstand", "Iguales", "Deuce"],
+      ["Advantage", "Vorteil", "Ventaja", "Ad"]
+    ]
+  },
+  {
+    "id": "sport-summer-olympics-europe",
+    "diff": 2,
+    "q": { "en": "European cities that have hosted the Summer Olympics", "de": "Europäische Austragungsorte Olympischer Sommerspiele", "es": "Ciudades europeas sede de los Juegos Olímpicos de verano" },
+    "a": [
+      ["Athens", "Athen", "Atenas"],
+      ["Paris", "Paris", "París"],
+      ["London", "London", "Londres"],
+      ["Stockholm", "Stockholm", "Estocolmo"],
+      ["Antwerp", "Antwerpen", "Amberes"],
+      ["Amsterdam", "Amsterdam", "Ámsterdam"],
+      ["Berlin", "Berlin", "Berlín"],
+      ["Helsinki", "Helsinki", "Helsinki"],
+      ["Rome", "Rom", "Roma"],
+      ["Munich", "München", "Múnich"],
+      ["Moscow", "Moskau", "Moscú"],
+      ["Barcelona", "Barcelona", "Barcelona"]
+    ]
+  },
+  {
+    "id": "sport-winter-olympics-host-countries",
+    "diff": 2,
+    "q": { "en": "Countries that have hosted the Winter Olympics", "de": "Gastgeberländer Olympischer Winterspiele", "es": "Países sede de los Juegos Olímpicos de invierno" },
+    "a": [
+      ["France", "Frankreich", "Francia"],
+      ["Switzerland", "Schweiz", "Suiza"],
+      ["United States", "USA", "Estados Unidos", "US", "America", "Vereinigte Staaten", "EEUU", "EE. UU."],
+      ["Germany", "Deutschland", "Alemania"],
+      ["Norway", "Norwegen", "Noruega"],
+      ["Italy", "Italien", "Italia"],
+      ["Austria", "Österreich", "Austria"],
+      ["Japan", "Japan", "Japón"],
+      ["Yugoslavia", "Jugoslawien", "Yugoslavia", "Bosnia", "Bosnien", "Bosnia and Herzegovina"],
+      ["Canada", "Kanada", "Canadá"],
+      ["Russia", "Russland", "Rusia"],
+      ["South Korea", "Südkorea", "Corea del Sur", "Korea"],
+      ["China", "China", "China"]
+    ]
+  },
+  {
+    "id": "sport-f1-four-plus-titles",
+    "diff": 2,
+    "q": { "en": "Formula 1 drivers with 4+ world titles", "de": "Formel-1-Fahrer mit 4+ WM-Titeln", "es": "Pilotos de Fórmula 1 con 4 o más títulos mundiales" },
+    "a": [
+      ["Lewis Hamilton", "Lewis Hamilton", "Lewis Hamilton", "Hamilton"],
+      ["Michael Schumacher", "Michael Schumacher", "Michael Schumacher", "Schumacher"],
+      ["Juan Manuel Fangio", "Juan Manuel Fangio", "Juan Manuel Fangio", "Fangio"],
+      ["Alain Prost", "Alain Prost", "Alain Prost", "Prost"],
+      ["Sebastian Vettel", "Sebastian Vettel", "Sebastian Vettel", "Vettel"],
+      ["Max Verstappen", "Max Verstappen", "Max Verstappen", "Verstappen"]
+    ]
+  },
+  {
+    "id": "sport-gymnastics-apparatus",
+    "diff": 2,
+    "q": { "en": "Apparatus in artistic gymnastics", "de": "Geräte im Kunstturnen", "es": "Aparatos de gimnasia artística" },
+    "a": [
+      ["Floor", "Boden", "Suelo", "Floor exercise", "Bodenturnen"],
+      ["Pommel horse", "Pauschenpferd", "Caballo con arcos", "Pauschen"],
+      ["Rings", "Ringe", "Anillas", "Still rings"],
+      ["Vault", "Sprung", "Salto", "Pferdsprung", "Tisch", "Sprungtisch", "Potro"],
+      ["Parallel bars", "Barren", "Paralelas", "Barras paralelas"],
+      ["Horizontal bar", "Reck", "Barra fija", "High bar"],
+      ["Uneven bars", "Stufenbarren", "Paralelas asimétricas", "Asymmetric bars"],
+      ["Balance beam", "Schwebebalken", "Barra de equilibrio", "Beam", "Balken", "Viga"]
+    ]
+  },
+  {
+    "id": "sport-fencing-weapons",
+    "diff": 2,
+    "q": { "en": "Fencing weapons", "de": "Waffen im Fechten", "es": "Armas de esgrima" },
+    "a": [
+      ["Foil", "Florett", "Florete"],
+      ["Épée", "Degen", "Espada", "Epee"],
+      ["Sabre", "Säbel", "Sable", "Saber"]
+    ]
+  },
+  {
+    "id": "sport-rugby-world-cup-winners",
+    "diff": 2,
+    "q": { "en": "Countries that have won the Rugby World Cup", "de": "Rugby-Weltmeister (Länder)", "es": "Países campeones del Mundial de rugby" },
+    "a": [
+      ["New Zealand", "Neuseeland", "Nueva Zelanda", "All Blacks"],
+      ["Australia", "Australien", "Australia", "Wallabies"],
+      ["South Africa", "Südafrika", "Sudáfrica", "Springboks"],
+      ["England", "England", "Inglaterra"]
+    ]
+  },
+  {
+    "id": "sport-tennis-twenty-slams",
+    "diff": 2,
+    "q": { "en": "Tennis players with 20+ Grand Slam singles titles", "de": "Tennisprofis mit 20+ Grand-Slam-Einzeltiteln", "es": "Tenistas con 20 o más Grand Slams individuales" },
+    "a": [
+      ["Novak Djokovic", "Novak Djokovic", "Novak Djokovic", "Djokovic", "Đoković", "Djokovič"],
+      ["Rafael Nadal", "Rafael Nadal", "Rafael Nadal", "Nadal", "Rafa Nadal"],
+      ["Roger Federer", "Roger Federer", "Roger Federer", "Federer"],
+      ["Serena Williams", "Serena Williams", "Serena Williams", "Serena", "Williams"],
+      ["Margaret Court", "Margaret Court", "Margaret Court", "Court"],
+      ["Steffi Graf", "Steffi Graf", "Steffi Graf", "Graf"]
+    ]
+  },
+  {
+    "id": "sport-decathlon-events",
+    "diff": 3,
+    "q": { "en": "Events of the decathlon", "de": "Disziplinen des Zehnkampfs", "es": "Pruebas del decatlón" },
+    "a": [
+      ["100 metres", "100-Meter-Lauf", "100 metros", "100 m", "100m", "100 meters", "100 Meter"],
+      ["Long jump", "Weitsprung", "Salto de longitud", "Salto largo"],
+      ["Shot put", "Kugelstoßen", "Lanzamiento de peso", "Kugel", "Shot", "Peso"],
+      ["High jump", "Hochsprung", "Salto de altura", "Salto alto"],
+      ["400 metres", "400-Meter-Lauf", "400 metros", "400 m", "400m", "400 meters", "400 Meter"],
+      ["110 metres hurdles", "110-Meter-Hürdenlauf", "110 metros vallas", "110 m hurdles", "110m hurdles", "Hurdles", "Hürden", "Hürdenlauf", "Vallas", "110 m Hürden"],
+      ["Discus", "Diskuswurf", "Lanzamiento de disco", "Discus throw", "Diskus", "Disco"],
+      ["Pole vault", "Stabhochsprung", "Salto con pértiga", "Pértiga"],
+      ["Javelin", "Speerwurf", "Lanzamiento de jabalina", "Javelin throw", "Speer", "Jabalina"],
+      ["1500 metres", "1500-Meter-Lauf", "1500 metros", "1500 m", "1500m", "1500 meters", "1500 Meter"]
+    ]
+  },
+  {
+    "id": "sport-nhl-original-six",
+    "diff": 3,
+    "q": { "en": "NHL \"Original Six\" teams", "de": "Die \"Original Six\" der NHL", "es": "Equipos de los \"Original Six\" de la NHL" },
+    "a": [
+      ["Boston Bruins", "Boston Bruins", "Boston Bruins", "Bruins", "Boston"],
+      ["Chicago Blackhawks", "Chicago Blackhawks", "Chicago Blackhawks", "Blackhawks", "Chicago"],
+      ["Detroit Red Wings", "Detroit Red Wings", "Detroit Red Wings", "Red Wings", "Detroit"],
+      ["Montreal Canadiens", "Montréal Canadiens", "Montreal Canadiens", "Canadiens", "Habs", "Montreal"],
+      ["New York Rangers", "New York Rangers", "New York Rangers", "Rangers"],
+      ["Toronto Maple Leafs", "Toronto Maple Leafs", "Toronto Maple Leafs", "Maple Leafs", "Leafs", "Toronto"]
+    ]
+  },
+  {
+    "id": "sport-baseball-positions",
+    "diff": 3,
+    "q": { "en": "Fielding positions in baseball", "de": "Feldpositionen im Baseball", "es": "Posiciones defensivas en el béisbol" },
+    "a": [
+      ["Pitcher", "Pitcher", "Lanzador", "Werfer", "Pícher"],
+      ["Catcher", "Catcher", "Receptor", "Fänger", "Cácher"],
+      ["First baseman", "First Baseman", "Primera base", "First base", "Primer base", "Primera"],
+      ["Second baseman", "Second Baseman", "Segunda base", "Second base", "Segundo base", "Segunda"],
+      ["Third baseman", "Third Baseman", "Tercera base", "Third base", "Tercer base", "Tercera"],
+      ["Shortstop", "Shortstop", "Campocorto", "Parador en corto", "Short stop"],
+      ["Left fielder", "Left Fielder", "Jardinero izquierdo", "Left field", "Jardín izquierdo"],
+      ["Center fielder", "Center Fielder", "Jardinero central", "Centre fielder", "Center field", "Jardín central"],
+      ["Right fielder", "Right Fielder", "Jardinero derecho", "Right field", "Jardín derecho"]
+    ]
+  },
+  {
+    "id": "sport-figure-skating-jumps",
+    "diff": 3,
+    "q": { "en": "The six main jumps in figure skating", "de": "Die sechs Standardsprünge im Eiskunstlauf", "es": "Los seis saltos principales del patinaje artístico" },
+    "a": [
+      ["Axel", "Axel", "Axel"],
+      ["Lutz", "Lutz", "Lutz"],
+      ["Flip", "Flip", "Flip"],
+      ["Loop", "Rittberger", "Loop", "Rittberger loop"],
+      ["Salchow", "Salchow", "Salchow"],
+      ["Toe loop", "Toeloop", "Toe loop", "Toe-loop"]
+    ]
+  }
+]

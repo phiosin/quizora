@@ -18,7 +18,23 @@ export interface ChoiceQuestion {
   th?: string;
 }
 
+/** One Cascade step: name n answers from a set. */
+export interface CascadeStep {
+  set: string;
+  n: number;
+}
+
 export type RoundSpec =
+  | {
+      /** Name 1, then 2, … answers: each step one set from the bank. */
+      type: 'cascade';
+      category: string;
+      level: Level;
+      steps: CascadeStep[];
+      /** Seconds per step: base + perAnswer × n. */
+      base: number;
+      perAnswer: number;
+    }
   | {
       type: 'map-type' | 'map-locate';
       category: string;

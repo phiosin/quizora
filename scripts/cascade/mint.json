@@ -1,0 +1,290 @@
+[
+  {
+    "id": "mint-planets",
+    "diff": 1,
+    "q": { "en": "Planets of the solar system", "de": "Planeten des Sonnensystems", "es": "Planetas del sistema solar" },
+    "a": [
+      ["Mercury", "Merkur", "Mercurio"],
+      ["Venus", "Venus", "Venus"],
+      ["Earth", "Erde", "Tierra"],
+      ["Mars", "Mars", "Marte"],
+      ["Jupiter", "Jupiter", "Júpiter"],
+      ["Saturn", "Saturn", "Saturno"],
+      ["Uranus", "Uranus", "Urano"],
+      ["Neptune", "Neptun", "Neptuno"]
+    ]
+  },
+  {
+    "id": "mint-rainbow-colours",
+    "diff": 1,
+    "q": { "en": "Colours of the rainbow", "de": "Farben des Regenbogens", "es": "Colores del arcoíris" },
+    "a": [
+      ["Red", "Rot", "Rojo"],
+      ["Orange", "Orange", "Naranja"],
+      ["Yellow", "Gelb", "Amarillo"],
+      ["Green", "Grün", "Verde"],
+      ["Blue", "Blau", "Azul"],
+      ["Indigo", "Indigo", "Añil", "Índigo"],
+      ["Violet", "Violett", "Violeta"]
+    ]
+  },
+  {
+    "id": "mint-senses",
+    "diff": 1,
+    "q": { "en": "The five classic human senses", "de": "Die fünf klassischen Sinne des Menschen", "es": "Los cinco sentidos clásicos del ser humano" },
+    "a": [
+      ["Sight", "Sehen", "Vista", "Vision", "Seeing", "Sehsinn"],
+      ["Hearing", "Hören", "Oído", "Gehör", "Audición"],
+      ["Smell", "Riechen", "Olfato", "Geruch", "Geruchssinn"],
+      ["Taste", "Schmecken", "Gusto", "Geschmack", "Geschmackssinn"],
+      ["Touch", "Tasten", "Tacto", "Tastsinn", "Fühlen"]
+    ]
+  },
+  {
+    "id": "mint-states-of-matter",
+    "diff": 1,
+    "q": { "en": "States of matter", "de": "Aggregatzustände", "es": "Estados de la materia" },
+    "a": [
+      ["Solid", "Fest", "Sólido", "Feststoff"],
+      ["Liquid", "Flüssig", "Líquido", "Flüssigkeit"],
+      ["Gas", "Gasförmig", "Gaseoso", "Gas"],
+      ["Plasma", "Plasma", "Plasma"]
+    ]
+  },
+  {
+    "id": "mint-arithmetic-operations",
+    "diff": 1,
+    "q": { "en": "Basic arithmetic operations", "de": "Grundrechenarten", "es": "Operaciones aritméticas básicas" },
+    "a": [
+      ["Addition", "Addition", "Suma", "Adding", "Addieren", "Adición", "Plus"],
+      ["Subtraction", "Subtraktion", "Resta", "Subtracting", "Subtrahieren", "Sustracción", "Minus"],
+      ["Multiplication", "Multiplikation", "Multiplicación", "Multiplying", "Multiplizieren", "Mal"],
+      ["Division", "Division", "División", "Dividing", "Dividieren", "Geteilt"]
+    ]
+  },
+  {
+    "id": "mint-greek-letters",
+    "diff": 1,
+    "q": { "en": "Letters of the Greek alphabet", "de": "Buchstaben des griechischen Alphabets", "es": "Letras del alfabeto griego" },
+    "a": [
+      ["Alpha", "Alpha", "Alfa"],
+      ["Beta", "Beta", "Beta"],
+      ["Gamma", "Gamma", "Gamma"],
+      ["Delta", "Delta", "Delta"],
+      ["Epsilon", "Epsilon", "Épsilon"],
+      ["Zeta", "Zeta", "Dseta", "Zeta"],
+      ["Eta", "Eta", "Eta"],
+      ["Theta", "Theta", "Theta", "Zeta"],
+      ["Iota", "Iota", "Iota", "Jota"],
+      ["Kappa", "Kappa", "Kappa", "Cappa"],
+      ["Lambda", "Lambda", "Lambda"],
+      ["Mu", "My", "Mi", "Mü"],
+      ["Nu", "Ny", "Ni", "Nü"],
+      ["Xi", "Xi", "Xi"],
+      ["Omicron", "Omikron", "Ómicron"],
+      ["Pi", "Pi", "Pi"],
+      ["Rho", "Rho", "Ro", "Rho"],
+      ["Sigma", "Sigma", "Sigma"],
+      ["Tau", "Tau", "Tau"],
+      ["Upsilon", "Ypsilon", "Ípsilon", "Upsilon"],
+      ["Phi", "Phi", "Fi", "Phi"],
+      ["Chi", "Chi", "Ji", "Chi"],
+      ["Psi", "Psi", "Psi"],
+      ["Omega", "Omega", "Omega"]
+    ]
+  },
+  {
+    "id": "mint-zodiac-constellations",
+    "diff": 1,
+    "q": { "en": "Constellations of the zodiac", "de": "Sternbilder des Tierkreises", "es": "Constelaciones del zodiaco" },
+    "a": [
+      ["Aries", "Widder", "Aries"],
+      ["Taurus", "Stier", "Tauro"],
+      ["Gemini", "Zwillinge", "Géminis"],
+      ["Cancer", "Krebs", "Cáncer"],
+      ["Leo", "Löwe", "Leo"],
+      ["Virgo", "Jungfrau", "Virgo"],
+      ["Libra", "Waage", "Libra"],
+      ["Scorpius", "Skorpion", "Escorpio", "Scorpio", "Escorpión"],
+      ["Sagittarius", "Schütze", "Sagitario"],
+      ["Capricornus", "Steinbock", "Capricornio", "Capricorn"],
+      ["Aquarius", "Wassermann", "Acuario"],
+      ["Pisces", "Fische", "Piscis"],
+      ["Ophiuchus", "Schlangenträger", "Ofiuco"]
+    ]
+  },
+  {
+    "id": "mint-noble-gases",
+    "diff": 2,
+    "q": { "en": "Noble gases", "de": "Edelgase", "es": "Gases nobles" },
+    "a": [
+      ["Helium", "Helium", "Helio"],
+      ["Neon", "Neon", "Neón"],
+      ["Argon", "Argon", "Argón"],
+      ["Krypton", "Krypton", "Kriptón"],
+      ["Xenon", "Xenon", "Xenón"],
+      ["Radon", "Radon", "Radón"],
+      ["Oganesson", "Oganesson", "Oganesón"]
+    ]
+  },
+  {
+    "id": "mint-alkali-metals",
+    "diff": 2,
+    "q": { "en": "Alkali metals", "de": "Alkalimetalle", "es": "Metales alcalinos" },
+    "a": [
+      ["Lithium", "Lithium", "Litio"],
+      ["Sodium", "Natrium", "Sodio"],
+      ["Potassium", "Kalium", "Potasio"],
+      ["Rubidium", "Rubidium", "Rubidio"],
+      ["Caesium", "Caesium", "Cesio", "Cesium", "Cäsium"],
+      ["Francium", "Francium", "Francio"]
+    ]
+  },
+  {
+    "id": "mint-halogens",
+    "diff": 2,
+    "q": { "en": "Halogens", "de": "Halogene", "es": "Halógenos" },
+    "a": [
+      ["Fluorine", "Fluor", "Flúor"],
+      ["Chlorine", "Chlor", "Cloro"],
+      ["Bromine", "Brom", "Bromo"],
+      ["Iodine", "Iod", "Yodo", "Jod"],
+      ["Astatine", "Astat", "Astato", "Ástato"],
+      ["Tennessine", "Tenness", "Teneso"]
+    ]
+  },
+  {
+    "id": "mint-atmosphere-layers",
+    "diff": 2,
+    "q": { "en": "Layers of Earth's atmosphere", "de": "Schichten der Erdatmosphäre", "es": "Capas de la atmósfera terrestre" },
+    "a": [
+      ["Troposphere", "Troposphäre", "Troposfera"],
+      ["Stratosphere", "Stratosphäre", "Estratosfera"],
+      ["Mesosphere", "Mesosphäre", "Mesosfera"],
+      ["Thermosphere", "Thermosphäre", "Termosfera"],
+      ["Exosphere", "Exosphäre", "Exosfera"]
+    ]
+  },
+  {
+    "id": "mint-galilean-moons",
+    "diff": 2,
+    "q": { "en": "Galilean moons of Jupiter", "de": "Galileische Monde des Jupiter", "es": "Lunas galileanas de Júpiter" },
+    "a": [
+      ["Io", "Io", "Ío"],
+      ["Europa", "Europa", "Europa"],
+      ["Ganymede", "Ganymed", "Ganímedes"],
+      ["Callisto", "Kallisto", "Calisto"]
+    ]
+  },
+  {
+    "id": "mint-electromagnetic-spectrum",
+    "diff": 2,
+    "q": { "en": "Regions of the electromagnetic spectrum", "de": "Bereiche des elektromagnetischen Spektrums", "es": "Regiones del espectro electromagnético" },
+    "a": [
+      ["Radio waves", "Radiowellen", "Ondas de radio", "Radio"],
+      ["Microwaves", "Mikrowellen", "Microondas"],
+      ["Infrared", "Infrarot", "Infrarrojo", "IR"],
+      ["Visible light", "Sichtbares Licht", "Luz visible", "Light", "Licht", "Luz"],
+      ["Ultraviolet", "Ultraviolett", "Ultravioleta", "UV"],
+      ["X-rays", "Röntgenstrahlung", "Rayos X", "X-ray", "Röntgenstrahlen", "Röntgen"],
+      ["Gamma rays", "Gammastrahlung", "Rayos gamma", "Gamma", "Gammastrahlen"]
+    ]
+  },
+  {
+    "id": "mint-si-prefixes",
+    "diff": 2,
+    "q": { "en": "SI unit prefixes", "de": "SI-Präfixe", "es": "Prefijos del SI" },
+    "a": [
+      ["Quetta", "Quetta", "Quetta"],
+      ["Ronna", "Ronna", "Ronna"],
+      ["Yotta", "Yotta", "Yotta"],
+      ["Zetta", "Zetta", "Zetta"],
+      ["Exa", "Exa", "Exa"],
+      ["Peta", "Peta", "Peta"],
+      ["Tera", "Tera", "Tera"],
+      ["Giga", "Giga", "Giga"],
+      ["Mega", "Mega", "Mega"],
+      ["Kilo", "Kilo", "Kilo"],
+      ["Hecto", "Hekto", "Hecto"],
+      ["Deca", "Deka", "Deca", "Deka"],
+      ["Deci", "Dezi", "Deci"],
+      ["Centi", "Zenti", "Centi"],
+      ["Milli", "Milli", "Mili"],
+      ["Micro", "Mikro", "Micro"],
+      ["Nano", "Nano", "Nano"],
+      ["Pico", "Piko", "Pico"],
+      ["Femto", "Femto", "Femto"],
+      ["Atto", "Atto", "Atto"],
+      ["Zepto", "Zepto", "Zepto"],
+      ["Yocto", "Yokto", "Yocto"],
+      ["Ronto", "Ronto", "Ronto"],
+      ["Quecto", "Quekto", "Quecto"]
+    ]
+  },
+  {
+    "id": "mint-si-base-units",
+    "diff": 3,
+    "q": { "en": "SI base units", "de": "SI-Basiseinheiten", "es": "Unidades básicas del SI" },
+    "a": [
+      ["Metre", "Meter", "Metro", "Meter"],
+      ["Kilogram", "Kilogramm", "Kilogramo"],
+      ["Second", "Sekunde", "Segundo"],
+      ["Ampere", "Ampere", "Amperio", "Amp"],
+      ["Kelvin", "Kelvin", "Kelvin"],
+      ["Mole", "Mol", "Mol"],
+      ["Candela", "Candela", "Candela"]
+    ]
+  },
+  {
+    "id": "mint-dwarf-planets",
+    "diff": 3,
+    "q": { "en": "Officially recognised dwarf planets", "de": "Offiziell anerkannte Zwergplaneten", "es": "Planetas enanos reconocidos oficialmente" },
+    "a": [
+      ["Ceres", "Ceres", "Ceres"],
+      ["Pluto", "Pluto", "Plutón"],
+      ["Haumea", "Haumea", "Haumea"],
+      ["Makemake", "Makemake", "Makemake"],
+      ["Eris", "Eris", "Eris"]
+    ]
+  },
+  {
+    "id": "mint-moonwalkers",
+    "diff": 3,
+    "q": { "en": "People who have walked on the Moon", "de": "Menschen, die auf dem Mond gelaufen sind", "es": "Personas que han caminado sobre la Luna" },
+    "a": [
+      ["Armstrong", "Armstrong", "Armstrong", "Neil Armstrong"],
+      ["Aldrin", "Aldrin", "Aldrin", "Buzz Aldrin"],
+      ["Conrad", "Conrad", "Conrad", "Pete Conrad"],
+      ["Bean", "Bean", "Bean", "Alan Bean"],
+      ["Shepard", "Shepard", "Shepard", "Alan Shepard"],
+      ["Mitchell", "Mitchell", "Mitchell", "Edgar Mitchell"],
+      ["Scott", "Scott", "Scott", "David Scott"],
+      ["Irwin", "Irwin", "Irwin", "James Irwin"],
+      ["Young", "Young", "Young", "John Young"],
+      ["Duke", "Duke", "Duke", "Charles Duke", "Charlie Duke"],
+      ["Cernan", "Cernan", "Cernan", "Eugene Cernan", "Gene Cernan"],
+      ["Schmitt", "Schmitt", "Schmitt", "Harrison Schmitt"]
+    ]
+  },
+  {
+    "id": "mint-one-letter-elements",
+    "diff": 3,
+    "q": { "en": "Chemical elements with a one-letter symbol", "de": "Chemische Elemente mit einbuchstabigem Symbol", "es": "Elementos químicos con símbolo de una sola letra" },
+    "a": [
+      ["Hydrogen", "Wasserstoff", "Hidrógeno"],
+      ["Boron", "Bor", "Boro"],
+      ["Carbon", "Kohlenstoff", "Carbono"],
+      ["Nitrogen", "Stickstoff", "Nitrógeno"],
+      ["Oxygen", "Sauerstoff", "Oxígeno"],
+      ["Fluorine", "Fluor", "Flúor"],
+      ["Phosphorus", "Phosphor", "Fósforo"],
+      ["Sulfur", "Schwefel", "Azufre", "Sulphur"],
+      ["Potassium", "Kalium", "Potasio"],
+      ["Vanadium", "Vanadium", "Vanadio"],
+      ["Yttrium", "Yttrium", "Itrio"],
+      ["Iodine", "Iod", "Yodo", "Jod"],
+      ["Tungsten", "Wolfram", "Wolframio", "Tungsteno"],
+      ["Uranium", "Uran", "Uranio"]
+    ]
+  }
+]

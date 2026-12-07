@@ -1,5 +1,5 @@
 import { CATEGORIES, catById, shuffle } from './categories';
-import { generateRound, loadChrono, triviaMixRound } from './generate';
+import { cascadeMixRound, generateRound, loadChrono, triviaMixRound } from './generate';
 import type { Level, RoundResult, RoundSpec } from './types';
 
 /** Trivia themes players can veto before an arcade game, or pick as the arcade's theme. */
@@ -25,13 +25,23 @@ async function chronoFor(theme: string | undefined): Promise<string> {
  * Mixed: the trivia is a mix without the vetoed themes. Themed (a trivia slug like "gaming"):
  * trivia, timeline and Border Hop missions all lean into the theme.
  */
+/** Share of arcades whose quiz round is a Cascade. */
+const CASCADE_SHARE = 0.35;
+
 export async function buildArcade(level: Level, vetoed: string[], theme?: string): Promise<RoundSpec[]> {
   const other = OTHERS[Math.floor(Math.random() * OTHERS.length)];
   const themeCat = theme ? TRIVIA_CATS.find((c) => c.trivia === theme) : undefined;
   const rounds = await Promise.all([
     chronoFor(themeCat?.trivia).then((id) => generateRound(id, level)),
     generateRound('path', level, undefined, themeCat?.trivia),
-    themeCat ? generateRound(themeCat.id, level) : triviaMixRound(vetoed, level),
+    // The quiz round is sometimes a Cascade (name 1, 2, … 6)
+    Math.random() < CASCADE_SHARE
+      ? themeCat
+        ? generateRound(`cas-${themeCat.trivia}`, level)
+        : cascadeMixRound(vetoed, level)
+      : themeCat
+        ? generateRound(themeCat.id, level)
+        : triviaMixRound(vetoed, level),
     generateRound(other, level),
   ]);
   return shuffle(rounds);

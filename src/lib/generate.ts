@@ -1,3 +1,4 @@
+import { CASCADE_BASE, CASCADE_PER, pickCascade } from './cascade';
 import { CATEGORIES, catById, shuffle, type Category } from './categories';
 import { CAPITAL_REGIONS, regionsFor, type Region } from './regions';
 import { funKey, HISTORY } from './stories';
@@ -284,12 +285,33 @@ function regionPool<T extends { tier: number }>(items: T[], level: Level, need: 
   return pool.length >= need ? pool : items;
 }
 
+// Rivers: which tiers are asked per level (tier 4, the small ones, only on Champion), and fewer per round
+const RIVER_TIERS = [[], [1], [1, 2], [2], [2, 3], [3], [3, 4]];
+const RIVER_COUNT = { 'map-type': [0, 5, 6, 8, 10, 12, 14], 'map-locate': [0, 5, 6, 8, 9, 10, 12] };
+
+/**
+ * Rivers drawn on the map: the asked ones plus only the well-known others (no tangle of small streams).
+ * undefined = draw everything (country maps).
+ */
+export function shownItems(map: MapData, spec: MapSpec): Set<string> | undefined {
+  if (map.kind !== 'line') return undefined;
+  const maxTier = spec.level <= 1 ? 1 : 2;
+  return new Set([...spec.items, ...map.items.filter((i) => i.tier <= maxTier).map((i) => i.id)]);
+}
+
 async function mapRound(cat: Category, level: Level, forceType?: MapSpec['type']): Promise<RoundSpec> {
   const type = forceType ?? (Math.random() < 0.5 ? 'map-type' : 'map-locate');
-  const count = (type === 'map-type' ? MAP_COUNT : LOCATE_COUNT)[level];
+  let count = (type === 'map-type' ? MAP_COUNT : LOCATE_COUNT)[level];
   // Fixed maps (US states, rivers, and old per-continent categories)
   if (cat.map) {
     const map = await loadMap(cat.map);
+    if (map.kind === 'line') {
+      count = RIVER_COUNT[type][level];
+      let pool = map.items.filter((i) => RIVER_TIERS[level].includes(i.tier));
+      if (pool.length < count) pool = map.items.filter((i) => i.tier <= Math.max(...RIVER_TIERS[level]));
+      const items = shuffle(pool).slice(0, count);
+      return { type, category: cat.id, level, map: map.id, items: items.map((i) => i.id), timeLimit: MAP_TIME[level] };
+    }
     const items = shuffle(poolFor<MapItem>(map.items, level, count)).slice(0, count);
     return { type, category: cat.id, level, map: map.id, items: items.map((i) => i.id), timeLimit: MAP_TIME[level] };
   }
@@ -377,6 +399,20 @@ export const triviaMixRound = (vetoed: string[], level: Level) =>
     level,
   );
 
+/** Cascade: name 1, 2, … 6 answers; themes = trivia slugs. */
+export async function cascadeRound(catId: string, themes: string[], level: Level): Promise<RoundSpec> {
+  const steps = await pickCascade(themes, level);
+  return { type: 'cascade', category: catId, level, steps, base: CASCADE_BASE, perAnswer: CASCADE_PER[level] };
+}
+
+/** Cascade over every theme except the vetoed ones (trivia category ids). */
+export const cascadeMixRound = (vetoed: string[], level: Level) =>
+  cascadeRound(
+    'cas-mix',
+    TRIVIA_THEMES.filter((c) => !vetoed.includes(c.id)).map((c) => c.trivia!),
+    level,
+  );
+
 /** theme: an arcade theme (trivia slug), so Border Hop missions match it. */
 export async function generateRound(categoryId: string, level: Level, forceType?: MapSpec['type'], theme?: string): Promise<RoundSpec> {
   const cat = catById(categoryId);
@@ -390,6 +426,7 @@ export async function generateRound(categoryId: string, level: Level, forceType?
     const puzzles = await pathRound(level, theme);
     return { type: 'path', category: cat.id, level, map: puzzles[0].map!, puzzles, timeLimit: PATH_TIME[level] };
   }
+  if (cat.kind === 'cascade') return cat.trivia ? cascadeRound(cat.id, [cat.trivia], level) : cascadeMixRound([], level);
   if (cat.id === 'tr-mix' || !cat.trivia) return triviaMixRound([], level);
   return triviaRound(cat.id, [cat.trivia], level);
 }

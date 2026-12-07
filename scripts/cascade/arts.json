@@ -1,0 +1,252 @@
+[
+  {
+    "id": "arts-ninja-turtle-painters",
+    "diff": 1,
+    "q": { "en": "Renaissance artists the Ninja Turtles are named after", "de": "Renaissance-Künstler, nach denen die Ninja Turtles benannt sind", "es": "Artistas renacentistas que dan nombre a las Tortugas Ninja" },
+    "a": [
+      ["Leonardo", "Leonardo", "Leonardo", "Leonardo da Vinci", "da Vinci"],
+      ["Michelangelo", "Michelangelo", "Miguel Ángel", "Michelangelo Buonarroti", "Buonarroti"],
+      ["Raphael", "Raffael", "Rafael", "Raffaello", "Raffaello Sanzio"],
+      ["Donatello", "Donatello", "Donatello"]
+    ]
+  },
+  {
+    "id": "arts-vivaldi-four-seasons",
+    "diff": 1,
+    "q": { "en": "Concertos of Vivaldi's \"The Four Seasons\"", "de": "Konzerte aus Vivaldis „Die vier Jahreszeiten“", "es": "Conciertos de «Las cuatro estaciones» de Vivaldi" },
+    "a": [
+      ["Spring", "Frühling", "Primavera", "La primavera"],
+      ["Summer", "Sommer", "Verano", "L'estate"],
+      ["Autumn", "Herbst", "Otoño", "Fall", "L'autunno"],
+      ["Winter", "Winter", "Invierno", "L'inverno"]
+    ]
+  },
+  {
+    "id": "arts-rainbow-colours",
+    "diff": 1,
+    "q": { "en": "Colours of the rainbow", "de": "Farben des Regenbogens", "es": "Colores del arcoíris" },
+    "a": [
+      ["Red", "Rot", "Rojo"],
+      ["Orange", "Orange", "Naranja", "Anaranjado"],
+      ["Yellow", "Gelb", "Amarillo"],
+      ["Green", "Grün", "Verde"],
+      ["Blue", "Blau", "Azul"],
+      ["Indigo", "Indigo", "Añil", "Índigo"],
+      ["Violet", "Violett", "Violeta", "Purple", "Lila", "Morado"]
+    ]
+  },
+  {
+    "id": "arts-shakespeare-tragedies",
+    "diff": 1,
+    "q": { "en": "Shakespeare tragedies", "de": "Tragödien von Shakespeare", "es": "Tragedias de Shakespeare" },
+    "a": [
+      ["Hamlet", "Hamlet", "Hamlet"],
+      ["Macbeth", "Macbeth", "Macbeth"],
+      ["King Lear", "König Lear", "El rey Lear", "Lear", "Rey Lear"],
+      ["Othello", "Othello", "Otelo"],
+      ["Romeo and Juliet", "Romeo und Julia", "Romeo y Julieta"],
+      ["Julius Caesar", "Julius Caesar", "Julio César"],
+      ["Antony and Cleopatra", "Antonius und Cleopatra", "Antonio y Cleopatra"],
+      ["Titus Andronicus", "Titus Andronicus", "Tito Andrónico"],
+      ["Coriolanus", "Coriolanus", "Coriolano"],
+      ["Timon of Athens", "Timon von Athen", "Timón de Atenas"],
+      ["Troilus and Cressida", "Troilus und Cressida", "Troilo y Crésida"]
+    ]
+  },
+  {
+    "id": "arts-harry-potter-books",
+    "diff": 1,
+    "q": { "en": "Harry Potter books", "de": "Harry-Potter-Bücher", "es": "Libros de Harry Potter" },
+    "a": [
+      ["Philosopher's Stone", "Stein der Weisen", "La piedra filosofal", "Sorcerer's Stone", "Harry Potter and the Philosopher's Stone", "Harry Potter und der Stein der Weisen", "Harry Potter y la piedra filosofal", "Piedra filosofal"],
+      ["Chamber of Secrets", "Kammer des Schreckens", "La cámara secreta", "Harry Potter and the Chamber of Secrets", "Harry Potter und die Kammer des Schreckens", "Harry Potter y la cámara secreta", "Cámara secreta"],
+      ["Prisoner of Azkaban", "Gefangene von Askaban", "El prisionero de Azkaban", "Harry Potter and the Prisoner of Azkaban", "Harry Potter und der Gefangene von Askaban", "Harry Potter y el prisionero de Azkaban", "Prisionero de Azkaban"],
+      ["Goblet of Fire", "Feuerkelch", "El cáliz de fuego", "Harry Potter and the Goblet of Fire", "Harry Potter und der Feuerkelch", "Harry Potter y el cáliz de fuego", "Cáliz de fuego"],
+      ["Order of the Phoenix", "Orden des Phönix", "La Orden del Fénix", "Harry Potter and the Order of the Phoenix", "Harry Potter und der Orden des Phönix", "Harry Potter y la Orden del Fénix", "Orden del Fénix"],
+      ["Half-Blood Prince", "Halbblutprinz", "El misterio del príncipe", "Harry Potter and the Half-Blood Prince", "Harry Potter und der Halbblutprinz", "Harry Potter y el misterio del príncipe", "Misterio del príncipe", "Half Blood Prince"],
+      ["Deathly Hallows", "Heiligtümer des Todes", "Las reliquias de la Muerte", "Harry Potter and the Deathly Hallows", "Harry Potter und die Heiligtümer des Todes", "Harry Potter y las reliquias de la Muerte", "Reliquias de la Muerte"]
+    ]
+  },
+  {
+    "id": "arts-fellowship-of-the-ring",
+    "diff": 1,
+    "q": { "en": "Members of the Fellowship of the Ring", "de": "Mitglieder der Gemeinschaft des Ringes", "es": "Miembros de la Comunidad del Anillo" },
+    "a": [
+      ["Frodo", "Frodo", "Frodo", "Frodo Baggins", "Frodo Beutlin", "Frodo Bolsón"],
+      ["Sam", "Sam", "Sam", "Samwise", "Samweis", "Samsagaz", "Samwise Gamgee", "Samweis Gamdschie", "Samsagaz Gamyi"],
+      ["Merry", "Merry", "Merry", "Meriadoc", "Meriadoc Brandybuck", "Meriadoc Brandybock", "Meriadoc Brandigamo"],
+      ["Pippin", "Pippin", "Pippin", "Peregrin", "Peregrin Took", "Peregrin Tuk"],
+      ["Gandalf", "Gandalf", "Gandalf"],
+      ["Aragorn", "Aragorn", "Aragorn", "Strider", "Streicher", "Trancos"],
+      ["Legolas", "Legolas", "Legolas"],
+      ["Gimli", "Gimli", "Gimli"],
+      ["Boromir", "Boromir", "Boromir"]
+    ]
+  },
+  {
+    "id": "arts-tchaikovsky-ballets",
+    "diff": 1,
+    "q": { "en": "Ballets by Tchaikovsky", "de": "Ballette von Tschaikowski", "es": "Ballets de Chaikovski" },
+    "a": [
+      ["Swan Lake", "Schwanensee", "El lago de los cisnes", "Lago de los cisnes"],
+      ["The Sleeping Beauty", "Dornröschen", "La bella durmiente", "Sleeping Beauty", "Bella durmiente"],
+      ["The Nutcracker", "Der Nussknacker", "El cascanueces", "Nutcracker", "Nussknacker", "Cascanueces"]
+    ]
+  },
+  {
+    "id": "arts-bronte-sisters",
+    "diff": 2,
+    "q": { "en": "Brontë sisters (first names)", "de": "Brontë-Schwestern (Vornamen)", "es": "Hermanas Brontë (nombres de pila)" },
+    "a": [
+      ["Charlotte", "Charlotte", "Charlotte", "Charlotte Brontë", "Charlotte Bronte"],
+      ["Emily", "Emily", "Emily", "Emily Brontë", "Emily Bronte"],
+      ["Anne", "Anne", "Anne", "Anne Brontë", "Anne Bronte"]
+    ]
+  },
+  {
+    "id": "arts-seven-wonders",
+    "diff": 2,
+    "q": { "en": "Seven Wonders of the Ancient World", "de": "Sieben Weltwunder der Antike", "es": "Siete maravillas del mundo antiguo" },
+    "a": [
+      ["Great Pyramid of Giza", "Cheops-Pyramide", "Gran Pirámide de Guiza", "Pyramids of Giza", "Pyramid of Giza", "Pyramids", "Pyramiden von Gizeh", "Pyramide", "Pirámides de Guiza", "Pirámide de Keops", "Cheops"],
+      ["Hanging Gardens of Babylon", "Hängende Gärten der Semiramis", "Jardines Colgantes de Babilonia", "Hanging Gardens", "Hängende Gärten", "Hängende Gärten von Babylon", "Jardines colgantes"],
+      ["Statue of Zeus at Olympia", "Zeusstatue des Phidias", "Estatua de Zeus en Olimpia", "Statue of Zeus", "Zeusstatue", "Zeus-Statue", "Estatua de Zeus"],
+      ["Temple of Artemis", "Tempel der Artemis", "Templo de Artemisa", "Artemision", "Artemistempel", "Temple of Artemis at Ephesus", "Tempel der Artemis in Ephesos", "Templo de Artemisa en Éfeso"],
+      ["Mausoleum at Halicarnassus", "Mausoleum von Halikarnassos", "Mausoleo de Halicarnaso", "Mausoleum", "Mausoleo"],
+      ["Colossus of Rhodes", "Koloss von Rhodos", "Coloso de Rodas", "Colossus", "Koloss", "Coloso"],
+      ["Lighthouse of Alexandria", "Leuchtturm von Alexandria", "Faro de Alejandría", "Pharos", "Pharos von Alexandria", "Faro"]
+    ]
+  },
+  {
+    "id": "arts-jane-austen-novels",
+    "diff": 2,
+    "q": { "en": "Novels by Jane Austen", "de": "Romane von Jane Austen", "es": "Novelas de Jane Austen" },
+    "a": [
+      ["Sense and Sensibility", "Verstand und Gefühl", "Sentido y sensibilidad", "Vernunft und Gefühl"],
+      ["Pride and Prejudice", "Stolz und Vorurteil", "Orgullo y prejuicio"],
+      ["Mansfield Park", "Mansfield Park", "Mansfield Park"],
+      ["Emma", "Emma", "Emma"],
+      ["Northanger Abbey", "Die Abtei von Northanger", "La abadía de Northanger", "Kloster Northanger", "Northanger"],
+      ["Persuasion", "Überredung", "Persuasión"]
+    ]
+  },
+  {
+    "id": "arts-mount-rushmore",
+    "diff": 2,
+    "q": { "en": "Presidents carved into Mount Rushmore", "de": "Präsidenten am Mount Rushmore", "es": "Presidentes esculpidos en el monte Rushmore" },
+    "a": [
+      ["George Washington", "George Washington", "George Washington", "Washington"],
+      ["Thomas Jefferson", "Thomas Jefferson", "Thomas Jefferson", "Jefferson"],
+      ["Theodore Roosevelt", "Theodore Roosevelt", "Theodore Roosevelt", "Roosevelt", "Teddy Roosevelt"],
+      ["Abraham Lincoln", "Abraham Lincoln", "Abraham Lincoln", "Lincoln"]
+    ]
+  },
+  {
+    "id": "arts-orchestra-woodwinds",
+    "diff": 2,
+    "q": { "en": "Woodwind instruments of the orchestra", "de": "Holzblasinstrumente im Orchester", "es": "Instrumentos de viento madera de la orquesta" },
+    "a": [
+      ["Flute", "Flöte", "Flauta", "Querflöte", "Flauta travesera"],
+      ["Piccolo", "Piccoloflöte", "Flautín", "Piccolo flute", "Pikkoloflöte", "Piccolo"],
+      ["Oboe", "Oboe", "Oboe"],
+      ["Cor anglais", "Englischhorn", "Corno inglés", "English horn"],
+      ["Clarinet", "Klarinette", "Clarinete"],
+      ["Bass clarinet", "Bassklarinette", "Clarinete bajo"],
+      ["Bassoon", "Fagott", "Fagot"],
+      ["Contrabassoon", "Kontrafagott", "Contrafagot", "Double bassoon"],
+      ["Saxophone", "Saxophon", "Saxofón", "Saxofon", "Sax"]
+    ]
+  },
+  {
+    "id": "arts-holst-planets",
+    "diff": 2,
+    "q": { "en": "Movements of Holst's \"The Planets\"", "de": "Sätze aus Holsts „Die Planeten“", "es": "Movimientos de «Los planetas» de Holst" },
+    "a": [
+      ["Mars", "Mars", "Marte"],
+      ["Venus", "Venus", "Venus"],
+      ["Mercury", "Merkur", "Mercurio"],
+      ["Jupiter", "Jupiter", "Júpiter"],
+      ["Saturn", "Saturn", "Saturno"],
+      ["Uranus", "Uranus", "Urano"],
+      ["Neptune", "Neptun", "Neptuno"]
+    ]
+  },
+  {
+    "id": "arts-classical-orders",
+    "diff": 2,
+    "q": { "en": "Classical orders of architecture", "de": "Klassische Säulenordnungen", "es": "Órdenes clásicos de la arquitectura" },
+    "a": [
+      ["Doric", "Dorisch", "Dórico", "Doric order", "Dorische Ordnung", "Orden dórico"],
+      ["Ionic", "Ionisch", "Jónico", "Ionic order", "Ionische Ordnung", "Orden jónico"],
+      ["Corinthian", "Korinthisch", "Corintio", "Corinthian order", "Korinthische Ordnung", "Orden corintio"],
+      ["Tuscan", "Toskanisch", "Toscano", "Tuscan order", "Toskanische Ordnung", "Orden toscano"],
+      ["Composite", "Komposit", "Compuesto", "Composite order", "Kompositordnung", "Orden compuesto"]
+    ]
+  },
+  {
+    "id": "arts-greek-muses",
+    "diff": 3,
+    "q": { "en": "The nine Muses", "de": "Die neun Musen", "es": "Las nueve musas" },
+    "a": [
+      ["Calliope", "Kalliope", "Calíope"],
+      ["Clio", "Klio", "Clío"],
+      ["Erato", "Erato", "Érato", "Erató"],
+      ["Euterpe", "Euterpe", "Euterpe"],
+      ["Melpomene", "Melpomene", "Melpómene"],
+      ["Polyhymnia", "Polyhymnia", "Polimnia"],
+      ["Terpsichore", "Terpsichore", "Terpsícore"],
+      ["Thalia", "Thalia", "Talía"],
+      ["Urania", "Urania", "Urania"]
+    ]
+  },
+  {
+    "id": "arts-dickens-novels",
+    "diff": 3,
+    "q": { "en": "Novels by Charles Dickens", "de": "Romane von Charles Dickens", "es": "Novelas de Charles Dickens" },
+    "a": [
+      ["The Pickwick Papers", "Die Pickwickier", "Los papeles póstumos del Club Pickwick", "Pickwick Papers", "Pickwick"],
+      ["Oliver Twist", "Oliver Twist", "Oliver Twist"],
+      ["Nicholas Nickleby", "Nicholas Nickleby", "Nicholas Nickleby"],
+      ["The Old Curiosity Shop", "Der Raritätenladen", "La tienda de antigüedades", "Old Curiosity Shop"],
+      ["Barnaby Rudge", "Barnaby Rudge", "Barnaby Rudge"],
+      ["Martin Chuzzlewit", "Martin Chuzzlewit", "Martin Chuzzlewit"],
+      ["Dombey and Son", "Dombey und Sohn", "Dombey e hijo"],
+      ["David Copperfield", "David Copperfield", "David Copperfield"],
+      ["Bleak House", "Bleakhaus", "Casa desolada", "Bleak House"],
+      ["Hard Times", "Harte Zeiten", "Tiempos difíciles"],
+      ["Little Dorrit", "Klein Dorrit", "La pequeña Dorrit"],
+      ["A Tale of Two Cities", "Eine Geschichte aus zwei Städten", "Historia de dos ciudades", "Tale of Two Cities"],
+      ["Great Expectations", "Große Erwartungen", "Grandes esperanzas"],
+      ["Our Mutual Friend", "Unser gemeinsamer Freund", "Nuestro común amigo", "Nuestro amigo común"],
+      ["The Mystery of Edwin Drood", "Das Geheimnis des Edwin Drood", "El misterio de Edwin Drood", "Edwin Drood"],
+      ["A Christmas Carol", "Eine Weihnachtsgeschichte", "Cuento de Navidad", "Christmas Carol", "Canción de Navidad"]
+    ]
+  },
+  {
+    "id": "arts-les-six",
+    "diff": 3,
+    "q": { "en": "Composers of \"Les Six\"", "de": "Komponisten der „Groupe des Six“", "es": "Compositores de «Los Seis»" },
+    "a": [
+      ["Darius Milhaud", "Darius Milhaud", "Darius Milhaud", "Milhaud"],
+      ["Francis Poulenc", "Francis Poulenc", "Francis Poulenc", "Poulenc"],
+      ["Arthur Honegger", "Arthur Honegger", "Arthur Honegger", "Honegger"],
+      ["Georges Auric", "Georges Auric", "Georges Auric", "Auric"],
+      ["Louis Durey", "Louis Durey", "Louis Durey", "Durey"],
+      ["Germaine Tailleferre", "Germaine Tailleferre", "Germaine Tailleferre", "Tailleferre"]
+    ]
+  },
+  {
+    "id": "arts-pre-raphaelite-brotherhood",
+    "diff": 3,
+    "q": { "en": "Founding members of the Pre-Raphaelite Brotherhood", "de": "Gründungsmitglieder der Präraffaeliten", "es": "Miembros fundadores de la Hermandad Prerrafaelita" },
+    "a": [
+      ["Dante Gabriel Rossetti", "Dante Gabriel Rossetti", "Dante Gabriel Rossetti", "Rossetti", "D. G. Rossetti"],
+      ["William Holman Hunt", "William Holman Hunt", "William Holman Hunt", "Holman Hunt", "Hunt"],
+      ["John Everett Millais", "John Everett Millais", "John Everett Millais", "Millais"],
+      ["William Michael Rossetti", "William Michael Rossetti", "William Michael Rossetti", "William Rossetti", "W. M. Rossetti"],
+      ["James Collinson", "James Collinson", "James Collinson", "Collinson"],
+      ["Frederic George Stephens", "Frederic George Stephens", "Frederic George Stephens", "F. G. Stephens", "Stephens"],
+      ["Thomas Woolner", "Thomas Woolner", "Thomas Woolner", "Woolner"]
+    ]
+  }
+]

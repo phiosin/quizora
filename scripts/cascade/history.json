@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "history-henry-viii-wives",
+    "diff": 1,
+    "q": {
+      "en": "Wives of Henry VIII",
+      "de": "Ehefrauen Heinrichs VIII.",
+      "es": "Esposas de Enrique VIII"
+    },
+    "a": [
+      [
+        "Catherine of Aragon",
+        "Katharina von Aragón",
+        "Catalina de Aragón",
+        "Aragon",
+        "Katharina von Aragon",
+        "Catalina de Aragon"
+      ],
+      [
+        "Anne Boleyn",
+        "Anne Boleyn",
+        "Ana Bolena",
+        "Boleyn",
+        "Anna Boleyn",
+        "Bolena"
+      ],
+      [
+        "Jane Seymour",
+        "Jane Seymour",
+        "Juana Seymour",
+        "Seymour",
+        "Johanna Seymour"
+      ],
+      [
+        "Anne of Cleves",
+        "Anna von Kleve",
+        "Ana de Cléveris",
+        "Cleves",
+        "Kleve",
+        "Cléveris"
+      ],
+      [
+        "Catherine Howard",
+        "Catherine Howard",
+        "Catalina Howard",
+        "Howard",
+        "Katharina Howard"
+      ],
+      [
+        "Catherine Parr",
+        "Catherine Parr",
+        "Catalina Parr",
+        "Parr",
+        "Katharina Parr"
+      ]
+    ]
+  },
+  {
+    "id": "history-mount-rushmore",
+    "diff": 1,
+    "q": {
+      "en": "US presidents on Mount Rushmore",
+      "de": "US-Präsidenten am Mount Rushmore",
+      "es": "Presidentes de EE. UU. en el monte Rushmore"
+    },
+    "a": [
+      [
+        "George Washington",
+        "George Washington",
+        "George Washington",
+        "Washington"
+      ],
+      [
+        "Thomas Jefferson",
+        "Thomas Jefferson",
+        "Thomas Jefferson",
+        "Jefferson"
+      ],
+      [
+        "Theodore Roosevelt",
+        "Theodore Roosevelt",
+        "Theodore Roosevelt",
+        "Roosevelt",
+        "Teddy Roosevelt"
+      ],
+      [
+        "Abraham Lincoln",
+        "Abraham Lincoln",
+        "Abraham Lincoln",
+        "Lincoln"
+      ]
+    ]
+  },
+  {
+    "id": "history-yalta-big-three",
+    "diff": 1,
+    "q": {
+      "en": "Leaders at the Yalta Conference (1945)",
+      "de": "Staatschefs auf der Konferenz von Jalta (1945)",
+      "es": "Líderes en la Conferencia de Yalta (1945)"
+    },
+    "a": [
+      [
+        "Winston Churchill",
+        "Winston Churchill",
+        "Winston Churchill",
+        "Churchill"
+      ],
+      [
+        "Franklin D. Roosevelt",
+        "Franklin D. Roosevelt",
+        "Franklin D. Roosevelt",
+        "Roosevelt",
+        "FDR",
+        "Franklin Roosevelt",
+        "Franklin Delano Roosevelt"
+      ],
+      [
+        "Joseph Stalin",
+        "Josef Stalin",
+        "Iósif Stalin",
+        "Stalin",
+        "Josef Stalin",
+        "José Stalin"
+      ]
+    ]
+  },
+  {
+    "id": "history-columbus-ships",
+    "diff": 1,
+    "q": {
+      "en": "Ships of Columbus' first voyage",
+      "de": "Schiffe der ersten Fahrt des Kolumbus",
+      "es": "Barcos del primer viaje de Colón"
+    },
+    "a": [
+      [
+        "Santa María",
+        "Santa María",
+        "Santa María",
+        "Santa Maria"
+      ],
+      [
+        "Niña",
+        "Niña",
+        "Niña",
+        "Nina"
+      ],
+      [
+        "Pinta",
+        "Pinta",
+        "Pinta"
+      ]
+    ]
+  },
+  {
+    "id": "history-olympian-gods",
+    "diff": 1,
+    "q": {
+      "en": "Greek gods of Mount Olympus",
+      "de": "Griechische Götter des Olymp",
+      "es": "Dioses griegos del Olimpo"
+    },
+    "a": [
+      [
+        "Zeus",
+        "Zeus",
+        "Zeus"
+      ],
+      [
+        "Hera",
+        "Hera",
+        "Hera"
+      ],
+      [
+        "Poseidon",
+        "Poseidon",
+        "Poseidón"
+      ],
+      [
+        "Demeter",
+        "Demeter",
+        "Deméter"
+      ],
+      [
+        "Athena",
+        "Athene",
+        "Atenea",
+        "Athene",
+        "Pallas Athena"
+      ],
+      [
+        "Apollo",
+        "Apollon",
+        "Apolo",
+        "Apollon"
+      ],
+      [
+        "Artemis",
+        "Artemis",
+        "Artemisa"
+      ],
+      [
+        "Ares",
+        "Ares",
+        "Ares"
+      ],
+      [
+        "Aphrodite",
+        "Aphrodite",
+        "Afrodita"
+      ],
+      [
+        "Hephaestus",
+        "Hephaistos",
+        "Hefesto",
+        "Hephaistos",
+        "Hephaestos"
+      ],
+      [
+        "Hermes",
+        "Hermes",
+        "Hermes"
+      ],
+      [
+        "Dionysus",
+        "Dionysos",
+        "Dioniso",
+        "Dionysos",
+        "Dionisio"
+      ],
+      [
+        "Hestia",
+        "Hestia",
+        "Hestia"
+      ],
+      [
+        "Hades",
+        "Hades",
+        "Hades"
+      ]
+    ]
+  },
+  {
+    "id": "history-soviet-republics",
+    "diff": 1,
+    "q": {
+      "en": "Republics of the Soviet Union",
+      "de": "Sowjetrepubliken",
+      "es": "Repúblicas de la Unión Soviética"
+    },
+    "a": [
+      [
+        "Russia",
+        "Russland",
+        "Rusia"
+      ],
+      [
+        "Ukraine",
+        "Ukraine",
+        "Ucrania"
+      ],
+      [
+        "Belarus",
+        "Belarus",
+        "Bielorrusia",
+        "Weißrussland",
+        "Byelorussia",
+        "Belarús"
+      ],
+      [
+        "Moldova",
+        "Moldau",
+        "Moldavia",
+        "Moldawien",
+        "Moldavia"
+      ],
+      [
+        "Estonia",
+        "Estland",
+        "Estonia"
+      ],
+      [
+        "Latvia",
+        "Lettland",
+        "Letonia"
+      ],
+      [
+        "Lithuania",
+        "Litauen",
+        "Lituania"
+      ],
+      [
+        "Georgia",
+        "Georgien",
+        "Georgia"
+      ],
+      [
+        "Armenia",
+        "Armenien",
+        "Armenia"
+      ],
+      [
+        "Azerbaijan",
+        "Aserbaidschan",
+        "Azerbaiyán"
+      ],
+      [
+        "Kazakhstan",
+        "Kasachstan",
+        "Kazajistán",
+        "Kazajstán"
+      ],
+      [
+        "Uzbekistan",
+        "Usbekistan",
+        "Uzbekistán"
+      ],
+      [
+        "Turkmenistan",
+        "Turkmenistan",
+        "Turkmenistán"
+      ],
+      [
+        "Kyrgyzstan",
+        "Kirgisistan",
+        "Kirguistán",
+        "Kirgistan",
+        "Kirghizia"
+      ],
+      [
+        "Tajikistan",
+        "Tadschikistan",
+        "Tayikistán"
+      ]
+    ]
+  },
+  {
+    "id": "history-seven-wonders",
+    "diff": 2,
+    "q": {
+      "en": "Seven Wonders of the Ancient World",
+      "de": "Sieben Weltwunder der Antike",
+      "es": "Siete maravillas del mundo antiguo"
+    },
+    "a": [
+      [
+        "Great Pyramid of Giza",
+        "Cheops-Pyramide",
+        "Gran Pirámide de Guiza",
+        "Pyramids",
+        "Pyramid",
+        "Pyramide",
+        "Pyramiden",
+        "Pirámide",
+        "Pirámides",
+        "Pyramid of Giza",
+        "Pyramiden von Gizeh",
+        "Cheopspyramide"
+      ],
+      [
+        "Hanging Gardens of Babylon",
+        "Hängende Gärten der Semiramis",
+        "Jardines Colgantes de Babilonia",
+        "Hanging Gardens",
+        "Hängende Gärten",
+        "Jardines Colgantes",
+        "Hängende Gärten von Babylon"
+      ],
+      [
+        "Statue of Zeus at Olympia",
+        "Zeusstatue des Phidias",
+        "Estatua de Zeus en Olimpia",
+        "Statue of Zeus",
+        "Zeusstatue",
+        "Estatua de Zeus",
+        "Zeus-Statue"
+      ],
+      [
+        "Temple of Artemis at Ephesus",
+        "Tempel der Artemis in Ephesos",
+        "Templo de Artemisa en Éfeso",
+        "Temple of Artemis",
+        "Artemistempel",
+        "Templo de Artemisa",
+        "Artemis-Tempel"
+      ],
+      [
+        "Mausoleum at Halicarnassus",
+        "Mausoleum von Halikarnassos",
+        "Mausoleo de Halicarnaso",
+        "Mausoleum",
+        "Mausoleo"
+      ],
+      [
+        "Colossus of Rhodes",
+        "Koloss von Rhodos",
+        "Coloso de Rodas",
+        "Colossus",
+        "Koloss",
+        "Coloso"
+      ],
+      [
+        "Lighthouse of Alexandria",
+        "Leuchtturm von Pharos",
+        "Faro de Alejandría",
+        "Lighthouse",
+        "Leuchtturm",
+        "Faro",
+        "Pharos",
+        "Leuchtturm von Alexandria"
+      ]
+    ]
+  },
+  {
+    "id": "history-roman-emperors-1st-century",
+    "diff": 2,
+    "q": {
+      "en": "Roman emperors of the 1st century AD",
+      "de": "Römische Kaiser des 1. Jahrhunderts n. Chr.",
+      "es": "Emperadores romanos del siglo I d. C."
+    },
+    "a": [
+      [
+        "Augustus",
+        "Augustus",
+        "Augusto",
+        "Octavian",
+        "Octavianus",
+        "Octavio"
+      ],
+      [
+        "Tiberius",
+        "Tiberius",
+        "Tiberio"
+      ],
+      [
+        "Caligula",
+        "Caligula",
+        "Calígula"
+      ],
+      [
+        "Claudius",
+        "Claudius",
+        "Claudio"
+      ],
+      [
+        "Nero",
+        "Nero",
+        "Nerón"
+      ],
+      [
+        "Galba",
+        "Galba",
+        "Galba"
+      ],
+      [
+        "Otho",
+        "Otho",
+        "Otón"
+      ],
+      [
+        "Vitellius",
+        "Vitellius",
+        "Vitelio"
+      ],
+      [
+        "Vespasian",
+        "Vespasian",
+        "Vespasiano",
+        "Vespasianus"
+      ],
+      [
+        "Titus",
+        "Titus",
+        "Tito"
+      ],
+      [
+        "Domitian",
+        "Domitian",
+        "Domiciano",
+        "Domitianus"
+      ],
+      [
+        "Nerva",
+        "Nerva",
+        "Nerva"
+      ],
+      [
+        "Trajan",
+        "Trajan",
+        "Trajano",
+        "Traianus",
+        "Trajanus"
+      ]
+    ]
+  },
+  {
+    "id": "history-eec-founders",
+    "diff": 2,
+    "q": {
+      "en": "Founding members of the EEC (1957)",
+      "de": "Gründungsstaaten der EWG (1957)",
+      "es": "Miembros fundadores de la CEE (1957)"
+    },
+    "a": [
+      [
+        "Belgium",
+        "Belgien",
+        "Bélgica"
+      ],
+      [
+        "France",
+        "Frankreich",
+        "Francia"
+      ],
+      [
+        "West Germany",
+        "Bundesrepublik Deutschland",
+        "Alemania Occidental",
+        "Germany",
+        "Deutschland",
+        "Westdeutschland",
+        "Alemania",
+        "BRD",
+        "FRG"
+      ],
+      [
+        "Italy",
+        "Italien",
+        "Italia"
+      ],
+      [
+        "Luxembourg",
+        "Luxemburg",
+        "Luxemburgo"
+      ],
+      [
+        "Netherlands",
+        "Niederlande",
+        "Países Bajos",
+        "Holland",
+        "Holanda"
+      ]
+    ]
+  },
+  {
+    "id": "history-ww1-central-powers",
+    "diff": 2,
+    "q": {
+      "en": "Central Powers of World War I",
+      "de": "Mittelmächte im Ersten Weltkrieg",
+      "es": "Potencias Centrales de la Primera Guerra Mundial"
+    },
+    "a": [
+      [
+        "German Empire",
+        "Deutsches Reich",
+        "Imperio alemán",
+        "Germany",
+        "Deutschland",
+        "Alemania",
+        "Kaiserreich"
+      ],
+      [
+        "Austria-Hungary",
+        "Österreich-Ungarn",
+        "Austria-Hungría",
+        "Austria",
+        "Österreich",
+        "Austro-Hungarian Empire"
+      ],
+      [
+        "Ottoman Empire",
+        "Osmanisches Reich",
+        "Imperio otomano",
+        "Ottomans",
+        "Turkey",
+        "Türkei",
+        "Turquía",
+        "Osmanen"
+      ],
+      [
+        "Bulgaria",
+        "Bulgarien",
+        "Bulgaria"
+      ]
+    ]
+  },
+  {
+    "id": "history-german-chancellors",
+    "diff": 2,
+    "q": {
+      "en": "Chancellors of the Federal Republic of Germany",
+      "de": "Bundeskanzler der Bundesrepublik Deutschland",
+      "es": "Cancilleres de la República Federal de Alemania"
+    },
+    "a": [
+      [
+        "Konrad Adenauer",
+        "Konrad Adenauer",
+        "Konrad Adenauer",
+        "Adenauer"
+      ],
+      [
+        "Ludwig Erhard",
+        "Ludwig Erhard",
+        "Ludwig Erhard",
+        "Erhard"
+      ],
+      [
+        "Kurt Georg Kiesinger",
+        "Kurt Georg Kiesinger",
+        "Kurt Georg Kiesinger",
+        "Kiesinger"
+      ],
+      [
+        "Willy Brandt",
+        "Willy Brandt",
+        "Willy Brandt",
+        "Brandt"
+      ],
+      [
+        "Helmut Schmidt",
+        "Helmut Schmidt",
+        "Helmut Schmidt",
+        "Schmidt"
+      ],
+      [
+        "Helmut Kohl",
+        "Helmut Kohl",
+        "Helmut Kohl",
+        "Kohl"
+      ],
+      [
+        "Gerhard Schröder",
+        "Gerhard Schröder",
+        "Gerhard Schröder",
+        "Schröder",
+        "Schroeder"
+      ],
+      [
+        "Angela Merkel",
+        "Angela Merkel",
+        "Angela Merkel",
+        "Merkel"
+      ],
+      [
+        "Olaf Scholz",
+        "Olaf Scholz",
+        "Olaf Scholz",
+        "Scholz"
+      ],
+      [
+        "Friedrich Merz",
+        "Friedrich Merz",
+        "Friedrich Merz",
+        "Merz"
+      ]
+    ]
+  },
+  {
+    "id": "history-thirteen-colonies",
+    "diff": 2,
+    "q": {
+      "en": "The Thirteen Colonies",
+      "de": "Die Dreizehn Kolonien",
+      "es": "Las Trece Colonias"
+    },
+    "a": [
+      [
+        "Delaware",
+        "Delaware",
+        "Delaware"
+      ],
+      [
+        "Pennsylvania",
+        "Pennsylvania",
+        "Pensilvania",
+        "Pennsylvanien"
+      ],
+      [
+        "New Jersey",
+        "New Jersey",
+        "Nueva Jersey"
+      ],
+      [
+        "Georgia",
+        "Georgia",
+        "Georgia"
+      ],
+      [
+        "Connecticut",
+        "Connecticut",
+        "Connecticut"
+      ],
+      [
+        "Massachusetts",
+        "Massachusetts",
+        "Massachusetts"
+      ],
+      [
+        "Maryland",
+        "Maryland",
+        "Maryland"
+      ],
+      [
+        "South Carolina",
+        "South Carolina",
+        "Carolina del Sur",
+        "Südkarolina",
+        "Süd-Carolina"
+      ],
+      [
+        "New Hampshire",
+        "New Hampshire",
+        "Nuevo Hampshire"
+      ],
+      [
+        "Virginia",
+        "Virginia",
+        "Virginia"
+      ],
+      [
+        "New York",
+        "New York",
+        "Nueva York"
+      ],
+      [
+        "North Carolina",
+        "North Carolina",
+        "Carolina del Norte",
+        "Nordkarolina",
+        "Nord-Carolina"
+      ],
+      [
+        "Rhode Island",
+        "Rhode Island",
+        "Rhode Island"
+      ]
+    ]
+  },
+  {
+    "id": "history-d-day-beaches",
+    "diff": 2,
+    "q": {
+      "en": "D-Day landing beaches in Normandy",
+      "de": "Landungsstrände des D-Day in der Normandie",
+      "es": "Playas del desembarco de Normandía"
+    },
+    "a": [
+      [
+        "Utah",
+        "Utah",
+        "Utah",
+        "Utah Beach"
+      ],
+      [
+        "Omaha",
+        "Omaha",
+        "Omaha",
+        "Omaha Beach"
+      ],
+      [
+        "Gold",
+        "Gold",
+        "Gold",
+        "Gold Beach"
+      ],
+      [
+        "Juno",
+        "Juno",
+        "Juno",
+        "Juno Beach"
+      ],
+      [
+        "Sword",
+        "Sword",
+        "Sword",
+        "Sword Beach"
+      ]
+    ]
+  },
+  {
+    "id": "history-yugoslavia-successors",
+    "diff": 2,
+    "q": {
+      "en": "Countries that emerged from Yugoslavia",
+      "de": "Nachfolgestaaten Jugoslawiens",
+      "es": "Países surgidos de Yugoslavia"
+    },
+    "a": [
+      [
+        "Slovenia",
+        "Slowenien",
+        "Eslovenia"
+      ],
+      [
+        "Croatia",
+        "Kroatien",
+        "Croacia"
+      ],
+      [
+        "Bosnia and Herzegovina",
+        "Bosnien und Herzegowina",
+        "Bosnia y Herzegovina",
+        "Bosnia",
+        "Bosnien"
+      ],
+      [
+        "Serbia",
+        "Serbien",
+        "Serbia"
+      ],
+      [
+        "Montenegro",
+        "Montenegro",
+        "Montenegro"
+      ],
+      [
+        "North Macedonia",
+        "Nordmazedonien",
+        "Macedonia del Norte",
+        "Macedonia",
+        "Mazedonien"
+      ],
+      [
+        "Kosovo",
+        "Kosovo",
+        "Kosovo"
+      ]
+    ]
+  },
+  {
+    "id": "history-apollo-moonwalkers",
+    "diff": 3,
+    "q": {
+      "en": "People who walked on the Moon",
+      "de": "Menschen, die den Mond betreten haben",
+      "es": "Personas que caminaron sobre la Luna"
+    },
+    "a": [
+      [
+        "Neil Armstrong",
+        "Neil Armstrong",
+        "Neil Armstrong",
+        "Armstrong"
+      ],
+      [
+        "Buzz Aldrin",
+        "Buzz Aldrin",
+        "Buzz Aldrin",
+        "Aldrin",
+        "Edwin Aldrin"
+      ],
+      [
+        "Pete Conrad",
+        "Pete Conrad",
+        "Pete Conrad",
+        "Conrad",
+        "Charles Conrad"
+      ],
+      [
+        "Alan Bean",
+        "Alan Bean",
+        "Alan Bean",
+        "Bean"
+      ],
+      [
+        "Alan Shepard",
+        "Alan Shepard",
+        "Alan Shepard",
+        "Shepard"
+      ],
+      [
+        "Edgar Mitchell",
+        "Edgar Mitchell",
+        "Edgar Mitchell",
+        "Mitchell"
+      ],
+      [
+        "David Scott",
+        "David Scott",
+        "David Scott",
+        "Scott"
+      ],
+      [
+        "James Irwin",
+        "James Irwin",
+        "James Irwin",
+        "Irwin",
+        "Jim Irwin"
+      ],
+      [
+        "John Young",
+        "John Young",
+        "John Young",
+        "Young"
+      ],
+      [
+        "Charles Duke",
+        "Charles Duke",
+        "Charles Duke",
+        "Duke",
+        "Charlie Duke"
+      ],
+      [
+        "Eugene Cernan",
+        "Eugene Cernan",
+        "Eugene Cernan",
+        "Cernan",
+        "Gene Cernan"
+      ],
+      [
+        "Harrison Schmitt",
+        "Harrison Schmitt",
+        "Harrison Schmitt",
+        "Schmitt",
+        "Jack Schmitt"
+      ]
+    ]
+  },
+  {
+    "id": "history-kings-of-rome",
+    "diff": 3,
+    "q": {
+      "en": "Kings of ancient Rome",
+      "de": "Könige des antiken Roms",
+      "es": "Reyes de la antigua Roma"
+    },
+    "a": [
+      [
+        "Romulus",
+        "Romulus",
+        "Rómulo"
+      ],
+      [
+        "Numa Pompilius",
+        "Numa Pompilius",
+        "Numa Pompilio",
+        "Numa"
+      ],
+      [
+        "Tullus Hostilius",
+        "Tullus Hostilius",
+        "Tulo Hostilio",
+        "Tullus",
+        "Hostilius",
+        "Hostilio"
+      ],
+      [
+        "Ancus Marcius",
+        "Ancus Marcius",
+        "Anco Marcio",
+        "Ancus",
+        "Anco"
+      ],
+      [
+        "Tarquinius Priscus",
+        "Tarquinius Priscus",
+        "Tarquinio Prisco",
+        "Priscus",
+        "Tarquin the Elder",
+        "Prisco"
+      ],
+      [
+        "Servius Tullius",
+        "Servius Tullius",
+        "Servio Tulio",
+        "Servius",
+        "Servio"
+      ],
+      [
+        "Tarquinius Superbus",
+        "Tarquinius Superbus",
+        "Tarquinio el Soberbio",
+        "Superbus",
+        "Tarquin the Proud",
+        "Tarquinio Soberbio"
+      ]
+    ]
+  },
+  {
+    "id": "history-chinese-dynasties",
+    "diff": 3,
+    "q": {
+      "en": "Chinese imperial dynasties",
+      "de": "Chinesische Kaiserdynastien",
+      "es": "Dinastías imperiales chinas"
+    },
+    "a": [
+      [
+        "Xia",
+        "Xia",
+        "Xia"
+      ],
+      [
+        "Shang",
+        "Shang",
+        "Shang"
+      ],
+      [
+        "Zhou",
+        "Zhou",
+        "Zhou"
+      ],
+      [
+        "Qin",
+        "Qin",
+        "Qin"
+      ],
+      [
+        "Han",
+        "Han",
+        "Han"
+      ],
+      [
+        "Xin",
+        "Xin",
+        "Xin"
+      ],
+      [
+        "Jin",
+        "Jin",
+        "Jin"
+      ],
+      [
+        "Sui",
+        "Sui",
+        "Sui"
+      ],
+      [
+        "Tang",
+        "Tang",
+        "Tang"
+      ],
+      [
+        "Liao",
+        "Liao",
+        "Liao"
+      ],
+      [
+        "Song",
+        "Song",
+        "Song",
+        "Sung"
+      ],
+      [
+        "Yuan",
+        "Yuan",
+        "Yuan"
+      ],
+      [
+        "Ming",
+        "Ming",
+        "Ming"
+      ],
+      [
+        "Qing",
+        "Qing",
+        "Qing",
+        "Manchu"
+      ]
+    ]
+  },
+  {
+    "id": "history-norse-gods",
+    "diff": 3,
+    "q": {
+      "en": "Norse gods and goddesses",
+      "de": "Nordische Götter und Göttinnen",
+      "es": "Dioses y diosas nórdicos"
+    },
+    "a": [
+      [
+        "Odin",
+        "Odin",
+        "Odín",
+        "Wotan",
+        "Woden"
+      ],
+      [
+        "Thor",
+        "Thor",
+        "Thor",
+        "Donar"
+      ],
+      [
+        "Loki",
+        "Loki",
+        "Loki"
+      ],
+      [
+        "Frigg",
+        "Frigg",
+        "Frigg",
+        "Frigga"
+      ],
+      [
+        "Freyja",
+        "Freyja",
+        "Freyja",
+        "Freya",
+        "Freia"
+      ],
+      [
+        "Freyr",
+        "Freyr",
+        "Freyr",
+        "Frey",
+        "Frei"
+      ],
+      [
+        "Baldr",
+        "Baldur",
+        "Balder",
+        "Baldur",
+        "Balder"
+      ],
+      [
+        "Tyr",
+        "Tyr",
+        "Tyr",
+        "Týr",
+        "Ziu"
+      ],
+      [
+        "Heimdall",
+        "Heimdall",
+        "Heimdall",
+        "Heimdallr"
+      ],
+      [
+        "Njord",
+        "Njörd",
+        "Njord",
+        "Njörðr",
+        "Njörd"
+      ],
+      [
+        "Bragi",
+        "Bragi",
+        "Bragi"
+      ],
+      [
+        "Idun",
+        "Idun",
+        "Idun",
+        "Iduna",
+        "Iðunn",
+        "Idunn"
+      ],
+      [
+        "Hel",
+        "Hel",
+        "Hel"
+      ],
+      [
+        "Vidar",
+        "Vidar",
+        "Vidar",
+        "Víðarr"
+      ],
+      [
+        "Vali",
+        "Vali",
+        "Vali"
+      ],
+      [
+        "Forseti",
+        "Forseti",
+        "Forseti"
+      ],
+      [
+        "Ullr",
+        "Ull",
+        "Ull",
+        "Ull",
+        "Uller"
+      ],
+      [
+        "Sif",
+        "Sif",
+        "Sif"
+      ],
+      [
+        "Hodr",
+        "Hödur",
+        "Höðr",
+        "Hod",
+        "Hödr",
+        "Hoder"
+      ]
+    ]
+  }
+]

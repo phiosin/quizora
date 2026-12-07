@@ -1,0 +1,260 @@
+[
+  {
+    "id": "football-world-cup-winners",
+    "diff": 1,
+    "q": { "en": "Countries that have won the FIFA World Cup", "de": "Fußball-Weltmeister (Länder)", "es": "Países campeones del Mundial de fútbol" },
+    "a": [
+      ["Brazil", "Brasilien", "Brasil"],
+      ["Germany", "Deutschland", "Alemania", "West Germany", "Westdeutschland", "BRD", "Alemania Occidental"],
+      ["Italy", "Italien", "Italia"],
+      ["Argentina", "Argentinien", "Argentina"],
+      ["France", "Frankreich", "Francia"],
+      ["Uruguay", "Uruguay", "Uruguay"],
+      ["England", "England", "Inglaterra"],
+      ["Spain", "Spanien", "España", "Espana"]
+    ]
+  },
+  {
+    "id": "football-big-five-leagues",
+    "diff": 1,
+    "q": { "en": "Countries of Europe's \"Big Five\" football leagues", "de": "Länder der fünf großen Fußball-Ligen Europas", "es": "Países de las cinco grandes ligas de fútbol europeas" },
+    "a": [
+      ["England", "England", "Inglaterra"],
+      ["Spain", "Spanien", "España", "Espana"],
+      ["Germany", "Deutschland", "Alemania"],
+      ["Italy", "Italien", "Italia"],
+      ["France", "Frankreich", "Francia"]
+    ]
+  },
+  {
+    "id": "football-uk-national-teams",
+    "diff": 1,
+    "q": { "en": "UK nations with their own football national team", "de": "Britische Landesteile mit eigener Fußball-Nationalmannschaft", "es": "Naciones del Reino Unido con selección de fútbol propia" },
+    "a": [
+      ["England", "England", "Inglaterra"],
+      ["Scotland", "Schottland", "Escocia"],
+      ["Wales", "Wales", "Gales"],
+      ["Northern Ireland", "Nordirland", "Irlanda del Norte"]
+    ]
+  },
+  {
+    "id": "football-positions",
+    "diff": 1,
+    "q": { "en": "Positions in football", "de": "Positionen im Fußball", "es": "Posiciones en el fútbol" },
+    "a": [
+      ["Goalkeeper", "Torwart", "Portero", "Torhüter", "Keeper", "Goalie", "Arquero", "Guardameta"],
+      ["Defender", "Verteidiger", "Defensa", "Abwehrspieler", "Defensor"],
+      ["Centre-back", "Innenverteidiger", "Defensa central", "Center back", "Central"],
+      ["Full-back", "Außenverteidiger", "Lateral", "Fullback"],
+      ["Wing-back", "Flügelverteidiger", "Carrilero"],
+      ["Sweeper", "Libero", "Líbero"],
+      ["Midfielder", "Mittelfeldspieler", "Centrocampista", "Mediocampista", "Medio"],
+      ["Defensive midfielder", "Defensiver Mittelfeldspieler", "Pivote", "Mediocentro defensivo", "Sechser", "Holding midfielder"],
+      ["Attacking midfielder", "Offensiver Mittelfeldspieler", "Mediapunta", "Zehner", "Spielmacher", "Playmaker", "Enganche"],
+      ["Winger", "Flügelspieler", "Extremo", "Außenstürmer"],
+      ["Forward", "Stürmer", "Delantero", "Striker", "Mittelstürmer", "Centre-forward", "Delantero centro", "Ariete"]
+    ]
+  },
+  {
+    "id": "football-restarts",
+    "diff": 1,
+    "q": { "en": "Ways to restart play in football", "de": "Spielfortsetzungen im Fußball", "es": "Formas de reanudar el juego en el fútbol" },
+    "a": [
+      ["Kick-off", "Anstoß", "Saque inicial", "Kickoff", "Saque de centro"],
+      ["Throw-in", "Einwurf", "Saque de banda", "Throw in"],
+      ["Goal kick", "Abstoß", "Saque de puerta", "Saque de meta"],
+      ["Corner kick", "Eckstoß", "Saque de esquina", "Corner", "Ecke", "Eckball", "Córner"],
+      ["Free kick", "Freistoß", "Tiro libre", "Falta"],
+      ["Penalty kick", "Strafstoß", "Penalti", "Penalty", "Elfmeter", "Penal"],
+      ["Dropped ball", "Schiedsrichterball", "Balón a tierra", "Drop ball"]
+    ]
+  },
+  {
+    "id": "football-premier-league-champions",
+    "diff": 1,
+    "q": { "en": "Clubs that have won the Premier League", "de": "Premier-League-Meister", "es": "Campeones de la Premier League" },
+    "a": [
+      ["Manchester United", "Manchester United", "Manchester United", "Man Utd", "Man United", "ManU"],
+      ["Blackburn Rovers", "Blackburn Rovers", "Blackburn Rovers", "Blackburn"],
+      ["Arsenal", "Arsenal London", "Arsenal"],
+      ["Chelsea", "FC Chelsea", "Chelsea"],
+      ["Manchester City", "Manchester City", "Manchester City", "Man City"],
+      ["Leicester City", "Leicester City", "Leicester City", "Leicester"],
+      ["Liverpool", "FC Liverpool", "Liverpool"]
+    ]
+  },
+  {
+    "id": "football-cl-five-plus",
+    "diff": 1,
+    "q": { "en": "Clubs that have won the European Cup / Champions League 5+ times", "de": "Vereine mit 5+ Titeln im Europapokal der Landesmeister / Champions League", "es": "Clubes con 5 o más Copas de Europa / Champions League" },
+    "a": [
+      ["Real Madrid", "Real Madrid", "Real Madrid", "Madrid"],
+      ["AC Milan", "AC Mailand", "AC Milan", "Milan"],
+      ["Bayern Munich", "FC Bayern München", "Bayern de Múnich", "Bayern", "Bayern München"],
+      ["Liverpool", "FC Liverpool", "Liverpool"],
+      ["Barcelona", "FC Barcelona", "FC Barcelona", "Barça", "Barca"]
+    ]
+  },
+  {
+    "id": "football-euro-winners",
+    "diff": 2,
+    "q": { "en": "Countries that have won the European Championship", "de": "Fußball-Europameister (Länder)", "es": "Países campeones de la Eurocopa" },
+    "a": [
+      ["Germany", "Deutschland", "Alemania", "West Germany", "Westdeutschland", "BRD"],
+      ["Spain", "Spanien", "España", "Espana"],
+      ["Italy", "Italien", "Italia"],
+      ["France", "Frankreich", "Francia"],
+      ["Soviet Union", "Sowjetunion", "Unión Soviética", "USSR", "UdSSR", "URSS"],
+      ["Czechoslovakia", "Tschechoslowakei", "Checoslovaquia"],
+      ["Netherlands", "Niederlande", "Países Bajos", "Holland", "Holanda"],
+      ["Denmark", "Dänemark", "Dinamarca"],
+      ["Greece", "Griechenland", "Grecia"],
+      ["Portugal", "Portugal", "Portugal"]
+    ]
+  },
+  {
+    "id": "football-bundesliga-champions",
+    "diff": 2,
+    "q": { "en": "Clubs that have won the Bundesliga", "de": "Deutsche Meister seit Gründung der Bundesliga", "es": "Campeones de la Bundesliga" },
+    "a": [
+      ["FC Bayern Munich", "FC Bayern München", "Bayern de Múnich", "Bayern", "Bayern München", "Bayern Munich"],
+      ["Borussia Dortmund", "Borussia Dortmund", "Borussia Dortmund", "Dortmund", "BVB"],
+      ["Borussia Mönchengladbach", "Borussia Mönchengladbach", "Borussia Mönchengladbach", "Gladbach", "Mönchengladbach"],
+      ["Werder Bremen", "Werder Bremen", "Werder Bremen", "Werder", "Bremen"],
+      ["Hamburger SV", "Hamburger SV", "Hamburgo", "HSV", "Hamburg"],
+      ["VfB Stuttgart", "VfB Stuttgart", "VfB Stuttgart", "Stuttgart"],
+      ["1. FC Köln", "1. FC Köln", "Colonia", "Köln", "Cologne", "FC Köln"],
+      ["1. FC Kaiserslautern", "1. FC Kaiserslautern", "Kaiserslautern", "FCK", "Lautern"],
+      ["1. FC Nürnberg", "1. FC Nürnberg", "Núremberg", "Nürnberg", "Nuremberg"],
+      ["TSV 1860 Munich", "TSV 1860 München", "1860 Múnich", "1860", "1860 München", "Sechzig"],
+      ["Eintracht Braunschweig", "Eintracht Braunschweig", "Eintracht Braunschweig", "Braunschweig"],
+      ["VfL Wolfsburg", "VfL Wolfsburg", "VfL Wolfsburg", "Wolfsburg"],
+      ["Bayer Leverkusen", "Bayer 04 Leverkusen", "Bayer Leverkusen", "Leverkusen", "Bayer 04"]
+    ]
+  },
+  {
+    "id": "football-la-liga-champions",
+    "diff": 2,
+    "q": { "en": "Clubs that have won La Liga", "de": "Spanische Meister (La Liga)", "es": "Campeones de LaLiga" },
+    "a": [
+      ["Real Madrid", "Real Madrid", "Real Madrid", "Madrid"],
+      ["Barcelona", "FC Barcelona", "FC Barcelona", "Barça", "Barca"],
+      ["Atlético Madrid", "Atlético Madrid", "Atlético de Madrid", "Atletico", "Atleti", "Atlético"],
+      ["Athletic Bilbao", "Athletic Bilbao", "Athletic Club", "Athletic", "Bilbao"],
+      ["Valencia", "FC Valencia", "Valencia CF", "Valencia"],
+      ["Real Sociedad", "Real Sociedad", "Real Sociedad", "La Real"],
+      ["Sevilla", "FC Sevilla", "Sevilla FC", "Sevilla", "Seville"],
+      ["Deportivo La Coruña", "Deportivo La Coruña", "Deportivo de La Coruña", "Deportivo", "Depor", "La Coruña"],
+      ["Real Betis", "Betis Sevilla", "Real Betis", "Betis"]
+    ]
+  },
+  {
+    "id": "football-world-cup-hosts-europe",
+    "diff": 2,
+    "q": { "en": "European countries that have hosted the men's World Cup", "de": "Europäische Gastgeberländer der Männer-WM", "es": "Países europeos anfitriones del Mundial masculino" },
+    "a": [
+      ["Italy", "Italien", "Italia"],
+      ["France", "Frankreich", "Francia"],
+      ["Switzerland", "Schweiz", "Suiza"],
+      ["Sweden", "Schweden", "Suecia"],
+      ["England", "England", "Inglaterra"],
+      ["Germany", "Deutschland", "Alemania", "West Germany", "Westdeutschland", "BRD"],
+      ["Spain", "Spanien", "España", "Espana"],
+      ["Russia", "Russland", "Rusia"]
+    ]
+  },
+  {
+    "id": "football-ballon-dor-three-plus",
+    "diff": 2,
+    "q": { "en": "Players who have won the Ballon d'Or 3+ times", "de": "Spieler mit 3+ Ballon-d'Or-Siegen", "es": "Jugadores con 3 o más Balones de Oro" },
+    "a": [
+      ["Lionel Messi", "Lionel Messi", "Lionel Messi", "Messi"],
+      ["Cristiano Ronaldo", "Cristiano Ronaldo", "Cristiano Ronaldo", "Ronaldo", "CR7"],
+      ["Johan Cruyff", "Johan Cruyff", "Johan Cruyff", "Cruyff", "Cruijff"],
+      ["Michel Platini", "Michel Platini", "Michel Platini", "Platini"],
+      ["Marco van Basten", "Marco van Basten", "Marco van Basten", "van Basten", "Basten"]
+    ]
+  },
+  {
+    "id": "football-italian-cl-winners",
+    "diff": 2,
+    "q": { "en": "Italian clubs that have won the European Cup / Champions League", "de": "Italienische Sieger im Europapokal der Landesmeister / der Champions League", "es": "Clubes italianos campeones de la Copa de Europa / Champions League" },
+    "a": [
+      ["AC Milan", "AC Mailand", "AC Milan", "Milan"],
+      ["Inter Milan", "Inter Mailand", "Inter de Milán", "Inter", "Internazionale"],
+      ["Juventus", "Juventus Turin", "Juventus", "Juve"]
+    ]
+  },
+  {
+    "id": "football-english-cl-winners",
+    "diff": 2,
+    "q": { "en": "English clubs that have won the European Cup / Champions League", "de": "Englische Sieger im Europapokal der Landesmeister / der Champions League", "es": "Clubes ingleses campeones de la Copa de Europa / Champions League" },
+    "a": [
+      ["Liverpool", "FC Liverpool", "Liverpool"],
+      ["Manchester United", "Manchester United", "Manchester United", "Man Utd", "Man United", "ManU"],
+      ["Nottingham Forest", "Nottingham Forest", "Nottingham Forest", "Forest", "Nottingham"],
+      ["Aston Villa", "Aston Villa", "Aston Villa", "Villa"],
+      ["Chelsea", "FC Chelsea", "Chelsea"],
+      ["Manchester City", "Manchester City", "Manchester City", "Man City"]
+    ]
+  },
+  {
+    "id": "football-uefa-cup-winners-1990s",
+    "diff": 3,
+    "q": { "en": "UEFA Cup winners of the 1990s", "de": "UEFA-Pokal-Sieger der 1990er", "es": "Campeones de la Copa de la UEFA en los años 90" },
+    "a": [
+      ["Juventus", "Juventus Turin", "Juventus", "Juve"],
+      ["Inter Milan", "Inter Mailand", "Inter de Milán", "Inter", "Internazionale"],
+      ["Ajax", "Ajax Amsterdam", "Ajax de Ámsterdam", "Ajax Amsterdam"],
+      ["Parma", "AC Parma", "Parma"],
+      ["Bayern Munich", "FC Bayern München", "Bayern de Múnich", "Bayern", "Bayern München"],
+      ["Schalke 04", "FC Schalke 04", "Schalke 04", "Schalke"]
+    ]
+  },
+  {
+    "id": "football-european-cup-winners-outside-big-five",
+    "diff": 3,
+    "q": { "en": "European Cup / Champions League winners from outside the Big Five leagues", "de": "Landesmeister-/Champions-League-Sieger außerhalb der fünf großen Ligen", "es": "Campeones de la Copa de Europa / Champions de fuera de las cinco grandes ligas" },
+    "a": [
+      ["Benfica", "Benfica Lissabon", "Benfica"],
+      ["Porto", "FC Porto", "Oporto", "FC Porto"],
+      ["Ajax", "Ajax Amsterdam", "Ajax de Ámsterdam"],
+      ["Feyenoord", "Feyenoord Rotterdam", "Feyenoord"],
+      ["PSV Eindhoven", "PSV Eindhoven", "PSV Eindhoven", "PSV"],
+      ["Celtic", "Celtic Glasgow", "Celtic de Glasgow", "Celtic FC"],
+      ["Steaua Bucharest", "Steaua Bukarest", "Steaua de Bucarest", "Steaua", "FCSB"],
+      ["Red Star Belgrade", "Roter Stern Belgrad", "Estrella Roja de Belgrado", "Red Star", "Roter Stern", "Estrella Roja", "Crvena Zvezda"]
+    ]
+  },
+  {
+    "id": "football-world-cup-finalists-never-won",
+    "diff": 3,
+    "q": { "en": "Countries that reached a World Cup final but never won it", "de": "WM-Finalisten ohne WM-Titel", "es": "Países finalistas del Mundial que nunca lo ganaron" },
+    "a": [
+      ["Netherlands", "Niederlande", "Países Bajos", "Holland", "Holanda"],
+      ["Hungary", "Ungarn", "Hungría"],
+      ["Czechoslovakia", "Tschechoslowakei", "Checoslovaquia"],
+      ["Sweden", "Schweden", "Suecia"],
+      ["Croatia", "Kroatien", "Croacia"]
+    ]
+  },
+  {
+    "id": "football-germany-head-coaches",
+    "diff": 3,
+    "q": { "en": "Head coaches of the Germany national team", "de": "Bundestrainer der deutschen Nationalmannschaft", "es": "Seleccionadores de Alemania" },
+    "a": [
+      ["Otto Nerz", "Otto Nerz", "Otto Nerz", "Nerz"],
+      ["Sepp Herberger", "Sepp Herberger", "Sepp Herberger", "Herberger"],
+      ["Helmut Schön", "Helmut Schön", "Helmut Schön", "Schön", "Schoen"],
+      ["Jupp Derwall", "Jupp Derwall", "Jupp Derwall", "Derwall"],
+      ["Franz Beckenbauer", "Franz Beckenbauer", "Franz Beckenbauer", "Beckenbauer"],
+      ["Berti Vogts", "Berti Vogts", "Berti Vogts", "Vogts"],
+      ["Erich Ribbeck", "Erich Ribbeck", "Erich Ribbeck", "Ribbeck"],
+      ["Rudi Völler", "Rudi Völler", "Rudi Völler", "Völler", "Voeller"],
+      ["Jürgen Klinsmann", "Jürgen Klinsmann", "Jürgen Klinsmann", "Klinsmann"],
+      ["Joachim Löw", "Joachim Löw", "Joachim Löw", "Löw", "Loew", "Jogi Löw"],
+      ["Hansi Flick", "Hansi Flick", "Hansi Flick", "Flick"],
+      ["Julian Nagelsmann", "Julian Nagelsmann", "Julian Nagelsmann", "Nagelsmann"]
+    ]
+  }
+]

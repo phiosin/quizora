@@ -1,0 +1,270 @@
+[
+  {
+    "id": "geography-continents",
+    "diff": 1,
+    "q": { "en": "Continents", "de": "Kontinente", "es": "Continentes" },
+    "a": [
+      ["Africa", "Afrika", "África"],
+      ["Antarctica", "Antarktis", "Antártida", "Antarktika"],
+      ["Asia", "Asien", "Asia"],
+      ["Europe", "Europa", "Europa"],
+      ["North America", "Nordamerika", "América del Norte", "Norteamérica"],
+      ["South America", "Südamerika", "América del Sur", "Sudamérica", "Suramérica"],
+      ["Australia", "Australien", "Australia", "Oceania", "Ozeanien", "Oceanía"]
+    ]
+  },
+  {
+    "id": "geography-oceans",
+    "diff": 1,
+    "q": { "en": "Oceans", "de": "Ozeane", "es": "Océanos" },
+    "a": [
+      ["Pacific Ocean", "Pazifik", "Océano Pacífico", "Pacific", "Pazifischer Ozean", "Pacífico"],
+      ["Atlantic Ocean", "Atlantik", "Océano Atlántico", "Atlantic", "Atlantischer Ozean", "Atlántico"],
+      ["Indian Ocean", "Indischer Ozean", "Océano Índico", "Indian", "Indik", "Índico"],
+      ["Arctic Ocean", "Arktischer Ozean", "Océano Ártico", "Arctic", "Nordpolarmeer", "Ártico"],
+      ["Southern Ocean", "Südlicher Ozean", "Océano Antártico", "Southern", "Antarctic Ocean", "Südpolarmeer", "Antártico", "Océano Austral"]
+    ]
+  },
+  {
+    "id": "geography-germany-neighbours",
+    "diff": 1,
+    "q": { "en": "Countries bordering Germany", "de": "Nachbarländer Deutschlands", "es": "Países que limitan con Alemania" },
+    "a": [
+      ["Denmark", "Dänemark", "Dinamarca"],
+      ["Poland", "Polen", "Polonia"],
+      ["Czech Republic", "Tschechien", "Chequia", "Czechia", "Tschechische Republik", "República Checa"],
+      ["Austria", "Österreich", "Austria"],
+      ["Switzerland", "Schweiz", "Suiza"],
+      ["France", "Frankreich", "Francia"],
+      ["Luxembourg", "Luxemburg", "Luxemburgo"],
+      ["Belgium", "Belgien", "Bélgica"],
+      ["Netherlands", "Niederlande", "Países Bajos", "Holland", "Holanda", "The Netherlands"]
+    ]
+  },
+  {
+    "id": "geography-nordic-countries",
+    "diff": 1,
+    "q": { "en": "Nordic countries", "de": "Nordische Länder", "es": "Países nórdicos" },
+    "a": [
+      ["Denmark", "Dänemark", "Dinamarca"],
+      ["Norway", "Norwegen", "Noruega"],
+      ["Sweden", "Schweden", "Suecia"],
+      ["Finland", "Finnland", "Finlandia"],
+      ["Iceland", "Island", "Islandia"]
+    ]
+  },
+  {
+    "id": "geography-g7-members",
+    "diff": 1,
+    "q": { "en": "G7 member countries", "de": "Mitgliedsstaaten der G7", "es": "Países miembros del G7" },
+    "a": [
+      ["United States", "Vereinigte Staaten", "Estados Unidos", "USA", "US", "America", "Amerika", "EEUU", "EE. UU."],
+      ["Canada", "Kanada", "Canadá"],
+      ["United Kingdom", "Vereinigtes Königreich", "Reino Unido", "UK", "Great Britain", "Britain", "Großbritannien", "Gran Bretaña"],
+      ["France", "Frankreich", "Francia"],
+      ["Germany", "Deutschland", "Alemania"],
+      ["Italy", "Italien", "Italia"],
+      ["Japan", "Japan", "Japón"]
+    ]
+  },
+  {
+    "id": "geography-uk-countries",
+    "diff": 1,
+    "q": { "en": "Countries of the United Kingdom", "de": "Landesteile des Vereinigten Königreichs", "es": "Naciones del Reino Unido" },
+    "a": [
+      ["England", "England", "Inglaterra"],
+      ["Scotland", "Schottland", "Escocia"],
+      ["Wales", "Wales", "Gales", "País de Gales"],
+      ["Northern Ireland", "Nordirland", "Irlanda del Norte"]
+    ]
+  },
+  {
+    "id": "geography-baltic-states",
+    "diff": 1,
+    "q": { "en": "Baltic states", "de": "Baltische Staaten", "es": "Países bálticos" },
+    "a": [
+      ["Estonia", "Estland", "Estonia"],
+      ["Latvia", "Lettland", "Letonia"],
+      ["Lithuania", "Litauen", "Lituania"]
+    ]
+  },
+  {
+    "id": "geography-danube-countries",
+    "diff": 2,
+    "q": { "en": "Countries the Danube flows through or along", "de": "Länder an der Donau", "es": "Países por los que pasa el Danubio" },
+    "a": [
+      ["Germany", "Deutschland", "Alemania"],
+      ["Austria", "Österreich", "Austria"],
+      ["Slovakia", "Slowakei", "Eslovaquia"],
+      ["Hungary", "Ungarn", "Hungría"],
+      ["Croatia", "Kroatien", "Croacia"],
+      ["Serbia", "Serbien", "Serbia"],
+      ["Romania", "Rumänien", "Rumania", "Rumanía"],
+      ["Bulgaria", "Bulgarien", "Bulgaria"],
+      ["Moldova", "Moldau", "Moldavia", "Moldawien", "Republik Moldau"],
+      ["Ukraine", "Ukraine", "Ucrania"]
+    ]
+  },
+  {
+    "id": "geography-great-lakes",
+    "diff": 2,
+    "q": { "en": "Great Lakes of North America", "de": "Große Seen Nordamerikas", "es": "Grandes Lagos de Norteamérica" },
+    "a": [
+      ["Lake Superior", "Oberer See", "Lago Superior", "Superior"],
+      ["Lake Michigan", "Michigansee", "Lago Míchigan", "Michigan", "Lago Michigan"],
+      ["Lake Huron", "Huronsee", "Lago Hurón", "Huron", "Hurón"],
+      ["Lake Erie", "Eriesee", "Lago Erie", "Erie"],
+      ["Lake Ontario", "Ontariosee", "Lago Ontario", "Ontario"]
+    ]
+  },
+  {
+    "id": "geography-central-america",
+    "diff": 2,
+    "q": { "en": "Countries of Central America", "de": "Länder Mittelamerikas", "es": "Países de Centroamérica" },
+    "a": [
+      ["Belize", "Belize", "Belice"],
+      ["Guatemala", "Guatemala", "Guatemala"],
+      ["El Salvador", "El Salvador", "El Salvador", "Salvador"],
+      ["Honduras", "Honduras", "Honduras"],
+      ["Nicaragua", "Nicaragua", "Nicaragua"],
+      ["Costa Rica", "Costa Rica", "Costa Rica"],
+      ["Panama", "Panama", "Panamá"]
+    ]
+  },
+  {
+    "id": "geography-stan-countries",
+    "diff": 2,
+    "q": { "en": "Countries ending in \"-stan\"", "de": "Länder, die auf „-stan“ enden", "es": "Países terminados en «-stán»" },
+    "a": [
+      ["Afghanistan", "Afghanistan", "Afganistán"],
+      ["Kazakhstan", "Kasachstan", "Kazajistán", "Kazajstán"],
+      ["Kyrgyzstan", "Kirgisistan", "Kirguistán", "Kirgistan", "Kirguizistán"],
+      ["Pakistan", "Pakistan", "Pakistán"],
+      ["Tajikistan", "Tadschikistan", "Tayikistán"],
+      ["Turkmenistan", "Turkmenistan", "Turkmenistán"],
+      ["Uzbekistan", "Usbekistan", "Uzbekistán"]
+    ]
+  },
+  {
+    "id": "geography-australian-states",
+    "diff": 2,
+    "q": { "en": "States and mainland territories of Australia", "de": "Bundesstaaten und Festlandterritorien Australiens", "es": "Estados y territorios continentales de Australia" },
+    "a": [
+      ["New South Wales", "New South Wales", "Nueva Gales del Sur", "NSW", "Neusüdwales"],
+      ["Victoria", "Victoria", "Victoria"],
+      ["Queensland", "Queensland", "Queensland"],
+      ["South Australia", "Südaustralien", "Australia Meridional", "Australia del Sur"],
+      ["Western Australia", "Westaustralien", "Australia Occidental"],
+      ["Tasmania", "Tasmanien", "Tasmania"],
+      ["Northern Territory", "Northern Territory", "Territorio del Norte", "Nordterritorium"],
+      ["Australian Capital Territory", "Australian Capital Territory", "Territorio de la Capital Australiana", "ACT", "Hauptstadtterritorium"],
+      ["Jervis Bay Territory", "Jervis Bay Territory", "Territorio de la Bahía de Jervis", "Jervis Bay"]
+    ]
+  },
+  {
+    "id": "geography-canadian-provinces",
+    "diff": 2,
+    "q": { "en": "Provinces of Canada", "de": "Provinzen Kanadas", "es": "Provincias de Canadá" },
+    "a": [
+      ["Ontario", "Ontario", "Ontario"],
+      ["Quebec", "Québec", "Quebec", "Quebéc"],
+      ["British Columbia", "British Columbia", "Columbia Británica", "Britisch-Kolumbien", "BC"],
+      ["Alberta", "Alberta", "Alberta"],
+      ["Saskatchewan", "Saskatchewan", "Saskatchewan"],
+      ["Manitoba", "Manitoba", "Manitoba"],
+      ["Nova Scotia", "Nova Scotia", "Nueva Escocia", "Neuschottland"],
+      ["New Brunswick", "New Brunswick", "Nuevo Brunswick", "Neubraunschweig"],
+      ["Newfoundland and Labrador", "Neufundland und Labrador", "Terranova y Labrador", "Newfoundland", "Neufundland", "Terranova"],
+      ["Prince Edward Island", "Prince Edward Island", "Isla del Príncipe Eduardo", "Prinz-Edward-Insel", "PEI"]
+    ]
+  },
+  {
+    "id": "geography-brazil-neighbours",
+    "diff": 2,
+    "q": { "en": "Countries bordering Brazil", "de": "Nachbarländer Brasiliens", "es": "Países que limitan con Brasil" },
+    "a": [
+      ["Argentina", "Argentinien", "Argentina"],
+      ["Bolivia", "Bolivien", "Bolivia"],
+      ["Colombia", "Kolumbien", "Colombia"],
+      ["Guyana", "Guyana", "Guyana"],
+      ["Paraguay", "Paraguay", "Paraguay"],
+      ["Peru", "Peru", "Perú"],
+      ["Suriname", "Suriname", "Surinam"],
+      ["Uruguay", "Uruguay", "Uruguay"],
+      ["Venezuela", "Venezuela", "Venezuela"],
+      ["France", "Frankreich", "Francia", "French Guiana", "Französisch-Guayana", "Guayana Francesa"]
+    ]
+  },
+  {
+    "id": "geography-equator-countries",
+    "diff": 3,
+    "q": { "en": "Countries the Equator passes through", "de": "Länder, durch die der Äquator verläuft", "es": "Países que atraviesa el ecuador" },
+    "a": [
+      ["Ecuador", "Ecuador", "Ecuador"],
+      ["Colombia", "Kolumbien", "Colombia"],
+      ["Brazil", "Brasilien", "Brasil"],
+      ["São Tomé and Príncipe", "São Tomé und Príncipe", "Santo Tomé y Príncipe", "Sao Tome and Principe", "Sao Tome", "São Tomé"],
+      ["Gabon", "Gabun", "Gabón"],
+      ["Republic of the Congo", "Republik Kongo", "República del Congo", "Congo", "Kongo", "Congo-Brazzaville"],
+      ["DR Congo", "Demokratische Republik Kongo", "República Democrática del Congo", "Democratic Republic of the Congo", "DRC", "DR Kongo", "Congo-Kinshasa"],
+      ["Uganda", "Uganda", "Uganda"],
+      ["Kenya", "Kenia", "Kenia"],
+      ["Somalia", "Somalia", "Somalia"],
+      ["Maldives", "Malediven", "Maldivas"],
+      ["Indonesia", "Indonesien", "Indonesia"],
+      ["Kiribati", "Kiribati", "Kiribati"]
+    ]
+  },
+  {
+    "id": "geography-china-neighbours",
+    "diff": 3,
+    "q": { "en": "Countries bordering China", "de": "Nachbarländer Chinas", "es": "Países que limitan con China" },
+    "a": [
+      ["Afghanistan", "Afghanistan", "Afganistán"],
+      ["Bhutan", "Bhutan", "Bután"],
+      ["India", "Indien", "India"],
+      ["Kazakhstan", "Kasachstan", "Kazajistán", "Kazajstán"],
+      ["Kyrgyzstan", "Kirgisistan", "Kirguistán", "Kirgistan", "Kirguizistán"],
+      ["Laos", "Laos", "Laos"],
+      ["Mongolia", "Mongolei", "Mongolia"],
+      ["Myanmar", "Myanmar", "Myanmar", "Burma", "Birma", "Birmania"],
+      ["Nepal", "Nepal", "Nepal"],
+      ["North Korea", "Nordkorea", "Corea del Norte"],
+      ["Pakistan", "Pakistan", "Pakistán"],
+      ["Russia", "Russland", "Rusia"],
+      ["Tajikistan", "Tadschikistan", "Tayikistán"],
+      ["Vietnam", "Vietnam", "Vietnam"]
+    ]
+  },
+  {
+    "id": "geography-seven-summits",
+    "diff": 3,
+    "q": { "en": "Highest mountains of the seven continents", "de": "Höchste Berge der sieben Kontinente", "es": "Montañas más altas de los siete continentes" },
+    "a": [
+      ["Mount Everest", "Mount Everest", "Monte Everest", "Everest"],
+      ["Aconcagua", "Aconcagua", "Aconcagua"],
+      ["Denali", "Denali", "Denali", "Mount McKinley", "McKinley"],
+      ["Kilimanjaro", "Kilimandscharo", "Kilimanjaro"],
+      ["Elbrus", "Elbrus", "Elbrús"],
+      ["Mount Vinson", "Mount Vinson", "Macizo Vinson", "Vinson", "Vinson Massif", "Vinson-Massiv", "Monte Vinson"],
+      ["Mount Kosciuszko", "Mount Kosciuszko", "Monte Kosciuszko", "Kosciuszko"],
+      ["Puncak Jaya", "Puncak Jaya", "Puncak Jaya", "Carstensz Pyramid", "Carstensz-Pyramide", "Pirámide de Carstensz", "Carstensz"]
+    ]
+  },
+  {
+    "id": "geography-portuguese-speaking",
+    "diff": 3,
+    "q": { "en": "Countries with Portuguese as an official language", "de": "Länder mit Portugiesisch als Amtssprache", "es": "Países con el portugués como idioma oficial" },
+    "a": [
+      ["Portugal", "Portugal", "Portugal"],
+      ["Brazil", "Brasilien", "Brasil"],
+      ["Angola", "Angola", "Angola"],
+      ["Mozambique", "Mosambik", "Mozambique"],
+      ["Cape Verde", "Kap Verde", "Cabo Verde"],
+      ["Guinea-Bissau", "Guinea-Bissau", "Guinea-Bisáu", "Guinea Bissau"],
+      ["São Tomé and Príncipe", "São Tomé und Príncipe", "Santo Tomé y Príncipe", "Sao Tome and Principe", "Sao Tome", "São Tomé"],
+      ["East Timor", "Osttimor", "Timor Oriental", "Timor-Leste", "Timor"],
+      ["Equatorial Guinea", "Äquatorialguinea", "Guinea Ecuatorial"]
+    ]
+  }
+]

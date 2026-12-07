@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { shownItems } from '../lib/generate';
 import { nameOf, t, tn } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import MapView, { type ItemState } from '../components/MapView';
@@ -97,6 +98,7 @@ export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) 
     }
   };
 
+  const only = useMemo(() => shownItems(map, spec), [map, spec]);
   const states: Record<string, ItemState> = { ...done, ...flash };
   if (result) for (const x of targets) if (!done[x.id]) states[x.id] = 'missed';
   const labels: Record<string, boolean> = {};
@@ -122,7 +124,7 @@ export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) 
           {tries > 0 && <span className="tries"> · {tn(MAX_TRIES - tries, '{n} try left', '{n} tries left')}</span>}
         </div>
       )}
-      <MapView map={map} states={states} labels={labels} onTap={result ? undefined : onTap} />
+      <MapView map={map} states={states} labels={labels} onTap={result ? undefined : onTap} only={only} />
       {result && (
         <div className="round-foot">
           <div className="result-line">

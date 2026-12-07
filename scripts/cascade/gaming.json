@@ -1,0 +1,276 @@
+[
+  {
+    "id": "gaming-pacman-ghosts",
+    "diff": 1,
+    "q": { "en": "Ghosts in Pac-Man", "de": "Geister in Pac-Man", "es": "Fantasmas de Pac-Man" },
+    "a": [
+      ["Blinky", "Blinky", "Blinky"],
+      ["Pinky", "Pinky", "Pinky"],
+      ["Inky", "Inky", "Inky"],
+      ["Clyde", "Clyde", "Clyde"]
+    ]
+  },
+  {
+    "id": "gaming-kanto-starters",
+    "diff": 1,
+    "q": { "en": "Kanto starter Pokémon and their evolutions", "de": "Kanto-Starter-Pokémon und ihre Entwicklungen", "es": "Pokémon iniciales de Kanto y sus evoluciones" },
+    "a": [
+      ["Bulbasaur", "Bisasam", "Bulbasaur"],
+      ["Ivysaur", "Bisaknosp", "Ivysaur"],
+      ["Venusaur", "Bisaflor", "Venusaur"],
+      ["Charmander", "Glumanda", "Charmander"],
+      ["Charmeleon", "Glutexo", "Charmeleon"],
+      ["Charizard", "Glurak", "Charizard"],
+      ["Squirtle", "Schiggy", "Squirtle"],
+      ["Wartortle", "Schillok", "Wartortle"],
+      ["Blastoise", "Turtok", "Blastoise"]
+    ]
+  },
+  {
+    "id": "gaming-playstation-consoles",
+    "diff": 1,
+    "q": { "en": "Sony PlayStation consoles (home and handheld)", "de": "Sony-PlayStation-Konsolen (stationär und tragbar)", "es": "Consolas Sony PlayStation (de sobremesa y portátiles)" },
+    "a": [
+      ["PlayStation", "PlayStation", "PlayStation", "PS1", "PSX", "PSone", "PlayStation 1"],
+      ["PlayStation 2", "PlayStation 2", "PlayStation 2", "PS2"],
+      ["PlayStation 3", "PlayStation 3", "PlayStation 3", "PS3"],
+      ["PlayStation 4", "PlayStation 4", "PlayStation 4", "PS4"],
+      ["PlayStation 5", "PlayStation 5", "PlayStation 5", "PS5"],
+      ["PlayStation Portable", "PlayStation Portable", "PlayStation Portable", "PSP"],
+      ["PlayStation Vita", "PlayStation Vita", "PlayStation Vita", "PS Vita", "Vita"]
+    ]
+  },
+  {
+    "id": "gaming-minecraft-dimensions",
+    "diff": 1,
+    "q": { "en": "Dimensions in Minecraft", "de": "Dimensionen in Minecraft", "es": "Dimensiones de Minecraft" },
+    "a": [
+      ["Overworld", "Oberwelt", "Superficie", "Mundo normal", "Mundo superior"],
+      ["Nether", "Nether", "Nether"],
+      ["End", "Ende", "End", "The End", "El End"]
+    ]
+  },
+  {
+    "id": "gaming-pokemon-types",
+    "diff": 1,
+    "q": { "en": "Pokémon types", "de": "Pokémon-Typen", "es": "Tipos de Pokémon" },
+    "a": [
+      ["Normal", "Normal", "Normal"],
+      ["Fire", "Feuer", "Fuego"],
+      ["Water", "Wasser", "Agua"],
+      ["Grass", "Pflanze", "Planta"],
+      ["Electric", "Elektro", "Eléctrico"],
+      ["Ice", "Eis", "Hielo"],
+      ["Fighting", "Kampf", "Lucha"],
+      ["Poison", "Gift", "Veneno"],
+      ["Ground", "Boden", "Tierra"],
+      ["Flying", "Flug", "Volador"],
+      ["Psychic", "Psycho", "Psíquico"],
+      ["Bug", "Käfer", "Bicho"],
+      ["Rock", "Gestein", "Roca"],
+      ["Ghost", "Geist", "Fantasma"],
+      ["Dragon", "Drache", "Dragón"],
+      ["Dark", "Unlicht", "Siniestro"],
+      ["Steel", "Stahl", "Acero"],
+      ["Fairy", "Fee", "Hada"]
+    ]
+  },
+  {
+    "id": "gaming-wii-sports",
+    "diff": 1,
+    "q": { "en": "Sports in the original Wii Sports", "de": "Sportarten im ersten Wii Sports", "es": "Deportes del Wii Sports original" },
+    "a": [
+      ["Tennis", "Tennis", "Tenis"],
+      ["Baseball", "Baseball", "Béisbol"],
+      ["Bowling", "Bowling", "Bolos"],
+      ["Golf", "Golf", "Golf"],
+      ["Boxing", "Boxen", "Boxeo"]
+    ]
+  },
+  {
+    "id": "gaming-minecraft-ores",
+    "diff": 1,
+    "q": { "en": "Ores in Minecraft", "de": "Erze in Minecraft", "es": "Minerales de Minecraft" },
+    "a": [
+      ["Coal", "Kohle", "Carbón", "Coal Ore", "Kohleerz", "Mena de carbón"],
+      ["Copper", "Kupfer", "Cobre", "Copper Ore", "Kupfererz", "Mena de cobre"],
+      ["Iron", "Eisen", "Hierro", "Iron Ore", "Eisenerz", "Mena de hierro"],
+      ["Gold", "Gold", "Oro", "Gold Ore", "Golderz", "Mena de oro"],
+      ["Redstone", "Redstone", "Redstone", "Redstone Ore", "Redstone-Erz", "Piedra rojiza"],
+      ["Lapis Lazuli", "Lapislazuli", "Lapislázuli", "Lapis"],
+      ["Diamond", "Diamant", "Diamante", "Diamond Ore", "Diamanterz", "Mena de diamante"],
+      ["Emerald", "Smaragd", "Esmeralda", "Emerald Ore", "Smaragderz", "Mena de esmeralda"],
+      ["Nether Quartz", "Netherquarz", "Cuarzo del Nether", "Quartz", "Quarz", "Cuarzo"],
+      ["Ancient Debris", "Antiker Schutt", "Escombros ancestrales", "Netherite", "Netherit", "Netherita"]
+    ]
+  },
+  {
+    "id": "gaming-nintendo-home-consoles",
+    "diff": 2,
+    "q": { "en": "Nintendo home consoles", "de": "Nintendo-Heimkonsolen", "es": "Consolas de sobremesa de Nintendo" },
+    "a": [
+      ["NES", "NES", "NES", "Nintendo Entertainment System", "Famicom"],
+      ["SNES", "SNES", "SNES", "Super Nintendo", "Super Nintendo Entertainment System", "Super Famicom"],
+      ["Nintendo 64", "Nintendo 64", "Nintendo 64", "N64"],
+      ["GameCube", "GameCube", "GameCube", "Nintendo GameCube"],
+      ["Wii", "Wii", "Wii", "Nintendo Wii"],
+      ["Wii U", "Wii U", "Wii U", "Nintendo Wii U"],
+      ["Nintendo Switch", "Nintendo Switch", "Nintendo Switch", "Switch"],
+      ["Nintendo Switch 2", "Nintendo Switch 2", "Nintendo Switch 2", "Switch 2"]
+    ]
+  },
+  {
+    "id": "gaming-eeveelutions",
+    "diff": 2,
+    "q": { "en": "Evolutions of Eevee", "de": "Entwicklungen von Evoli", "es": "Evoluciones de Eevee" },
+    "a": [
+      ["Vaporeon", "Aquana", "Vaporeon"],
+      ["Jolteon", "Blitza", "Jolteon"],
+      ["Flareon", "Flamara", "Flareon"],
+      ["Espeon", "Psiana", "Espeon"],
+      ["Umbreon", "Nachtara", "Umbreon"],
+      ["Leafeon", "Folipurba", "Leafeon"],
+      ["Glaceon", "Glaziola", "Glaceon"],
+      ["Sylveon", "Feelinara", "Sylveon"]
+    ]
+  },
+  {
+    "id": "gaming-super-mario-kart-drivers",
+    "diff": 2,
+    "q": { "en": "Drivers in the original Super Mario Kart (SNES)", "de": "Fahrer im ersten Super Mario Kart (SNES)", "es": "Pilotos del Super Mario Kart original (SNES)" },
+    "a": [
+      ["Mario", "Mario", "Mario"],
+      ["Luigi", "Luigi", "Luigi"],
+      ["Princess Peach", "Prinzessin Peach", "Princesa Peach", "Peach", "Princess Toadstool"],
+      ["Yoshi", "Yoshi", "Yoshi"],
+      ["Bowser", "Bowser", "Bowser"],
+      ["Donkey Kong Jr.", "Donkey Kong Jr.", "Donkey Kong Jr.", "Donkey Kong Junior", "DK Jr."],
+      ["Koopa Troopa", "Koopa Troopa", "Koopa Troopa", "Koopa"],
+      ["Toad", "Toad", "Toad"]
+    ]
+  },
+  {
+    "id": "gaming-triforce-pieces",
+    "diff": 2,
+    "q": { "en": "Pieces of the Triforce (Zelda)", "de": "Teile des Triforce (Zelda)", "es": "Fragmentos de la Trifuerza (Zelda)" },
+    "a": [
+      ["Power", "Kraft", "Poder", "Triforce of Power"],
+      ["Wisdom", "Weisheit", "Sabiduría", "Triforce of Wisdom"],
+      ["Courage", "Mut", "Valor", "Triforce of Courage"]
+    ]
+  },
+  {
+    "id": "gaming-smash-64-roster",
+    "diff": 2,
+    "q": { "en": "Fighters in the first Super Smash Bros. (N64)", "de": "Kämpfer im ersten Super Smash Bros. (N64)", "es": "Luchadores del primer Super Smash Bros. (N64)" },
+    "a": [
+      ["Mario", "Mario", "Mario"],
+      ["Luigi", "Luigi", "Luigi"],
+      ["Donkey Kong", "Donkey Kong", "Donkey Kong", "DK"],
+      ["Link", "Link", "Link"],
+      ["Samus", "Samus", "Samus", "Samus Aran"],
+      ["Yoshi", "Yoshi", "Yoshi"],
+      ["Kirby", "Kirby", "Kirby"],
+      ["Fox", "Fox", "Fox", "Fox McCloud"],
+      ["Pikachu", "Pikachu", "Pikachu"],
+      ["Jigglypuff", "Pummeluff", "Jigglypuff"],
+      ["Ness", "Ness", "Ness"],
+      ["Captain Falcon", "Captain Falcon", "Captain Falcon", "Falcon"]
+    ]
+  },
+  {
+    "id": "gaming-sims-needs",
+    "diff": 2,
+    "q": { "en": "Needs of a Sim in The Sims", "de": "Bedürfnisse eines Sims in Die Sims", "es": "Necesidades de un Sim en Los Sims" },
+    "a": [
+      ["Hunger", "Hunger", "Hambre"],
+      ["Bladder", "Blase", "Vejiga", "Harndrang"],
+      ["Energy", "Energie", "Energía"],
+      ["Fun", "Spaß", "Diversión"],
+      ["Social", "Soziales", "Social"],
+      ["Hygiene", "Hygiene", "Higiene"],
+      ["Comfort", "Komfort", "Comodidad"],
+      ["Environment", "Umgebung", "Entorno", "Room", "Raum"]
+    ]
+  },
+  {
+    "id": "gaming-street-fighter-2",
+    "diff": 2,
+    "q": { "en": "Playable fighters in the original Street Fighter II", "de": "Spielbare Kämpfer im ersten Street Fighter II", "es": "Luchadores jugables del Street Fighter II original" },
+    "a": [
+      ["Ryu", "Ryu", "Ryu"],
+      ["Ken", "Ken", "Ken", "Ken Masters"],
+      ["E. Honda", "E. Honda", "E. Honda", "Honda", "Edmond Honda"],
+      ["Chun-Li", "Chun-Li", "Chun-Li"],
+      ["Blanka", "Blanka", "Blanka"],
+      ["Zangief", "Zangief", "Zangief"],
+      ["Guile", "Guile", "Guile"],
+      ["Dhalsim", "Dhalsim", "Dhalsim"]
+    ]
+  },
+  {
+    "id": "gaming-koopalings",
+    "diff": 3,
+    "q": { "en": "Koopalings in Super Mario", "de": "Koopalinge in Super Mario", "es": "Koopalings de Super Mario" },
+    "a": [
+      ["Larry", "Larry", "Larry", "Larry Koopa"],
+      ["Morton", "Morton", "Morton", "Morton Koopa Jr.", "Morton Koopa"],
+      ["Wendy", "Wendy", "Wendy", "Wendy O. Koopa", "Wendy Koopa"],
+      ["Iggy", "Iggy", "Iggy", "Iggy Koopa"],
+      ["Roy", "Roy", "Roy", "Roy Koopa"],
+      ["Lemmy", "Lemmy", "Lemmy", "Lemmy Koopa"],
+      ["Ludwig", "Ludwig", "Ludwig", "Ludwig von Koopa"]
+    ]
+  },
+  {
+    "id": "gaming-sega-consoles",
+    "diff": 3,
+    "q": { "en": "Sega consoles and add-ons", "de": "Sega-Konsolen und Erweiterungen", "es": "Consolas y accesorios de Sega" },
+    "a": [
+      ["SG-1000", "SG-1000", "SG-1000"],
+      ["Master System", "Master System", "Master System", "Sega Master System"],
+      ["Mega Drive", "Mega Drive", "Mega Drive", "Genesis", "Sega Genesis", "Sega Mega Drive"],
+      ["Mega-CD", "Mega-CD", "Mega-CD", "Sega CD", "Mega CD"],
+      ["32X", "32X", "32X", "Sega 32X"],
+      ["Saturn", "Saturn", "Saturn", "Sega Saturn"],
+      ["Dreamcast", "Dreamcast", "Dreamcast", "Sega Dreamcast"],
+      ["Game Gear", "Game Gear", "Game Gear", "Sega Game Gear"],
+      ["Nomad", "Nomad", "Nomad", "Sega Nomad", "Genesis Nomad"],
+      ["Pico", "Pico", "Pico", "Sega Pico"]
+    ]
+  },
+  {
+    "id": "gaming-kong-family",
+    "diff": 3,
+    "q": { "en": "Members of the Kong family in Donkey Kong games", "de": "Mitglieder der Kong-Familie in Donkey-Kong-Spielen", "es": "Miembros de la familia Kong en los juegos de Donkey Kong" },
+    "a": [
+      ["Donkey Kong", "Donkey Kong", "Donkey Kong", "DK", "Donkey"],
+      ["Diddy Kong", "Diddy Kong", "Diddy Kong", "Diddy"],
+      ["Dixie Kong", "Dixie Kong", "Dixie Kong", "Dixie"],
+      ["Cranky Kong", "Cranky Kong", "Cranky Kong", "Cranky"],
+      ["Funky Kong", "Funky Kong", "Funky Kong", "Funky"],
+      ["Candy Kong", "Candy Kong", "Candy Kong", "Candy"],
+      ["Wrinkly Kong", "Wrinkly Kong", "Wrinkly Kong", "Wrinkly"],
+      ["Kiddy Kong", "Kiddy Kong", "Kiddy Kong", "Kiddy"],
+      ["Swanky Kong", "Swanky Kong", "Swanky Kong", "Swanky"],
+      ["Lanky Kong", "Lanky Kong", "Lanky Kong", "Lanky"],
+      ["Tiny Kong", "Tiny Kong", "Tiny Kong", "Tiny"],
+      ["Chunky Kong", "Chunky Kong", "Chunky Kong", "Chunky"]
+    ]
+  },
+  {
+    "id": "gaming-kanto-gym-leaders",
+    "diff": 3,
+    "q": { "en": "Gym leaders in Pokémon Red and Blue", "de": "Arenaleiter in Pokémon Rot und Blau", "es": "Líderes de gimnasio de Pokémon Rojo y Azul" },
+    "a": [
+      ["Brock", "Rocko", "Brock"],
+      ["Misty", "Misty", "Misty"],
+      ["Lt. Surge", "Major Bob", "Teniente Surge", "Surge", "Lieutenant Surge"],
+      ["Erika", "Erika", "Erika"],
+      ["Koga", "Koga", "Koga"],
+      ["Sabrina", "Sabrina", "Sabrina"],
+      ["Blaine", "Pyro", "Blaine"],
+      ["Giovanni", "Giovanni", "Giovanni"]
+    ]
+  }
+]
