@@ -301,6 +301,13 @@ export function shownItems(map: MapData, spec: MapSpec): Set<string> | undefined
   return new Set([...spec.items, ...map.items.filter((i) => i.tier <= maxTier).map((i) => i.id)]);
 }
 
+/** Tiny countries squeezed between neighbours (Vatican City, Monaco…): too small to tap on a phone. */
+const TINY_AREA = 15;
+async function tappable(items: MapItem[]): Promise<MapItem[]> {
+  const borders = await loadBorders();
+  return items.filter((i) => !(i.dot && (borders[i.id] ?? []).length && itemArea(i.d) < TINY_AREA));
+}
+
 async function mapRound(cat: Category, level: Level, forceType?: MapSpec['type']): Promise<RoundSpec> {
   const type = forceType ?? (Math.random() < 0.5 ? 'map-type' : 'map-locate');
   let count = (type === 'map-type' ? MAP_COUNT : LOCATE_COUNT)[level];
@@ -314,14 +321,17 @@ async function mapRound(cat: Category, level: Level, forceType?: MapSpec['type']
       const items = shuffle(pool).slice(0, count);
       return { type, category: cat.id, level, map: map.id, items: items.map((i) => i.id), timeLimit: MAP_TIME[level] };
     }
-    const items = shuffle(poolFor<MapItem>(map.items, level, count)).slice(0, count);
+    const all = type === 'map-locate' ? await tappable(map.items) : map.items;
+    const items = shuffle(poolFor<MapItem>(all, level, count)).slice(0, count);
     return { type, category: cat.id, level, map: map.id, items: items.map((i) => i.id), timeLimit: MAP_TIME[level] };
   }
   // Countries: the region depends on the level
   for (const region of shuffle(regionsFor(level))) {
     const map = await loadMap(region.map);
     const members = region.members ? new Set(region.members) : null;
-    const inRegion = map.items.filter((i) => !members || members.has(i.id));
+    let inRegion = map.items.filter((i) => !members || members.has(i.id));
+    // Finding it means tapping it: leave out the ones too small for a finger
+    if (type === 'map-locate') inRegion = await tappable(inRegion);
     if (inRegion.length < count) continue;
     const items = shuffle(regionPool(inRegion, level, count)).slice(0, count);
     return { type, category: cat.id, level, map: map.id, region: region.name, items: items.map((i) => i.id), timeLimit: MAP_TIME[level] };
