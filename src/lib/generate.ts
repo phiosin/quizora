@@ -92,13 +92,14 @@ async function chronoEvents(set: string, level: Level): Promise<string[]> {
 // ---------------- Border Hop ----------------
 const PATH_PUZZLES = 3;
 /** Countries in between, per level (short hops are only a fallback). */
-const PATH_LEN: [number, number][] = [[0, 0], [2, 3], [2, 4], [3, 4], [3, 5], [4, 6], [4, 7]];
+const PATH_LEN: [number, number][] = [[0, 0], [2, 3], [2, 4], [3, 4], [3, 5], [4, 6], [5, 7]];
 /** Guesses allowed on top of the shortest route. */
-const PATH_SPARE = [0, 4, 3, 3, 2, 2, 2];
+const PATH_SPARE = [0, 4, 3, 3, 2, 2, 1];
 const PATH_TIME = [0, 160, 170, 190, 210, 230, 250];
-/** Chance per route of a closed country / a blind map (no outlines), per level. */
-const PATH_AVOID = [0, 0, 0.25, 0.3, 0.35, 0.35, 0.4];
-const PATH_BLIND = [0, 0, 0.15, 0.25, 0.35, 0.45, 0.5];
+/** Chance per route of a closed country, per level. */
+const PATH_AVOID = [0, 0, 0.25, 0.3, 0.35, 0.35, 0.5];
+/** Routes (of 3) on a blind map (no outlines), per level: 1 on Gold, 2 on Platinum, all from Diamond. */
+const PATH_BLIND = [0, 0, 0, 1, 2, 3, 3];
 
 /**
  * A country on the shortest route to close, so the player has to find a way around it.
@@ -123,6 +124,22 @@ interface Candidate {
   via: Set<string>;
 }
 
+/** Drawn area of a map item (absolute M/L path, shoelace per ring). */
+function itemArea(d: string): number {
+  let total = 0;
+  for (const ring of d.split(/[Mm]/)) {
+    const pts = ring.replace(/[Zz]/g, '').split('L').map((p) => p.split(',').map(Number)).filter((p) => p.length === 2 && !isNaN(p[0]));
+    let a = 0;
+    for (let i = 0; i < pts.length; i++) {
+      const [x1, y1] = pts[i];
+      const [x2, y2] = pts[(i + 1) % pts.length];
+      a += x1 * y2 - x2 * y1;
+    }
+    total += Math.abs(a) / 2;
+  }
+  return total;
+}
+
 /** Routes in one region, each with the countries a shortest route can use. */
 async function candidates(region: Region, level: Level) {
   const map = await loadMap(region.map);
@@ -144,7 +161,14 @@ async function candidates(region: Region, level: Level) {
   let pool = all.filter((c) => c.n >= lo && c.n <= hi);
   // Small regions: allow one country shorter, never a direct neighbour
   if (pool.length < 2) pool = all.filter((c) => c.n >= Math.max(1, lo - 1) && c.n <= hi);
-  return { map, graph, pool };
+  // Size rank of each end in this region (0 = smallest, 1 = biggest): big countries are easier to spot
+  const bySize = [...ends].sort((a, b) => area(a) - area(b));
+  function area(id: string) {
+    return itemArea(map.items.find((i) => i.id === id)?.d ?? '');
+  }
+  const rankOf = new Map(bySize.map((id, i) => [id, bySize.length > 1 ? i / (bySize.length - 1) : 1]));
+  const rank = (id: string) => rankOf.get(id) ?? 0;
+  return { map, graph, pool, rank };
 }
 
 /** Three routes, each in a different region (other maps first), sharing as few countries as possible. */
@@ -155,18 +179,24 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
   const usedMaps = new Set<string>();
   const usedCountries = new Set<string>();
   const usedEnds = new Set<string>();
+  const blindSlots = new Set(shuffle([0, 1, 2]).slice(0, PATH_BLIND[level]));
   const rec = recency('path');
   for (let round = 0; round < 3 && out.length < PATH_PUZZLES; round++) {
     // First pass: one region per map; then any unused region; then (few regions at this level) any region again
     for (const region of round === 2 ? shuffle(regions) : regions) {
       if (out.length >= PATH_PUZZLES) break;
       if ((round < 2 && usedRegions.has(region.id)) || (round === 0 && usedMaps.has(region.map))) continue;
-      const { map, graph, pool } = await candidates(region, level);
+      const { map, graph, pool, rank } = await candidates(region, level);
       // Routes share no countries; in the last pass (few regions at this level) only the ends must be new
       const fresh = pool.filter((c) =>
         round < 2 ? ![...c.via].some((x) => usedCountries.has(x)) : !usedEnds.has(c.from) && !usedEnds.has(c.to),
       );
       if (!fresh.length) continue;
+      // Mostly start and finish in bigger countries (always on a blind map, where small ones are invisible)
+      const blind = blindSlots.has(out.length);
+      const minRank = blind ? 0.5 : 0.3;
+      const roomy = fresh.filter((c) => rank(c.from) >= minRank && rank(c.to) >= minRank);
+      const choose = roomy.length ? roomy : fresh;
       const name = new Map(map.items.map((i) => [i.id, i.name]));
       let pz: PathPuzzle | null = null;
       // Sometimes a famous journey, when one fits here
@@ -178,7 +208,7 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
         (h) => `h:${h.id}`,
         'path',
       )[0];
-      if (hist && rec(`h:${hist.id}`) < 0.5 && Math.random() < (theme === 'history' ? 0.9 : theme && theme !== 'geography' ? 0.15 : 0.45)) {
+      if (hist && (!blind || Math.min(rank(hist.from), rank(hist.to)) >= 0.5) && rec(`h:${hist.id}`) < 0.5 && Math.random() < (theme === 'history' ? 0.9 : theme && theme !== 'geography' ? 0.15 : 0.45)) {
         const d = distances(graph, hist.from).get(hist.to);
         if (d !== undefined && d >= 3) {
           // Famous journeys keep their real route: no closed countries
@@ -189,7 +219,7 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
       }
       if (!pz) {
         // Countries seen in recent games count against a route
-        const c = pickFresh(fresh, 1, (x) => `${x.from}-${x.to}`, 'path', (x) => Math.max(rec(x.from), rec(x.to)) * 4)[0];
+        const c = pickFresh(choose, 1, (x) => `${x.from}-${x.to}`, 'path', (x) => Math.max(rec(x.from), rec(x.to)) * 4)[0];
         const [from, to] = Math.random() < 0.5 ? [c.from, c.to] : [c.to, c.from];
         pz = { from, to, guesses: c.n + PATH_SPARE[level], story: funKey(theme) };
         if (Math.random() < PATH_AVOID[level]) {
@@ -203,9 +233,9 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
         usedEnds.add(c.from).add(c.to);
       }
       // Blind map: no outlines to guess from, one extra guess to make up for it
-      if (Math.random() < PATH_BLIND[level]) {
+      if (blind) {
         pz.blind = true;
-        pz.guesses += 1;
+        if (level < 6) pz.guesses += 1; // Champion: no extra guess
       }
       // A famous journey is named by its story, not by the area it happens to be in
       out.push({ ...pz, map: map.id, region: pz.history ? undefined : region.name });

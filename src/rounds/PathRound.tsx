@@ -302,7 +302,7 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
           {pz.story && (
             <div key={pi} className={`path-story ${pz.history ? 'history' : ''}`}>
               <span className="path-story-tag">{pz.history ? t('📜 From history') : t('🎲 Mission')}</span>
-              {storyText(pz.story, name(pz.from), name(pz.to))}
+              {storyText(pz.story, name(pz.from), name(pz.to), pz.avoid && name(pz.avoid))}
             </div>
           )}
           {pz.avoid && (

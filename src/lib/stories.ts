@@ -254,14 +254,97 @@ export const FUN: Record<string, L[]> = {
   ],
 };
 
+/** Why a closed country must be avoided, per mission (same order as FUN; {avoid} is filled in). */
+export const FUN_AVOID: Record<string, L[]> = {
+  mixed: [
+    { en: "Just not through {avoid}: the bus is banned there after last year's encore.", de: "Aber nicht durch {avoid}: Seit der Zugabe letztes Jahr hat der Bus dort Hausverbot.", es: "Pero no por {avoid}: el autobús está vetado allí desde el bis del año pasado." },
+    { en: "But a gang of rival pigeons guards {avoid}, so keep well clear!", de: "Aber in {avoid} lauert eine Bande rivalisierender Tauben. Halt bloß Abstand!", es: "Pero en {avoid} manda una banda de palomas rivales. ¡Mejor ni acercarse!" },
+    { en: "But a very territorial ram rules {avoid}, so the goat goes around it!", de: "Aber in {avoid} herrscht ein sehr eifersüchtiger Bock, also macht die Ziege einen Bogen!", es: "Pero en {avoid} manda un carnero muy territorial, ¡así que la cabra lo rodea!" },
+    { en: "Skip {avoid}, though: the elves there still want their overtime paid.", de: "Aber Finger weg von {avoid}: Die Wichtel dort wollen noch ihre Überstunden bezahlt haben.", es: "Pero evita {avoid}: los duendes de allí aún reclaman sus horas extra." },
+    { en: "Avoid {avoid}: the driver once lost a pizza-tossing contest there and won't go back.", de: "Nur nicht durch {avoid}: Dort hat der Fahrer mal ein Pizza-Wettwerfen verloren.", es: "Pero nada de pasar por {avoid}: el repartidor perdió allí un concurso de pizzas." },
+    { en: "But not via {avoid}: it already got lost there twice and refuses to go back.", de: "Aber nicht über {avoid}: Da hat er sich schon zweimal verirrt und will nie wieder hin.", es: "Pero no por {avoid}: ya se perdió allí dos veces y se niega a volver." },
+    { en: "But no detour through {avoid}: her bingo rival lives there!", de: "Aber bloß nicht durch {avoid}: Da wohnt Omas Erzrivalin vom Bingo!", es: "Pero nada de pasar por {avoid}: ¡allí vive su rival del bingo!" },
+  ],
+  history: [
+    { en: "But the legion won't enter {avoid}: the centurion swears his sandals got stolen there.", de: "Aber {avoid} meidet die Legion: Der Zenturio schwört, dort wurden ihm die Sandalen geklaut.", es: "Pero la legión no pisa {avoid}: el centurión jura que allí le robaron las sandalias." },
+    { en: "But beware {avoid}: a grumpy dragon naps there and hates visitors!", de: "Aber Vorsicht in {avoid}: Dort hält ein grantiger Drache Mittagsschlaf!", es: "Pero cuidado con {avoid}: ¡allí duerme la siesta un dragón gruñón!" },
+    { en: "But they skip {avoid}: the last crew to raid it got chased off by angry grannies.", de: "Aber {avoid} lassen sie aus: Die letzte Crew wurde dort von wütenden Omas verjagt.", es: "Pero se saltan {avoid}: a la última tripulación la echaron allí unas abuelas furiosas." },
+    { en: "Don't cross {avoid}: his younger self is there and must not see him!", de: "Aber meide {avoid}: Dort ist gerade sein jüngeres Ich und darf ihn nicht sehen!", es: "Pero evita {avoid}: ¡allí está su yo más joven y no debe verlo!" },
+    { en: "Not through {avoid}, though: his horse refuses to go there since the carrot incident.", de: "Aber nicht durch {avoid}: Seit dem Karotten-Vorfall weigert sich sein Pferd.", es: "Pero no por {avoid}: desde el incidente de la zanahoria, su caballo se niega a ir." },
+  ],
+  health: [
+    { en: "But {avoid} is off-limits: the drone is scared of the giant kites flying there!", de: "Aber {avoid} ist tabu: Die Drohne hat Angst vor den Riesendrachen dort!", es: "Pero {avoid} está prohibido: ¡al dron le dan miedo las cometas gigantes de allí!" },
+    { en: "But she avoids {avoid}: the hills there gave her blisters last time.", de: "Aber {avoid} meidet sie: Die Hügel dort haben ihr letztes Mal Blasen beschert.", es: "Pero evita {avoid}: la última vez sus cuestas le dieron ampollas." },
+    { en: "Steer clear of {avoid}: there's a heatwave there and the cool box can't take it!", de: "Aber umfahr {avoid}: Dort ist Hitzewelle, und das hält die Kühlbox nicht aus!", es: "Pero esquiva {avoid}: hay una ola de calor allí y la nevera no lo aguanta." },
+    { en: "But not through {avoid}: her bike chain fell off there three times already.", de: "Aber nicht durch {avoid}: Dort ist ihr schon dreimal die Fahrradkette abgesprungen.", es: "Pero no por {avoid}: allí se le ha salido la cadena de la bici tres veces." },
+    { en: "But he skips {avoid}: the cobblestones there are bad for his chakras and his toes.", de: "Aber {avoid} lässt er aus: Das Kopfsteinpflaster dort ist schlecht für Chakren und Zehen.", es: "Pero se salta {avoid}: los adoquines de allí son malos para sus chakras y sus dedos." },
+  ],
+  mint: [
+    { en: "But {avoid} is a no-go zone: its sensors mistook a sheep there for an alien.", de: "Aber {avoid} ist Sperrgebiet: Dort hat er mal ein Schaf für einen Alien gehalten.", es: "Pero {avoid} es zona prohibida: allí confundió una oveja con un alien." },
+    { en: "But not through {avoid}: the beavers there keep nibbling on the cable!", de: "Aber nicht durch {avoid}: Die Biber dort knabbern ständig am Kabel!", es: "Pero no por {avoid}: ¡los castores de allí se comen el cable!" },
+    { en: "But its software has a bug: it simply refuses to drive in {avoid}.", de: "Aber die Software hat einen Bug: In {avoid} weigert sich das Auto einfach zu fahren.", es: "Pero su software tiene un fallo: se niega a circular en {avoid}." },
+    { en: "But she avoids {avoid}: it'll be cloudy there and she'd miss the whole show.", de: "Aber {avoid} meidet sie: Dort wird es bewölkt, und sie würde alles verpassen.", es: "Pero evita {avoid}: allí estará nublado y se perdería todo el espectáculo." },
+    { en: "But {avoid} is out: its rival robot holds the dance-off title there.", de: "Aber {avoid} fällt flach: Dort regiert sein Erzrivale, der Tanzroboter-Champion.", es: "Pero {avoid} queda descartado: allí reina su rival, el robot campeón de baile." },
+  ],
+  politics: [
+    { en: "But {avoid} is too risky: the spies there have a nose for secret letters!", de: "Aber {avoid} ist zu riskant: Die Spione dort riechen Geheimbriefe auf zehn Meilen!", es: "Pero {avoid} es muy arriesgado: ¡los espías de allí huelen las cartas secretas!" },
+    { en: "Avoid {avoid}, though: the president's motorcade got stuck in a goose parade there once.", de: "Aber meide {avoid}: Dort steckte die Kolonne mal hinter einer Gänseparade fest.", es: "Pero evita {avoid}: allí la comitiva se quedó atascada tras un desfile de gansos." },
+    { en: "But she skips {avoid}: a noisy crow choir rehearses there all day.", de: "Aber {avoid} lässt sie aus: Dort probt den ganzen Tag ein lauter Krähenchor.", es: "Pero se salta {avoid}: allí ensaya todo el día un ruidoso coro de cuervos." },
+    { en: "But not through {avoid}: the bus driver is still banned there for honking too much.", de: "Aber nicht durch {avoid}: Der Busfahrer hat dort wegen Dauerhupens Fahrverbot.", es: "Pero no por {avoid}: el conductor tiene prohibido conducir allí por pitar demasiado." },
+    { en: "Detour around {avoid}: a giant traffic jam of tractors blocks every road there.", de: "Aber umfahr {avoid}: Dort blockiert ein riesiger Traktorstau jede Straße.", es: "Pero rodea {avoid}: un atasco gigante de tractores bloquea allí todas las carreteras." },
+  ],
+  football: [
+    { en: "But not through {avoid}: the bus driver still has an unpaid parking ticket there!", de: "Aber nicht durch {avoid}: Der Busfahrer hat dort noch einen Strafzettel offen!", es: "Pero no por {avoid}: ¡el conductor aún tiene allí una multa sin pagar!" },
+    { en: "Just not through {avoid}: he lost a bet there and swore never to return!", de: "Nur nicht durch {avoid}: Dort hat er eine Wette verloren und geschworen, nie wiederzukommen!", es: "Eso sí, nada de pasar por {avoid}: ¡allí perdió una apuesta y juró no volver!" },
+    { en: "But keep it out of {avoid}: last time the trophy went there, it came back with a dent!", de: "Aber bloß nicht durch {avoid}: Beim letzten Mal kam der Pokal von dort mit einer Delle zurück!", es: "Pero no por {avoid}: ¡la última vez que el trofeo pasó por allí volvió abollado!" },
+    { en: "But not through {avoid}: the fans there still haven’t forgiven his own goal!", de: "Aber nicht durch {avoid}: Die Fans dort haben ihm sein Eigentor noch nicht verziehen!", es: "Pero no por {avoid}: ¡los aficionados de allí aún no le perdonan su gol en propia puerta!" },
+    { en: "But {avoid} is offside today, so dribble around it!", de: "Aber in {avoid} ist heute Abseits: Dribbel einfach drumherum!", es: "Pero hoy hay fuera de juego en {avoid}: ¡regatea por otro lado!" },
+  ],
+  gaming: [
+    { en: "But skip {avoid}: that level has an unskippable 40-minute cutscene!", de: "Aber nicht durch {avoid}: Dort wartet eine 40-minütige Zwischensequenz ohne Skip-Taste!", es: "Pero no por {avoid}: ¡allí hay una cinemática de 40 minutos que no se puede saltar!" },
+    { en: "Steer clear of {avoid}: it’s crawling with the boss’s minions!", de: "Aber nicht durch {avoid}: Dort wimmelt es von Schergen des Endbosses!", es: "Pero evita pasar por {avoid}: ¡está lleno de esbirros del jefe final!" },
+    { en: "But not through {avoid}: his mum banned it until he tidies his room!", de: "Aber nicht durch {avoid}: Das hat ihm seine Mutter verboten, bis er sein Zimmer aufräumt!", es: "Pero no por {avoid}: ¡su madre se lo prohibió hasta que ordene su cuarto!" },
+    { en: "But {avoid} is locked behind a paid DLC, so find a way around!", de: "Aber in {avoid} kommst du nur mit einem DLC rein, also such dir einen Weg drumherum!", es: "Pero {avoid} solo se desbloquea con un DLC de pago, ¡así que busca otro camino!" },
+    { en: "And dodge {avoid}: someone dropped banana peels all over it!", de: "Und nicht durch {avoid}: Dort liegen überall Bananenschalen herum!", es: "Y nada de pasar por {avoid}: ¡alguien lo ha llenado de cáscaras de plátano!" },
+  ],
+  geography: [
+    { en: "But her compass goes haywire in {avoid}, so she maps around it!", de: "Aber in {avoid} spielt ihr Kompass verrückt, also kartiert sie drumherum!", es: "Pero en {avoid} su brújula se vuelve loca, ¡así que lo rodea!" },
+    { en: "But a grumpy rival stork owns every chimney in {avoid}, so it flies around!", de: "Aber in {avoid} besetzt ein grimmiger Rivale alle Schornsteine, also fliegt er drumherum!", es: "Pero en {avoid} una cigüeña rival ocupa todas las chimeneas, ¡así que lo rodea!" },
+    { en: "But not through {avoid}: she already has that stamp three times!", de: "Aber nicht durch {avoid}: Diesen Stempel hat sie schon dreimal!", es: "Pero no por {avoid}: ¡ese sello ya lo tiene tres veces!" },
+    { en: "Not through {avoid}, though: he once tripped over a rock there and is still offended.", de: "Aber nicht durch {avoid}: Dort ist er mal über einen Stein gestolpert und noch immer beleidigt.", es: "Pero no por {avoid}: allí tropezó una vez con una piedra y sigue ofendido." },
+    { en: "But the winds in {avoid} are far too wild today, so drift around it!", de: "Aber in {avoid} weht heute ein viel zu wilder Wind, also treib drumherum!", es: "Pero en {avoid} hoy sopla un viento demasiado loco, ¡así que rodéalo!" },
+  ],
+  pop: [
+    { en: "But not through {avoid}: the fans there would surround the bus for hours!", de: "Aber nicht durch {avoid}: Dort würden die Fans den Bus stundenlang umzingeln!", es: "Pero no por {avoid}: ¡allí los fans rodearían el autobús durante horas!" },
+    { en: "But the scenes in {avoid} were cut in the edit, so the road goes around it!", de: "Aber die Szenen in {avoid} wurden rausgeschnitten, also führt die Straße drumherum!", es: "Pero las escenas en {avoid} se cortaron en el montaje, ¡así que hay que rodearlo!" },
+    { en: "But not through {avoid}: her phone’s data plan doesn’t work there!", de: "Aber nicht durch {avoid}: Ihr Handyvertrag gilt dort nicht!", es: "Pero no por {avoid}: ¡su tarifa de datos no funciona allí!" },
+    { en: "Not through {avoid}, though: your glitter cannon is banned there since last year’s rehearsal!", de: "Aber nicht durch {avoid}: Deine Glitzerkanone ist dort seit der letzten Probe verboten!", es: "Pero no por {avoid}: ¡tu cañón de purpurina está prohibido allí desde el último ensayo!" },
+    { en: "And steer clear of {avoid}: their arch-nemesis has a secret lair there!", de: "Und nicht durch {avoid}: Dort hat sein Erzfeind ein geheimes Versteck!", es: "Y nada de pasar por {avoid}: ¡allí tiene su guarida secreta su archienemigo!" },
+  ],
+  sport: [
+    { en: "But not through {avoid}: the organisers forgot to book any hotels there!", de: "Aber nicht durch {avoid}: Die Veranstalter haben vergessen, dort Hotels zu buchen!", es: "Pero no por {avoid}: ¡los organizadores olvidaron reservar hoteles allí!" },
+    { en: "Keep it out of {avoid}: there’s a birthday party and someone might blow it out!", de: "Aber nicht durch {avoid}: Dort steigt eine Geburtstagsparty, und jemand könnte die Flamme auspusten!", es: "Pero no por {avoid}: ¡allí hay una fiesta de cumpleaños y alguien podría soplar la llama!" },
+    { en: "But not through {avoid}: new shoes gave him blisters there last time!", de: "Aber nicht durch {avoid}: Dort haben ihm neue Schuhe beim letzten Mal Blasen beschert!", es: "Pero no por {avoid}: ¡la última vez allí unas zapatillas nuevas le hicieron ampollas!" },
+    { en: "Except {avoid}: they’re still scrubbing off its tyre marks from last year!", de: "Nur nicht durch {avoid}: Dort schrubben sie noch die Reifenspuren vom letzten Jahr weg!", es: "Menos por {avoid}: ¡allí aún están limpiando sus marcas de neumáticos del año pasado!" },
+    { en: "But not through {avoid}: the bag would get stuck in a five-hour tiebreak there!", de: "Aber nicht durch {avoid}: Sonst steckt die Tasche dort in einem fünfstündigen Tiebreak fest!", es: "Pero no por {avoid}: ¡allí se quedaría atrapada en un tie-break de cinco horas!" },
+  ],
+  arts: [
+    { en: "But not through {avoid}: a very nosy art detective is on holiday there!", de: "Aber nicht durch {avoid}: Dort macht gerade eine neugierige Kunstdetektivin Urlaub!", es: "Pero no por {avoid}: ¡allí está de vacaciones una detective de arte muy curiosa!" },
+    { en: "Except {avoid}: the lead actor still owes the theatre there a costume!", de: "Nur nicht durch {avoid}: Der Hauptdarsteller schuldet dem Theater dort noch ein Kostüm!", es: "Menos por {avoid}: ¡el protagonista aún le debe un disfraz al teatro de allí!" },
+    { en: "But he skips {avoid}: he says nothing rhymes with it and refuses to try!", de: "Aber nicht durch {avoid}: Darauf reimt sich angeblich nichts, und er weigert sich, es zu versuchen!", es: "Pero no por {avoid}: ¡dice que no rima con nada y se niega a intentarlo!" },
+    { en: "Not through {avoid}, though: the truck is too tall for a bridge there!", de: "Aber nicht durch {avoid}: Dort ist der Lkw zu hoch für eine Brücke!", es: "Pero no por {avoid}: ¡allí el camión no cabe bajo un puente!" },
+    { en: "But she skips {avoid}: she ran out of the exact blue it needs!", de: "Aber nicht durch {avoid}: Ihr ist genau das Blau ausgegangen, das sie dafür bräuchte!", es: "Pero no por {avoid}: ¡se le acabó justo el tono de azul que necesitaría!" },
+  ],
+};
+
 /** A random mission for this theme, stored as a key. */
 export function funKey(theme = 'mixed'): string {
   const list = FUN[theme] ? theme : 'mixed';
   return `@f:${list}:${Math.floor(Math.random() * FUN[list].length)}`;
 }
 
-/** The story text in the player's language. */
-export function storyText(story: string | undefined, from: string, to: string): string {
+/** The story text in the player's language (plus why to steer clear of a closed country). */
+export function storyText(story: string | undefined, from: string, to: string, avoid?: string): string {
   if (!story) return '';
   let text = story;
   if (story.startsWith('@h:')) {
@@ -271,6 +354,8 @@ export function storyText(story: string | undefined, from: string, to: string): 
     const [, theme, n] = story.split(':');
     const f = FUN[theme]?.[Number(n)] ?? FUN.mixed[0];
     text = pickLang(f);
+    const why = avoid && FUN_AVOID[theme]?.[Number(n)];
+    if (why) text += ' ' + pickLang(why).split('{avoid}').join(avoid);
   }
   return text.split('{from}').join(from).split('{to}').join(to);
 }
