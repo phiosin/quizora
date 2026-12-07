@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { nameOf, t } from '../lib/i18n';
 import type { MapData } from '../lib/types';
 
-export type ItemState = 'idle' | 'target' | 'found' | 'partial' | 'missed' | 'wrong' | 'hint' | 'end';
+export type ItemState = 'idle' | 'target' | 'found' | 'partial' | 'missed' | 'wrong' | 'hint' | 'end' | 'banned';
 
 interface Props {
   map: MapData;
@@ -28,8 +28,9 @@ const FILL: Record<ItemState, string> = {
   wrong: 'var(--orange)',
   hint: 'var(--red)',
   end: '#8b6dff',
+  banned: '#7a2a3a',
 };
-const ORDER: ItemState[] = ['idle', 'found', 'partial', 'missed', 'target', 'wrong', 'hint', 'end'];
+const ORDER: ItemState[] = ['idle', 'banned', 'found', 'partial', 'missed', 'target', 'wrong', 'hint', 'end'];
 
 interface View {
   k: number;
@@ -233,8 +234,8 @@ export default function MapView({ map, states, showIdle = true, labels, onTap, t
       >
         <rect width={w} height={h} fill="var(--map-sea)" />
         <g transform={`translate(${view.x} ${view.y}) scale(${view.k})`}>
-          <path d={map.base} className="map-base" />
-          {map.baseLines && <path d={map.baseLines} className="map-baselines" />}
+          {showIdle && <path d={map.base} className="map-base" />}
+          {showIdle && map.baseLines && <path d={map.baseLines} className="map-baselines" />}
           {drawn.map((it) => {
             const st = states[it.id] ?? 'idle';
             const color = FILL[st];

@@ -2067,3 +2067,27 @@ input:focus {
 .lang-flag-btn .flag {
   border-radius: 3px;
 }
+
+/* ---------- Border Hop twists ---------- */
+.path-map {
+  position: relative;
+}
+.path-blind-tag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.6);
+  font-size: 0.8rem;
+  font-weight: 700;
+  pointer-events: none;
+}
+.path-avoid {
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(230, 70, 90, 0.15);
+  border: 1px solid rgba(230, 70, 90, 0.45);
+  font-size: 0.9rem;
+}

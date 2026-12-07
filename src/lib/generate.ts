@@ -38,14 +38,14 @@ export async function loadGraph(map: MapData): Promise<Map<string, string[]>> {
   return new Map(map.items.map((i) => [i.id, (borders[i.id] ?? []).filter((b) => ids.has(b))]));
 }
 
-/** Hops from one country to every reachable country. */
-export function distances(graph: Map<string, string[]>, from: string): Map<string, number> {
+/** Hops from one country to every reachable country (optionally never passing through `avoid`). */
+export function distances(graph: Map<string, string[]>, from: string, avoid?: string): Map<string, number> {
   const d = new Map([[from, 0]]);
   const queue = [from];
   while (queue.length) {
     const x = queue.shift()!;
     for (const n of graph.get(x) ?? []) {
-      if (!d.has(n)) {
+      if (!d.has(n) && n !== avoid) {
         d.set(n, d.get(x)! + 1);
         queue.push(n);
       }
@@ -96,6 +96,24 @@ const PATH_LEN: [number, number][] = [[0, 0], [2, 3], [2, 4], [3, 4], [3, 5], [4
 /** Guesses allowed on top of the shortest route. */
 const PATH_SPARE = [0, 4, 3, 3, 2, 2, 2];
 const PATH_TIME = [0, 160, 170, 190, 210, 230, 250];
+/** Chance per route of a closed country / a blind map (no outlines), per level. */
+const PATH_AVOID = [0, 0, 0.25, 0.3, 0.35, 0.35, 0.4];
+const PATH_BLIND = [0, 0, 0.15, 0.25, 0.35, 0.45, 0.5];
+
+/**
+ * A country on the shortest route to close, so the player has to find a way around it.
+ * Prefers countries every shortest route needs; returns the new number of countries in between.
+ */
+function pickAvoid(graph: Map<string, string[]>, from: string, to: string, via: Set<string>, d: number, maxN: number) {
+  const opts: { x: string; n: number }[] = [];
+  for (const x of via) {
+    if (x === from || x === to) continue;
+    const d2 = distances(graph, from, x).get(to);
+    if (d2 !== undefined && d2 - 1 <= maxN) opts.push({ x, n: d2 - 1 });
+  }
+  const critical = opts.filter((o) => o.n > d - 1);
+  return (critical.length ? pick(critical) : opts.length ? pick(opts) : null);
+}
 
 interface Candidate {
   from: string;
@@ -163,6 +181,7 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
       if (hist && rec(`h:${hist.id}`) < 0.5 && Math.random() < (theme === 'history' ? 0.9 : theme && theme !== 'geography' ? 0.15 : 0.45)) {
         const d = distances(graph, hist.from).get(hist.to);
         if (d !== undefined && d >= 3) {
+          // Famous journeys keep their real route: no closed countries
           pz = { from: hist.from, to: hist.to, guesses: d - 1 + PATH_SPARE[level], story: `@h:${hist.id}`, history: true };
           usedCountries.add(hist.from).add(hist.to);
           usedEnds.add(hist.from).add(hist.to);
@@ -173,8 +192,20 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
         const c = pickFresh(fresh, 1, (x) => `${x.from}-${x.to}`, 'path', (x) => Math.max(rec(x.from), rec(x.to)) * 4)[0];
         const [from, to] = Math.random() < 0.5 ? [c.from, c.to] : [c.to, c.from];
         pz = { from, to, guesses: c.n + PATH_SPARE[level], story: funKey(theme) };
+        if (Math.random() < PATH_AVOID[level]) {
+          const av = pickAvoid(graph, c.from, c.to, c.via, c.n + 1, PATH_LEN[level][1] + 2);
+          if (av) {
+            pz.avoid = av.x;
+            pz.guesses = av.n + PATH_SPARE[level];
+          }
+        }
         c.via.forEach((x) => usedCountries.add(x));
         usedEnds.add(c.from).add(c.to);
+      }
+      // Blind map: no outlines to guess from, one extra guess to make up for it
+      if (Math.random() < PATH_BLIND[level]) {
+        pz.blind = true;
+        pz.guesses += 1;
       }
       // A famous journey is named by its story, not by the area it happens to be in
       out.push({ ...pz, map: map.id, region: pz.history ? undefined : region.name });

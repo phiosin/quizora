@@ -66,6 +66,10 @@ export interface PathPuzzle {
   region?: string;
   /** The story is a real historical journey. */
   history?: boolean;
+  /** A country the route may not pass through. */
+  avoid?: string;
+  /** Blind map: only start, goal and guesses are drawn. */
+  blind?: boolean;
 }
 
 export interface ChronoEvent {

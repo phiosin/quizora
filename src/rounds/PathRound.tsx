@@ -79,7 +79,7 @@ function shortestRoute(graph: Graph, from: string, dTo: Map<string, number>): st
 
 /** Type countries to build a land route between two countries. */
 export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Props) {
-  const [graph, setGraph] = useState<Graph | null>(null);
+  const [fullGraph, setGraph] = useState<Graph | null>(null);
   const [maps, setMaps] = useState<Record<string, MapData>>({ [firstMap.id]: firstMap });
   const [pi, setPi] = useState(0);
   const [guesses, setGuesses] = useState<string[]>([]);
@@ -107,6 +107,14 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
     setGraph(null);
     if (map) loadGraph(map).then(setGraph);
   }, [map]);
+
+  // A closed country is simply not part of this route's graph
+  const graph = useMemo(() => {
+    if (!fullGraph || !pz.avoid) return fullGraph;
+    const g: Graph = new Map();
+    for (const [k, ns] of fullGraph) if (k !== pz.avoid) g.set(k, ns.filter((n) => n !== pz.avoid));
+    return g;
+  }, [fullGraph, pz]);
 
   const byId = useMemo(() => new Map(Object.values(maps).flatMap((m) => m.items.map((i) => [i.id, i] as const))), [maps]);
   const name = (id: string) => {
@@ -191,6 +199,10 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
       setMsg({ text: t('{name} is where you start or finish', { name: name(hit.id) }), kind: 'info' });
       return;
     }
+    if (hit.id === pz.avoid) {
+      setMsg({ text: t('🚫 {name} is closed on this route', { name: name(hit.id) }), kind: 'bad' });
+      return;
+    }
     if (guesses.includes(hit.id)) {
       setMsg({ text: t('You already have {name}', { name: name(hit.id) }), kind: 'info' });
       return;
@@ -217,7 +229,10 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
   }
   states[pz.from] = 'end';
   states[pz.to] = 'end';
-  const focus = info ? info.route : [pz.from, pz.to];
+  if (pz.avoid) (states[pz.avoid] = 'banned'), (labels[pz.avoid] = true);
+  // On a blind map the view frames just the two ends, so its size gives nothing away
+  const blindNow = !!pz.blind && !over;
+  const focus = info && !pz.blind ? info.route : [pz.from, pz.to];
 
   if (result) {
     const pct = Math.round((100 * result.score) / (PATH_MAX * spec.puzzles.length));
@@ -269,7 +284,18 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
       <div className="path-body">
         {pz.region && <div className="path-region">📍 {t(pz.region)}</div>}
         <div className="path-map">
-          {map && <MapView key={pi} map={map} states={states} labels={labels} focus={focus} focusPad={0.45} />}
+          {map && (
+            <MapView
+              key={pi}
+              map={map}
+              states={states}
+              labels={labels}
+              focus={focus}
+              focusPad={pz.blind ? 0.6 : 0.45}
+              showIdle={!blindNow}
+            />
+          )}
+          {blindNow && <div className="path-blind-tag">{t('🌑 Blind map')}</div>}
         </div>
 
         <div className="path-panel">
@@ -279,6 +305,10 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
               {storyText(pz.story, name(pz.from), name(pz.to))}
             </div>
           )}
+          {pz.avoid && (
+            <div className="path-avoid">{emph(t('🚫 Not through {name}'), '{name}', <strong>{name(pz.avoid)}</strong>)}</div>
+          )}
+          {pz.blind && !over && <div className="muted small center">{t('No outlines: only the start and the goal are shown. Find the way from memory!')}</div>}
           <div className="path-goal">
             <span className="path-end">{name(pz.from)}</span>
             <span className="path-arrow">→</span>

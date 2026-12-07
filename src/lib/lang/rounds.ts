@@ -183,6 +183,10 @@ export const de: Record<string, string> = {
   "The World": "Die Welt",
   "Europe & the Americas": "Europa & Amerika",
   "Asia & Oceania": "Asien & Ozeanien",
+  "🚫 {name} is closed on this route": "🚫 {name} ist auf dieser Route gesperrt",
+  "🚫 Not through {name}": "🚫 Nicht durch {name}",
+  "🌑 Blind map": "🌑 Blindkarte",
+  "No outlines: only the start and the goal are shown. Find the way from memory!": "Keine Umrisse: Nur Start und Ziel sind zu sehen. Finde den Weg aus dem Kopf!",
 };
 
 export const es: Record<string, string> = {
@@ -369,4 +373,8 @@ export const es: Record<string, string> = {
   "The World": "El mundo",
   "Europe & the Americas": "Europa y América",
   "Asia & Oceania": "Asia y Oceanía",
+  "🚫 {name} is closed on this route": "🚫 {name} está cerrado en esta ruta",
+  "🚫 Not through {name}": "🚫 Sin pasar por {name}",
+  "🌑 Blind map": "🌑 Mapa a ciegas",
+  "No outlines: only the start and the goal are shown. Find the way from memory!": "Sin contornos: solo se ven la salida y la meta. ¡Encuentra el camino de memoria!",
 };
