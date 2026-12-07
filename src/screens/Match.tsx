@@ -23,6 +23,8 @@ const TYPE_LABEL: Record<string, string> = {
   choice: t('quiz'),
   chrono: t('timeline'),
   path: t('route'),
+  cascade: t('cascade'),
+  music: t('music'),
 };
 
 /** Seconds each player gets to pick a category. */

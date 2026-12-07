@@ -6,6 +6,8 @@ export const de: Record<string, string> = {
   quiz: 'Quiz',
   timeline: 'Zeitstrahl',
   route: 'Route',
+  cascade: 'Kaskade',
+  music: 'Musik',
 
   // Match: general
   'Loading…': 'Lädt…',
@@ -199,6 +201,8 @@ export const es: Record<string, string> = {
   quiz: 'quiz',
   timeline: 'cronología',
   route: 'ruta',
+  cascade: 'cascada',
+  music: 'música',
 
   // Match: general
   'Loading…': 'Cargando…',
