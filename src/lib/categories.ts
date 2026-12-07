@@ -1,7 +1,7 @@
 import { t } from './i18n';
 import type { DifficultySetting, Level } from './types';
 
-export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade';
+export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade' | 'music' | 'odd';
 
 export interface Category {
   id: string;
@@ -75,10 +75,16 @@ export const CATEGORIES: Category[] = [
   { id: 'tr-society', name: t('Society & Culture'), emoji: '🎭', kind: 'trivia', trivia: 'politics', hidden: true },
   // Cascade: name 1, then 2, … then 6 answers. The mix can be picked anywhere, themes in Practice.
   { id: 'cas-mix', name: t('Cascade'), emoji: '🪜', kind: 'cascade' },
+  { id: 'odd-mix', name: t('Odd One Out'), emoji: '🧩', kind: 'odd' },
+  // Music (needs sound): Practice and arcades where the player said sound is OK
+  { id: 'mu-mix', name: t('Music quiz'), emoji: '🎧', kind: 'music', hidden: true },
 ];
 // One Cascade per trivia theme (same look)
 for (const c of CATEGORIES.filter((x) => x.kind === 'trivia' && x.trivia && !x.hidden))
-  CATEGORIES.push({ id: `cas-${c.trivia}`, name: `${t('Cascade')}: ${c.name}`, emoji: c.emoji, kind: 'cascade', trivia: c.trivia, color: c.color, hidden: true });
+  CATEGORIES.push(
+    { id: `cas-${c.trivia}`, name: `${t('Cascade')}: ${c.name}`, emoji: c.emoji, kind: 'cascade', trivia: c.trivia, color: c.color, hidden: true },
+    { id: `odd-${c.trivia}`, name: `${t('Odd One Out')}: ${c.name}`, emoji: c.emoji, kind: 'odd', trivia: c.trivia, color: c.color, hidden: true },
+  );
 
 /** Categories players can choose. */
 export const PICKABLE = CATEGORIES.filter((c) => !c.hidden);
@@ -93,6 +99,8 @@ export const CATEGORY_GROUPS: { kind: CategoryKind; title: string }[] = [
   { kind: 'capitals', title: t('🏛️ Capitals') },
   { kind: 'trivia', title: t('💡 Trivia') },
   { kind: 'cascade', title: t('🪜 Cascade') },
+  { kind: 'odd', title: t('🧩 Odd One Out') },
+  { kind: 'music', title: t('🎧 Music') },
 ];
 
 export const LEVELS: Level[] = [1, 2, 3, 4, 5, 6];

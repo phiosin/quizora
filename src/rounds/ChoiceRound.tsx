@@ -73,6 +73,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
     while (from + n < qs.length && qs[from + n].th === qs[from].th) n++;
     return n;
   };
+  // Questions with an explanation wait for "Next" so it can be read
+  const [proceed, setProceed] = useState<(() => void) | null>(null);
   const [segue, setSegue] = useState<Segue | null>(blocks ? { next: qs[0].th!, flipped: true } : null);
   useEffect(() => {
     if (!segue) return;
@@ -98,7 +100,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
     setScore(newScore);
     setAnswers(newAnswers);
     setTimeUsed(used);
-    setTimeout(() => {
+    const go = () => {
+      setProceed(null);
       if (i + 1 >= qs.length) {
         const r: RoundResult = {
           status: 'done',
@@ -121,7 +124,9 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         setI(i + 1);
         setPicked(null);
       }
-    }, ok ? 700 : 1400);
+    };
+    if (q.why) setProceed(() => go);
+    else setTimeout(go, ok ? 700 : 1400);
   };
 
   const left = useCountdown(spec.perQuestion, picked === null && !result && !segue, () => answer(-1, 0), i);
@@ -180,6 +185,16 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         })}
       </div>
       {picked === -1 && <div className="feedback bad center">{t("⏰ Time's up!")}</div>}
+      {picked !== null && q.why && (
+        <>
+          <div className={`why ${picked === q.answer ? 'ok' : 'bad'}`}>💡 {q.why}</div>
+          {proceed && (
+            <button className="btn primary wide" onClick={proceed}>
+              {i + 1 >= qs.length ? t('See results') : t('Next →')}
+            </button>
+          )}
+        </>
+      )}
     </div>
   );
 }

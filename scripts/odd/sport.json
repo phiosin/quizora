@@ -1,0 +1,302 @@
+[
+  {
+    "id": "sport-odd-net",
+    "diff": 1,
+    "items": [
+      { "en": "Golf", "de": "Golf", "es": "Golf" },
+      { "en": "Tennis", "de": "Tennis", "es": "Tenis" },
+      { "en": "Volleyball", "de": "Volleyball", "es": "Voleibol" },
+      { "en": "Table tennis", "de": "Tischtennis", "es": "Tenis de mesa" }
+    ],
+    "why": {
+      "en": "Golf has no net; tennis, volleyball and table tennis are played over a net.",
+      "de": "Golf hat kein Netz – Tennis, Volleyball und Tischtennis werden über ein Netz gespielt.",
+      "es": "El golf no tiene red; el tenis, el voleibol y el tenis de mesa se juegan por encima de una red."
+    }
+  },
+  {
+    "id": "sport-odd-winter-olympics",
+    "diff": 1,
+    "items": [
+      { "en": "Rowing", "de": "Rudern", "es": "Remo" },
+      { "en": "Ice hockey", "de": "Eishockey", "es": "Hockey sobre hielo" },
+      { "en": "Curling", "de": "Curling", "es": "Curling" },
+      { "en": "Biathlon", "de": "Biathlon", "es": "Biatlón" }
+    ],
+    "why": {
+      "en": "Rowing is a Summer Olympic sport; the other three are at the Winter Olympics.",
+      "de": "Rudern ist eine Sommersportart, die anderen drei gehören zu den Winterspielen.",
+      "es": "El remo es olímpico de verano; los otros tres son de los Juegos de invierno."
+    }
+  },
+  {
+    "id": "sport-odd-team-sports",
+    "diff": 1,
+    "items": [
+      { "en": "Boxing", "de": "Boxen", "es": "Boxeo" },
+      { "en": "Basketball", "de": "Basketball", "es": "Baloncesto" },
+      { "en": "Handball", "de": "Handball", "es": "Balonmano" },
+      { "en": "Volleyball", "de": "Volleyball", "es": "Voleibol" }
+    ],
+    "why": {
+      "en": "Boxing is one against one; the other three are team ball sports.",
+      "de": "Beim Boxen kämpft einer gegen einen, die anderen drei sind Mannschafts-Ballsportarten.",
+      "es": "El boxeo es uno contra uno; los otros tres son deportes de equipo con balón."
+    }
+  },
+  {
+    "id": "sport-odd-grand-slams",
+    "diff": 1,
+    "items": [
+      { "en": "The Masters", "de": "The Masters", "es": "The Masters" },
+      { "en": "Wimbledon", "de": "Wimbledon", "es": "Wimbledon" },
+      { "en": "Roland Garros", "de": "Roland Garros", "es": "Roland Garros" },
+      { "en": "Australian Open", "de": "Australian Open", "es": "Abierto de Australia" }
+    ],
+    "why": {
+      "en": "The Masters is a golf tournament; the other three are tennis Grand Slams.",
+      "de": "Das Masters ist ein Golfturnier, die anderen drei sind Tennis-Grand-Slams.",
+      "es": "El Masters es un torneo de golf; los otros tres son Grand Slams de tenis."
+    }
+  },
+  {
+    "id": "sport-odd-f1-drivers",
+    "diff": 1,
+    "items": [
+      { "en": "Valentino Rossi", "de": "Valentino Rossi", "es": "Valentino Rossi" },
+      { "en": "Lewis Hamilton", "de": "Lewis Hamilton", "es": "Lewis Hamilton" },
+      { "en": "Michael Schumacher", "de": "Michael Schumacher", "es": "Michael Schumacher" },
+      { "en": "Max Verstappen", "de": "Max Verstappen", "es": "Max Verstappen" }
+    ],
+    "why": {
+      "en": "Rossi is a MotoGP motorcycle racer; the other three are Formula 1 champions.",
+      "de": "Rossi ist Motorradrennfahrer (MotoGP), die anderen drei sind Formel-1-Weltmeister.",
+      "es": "Rossi es piloto de motos (MotoGP); los otros tres son campeones de Fórmula 1."
+    }
+  },
+  {
+    "id": "sport-odd-horses",
+    "diff": 1,
+    "items": [
+      { "en": "Water polo", "de": "Wasserball", "es": "Waterpolo" },
+      { "en": "Polo", "de": "Polo", "es": "Polo" },
+      { "en": "Show jumping", "de": "Springreiten", "es": "Salto ecuestre" },
+      { "en": "Dressage", "de": "Dressur", "es": "Doma clásica" }
+    ],
+    "why": {
+      "en": "Water polo is played in a pool without horses; the other three are done on horseback.",
+      "de": "Wasserball wird im Becken ohne Pferd gespielt, die anderen drei finden auf dem Pferd statt.",
+      "es": "El waterpolo se juega en una piscina sin caballos; los otros tres se practican a caballo."
+    }
+  },
+  {
+    "id": "sport-odd-tennis-players",
+    "diff": 1,
+    "items": [
+      { "en": "Usain Bolt", "de": "Usain Bolt", "es": "Usain Bolt" },
+      { "en": "Roger Federer", "de": "Roger Federer", "es": "Roger Federer" },
+      { "en": "Rafael Nadal", "de": "Rafael Nadal", "es": "Rafael Nadal" },
+      { "en": "Novak Djokovic", "de": "Novak Djokovic", "es": "Novak Djokovic" }
+    ],
+    "why": {
+      "en": "Usain Bolt is a sprinter; the other three are tennis players.",
+      "de": "Usain Bolt ist Sprinter, die anderen drei sind Tennisspieler.",
+      "es": "Usain Bolt es velocista; los otros tres son tenistas."
+    }
+  },
+  {
+    "id": "sport-odd-swimming-strokes",
+    "diff": 1,
+    "items": [
+      { "en": "Giant slalom", "de": "Riesenslalom", "es": "Eslalon gigante" },
+      { "en": "Butterfly", "de": "Schmetterling", "es": "Mariposa" },
+      { "en": "Backstroke", "de": "Rücken", "es": "Espalda" },
+      { "en": "Breaststroke", "de": "Brust", "es": "Braza" }
+    ],
+    "why": {
+      "en": "Giant slalom is a skiing event; the other three are swimming strokes.",
+      "de": "Riesenslalom ist eine Skidisziplin, die anderen drei sind Schwimmstile.",
+      "es": "El eslalon gigante es de esquí; los otros tres son estilos de natación."
+    }
+  },
+  {
+    "id": "sport-odd-oval-ball",
+    "diff": 2,
+    "items": [
+      { "en": "Handball", "de": "Handball", "es": "Balonmano" },
+      { "en": "Rugby", "de": "Rugby", "es": "Rugby" },
+      { "en": "American football", "de": "American Football", "es": "Fútbol americano" },
+      { "en": "Australian rules football", "de": "Australian Football", "es": "Fútbol australiano" }
+    ],
+    "why": {
+      "en": "Handball uses a round ball; the other three are played with an oval ball.",
+      "de": "Handball wird mit einem runden Ball gespielt, die anderen drei mit einem ovalen.",
+      "es": "El balonmano usa un balón redondo; los otros tres se juegan con un balón ovalado."
+    }
+  },
+  {
+    "id": "sport-odd-japanese-martial-arts",
+    "diff": 2,
+    "items": [
+      { "en": "Taekwondo", "de": "Taekwondo", "es": "Taekwondo" },
+      { "en": "Judo", "de": "Judo", "es": "Judo" },
+      { "en": "Karate", "de": "Karate", "es": "Kárate" },
+      { "en": "Sumo", "de": "Sumo", "es": "Sumo" }
+    ],
+    "why": {
+      "en": "Taekwondo comes from Korea; judo, karate and sumo come from Japan.",
+      "de": "Taekwondo stammt aus Korea, Judo, Karate und Sumo aus Japan.",
+      "es": "El taekwondo viene de Corea; el judo, el kárate y el sumo, de Japón."
+    }
+  },
+  {
+    "id": "sport-odd-grand-tours",
+    "diff": 2,
+    "items": [
+      { "en": "Paris–Roubaix", "de": "Paris–Roubaix", "es": "París-Roubaix" },
+      { "en": "Tour de France", "de": "Tour de France", "es": "Tour de Francia" },
+      { "en": "Giro d'Italia", "de": "Giro d'Italia", "es": "Giro de Italia" },
+      { "en": "Vuelta a España", "de": "Vuelta a España", "es": "Vuelta a España" }
+    ],
+    "why": {
+      "en": "Paris–Roubaix is a one-day race; the other three are three-week Grand Tours.",
+      "de": "Paris–Roubaix ist ein Eintagesrennen, die anderen drei sind dreiwöchige Grand Tours.",
+      "es": "La París-Roubaix es una carrera de un día; las otras tres son grandes vueltas de tres semanas."
+    }
+  },
+  {
+    "id": "sport-odd-winter-olympic-hosts",
+    "diff": 2,
+    "items": [
+      { "en": "Rio de Janeiro", "de": "Rio de Janeiro", "es": "Río de Janeiro" },
+      { "en": "Sochi", "de": "Sotschi", "es": "Sochi" },
+      { "en": "Vancouver", "de": "Vancouver", "es": "Vancouver" },
+      { "en": "Turin", "de": "Turin", "es": "Turín" }
+    ],
+    "why": {
+      "en": "Rio hosted the Summer Olympics; Sochi, Vancouver and Turin hosted the Winter Olympics.",
+      "de": "Rio war Gastgeber von Sommerspielen, Sotschi, Vancouver und Turin von Winterspielen.",
+      "es": "Río organizó unos Juegos de verano; Sochi, Vancouver y Turín, unos de invierno."
+    }
+  },
+  {
+    "id": "sport-odd-decathlon",
+    "diff": 2,
+    "items": [
+      { "en": "Hammer throw", "de": "Hammerwurf", "es": "Lanzamiento de martillo" },
+      { "en": "Pole vault", "de": "Stabhochsprung", "es": "Salto con pértiga" },
+      { "en": "Javelin", "de": "Speerwurf", "es": "Lanzamiento de jabalina" },
+      { "en": "1500 metres", "de": "1500 Meter", "es": "1500 metros" }
+    ],
+    "why": {
+      "en": "The hammer throw is not part of the decathlon; the other three are.",
+      "de": "Hammerwurf gehört nicht zum Zehnkampf, die anderen drei schon.",
+      "es": "El lanzamiento de martillo no forma parte del decatlón; los otros tres sí."
+    }
+  },
+  {
+    "id": "sport-odd-golf-majors",
+    "diff": 2,
+    "items": [
+      { "en": "Ryder Cup", "de": "Ryder Cup", "es": "Ryder Cup" },
+      { "en": "The Masters", "de": "The Masters", "es": "The Masters" },
+      { "en": "The Open", "de": "The Open", "es": "The Open" },
+      { "en": "PGA Championship", "de": "PGA Championship", "es": "PGA Championship" }
+    ],
+    "why": {
+      "en": "The Ryder Cup is a team event (Europe vs USA); the other three are golf majors.",
+      "de": "Der Ryder Cup ist ein Teamwettbewerb (Europa gegen USA), die anderen drei sind Golf-Majors.",
+      "es": "La Ryder Cup es una competición por equipos (Europa contra EE. UU.); los otros tres son grandes de golf."
+    }
+  },
+  {
+    "id": "sport-odd-golf-scores",
+    "diff": 2,
+    "items": [
+      { "en": "Deuce", "de": "Einstand", "es": "Iguales" },
+      { "en": "Birdie", "de": "Birdie", "es": "Birdie" },
+      { "en": "Eagle", "de": "Eagle", "es": "Eagle" },
+      { "en": "Bogey", "de": "Bogey", "es": "Bogey" }
+    ],
+    "why": {
+      "en": "Deuce is a tennis score; birdie, eagle and bogey are golf scores.",
+      "de": "Einstand ist ein Tennis-Spielstand, Birdie, Eagle und Bogey sind Golf-Ergebnisse.",
+      "es": "«Iguales» es un tanteo del tenis; birdie, eagle y bogey son resultados de golf."
+    }
+  },
+  {
+    "id": "sport-odd-eleven-players",
+    "diff": 2,
+    "items": [
+      { "en": "Rugby union", "de": "Rugby Union", "es": "Rugby a 15" },
+      { "en": "Cricket", "de": "Cricket", "es": "Críquet" },
+      { "en": "Field hockey", "de": "Feldhockey", "es": "Hockey sobre hierba" },
+      { "en": "American football", "de": "American Football", "es": "Fútbol americano" }
+    ],
+    "why": {
+      "en": "Rugby union has 15 players per side; the other three have 11.",
+      "de": "Beim Rugby Union hat ein Team 15 Spieler, bei den anderen drei 11.",
+      "es": "En el rugby a 15 cada equipo tiene 15 jugadores; en los otros tres, 11."
+    }
+  },
+  {
+    "id": "sport-odd-former-olympic",
+    "diff": 3,
+    "items": [
+      { "en": "Darts", "de": "Darts", "es": "Dardos" },
+      { "en": "Tug of war", "de": "Tauziehen", "es": "Tira y afloja" },
+      { "en": "Polo", "de": "Polo", "es": "Polo" },
+      { "en": "Cricket", "de": "Cricket", "es": "Críquet" }
+    ],
+    "why": {
+      "en": "Darts has never been an Olympic sport; tug of war, polo and cricket all once were.",
+      "de": "Darts war nie olympisch – Tauziehen, Polo und Cricket waren es schon einmal.",
+      "es": "Los dardos nunca fueron olímpicos; el tira y afloja, el polo y el críquet sí lo fueron."
+    }
+  },
+  {
+    "id": "sport-odd-german-f1-champions",
+    "diff": 3,
+    "items": [
+      { "en": "Ralf Schumacher", "de": "Ralf Schumacher", "es": "Ralf Schumacher" },
+      { "en": "Michael Schumacher", "de": "Michael Schumacher", "es": "Michael Schumacher" },
+      { "en": "Sebastian Vettel", "de": "Sebastian Vettel", "es": "Sebastian Vettel" },
+      { "en": "Nico Rosberg", "de": "Nico Rosberg", "es": "Nico Rosberg" }
+    ],
+    "why": {
+      "en": "Ralf Schumacher never won the F1 title; his brother Michael, Vettel and Rosberg did.",
+      "de": "Ralf Schumacher wurde nie Formel-1-Weltmeister – sein Bruder Michael, Vettel und Rosberg schon.",
+      "es": "Ralf Schumacher nunca fue campeón de F1; su hermano Michael, Vettel y Rosberg sí."
+    }
+  },
+  {
+    "id": "sport-odd-five-tour-wins",
+    "diff": 3,
+    "items": [
+      { "en": "Chris Froome", "de": "Chris Froome", "es": "Chris Froome" },
+      { "en": "Eddy Merckx", "de": "Eddy Merckx", "es": "Eddy Merckx" },
+      { "en": "Bernard Hinault", "de": "Bernard Hinault", "es": "Bernard Hinault" },
+      { "en": "Miguel Induráin", "de": "Miguel Induráin", "es": "Miguel Induráin" }
+    ],
+    "why": {
+      "en": "Froome won the Tour de France four times; Merckx, Hinault and Induráin won it five times.",
+      "de": "Froome gewann die Tour de France viermal, Merckx, Hinault und Induráin je fünfmal.",
+      "es": "Froome ganó el Tour de Francia cuatro veces; Merckx, Hinault e Induráin, cinco."
+    }
+  },
+  {
+    "id": "sport-odd-career-grand-slam",
+    "diff": 3,
+    "items": [
+      { "en": "Pete Sampras", "de": "Pete Sampras", "es": "Pete Sampras" },
+      { "en": "Andre Agassi", "de": "Andre Agassi", "es": "Andre Agassi" },
+      { "en": "Roger Federer", "de": "Roger Federer", "es": "Roger Federer" },
+      { "en": "Rafael Nadal", "de": "Rafael Nadal", "es": "Rafael Nadal" }
+    ],
+    "why": {
+      "en": "Sampras never won the French Open; Agassi, Federer and Nadal won all four Grand Slams.",
+      "de": "Sampras gewann nie die French Open – Agassi, Federer und Nadal holten alle vier Grand Slams.",
+      "es": "Sampras nunca ganó Roland Garros; Agassi, Federer y Nadal ganaron los cuatro Grand Slams."
+    }
+  }
+]

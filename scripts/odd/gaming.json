@@ -1,0 +1,302 @@
+[
+  {
+    "id": "gaming-odd-nintendo-characters",
+    "diff": 1,
+    "items": [
+      { "en": "Sonic", "de": "Sonic", "es": "Sonic" },
+      { "en": "Mario", "de": "Mario", "es": "Mario" },
+      { "en": "Link", "de": "Link", "es": "Link" },
+      { "en": "Kirby", "de": "Kirby", "es": "Kirby" }
+    ],
+    "why": {
+      "en": "Mario, Link and Kirby are Nintendo characters; Sonic belongs to Sega.",
+      "de": "Mario, Link und Kirby sind Nintendo-Figuren, Sonic gehört zu Sega.",
+      "es": "Mario, Link y Kirby son personajes de Nintendo; Sonic es de Sega."
+    }
+  },
+  {
+    "id": "gaming-odd-pokemon",
+    "diff": 1,
+    "items": [
+      { "en": "Agumon", "de": "Agumon", "es": "Agumon" },
+      { "en": "Pikachu", "de": "Pikachu", "es": "Pikachu" },
+      { "en": "Bulbasaur", "de": "Bisasam", "es": "Bulbasaur" },
+      { "en": "Charmander", "de": "Glumanda", "es": "Charmander" }
+    ],
+    "why": {
+      "en": "The others are Pokémon; Agumon is a Digimon.",
+      "de": "Die anderen sind Pokémon, Agumon ist ein Digimon.",
+      "es": "Los demás son Pokémon; Agumon es un Digimon."
+    }
+  },
+  {
+    "id": "gaming-odd-sony-consoles",
+    "diff": 1,
+    "items": [
+      { "en": "Xbox 360", "de": "Xbox 360", "es": "Xbox 360" },
+      { "en": "PlayStation 2", "de": "PlayStation 2", "es": "PlayStation 2" },
+      { "en": "PSP", "de": "PSP", "es": "PSP" },
+      { "en": "PS Vita", "de": "PS Vita", "es": "PS Vita" }
+    ],
+    "why": {
+      "en": "The others are Sony consoles; the Xbox 360 is made by Microsoft.",
+      "de": "Die anderen sind Sony-Konsolen, die Xbox 360 stammt von Microsoft.",
+      "es": "Las demás son consolas de Sony; la Xbox 360 es de Microsoft."
+    }
+  },
+  {
+    "id": "gaming-odd-minecraft-mobs",
+    "diff": 1,
+    "items": [
+      { "en": "Bob-omb", "de": "Bob-omb", "es": "Bob-omb" },
+      { "en": "Creeper", "de": "Creeper", "es": "Creeper" },
+      { "en": "Enderman", "de": "Enderman", "es": "Enderman" },
+      { "en": "Skeleton", "de": "Skelett", "es": "Esqueleto" }
+    ],
+    "why": {
+      "en": "Creeper, Enderman and Skeleton are Minecraft mobs; Bob-omb comes from Super Mario.",
+      "de": "Creeper, Enderman und Skelett sind Minecraft-Mobs, Bob-omb stammt aus Super Mario.",
+      "es": "Creeper, Enderman y Esqueleto son criaturas de Minecraft; Bob-omb es de Super Mario."
+    }
+  },
+  {
+    "id": "gaming-odd-racing-games",
+    "diff": 1,
+    "items": [
+      { "en": "FIFA", "de": "FIFA", "es": "FIFA" },
+      { "en": "Mario Kart", "de": "Mario Kart", "es": "Mario Kart" },
+      { "en": "Gran Turismo", "de": "Gran Turismo", "es": "Gran Turismo" },
+      { "en": "Forza Horizon", "de": "Forza Horizon", "es": "Forza Horizon" }
+    ],
+    "why": {
+      "en": "The others are racing games; FIFA is a football game.",
+      "de": "Die anderen sind Rennspiele, FIFA ist ein Fußballspiel.",
+      "es": "Los demás son juegos de carreras; FIFA es de fútbol."
+    }
+  },
+  {
+    "id": "gaming-odd-pacman-ghosts",
+    "diff": 1,
+    "items": [
+      { "en": "Toad", "de": "Toad", "es": "Toad" },
+      { "en": "Blinky", "de": "Blinky", "es": "Blinky" },
+      { "en": "Pinky", "de": "Pinky", "es": "Pinky" },
+      { "en": "Inky", "de": "Inky", "es": "Inky" }
+    ],
+    "why": {
+      "en": "Blinky, Pinky and Inky are Pac-Man ghosts; Toad is from Super Mario.",
+      "de": "Blinky, Pinky und Inky sind Pac-Man-Geister, Toad stammt aus Super Mario.",
+      "es": "Blinky, Pinky e Inky son fantasmas de Pac-Man; Toad es de Super Mario."
+    }
+  },
+  {
+    "id": "gaming-odd-battle-royale",
+    "diff": 1,
+    "items": [
+      { "en": "The Sims", "de": "Die Sims", "es": "Los Sims" },
+      { "en": "Fortnite", "de": "Fortnite", "es": "Fortnite" },
+      { "en": "PUBG", "de": "PUBG", "es": "PUBG" },
+      { "en": "Apex Legends", "de": "Apex Legends", "es": "Apex Legends" }
+    ],
+    "why": {
+      "en": "The others are battle royale shooters; The Sims is a life simulation.",
+      "de": "Die anderen sind Battle-Royale-Shooter, Die Sims ist eine Lebenssimulation.",
+      "es": "Los demás son battle royale; Los Sims es un simulador de vida."
+    }
+  },
+  {
+    "id": "gaming-odd-mario-kart-items",
+    "diff": 1,
+    "items": [
+      { "en": "Master Sword", "de": "Master-Schwert", "es": "Espada Maestra" },
+      { "en": "Banana", "de": "Banane", "es": "Plátano" },
+      { "en": "Red Shell", "de": "Roter Panzer", "es": "Caparazón rojo" },
+      { "en": "Bullet Bill", "de": "Kugelwilli", "es": "Bill Bala" }
+    ],
+    "why": {
+      "en": "The others are Mario Kart items; the Master Sword is Link's sword from Zelda.",
+      "de": "Die anderen sind Mario-Kart-Items, das Master-Schwert ist Links Schwert aus Zelda.",
+      "es": "Los demás son objetos de Mario Kart; la Espada Maestra es la espada de Link en Zelda."
+    }
+  },
+  {
+    "id": "gaming-odd-japanese-studios",
+    "diff": 2,
+    "items": [
+      { "en": "Ubisoft", "de": "Ubisoft", "es": "Ubisoft" },
+      { "en": "Nintendo", "de": "Nintendo", "es": "Nintendo" },
+      { "en": "Capcom", "de": "Capcom", "es": "Capcom" },
+      { "en": "Square Enix", "de": "Square Enix", "es": "Square Enix" }
+    ],
+    "why": {
+      "en": "Nintendo, Capcom and Square Enix are Japanese; Ubisoft is French.",
+      "de": "Nintendo, Capcom und Square Enix sind japanisch, Ubisoft ist französisch.",
+      "es": "Nintendo, Capcom y Square Enix son japonesas; Ubisoft es francesa."
+    }
+  },
+  {
+    "id": "gaming-odd-miyamoto",
+    "diff": 2,
+    "items": [
+      { "en": "Pokémon", "de": "Pokémon", "es": "Pokémon" },
+      { "en": "Super Mario", "de": "Super Mario", "es": "Super Mario" },
+      { "en": "The Legend of Zelda", "de": "The Legend of Zelda", "es": "The Legend of Zelda" },
+      { "en": "Donkey Kong", "de": "Donkey Kong", "es": "Donkey Kong" }
+    ],
+    "why": {
+      "en": "Mario, Zelda and Donkey Kong were created by Shigeru Miyamoto; Pokémon by Satoshi Tajiri.",
+      "de": "Mario, Zelda und Donkey Kong erfand Shigeru Miyamoto, Pokémon stammt von Satoshi Tajiri.",
+      "es": "Mario, Zelda y Donkey Kong los creó Shigeru Miyamoto; Pokémon, Satoshi Tajiri."
+    }
+  },
+  {
+    "id": "gaming-odd-valve-games",
+    "diff": 2,
+    "items": [
+      { "en": "Halo", "de": "Halo", "es": "Halo" },
+      { "en": "Half-Life", "de": "Half-Life", "es": "Half-Life" },
+      { "en": "Portal", "de": "Portal", "es": "Portal" },
+      { "en": "Dota 2", "de": "Dota 2", "es": "Dota 2" }
+    ],
+    "why": {
+      "en": "Half-Life, Portal and Dota 2 are made by Valve; Halo was created by Bungie.",
+      "de": "Half-Life, Portal und Dota 2 stammen von Valve, Halo wurde von Bungie entwickelt.",
+      "es": "Half-Life, Portal y Dota 2 son de Valve; Halo lo creó Bungie."
+    }
+  },
+  {
+    "id": "gaming-odd-handhelds",
+    "diff": 2,
+    "items": [
+      { "en": "Super Nintendo", "de": "Super Nintendo", "es": "Super Nintendo" },
+      { "en": "Game Boy", "de": "Game Boy", "es": "Game Boy" },
+      { "en": "Game Boy Color", "de": "Game Boy Color", "es": "Game Boy Color" },
+      { "en": "Nintendo DS", "de": "Nintendo DS", "es": "Nintendo DS" }
+    ],
+    "why": {
+      "en": "The others are handheld consoles; the Super Nintendo plugs into a TV.",
+      "de": "Die anderen sind Handheld-Konsolen, das Super Nintendo wird an den Fernseher angeschlossen.",
+      "es": "Las demás son portátiles; la Super Nintendo se conecta a la tele."
+    }
+  },
+  {
+    "id": "gaming-odd-sonic-friends",
+    "diff": 2,
+    "items": [
+      { "en": "Diddy Kong", "de": "Diddy Kong", "es": "Diddy Kong" },
+      { "en": "Tails", "de": "Tails", "es": "Tails" },
+      { "en": "Knuckles", "de": "Knuckles", "es": "Knuckles" },
+      { "en": "Amy Rose", "de": "Amy Rose", "es": "Amy Rose" }
+    ],
+    "why": {
+      "en": "Tails, Knuckles and Amy are from the Sonic games; Diddy Kong is Donkey Kong's buddy.",
+      "de": "Tails, Knuckles und Amy stammen aus den Sonic-Spielen, Diddy Kong ist Donkey Kongs Kumpel.",
+      "es": "Tails, Knuckles y Amy son de Sonic; Diddy Kong es el compañero de Donkey Kong."
+    }
+  },
+  {
+    "id": "gaming-odd-final-fantasy",
+    "diff": 2,
+    "items": [
+      { "en": "Solid Snake", "de": "Solid Snake", "es": "Solid Snake" },
+      { "en": "Cloud", "de": "Cloud", "es": "Cloud" },
+      { "en": "Tifa", "de": "Tifa", "es": "Tifa" },
+      { "en": "Sephiroth", "de": "Sephiroth", "es": "Sephiroth" }
+    ],
+    "why": {
+      "en": "Cloud, Tifa and Sephiroth are from Final Fantasy VII; Solid Snake is from Metal Gear.",
+      "de": "Cloud, Tifa und Sephiroth stammen aus Final Fantasy VII, Solid Snake aus Metal Gear.",
+      "es": "Cloud, Tifa y Sephiroth son de Final Fantasy VII; Solid Snake es de Metal Gear."
+    }
+  },
+  {
+    "id": "gaming-odd-mario-enemies",
+    "diff": 2,
+    "items": [
+      { "en": "Octorok", "de": "Oktorok", "es": "Octorok" },
+      { "en": "Goomba", "de": "Gumba", "es": "Goomba" },
+      { "en": "Koopa Troopa", "de": "Koopa", "es": "Koopa Troopa" },
+      { "en": "Boo", "de": "Buu Huu", "es": "Boo" }
+    ],
+    "why": {
+      "en": "Goomba, Koopa and Boo are Super Mario enemies; the Octorok is from Zelda.",
+      "de": "Gumba, Koopa und Buu Huu sind Gegner aus Super Mario, der Oktorok stammt aus Zelda.",
+      "es": "Goomba, Koopa y Boo son enemigos de Super Mario; el Octorok es de Zelda."
+    }
+  },
+  {
+    "id": "gaming-odd-fighting-games",
+    "diff": 2,
+    "items": [
+      { "en": "Animal Crossing", "de": "Animal Crossing", "es": "Animal Crossing" },
+      { "en": "Street Fighter", "de": "Street Fighter", "es": "Street Fighter" },
+      { "en": "Tekken", "de": "Tekken", "es": "Tekken" },
+      { "en": "Super Smash Bros.", "de": "Super Smash Bros.", "es": "Super Smash Bros." }
+    ],
+    "why": {
+      "en": "The others are fighting games; Animal Crossing is a cosy life simulation.",
+      "de": "Die anderen sind Kampfspiele, Animal Crossing ist eine gemütliche Lebenssimulation.",
+      "es": "Los demás son juegos de lucha; Animal Crossing es un tranquilo simulador de vida."
+    }
+  },
+  {
+    "id": "gaming-odd-arcade-origins",
+    "diff": 3,
+    "items": [
+      { "en": "Tetris", "de": "Tetris", "es": "Tetris" },
+      { "en": "Pac-Man", "de": "Pac-Man", "es": "Pac-Man" },
+      { "en": "Space Invaders", "de": "Space Invaders", "es": "Space Invaders" },
+      { "en": "Donkey Kong", "de": "Donkey Kong", "es": "Donkey Kong" }
+    ],
+    "why": {
+      "en": "The others began as arcade machines; Tetris was first made on a Soviet computer.",
+      "de": "Die anderen starteten als Spielhallenautomaten, Tetris entstand auf einem sowjetischen Computer.",
+      "es": "Los demás nacieron como máquinas recreativas; Tetris se creó en un ordenador soviético."
+    }
+  },
+  {
+    "id": "gaming-odd-finnish-games",
+    "diff": 3,
+    "items": [
+      { "en": "Minecraft", "de": "Minecraft", "es": "Minecraft" },
+      { "en": "Angry Birds", "de": "Angry Birds", "es": "Angry Birds" },
+      { "en": "Clash of Clans", "de": "Clash of Clans", "es": "Clash of Clans" },
+      { "en": "Hill Climb Racing", "de": "Hill Climb Racing", "es": "Hill Climb Racing" }
+    ],
+    "why": {
+      "en": "The others come from Finnish studios; Minecraft was made in Sweden.",
+      "de": "Die anderen stammen von finnischen Studios, Minecraft wurde in Schweden entwickelt.",
+      "es": "Los demás son de estudios finlandeses; Minecraft se creó en Suecia."
+    }
+  },
+  {
+    "id": "gaming-odd-electric-pokemon",
+    "diff": 3,
+    "items": [
+      { "en": "Geodude", "de": "Kleinstein", "es": "Geodude" },
+      { "en": "Pikachu", "de": "Pikachu", "es": "Pikachu" },
+      { "en": "Voltorb", "de": "Voltobal", "es": "Voltorb" },
+      { "en": "Electabuzz", "de": "Elektek", "es": "Electabuzz" }
+    ],
+    "why": {
+      "en": "Pikachu, Voltorb and Electabuzz are Electric-type; Geodude is Rock/Ground.",
+      "de": "Pikachu, Voltobal und Elektek sind vom Typ Elektro, Kleinstein ist Gestein/Boden.",
+      "es": "Pikachu, Voltorb y Electabuzz son de tipo Eléctrico; Geodude es Roca/Tierra."
+    }
+  },
+  {
+    "id": "gaming-odd-sega-consoles",
+    "diff": 3,
+    "items": [
+      { "en": "Neo Geo", "de": "Neo Geo", "es": "Neo Geo" },
+      { "en": "Mega Drive / Genesis", "de": "Mega Drive", "es": "Mega Drive" },
+      { "en": "Saturn", "de": "Saturn", "es": "Saturn" },
+      { "en": "Dreamcast", "de": "Dreamcast", "es": "Dreamcast" }
+    ],
+    "why": {
+      "en": "Mega Drive, Saturn and Dreamcast are Sega consoles; the Neo Geo was made by SNK.",
+      "de": "Mega Drive, Saturn und Dreamcast sind Sega-Konsolen, das Neo Geo stammt von SNK.",
+      "es": "Mega Drive, Saturn y Dreamcast son consolas de Sega; la Neo Geo es de SNK."
+    }
+  }
+]

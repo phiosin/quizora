@@ -8,6 +8,8 @@ import { t, tn } from '../lib/i18n';
 import { loadCascade, type CascadeSet } from '../lib/cascade';
 import CascadeRound, { CASCADE_POINTS } from './CascadeRound';
 import ChoiceRound from './ChoiceRound';
+import { loadMusic, type MusicClip } from '../lib/music';
+import MusicRound from './MusicRound';
 import ChronoRound, { CHRONO_POINTS } from './ChronoRound';
 import MapLocateRound from './MapLocateRound';
 import MapTypeRound from './MapTypeRound';
@@ -27,6 +29,7 @@ const HOW: Record<RoundSpec['type'], string> = {
   'map-locate': t('A name appears. Tap it on the map (pinch or use +/− to zoom). Three tries per place: the first try scores most.'),
   choice: t('Pick the right answer. Faster answers score more.'),
   chrono: t('Events appear one at a time. Drag each card onto the timeline (or tap a gap, then "Place it here") where you think it belongs. Once placed, its year is shown to help with the next ones. {points} points for every card in the right place.', { points: CHRONO_POINTS }),
+  music: t('You hear a few seconds of a song or a soundtrack. Pick what it is: faster answers score more. 🔊 Sound on!'),
   cascade: t('Step 1 asks for one answer, step 2 for two, and so on up to six. Type them in English, German or Spanish: any correct answer counts. {points} points per answer, plus a bonus for every complete step.', { points: CASCADE_POINTS }),
   path: t('Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). Guesses turn green when they are on a shortest route. Up to {points} points per route, minus a little for every extra guess.', { points: PATH_MAX }),
 };
@@ -34,6 +37,8 @@ const HOW: Record<RoundSpec['type'], string> = {
 function headline(spec: RoundSpec, map: MapData | null) {
   const line = map?.kind === 'line';
   switch (spec.type) {
+    case 'music':
+      return tn(spec.questions.length, '{n} clip', '{n} clips');
     case 'cascade':
       return t('Name 1, then 2, … up to {n}', { n: spec.steps[spec.steps.length - 1]?.n ?? 6 });
     case 'choice':
@@ -61,16 +66,18 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
   const [choice, setChoice] = useState<Extract<RoundSpec, { type: 'choice' }> | null>(null);
   const [started, setStarted] = useState(false);
   const [sets, setSets] = useState<Map<string, CascadeSet> | null>(null);
+  const [clips, setClips] = useState<Map<string, MusicClip> | null>(null);
 
   useEffect(() => {
     const fail = (e: Error) => setErr(String(e.message ?? e));
     if (spec.type === 'choice') localizeChoice(spec.questions).then((questions) => setChoice({ ...spec, questions }), fail);
     else if (spec.type === 'chrono') loadChrono().then(setEvents, fail);
+    else if (spec.type === 'music') loadMusic().then((all) => setClips(new Map(all.map((c) => [c.id, c]))), fail);
     else if (spec.type === 'cascade') loadCascade().then((all) => setSets(new Map(all.map((s) => [s.id, s]))), fail);
     else loadMap(spec.map).then(setMap, fail);
   }, [spec]);
 
-  const ready = spec.type === 'choice' ? !!choice : spec.type === 'chrono' ? !!events : spec.type === 'cascade' ? !!sets : !!map;
+  const ready = spec.type === 'choice' ? !!choice : spec.type === 'chrono' ? !!events : spec.type === 'cascade' ? !!sets : spec.type === 'music' ? !!clips : !!map;
 
   if (!started) {
     return (
@@ -96,7 +103,7 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
                 {t('{n} seconds per card', { n: spec.perCard })}
               </>
             )}
-            {spec.type !== 'choice' && spec.type !== 'chrono' && spec.type !== 'cascade' && (
+            {spec.type !== 'choice' && spec.type !== 'chrono' && spec.type !== 'cascade' && spec.type !== 'music' && (
               <>
                 <br />
                 {t('Time limit: {n} min', { n: Math.round((spec.timeLimit / 60) * 10) / 10 })}
@@ -113,6 +120,7 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
               onStart?.();
               if (spec.type === 'choice') markSeen('trivia', spec.questions.flatMap((q) => (q.t ? [q.t] : [])));
               if (spec.type === 'chrono') markSeen('chrono', spec.events);
+              if (spec.type === 'music') markSeen('music', spec.questions.map((q) => q.clip));
               if (spec.type === 'cascade') markSeen('cascade', spec.steps.map((s) => s.set));
               setStarted(true);
             }}
@@ -125,6 +133,7 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
     );
   }
 
+  if (spec.type === 'music') return <MusicRound spec={spec} clips={clips!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'cascade') return <CascadeRound spec={spec} sets={sets!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'choice') return <ChoiceRound spec={choice!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'chrono') return <ChronoRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;

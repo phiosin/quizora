@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mint-odd-noble-gases",
+    "diff": 1,
+    "items": [
+      { "en": "Nitrogen", "de": "Stickstoff", "es": "Nitrógeno" },
+      { "en": "Neon", "de": "Neon", "es": "Neón" },
+      { "en": "Argon", "de": "Argon", "es": "Argón" },
+      { "en": "Helium", "de": "Helium", "es": "Helio" }
+    ],
+    "why": {
+      "en": "Neon, argon and helium are noble gases; nitrogen is not.",
+      "de": "Neon, Argon und Helium sind Edelgase, Stickstoff nicht.",
+      "es": "El neón, el argón y el helio son gases nobles; el nitrógeno no."
+    }
+  },
+  {
+    "id": "mint-odd-primes",
+    "diff": 1,
+    "items": [
+      { "en": "9", "de": "9", "es": "9" },
+      { "en": "7", "de": "7", "es": "7" },
+      { "en": "11", "de": "11", "es": "11" },
+      { "en": "13", "de": "13", "es": "13" }
+    ],
+    "why": {
+      "en": "7, 11 and 13 are prime numbers; 9 is 3 × 3.",
+      "de": "7, 11 und 13 sind Primzahlen, 9 ist 3 × 3.",
+      "es": "7, 11 y 13 son números primos; 9 es 3 × 3."
+    }
+  },
+  {
+    "id": "mint-odd-dwarf-planet",
+    "diff": 1,
+    "items": [
+      { "en": "Pluto", "de": "Pluto", "es": "Plutón" },
+      { "en": "Mars", "de": "Mars", "es": "Marte" },
+      { "en": "Venus", "de": "Venus", "es": "Venus" },
+      { "en": "Mercury", "de": "Merkur", "es": "Mercurio" }
+    ],
+    "why": {
+      "en": "Mars, Venus and Mercury are planets; Pluto has been a dwarf planet since 2006.",
+      "de": "Mars, Venus und Merkur sind Planeten, Pluto gilt seit 2006 als Zwergplanet.",
+      "es": "Marte, Venus y Mercurio son planetas; Plutón es un planeta enano desde 2006."
+    }
+  },
+  {
+    "id": "mint-odd-sea-mammals",
+    "diff": 1,
+    "items": [
+      { "en": "Shark", "de": "Hai", "es": "Tiburón" },
+      { "en": "Dolphin", "de": "Delfin", "es": "Delfín" },
+      { "en": "Whale", "de": "Wal", "es": "Ballena" },
+      { "en": "Seal", "de": "Robbe", "es": "Foca" }
+    ],
+    "why": {
+      "en": "Dolphins, whales and seals are mammals; the shark is a fish.",
+      "de": "Delfine, Wale und Robben sind Säugetiere, der Hai ist ein Fisch.",
+      "es": "Delfines, ballenas y focas son mamíferos; el tiburón es un pez."
+    }
+  },
+  {
+    "id": "mint-odd-insects",
+    "diff": 1,
+    "items": [
+      { "en": "Spider", "de": "Spinne", "es": "Araña" },
+      { "en": "Ant", "de": "Ameise", "es": "Hormiga" },
+      { "en": "Bee", "de": "Biene", "es": "Abeja" },
+      { "en": "Beetle", "de": "Käfer", "es": "Escarabajo" }
+    ],
+    "why": {
+      "en": "Ants, bees and beetles are insects with six legs; spiders have eight and are arachnids.",
+      "de": "Ameisen, Bienen und Käfer sind Insekten mit sechs Beinen, Spinnen haben acht und sind Spinnentiere.",
+      "es": "Hormigas, abejas y escarabajos son insectos de seis patas; las arañas tienen ocho y son arácnidos."
+    }
+  },
+  {
+    "id": "mint-odd-metals",
+    "diff": 1,
+    "items": [
+      { "en": "Sulfur", "de": "Schwefel", "es": "Azufre" },
+      { "en": "Aluminium", "de": "Aluminium", "es": "Aluminio" },
+      { "en": "Magnesium", "de": "Magnesium", "es": "Magnesio" },
+      { "en": "Calcium", "de": "Calcium", "es": "Calcio" }
+    ],
+    "why": {
+      "en": "Aluminium, magnesium and calcium are metals; sulfur is a non-metal.",
+      "de": "Aluminium, Magnesium und Calcium sind Metalle, Schwefel ist ein Nichtmetall.",
+      "es": "El aluminio, el magnesio y el calcio son metales; el azufre es un no metal."
+    }
+  },
+  {
+    "id": "mint-odd-si-units",
+    "diff": 1,
+    "items": [
+      { "en": "Mile", "de": "Meile", "es": "Milla" },
+      { "en": "Metre", "de": "Meter", "es": "Metro" },
+      { "en": "Kilogram", "de": "Kilogramm", "es": "Kilogramo" },
+      { "en": "Second", "de": "Sekunde", "es": "Segundo" }
+    ],
+    "why": {
+      "en": "Metre, kilogram and second are SI base units; the mile is not an SI unit.",
+      "de": "Meter, Kilogramm und Sekunde sind SI-Basiseinheiten, die Meile gehört nicht zum SI.",
+      "es": "El metro, el kilogramo y el segundo son unidades básicas del SI; la milla no es del SI."
+    }
+  },
+  {
+    "id": "mint-odd-liquid-element",
+    "diff": 1,
+    "items": [
+      { "en": "Mercury", "de": "Quecksilber", "es": "Mercurio" },
+      { "en": "Oxygen", "de": "Sauerstoff", "es": "Oxígeno" },
+      { "en": "Hydrogen", "de": "Wasserstoff", "es": "Hidrógeno" },
+      { "en": "Nitrogen", "de": "Stickstoff", "es": "Nitrógeno" }
+    ],
+    "why": {
+      "en": "Oxygen, hydrogen and nitrogen are gases at room temperature; mercury is a liquid.",
+      "de": "Sauerstoff, Wasserstoff und Stickstoff sind bei Raumtemperatur Gase, Quecksilber ist flüssig.",
+      "es": "El oxígeno, el hidrógeno y el nitrógeno son gases a temperatura ambiente; el mercurio es líquido."
+    }
+  },
+  {
+    "id": "mint-odd-jupiter-moons",
+    "diff": 2,
+    "items": [
+      { "en": "Titan", "de": "Titan", "es": "Titán" },
+      { "en": "Io", "de": "Io", "es": "Ío" },
+      { "en": "Europa", "de": "Europa", "es": "Europa" },
+      { "en": "Ganymede", "de": "Ganymed", "es": "Ganímedes" }
+    ],
+    "why": {
+      "en": "Io, Europa and Ganymede orbit Jupiter; Titan is a moon of Saturn.",
+      "de": "Io, Europa und Ganymed umkreisen Jupiter, Titan ist ein Saturnmond.",
+      "es": "Ío, Europa y Ganímedes orbitan Júpiter; Titán es una luna de Saturno."
+    }
+  },
+  {
+    "id": "mint-odd-programming-languages",
+    "diff": 2,
+    "items": [
+      { "en": "HTML", "de": "HTML", "es": "HTML" },
+      { "en": "Python", "de": "Python", "es": "Python" },
+      { "en": "Java", "de": "Java", "es": "Java" },
+      { "en": "Rust", "de": "Rust", "es": "Rust" }
+    ],
+    "why": {
+      "en": "Python, Java and Rust are programming languages; HTML is a markup language.",
+      "de": "Python, Java und Rust sind Programmiersprachen, HTML ist eine Auszeichnungssprache.",
+      "es": "Python, Java y Rust son lenguajes de programación; HTML es un lenguaje de marcado."
+    }
+  },
+  {
+    "id": "mint-odd-square-numbers",
+    "diff": 2,
+    "items": [
+      { "en": "48", "de": "48", "es": "48" },
+      { "en": "25", "de": "25", "es": "25" },
+      { "en": "36", "de": "36", "es": "36" },
+      { "en": "81", "de": "81", "es": "81" }
+    ],
+    "why": {
+      "en": "25, 36 and 81 are square numbers (5², 6², 9²); 48 is not.",
+      "de": "25, 36 und 81 sind Quadratzahlen (5², 6², 9²), 48 nicht.",
+      "es": "25, 36 y 81 son cuadrados perfectos (5², 6², 9²); 48 no."
+    }
+  },
+  {
+    "id": "mint-odd-fat-soluble-vitamins",
+    "diff": 2,
+    "items": [
+      { "en": "Vitamin C", "de": "Vitamin C", "es": "Vitamina C" },
+      { "en": "Vitamin A", "de": "Vitamin A", "es": "Vitamina A" },
+      { "en": "Vitamin D", "de": "Vitamin D", "es": "Vitamina D" },
+      { "en": "Vitamin E", "de": "Vitamin E", "es": "Vitamina E" }
+    ],
+    "why": {
+      "en": "Vitamins A, D and E are fat-soluble; vitamin C dissolves in water.",
+      "de": "Die Vitamine A, D und E sind fettlöslich, Vitamin C ist wasserlöslich.",
+      "es": "Las vitaminas A, D y E son liposolubles; la vitamina C es hidrosoluble."
+    }
+  },
+  {
+    "id": "mint-odd-inner-planet",
+    "diff": 2,
+    "items": [
+      { "en": "Venus", "de": "Venus", "es": "Venus" },
+      { "en": "Mars", "de": "Mars", "es": "Marte" },
+      { "en": "Jupiter", "de": "Jupiter", "es": "Júpiter" },
+      { "en": "Saturn", "de": "Saturn", "es": "Saturno" }
+    ],
+    "why": {
+      "en": "Mars, Jupiter and Saturn orbit farther from the Sun than Earth; Venus is closer.",
+      "de": "Mars, Jupiter und Saturn kreisen weiter draußen als die Erde, die Venus näher an der Sonne.",
+      "es": "Marte, Júpiter y Saturno orbitan más lejos del Sol que la Tierra; Venus, más cerca."
+    }
+  },
+  {
+    "id": "mint-odd-reptiles",
+    "diff": 2,
+    "items": [
+      { "en": "Frog", "de": "Frosch", "es": "Rana" },
+      { "en": "Crocodile", "de": "Krokodil", "es": "Cocodrilo" },
+      { "en": "Turtle", "de": "Schildkröte", "es": "Tortuga" },
+      { "en": "Lizard", "de": "Eidechse", "es": "Lagarto" }
+    ],
+    "why": {
+      "en": "Crocodiles, turtles and lizards are reptiles; the frog is an amphibian.",
+      "de": "Krokodile, Schildkröten und Eidechsen sind Reptilien, der Frosch ist ein Amphibium.",
+      "es": "Cocodrilos, tortugas y lagartos son reptiles; la rana es un anfibio."
+    }
+  },
+  {
+    "id": "mint-odd-units-named-after-people",
+    "diff": 2,
+    "items": [
+      { "en": "Litre", "de": "Liter", "es": "Litro" },
+      { "en": "Newton", "de": "Newton", "es": "Newton" },
+      { "en": "Watt", "de": "Watt", "es": "Vatio" },
+      { "en": "Ampere", "de": "Ampere", "es": "Amperio" }
+    ],
+    "why": {
+      "en": "Newton, watt and ampere are named after scientists; the litre is not.",
+      "de": "Newton, Watt und Ampere sind nach Wissenschaftlern benannt, der Liter nicht.",
+      "es": "El newton, el vatio y el amperio llevan el nombre de científicos; el litro no."
+    }
+  },
+  {
+    "id": "mint-odd-light-year",
+    "diff": 2,
+    "items": [
+      { "en": "Light-year", "de": "Lichtjahr", "es": "Año luz" },
+      { "en": "Second", "de": "Sekunde", "es": "Segundo" },
+      { "en": "Minute", "de": "Minute", "es": "Minuto" },
+      { "en": "Century", "de": "Jahrhundert", "es": "Siglo" }
+    ],
+    "why": {
+      "en": "Second, minute and century measure time; a light-year measures distance.",
+      "de": "Sekunde, Minute und Jahrhundert messen Zeit, ein Lichtjahr ist eine Entfernung.",
+      "es": "El segundo, el minuto y el siglo miden tiempo; el año luz mide distancia."
+    }
+  },
+  {
+    "id": "mint-odd-dna-bases",
+    "diff": 3,
+    "items": [
+      { "en": "Uracil", "de": "Uracil", "es": "Uracilo" },
+      { "en": "Adenine", "de": "Adenin", "es": "Adenina" },
+      { "en": "Guanine", "de": "Guanin", "es": "Guanina" },
+      { "en": "Thymine", "de": "Thymin", "es": "Timina" }
+    ],
+    "why": {
+      "en": "Adenine, guanine and thymine are DNA bases; uracil replaces thymine in RNA.",
+      "de": "Adenin, Guanin und Thymin sind DNA-Basen, Uracil ersetzt Thymin in der RNA.",
+      "es": "La adenina, la guanina y la timina son bases del ADN; el uracilo sustituye a la timina en el ARN."
+    }
+  },
+  {
+    "id": "mint-odd-ozone",
+    "diff": 3,
+    "items": [
+      { "en": "Ozone", "de": "Ozon", "es": "Ozono" },
+      { "en": "Water", "de": "Wasser", "es": "Agua" },
+      { "en": "Table salt", "de": "Kochsalz", "es": "Sal común" },
+      { "en": "Carbon dioxide", "de": "Kohlendioxid", "es": "Dióxido de carbono" }
+    ],
+    "why": {
+      "en": "Water, salt and carbon dioxide are compounds of different elements; ozone (O₃) is pure oxygen.",
+      "de": "Wasser, Kochsalz und Kohlendioxid sind Verbindungen verschiedener Elemente, Ozon (O₃) ist reiner Sauerstoff.",
+      "es": "El agua, la sal y el dióxido de carbono son compuestos de varios elementos; el ozono (O₃) es oxígeno puro."
+    }
+  },
+  {
+    "id": "mint-odd-irrational",
+    "diff": 3,
+    "items": [
+      { "en": "22/7", "de": "22/7", "es": "22/7" },
+      { "en": "π", "de": "π", "es": "π" },
+      { "en": "e", "de": "e", "es": "e" },
+      { "en": "√2", "de": "√2", "es": "√2" }
+    ],
+    "why": {
+      "en": "π, e and √2 are irrational numbers; 22/7 is a fraction, so it is rational.",
+      "de": "π, e und √2 sind irrationale Zahlen, 22/7 ist ein Bruch und damit rational.",
+      "es": "π, e y √2 son números irracionales; 22/7 es una fracción, así que es racional."
+    }
+  },
+  {
+    "id": "mint-odd-halogens",
+    "diff": 3,
+    "items": [
+      { "en": "Sulfur", "de": "Schwefel", "es": "Azufre" },
+      { "en": "Fluorine", "de": "Fluor", "es": "Flúor" },
+      { "en": "Chlorine", "de": "Chlor", "es": "Cloro" },
+      { "en": "Iodine", "de": "Iod", "es": "Yodo" }
+    ],
+    "why": {
+      "en": "Fluorine, chlorine and iodine are halogens; sulfur belongs to the oxygen group.",
+      "de": "Fluor, Chlor und Iod sind Halogene, Schwefel gehört zur Sauerstoffgruppe.",
+      "es": "El flúor, el cloro y el yodo son halógenos; el azufre pertenece al grupo del oxígeno."
+    }
+  }
+]

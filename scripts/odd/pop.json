@@ -1,0 +1,302 @@
+[
+  {
+    "id": "pop-odd-beatles",
+    "diff": 1,
+    "items": [
+      { "en": "Mick Jagger", "de": "Mick Jagger", "es": "Mick Jagger" },
+      { "en": "John Lennon", "de": "John Lennon", "es": "John Lennon" },
+      { "en": "Paul McCartney", "de": "Paul McCartney", "es": "Paul McCartney" },
+      { "en": "Ringo Starr", "de": "Ringo Starr", "es": "Ringo Starr" }
+    ],
+    "why": {
+      "en": "Lennon, McCartney and Starr were Beatles; Mick Jagger sings for the Rolling Stones.",
+      "de": "Lennon, McCartney und Starr waren Beatles, Mick Jagger singt bei den Rolling Stones.",
+      "es": "Lennon, McCartney y Starr fueron Beatles; Mick Jagger canta en los Rolling Stones."
+    }
+  },
+  {
+    "id": "pop-odd-pixar",
+    "diff": 1,
+    "items": [
+      { "en": "Shrek", "de": "Shrek", "es": "Shrek" },
+      { "en": "Toy Story", "de": "Toy Story", "es": "Toy Story" },
+      { "en": "Finding Nemo", "de": "Findet Nemo", "es": "Buscando a Nemo" },
+      { "en": "Up", "de": "Oben", "es": "Up" }
+    ],
+    "why": {
+      "en": "The others are Pixar films; Shrek was made by DreamWorks.",
+      "de": "Die anderen sind Pixar-Filme, Shrek stammt von DreamWorks.",
+      "es": "Las demás son películas de Pixar; Shrek es de DreamWorks."
+    }
+  },
+  {
+    "id": "pop-odd-marvel-dc",
+    "diff": 1,
+    "items": [
+      { "en": "Superman", "de": "Superman", "es": "Superman" },
+      { "en": "Thor", "de": "Thor", "es": "Thor" },
+      { "en": "Hulk", "de": "Hulk", "es": "Hulk" },
+      { "en": "Captain America", "de": "Captain America", "es": "Capitán América" }
+    ],
+    "why": {
+      "en": "Thor, Hulk and Captain America are Marvel heroes; Superman belongs to DC.",
+      "de": "Thor, Hulk und Captain America sind Marvel-Helden, Superman gehört zu DC.",
+      "es": "Thor, Hulk y el Capitán América son héroes de Marvel; Superman es de DC."
+    }
+  },
+  {
+    "id": "pop-odd-hogwarts-houses",
+    "diff": 1,
+    "items": [
+      { "en": "Hogsmeade", "de": "Hogsmeade", "es": "Hogsmeade" },
+      { "en": "Gryffindor", "de": "Gryffindor", "es": "Gryffindor" },
+      { "en": "Hufflepuff", "de": "Hufflepuff", "es": "Hufflepuff" },
+      { "en": "Ravenclaw", "de": "Ravenclaw", "es": "Ravenclaw" }
+    ],
+    "why": {
+      "en": "The others are Hogwarts houses; Hogsmeade is the wizarding village nearby.",
+      "de": "Die anderen sind Häuser von Hogwarts, Hogsmeade ist das Zaubererdorf nebenan.",
+      "es": "Las demás son casas de Hogwarts; Hogsmeade es el pueblo mágico cercano."
+    }
+  },
+  {
+    "id": "pop-odd-disney-princesses",
+    "diff": 1,
+    "items": [
+      { "en": "Fiona", "de": "Fiona", "es": "Fiona" },
+      { "en": "Cinderella", "de": "Cinderella", "es": "Cenicienta" },
+      { "en": "Ariel", "de": "Arielle", "es": "Ariel" },
+      { "en": "Mulan", "de": "Mulan", "es": "Mulán" }
+    ],
+    "why": {
+      "en": "The others are Disney princesses; Fiona is from DreamWorks' Shrek.",
+      "de": "Die anderen sind Disney-Prinzessinnen, Fiona stammt aus Shrek von DreamWorks.",
+      "es": "Las demás son princesas Disney; Fiona es de Shrek, de DreamWorks."
+    }
+  },
+  {
+    "id": "pop-odd-star-wars",
+    "diff": 1,
+    "items": [
+      { "en": "Spock", "de": "Spock", "es": "Spock" },
+      { "en": "Luke Skywalker", "de": "Luke Skywalker", "es": "Luke Skywalker" },
+      { "en": "Darth Vader", "de": "Darth Vader", "es": "Darth Vader" },
+      { "en": "Yoda", "de": "Yoda", "es": "Yoda" }
+    ],
+    "why": {
+      "en": "The others are from Star Wars; Spock is from Star Trek.",
+      "de": "Die anderen stammen aus Star Wars, Spock aus Star Trek.",
+      "es": "Los demás son de Star Wars; Spock es de Star Trek."
+    }
+  },
+  {
+    "id": "pop-odd-simpsons",
+    "diff": 1,
+    "items": [
+      { "en": "Fred Flintstone", "de": "Fred Feuerstein", "es": "Pedro Picapiedra" },
+      { "en": "Homer", "de": "Homer", "es": "Homer" },
+      { "en": "Marge", "de": "Marge", "es": "Marge" },
+      { "en": "Bart", "de": "Bart", "es": "Bart" }
+    ],
+    "why": {
+      "en": "Homer, Marge and Bart are Simpsons; Fred is from The Flintstones.",
+      "de": "Homer, Marge und Bart sind Simpsons, Fred stammt von Familie Feuerstein.",
+      "es": "Homer, Marge y Bart son Simpson; Pedro es de Los Picapiedra."
+    }
+  },
+  {
+    "id": "pop-odd-bond-actors",
+    "diff": 1,
+    "items": [
+      { "en": "Tom Cruise", "de": "Tom Cruise", "es": "Tom Cruise" },
+      { "en": "Sean Connery", "de": "Sean Connery", "es": "Sean Connery" },
+      { "en": "Roger Moore", "de": "Roger Moore", "es": "Roger Moore" },
+      { "en": "Daniel Craig", "de": "Daniel Craig", "es": "Daniel Craig" }
+    ],
+    "why": {
+      "en": "The others played James Bond; Tom Cruise is Ethan Hunt in Mission: Impossible.",
+      "de": "Die anderen spielten James Bond, Tom Cruise ist Ethan Hunt in Mission: Impossible.",
+      "es": "Los demás fueron James Bond; Tom Cruise es Ethan Hunt en Misión: Imposible."
+    }
+  },
+  {
+    "id": "pop-odd-swedish-acts",
+    "diff": 2,
+    "items": [
+      { "en": "a-ha", "de": "a-ha", "es": "a-ha" },
+      { "en": "ABBA", "de": "ABBA", "es": "ABBA" },
+      { "en": "Roxette", "de": "Roxette", "es": "Roxette" },
+      { "en": "Avicii", "de": "Avicii", "es": "Avicii" }
+    ],
+    "why": {
+      "en": "ABBA, Roxette and Avicii are from Sweden; a-ha are from Norway.",
+      "de": "ABBA, Roxette und Avicii stammen aus Schweden, a-ha aus Norwegen.",
+      "es": "ABBA, Roxette y Avicii son de Suecia; a-ha es de Noruega."
+    }
+  },
+  {
+    "id": "pop-odd-spielberg",
+    "diff": 2,
+    "items": [
+      { "en": "Titanic", "de": "Titanic", "es": "Titanic" },
+      { "en": "Jaws", "de": "Der weiße Hai", "es": "Tiburón" },
+      { "en": "E.T.", "de": "E.T.", "es": "E.T." },
+      { "en": "Jurassic Park", "de": "Jurassic Park", "es": "Parque Jurásico" }
+    ],
+    "why": {
+      "en": "The others were directed by Steven Spielberg; Titanic by James Cameron.",
+      "de": "Bei den anderen führte Steven Spielberg Regie, bei Titanic James Cameron.",
+      "es": "Las demás las dirigió Steven Spielberg; Titanic, James Cameron."
+    }
+  },
+  {
+    "id": "pop-odd-friends",
+    "diff": 2,
+    "items": [
+      { "en": "Penny", "de": "Penny", "es": "Penny" },
+      { "en": "Rachel", "de": "Rachel", "es": "Rachel" },
+      { "en": "Monica", "de": "Monica", "es": "Monica" },
+      { "en": "Phoebe", "de": "Phoebe", "es": "Phoebe" }
+    ],
+    "why": {
+      "en": "Rachel, Monica and Phoebe are from Friends; Penny is from The Big Bang Theory.",
+      "de": "Rachel, Monica und Phoebe stammen aus Friends, Penny aus The Big Bang Theory.",
+      "es": "Rachel, Monica y Phoebe son de Friends; Penny es de The Big Bang Theory."
+    }
+  },
+  {
+    "id": "pop-odd-eurovision",
+    "diff": 2,
+    "items": [
+      { "en": "Adele", "de": "Adele", "es": "Adele" },
+      { "en": "Lena", "de": "Lena", "es": "Lena" },
+      { "en": "Loreen", "de": "Loreen", "es": "Loreen" },
+      { "en": "Måneskin", "de": "Måneskin", "es": "Måneskin" }
+    ],
+    "why": {
+      "en": "Lena, Loreen and Måneskin won Eurovision; Adele never took part.",
+      "de": "Lena, Loreen und Måneskin gewannen den ESC, Adele nahm nie teil.",
+      "es": "Lena, Loreen y Måneskin ganaron Eurovisión; Adele nunca participó."
+    }
+  },
+  {
+    "id": "pop-odd-queen-songs",
+    "diff": 2,
+    "items": [
+      { "en": "Hey Jude", "de": "Hey Jude", "es": "Hey Jude" },
+      { "en": "Bohemian Rhapsody", "de": "Bohemian Rhapsody", "es": "Bohemian Rhapsody" },
+      { "en": "We Will Rock You", "de": "We Will Rock You", "es": "We Will Rock You" },
+      { "en": "Don't Stop Me Now", "de": "Don't Stop Me Now", "es": "Don't Stop Me Now" }
+    ],
+    "why": {
+      "en": "The others are Queen songs; Hey Jude is by the Beatles.",
+      "de": "Die anderen sind Songs von Queen, Hey Jude ist von den Beatles.",
+      "es": "Las demás son canciones de Queen; Hey Jude es de los Beatles."
+    }
+  },
+  {
+    "id": "pop-odd-avengers-actors",
+    "diff": 2,
+    "items": [
+      { "en": "Henry Cavill", "de": "Henry Cavill", "es": "Henry Cavill" },
+      { "en": "Robert Downey Jr.", "de": "Robert Downey Jr.", "es": "Robert Downey Jr." },
+      { "en": "Chris Evans", "de": "Chris Evans", "es": "Chris Evans" },
+      { "en": "Mark Ruffalo", "de": "Mark Ruffalo", "es": "Mark Ruffalo" }
+    ],
+    "why": {
+      "en": "The others played Avengers for Marvel; Henry Cavill played DC's Superman.",
+      "de": "Die anderen spielten Avengers bei Marvel, Henry Cavill war Superman bei DC.",
+      "es": "Los demás fueron Vengadores de Marvel; Henry Cavill fue Superman en DC."
+    }
+  },
+  {
+    "id": "pop-odd-ghibli",
+    "diff": 2,
+    "items": [
+      { "en": "Your Name", "de": "Your Name.", "es": "Your Name" },
+      { "en": "My Neighbor Totoro", "de": "Mein Nachbar Totoro", "es": "Mi vecino Totoro" },
+      { "en": "Spirited Away", "de": "Chihiros Reise ins Zauberland", "es": "El viaje de Chihiro" },
+      { "en": "Princess Mononoke", "de": "Prinzessin Mononoke", "es": "La princesa Mononoke" }
+    ],
+    "why": {
+      "en": "The others are Studio Ghibli films; Your Name is by Makoto Shinkai.",
+      "de": "Die anderen sind Filme von Studio Ghibli, Your Name. stammt von Makoto Shinkai.",
+      "es": "Las demás son del Studio Ghibli; Your Name es de Makoto Shinkai."
+    }
+  },
+  {
+    "id": "pop-odd-taylor-swift-albums",
+    "diff": 2,
+    "items": [
+      { "en": "21", "de": "21", "es": "21" },
+      { "en": "1989", "de": "1989", "es": "1989" },
+      { "en": "Red", "de": "Red", "es": "Red" },
+      { "en": "Folklore", "de": "Folklore", "es": "Folklore" }
+    ],
+    "why": {
+      "en": "The others are Taylor Swift albums; 21 is by Adele.",
+      "de": "Die anderen sind Alben von Taylor Swift, 21 ist von Adele.",
+      "es": "Los demás son álbumes de Taylor Swift; 21 es de Adele."
+    }
+  },
+  {
+    "id": "pop-odd-irish-bands",
+    "diff": 3,
+    "items": [
+      { "en": "Coldplay", "de": "Coldplay", "es": "Coldplay" },
+      { "en": "U2", "de": "U2", "es": "U2" },
+      { "en": "The Cranberries", "de": "The Cranberries", "es": "The Cranberries" },
+      { "en": "Westlife", "de": "Westlife", "es": "Westlife" }
+    ],
+    "why": {
+      "en": "U2, The Cranberries and Westlife are from Ireland; Coldplay are from England.",
+      "de": "U2, The Cranberries und Westlife stammen aus Irland, Coldplay aus England.",
+      "es": "U2, The Cranberries y Westlife son de Irlanda; Coldplay es de Inglaterra."
+    }
+  },
+  {
+    "id": "pop-odd-best-picture",
+    "diff": 3,
+    "items": [
+      { "en": "Avatar", "de": "Avatar", "es": "Avatar" },
+      { "en": "Forrest Gump", "de": "Forrest Gump", "es": "Forrest Gump" },
+      { "en": "Slumdog Millionaire", "de": "Slumdog Millionär", "es": "Slumdog Millionaire" },
+      { "en": "The King's Speech", "de": "The King's Speech", "es": "El discurso del rey" }
+    ],
+    "why": {
+      "en": "The others won the Oscar for Best Picture; Avatar was nominated but lost.",
+      "de": "Die anderen gewannen den Oscar als bester Film, Avatar war nur nominiert.",
+      "es": "Las demás ganaron el Óscar a mejor película; Avatar solo estuvo nominada."
+    }
+  },
+  {
+    "id": "pop-odd-stage-names",
+    "diff": 3,
+    "items": [
+      { "en": "Taylor Swift", "de": "Taylor Swift", "es": "Taylor Swift" },
+      { "en": "Lady Gaga", "de": "Lady Gaga", "es": "Lady Gaga" },
+      { "en": "Bruno Mars", "de": "Bruno Mars", "es": "Bruno Mars" },
+      { "en": "Elton John", "de": "Elton John", "es": "Elton John" }
+    ],
+    "why": {
+      "en": "The others use stage names (e.g. Elton John was born Reginald Dwight); Taylor Swift is her real name.",
+      "de": "Die anderen sind Künstlernamen (Elton John hieß Reginald Dwight), Taylor Swift ist ihr echter Name.",
+      "es": "Los demás son nombres artísticos (Elton John se llamaba Reginald Dwight); Taylor Swift es su nombre real."
+    }
+  },
+  {
+    "id": "pop-odd-hans-zimmer",
+    "diff": 3,
+    "items": [
+      { "en": "Star Wars", "de": "Star Wars", "es": "Star Wars" },
+      { "en": "Gladiator", "de": "Gladiator", "es": "Gladiator" },
+      { "en": "Inception", "de": "Inception", "es": "Origen" },
+      { "en": "Interstellar", "de": "Interstellar", "es": "Interstellar" }
+    ],
+    "why": {
+      "en": "Hans Zimmer composed the music for the others; Star Wars was scored by John Williams.",
+      "de": "Die Musik der anderen komponierte Hans Zimmer, die von Star Wars John Williams.",
+      "es": "Hans Zimmer compuso la música de las demás; la de Star Wars es de John Williams."
+    }
+  }
+]

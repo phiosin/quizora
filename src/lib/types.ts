@@ -16,6 +16,10 @@ export interface ChoiceQuestion {
   cap?: { id: string; rev: boolean; opts: string[] };
   /** Trivia theme (mixes are asked in blocks of 2–3 per theme). */
   th?: string;
+  /** Odd One Out bank id (texts shown in each player's language). */
+  odd?: string;
+  /** Explanation shown after answering. */
+  why?: string;
 }
 
 /** One Cascade step: name n answers from a set. */
@@ -24,7 +28,24 @@ export interface CascadeStep {
   n: number;
 }
 
+/** Music round question: a clip id and four clip ids to choose from. */
+export interface MusicQuestion {
+  clip: string;
+  opts: string[];
+  answer: number;
+}
+
 export type RoundSpec =
+  | {
+      /** Hear a few seconds of a song or soundtrack, pick what it is. */
+      type: 'music';
+      category: string;
+      level: Level;
+      questions: MusicQuestion[];
+      /** Seconds of music, seconds to answer. */
+      snippet: number;
+      perQuestion: number;
+    }
   | {
       /** Name 1, then 2, … answers: each step one set from the bank. */
       type: 'cascade';

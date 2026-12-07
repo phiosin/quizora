@@ -1,3 +1,5 @@
+import { localizeOdd, pickOdd } from './odd';
+import { MUSIC_SNIPPET, MUSIC_TIME, pickMusic } from './music';
 import { CASCADE_BASE, CASCADE_PER, pickCascade } from './cascade';
 import { CATEGORIES, catById, shuffle, type Category } from './categories';
 import { CAPITAL_REGIONS, regionsFor, type Region } from './regions';
@@ -366,6 +368,7 @@ function capitalQuestion(c: Capital, rev: boolean, opts: Capital[]): ChoiceQuest
 /** Shows a round's questions in the viewer's language (a duel partner may have built it in another). */
 export async function localizeChoice(qs: ChoiceQuestion[]): Promise<ChoiceQuestion[]> {
   qs = await localizeQuestions(qs);
+  qs = await localizeOdd(qs, t('Which one is the odd one out?'));
   if (!qs.some((q) => q.cap)) return qs;
   const caps = await loadCapitals().catch(() => null);
   if (!caps) return qs;
@@ -399,6 +402,16 @@ export const triviaMixRound = (vetoed: string[], level: Level) =>
     level,
   );
 
+/** Odd One Out: four things, tap the one that doesn't fit. */
+async function oddRound(catId: string, themes: string[], level: Level): Promise<RoundSpec> {
+  const questions = await pickOdd(themes, level, t('Which one is the odd one out?'));
+  return { type: 'choice', category: catId, level, questions, perQuestion: triviaTime(level) + 3 };
+}
+
+/** Odd One Out over every theme except the vetoed ones. */
+export const oddMixRound = (vetoed: string[], level: Level) =>
+  oddRound('odd-mix', TRIVIA_THEMES.filter((c) => !vetoed.includes(c.id)).map((c) => c.trivia!), level);
+
 /** Cascade: name 1, 2, … 6 answers; themes = trivia slugs. */
 export async function cascadeRound(catId: string, themes: string[], level: Level): Promise<RoundSpec> {
   const steps = await pickCascade(themes, level);
@@ -426,6 +439,11 @@ export async function generateRound(categoryId: string, level: Level, forceType?
     const puzzles = await pathRound(level, theme);
     return { type: 'path', category: cat.id, level, map: puzzles[0].map!, puzzles, timeLimit: PATH_TIME[level] };
   }
+  if (cat.kind === 'music') {
+    const questions = await pickMusic(level);
+    return { type: 'music', category: cat.id, level, questions, snippet: MUSIC_SNIPPET[level], perQuestion: MUSIC_TIME[level] };
+  }
+  if (cat.kind === 'odd') return oddRound(cat.id, cat.trivia ? [cat.trivia] : TRIVIA_THEMES.map((c) => c.trivia!), level);
   if (cat.kind === 'cascade') return cat.trivia ? cascadeRound(cat.id, [cat.trivia], level) : cascadeMixRound([], level);
   if (cat.id === 'tr-mix' || !cat.trivia) return triviaMixRound([], level);
   return triviaRound(cat.id, [cat.trivia], level);

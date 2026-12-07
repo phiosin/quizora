@@ -1,0 +1,302 @@
+[
+  {
+    "id": "geography-odd-landlocked-central-europe",
+    "diff": 1,
+    "items": [
+      { "en": "Poland", "de": "Polen", "es": "Polonia" },
+      { "en": "Czechia", "de": "Tschechien", "es": "Chequia" },
+      { "en": "Slovakia", "de": "Slowakei", "es": "Eslovaquia" },
+      { "en": "Austria", "de": "Österreich", "es": "Austria" }
+    ],
+    "why": {
+      "en": "Poland has a Baltic coast; the others are landlocked.",
+      "de": "Polen hat eine Ostseeküste, die anderen sind Binnenländer.",
+      "es": "Polonia tiene costa en el Báltico; los demás no tienen salida al mar."
+    }
+  },
+  {
+    "id": "geography-odd-danube-capitals",
+    "diff": 1,
+    "items": [
+      { "en": "Prague", "de": "Prag", "es": "Praga" },
+      { "en": "Vienna", "de": "Wien", "es": "Viena" },
+      { "en": "Budapest", "de": "Budapest", "es": "Budapest" },
+      { "en": "Belgrade", "de": "Belgrad", "es": "Belgrado" }
+    ],
+    "why": {
+      "en": "Vienna, Budapest and Belgrade lie on the Danube; Prague lies on the Vltava.",
+      "de": "Wien, Budapest und Belgrad liegen an der Donau, Prag an der Moldau.",
+      "es": "Viena, Budapest y Belgrado están a orillas del Danubio; Praga, del Moldava."
+    }
+  },
+  {
+    "id": "geography-odd-island-nations",
+    "diff": 1,
+    "items": [
+      { "en": "Kenya", "de": "Kenia", "es": "Kenia" },
+      { "en": "Iceland", "de": "Island", "es": "Islandia" },
+      { "en": "Madagascar", "de": "Madagaskar", "es": "Madagascar" },
+      { "en": "Sri Lanka", "de": "Sri Lanka", "es": "Sri Lanka" }
+    ],
+    "why": {
+      "en": "Iceland, Madagascar and Sri Lanka are island nations; Kenya is on the mainland.",
+      "de": "Island, Madagaskar und Sri Lanka sind Inselstaaten, Kenia liegt auf dem Festland.",
+      "es": "Islandia, Madagascar y Sri Lanka son países insulares; Kenia está en el continente."
+    }
+  },
+  {
+    "id": "geography-odd-spanish-speaking",
+    "diff": 1,
+    "items": [
+      { "en": "Brazil", "de": "Brasilien", "es": "Brasil" },
+      { "en": "Mexico", "de": "Mexiko", "es": "México" },
+      { "en": "Argentina", "de": "Argentinien", "es": "Argentina" },
+      { "en": "Peru", "de": "Peru", "es": "Perú" }
+    ],
+    "why": {
+      "en": "Mexico, Argentina and Peru speak Spanish; Brazil speaks Portuguese.",
+      "de": "In Mexiko, Argentinien und Peru spricht man Spanisch, in Brasilien Portugiesisch.",
+      "es": "En México, Argentina y Perú se habla español; en Brasil, portugués."
+    }
+  },
+  {
+    "id": "geography-odd-german-rivers",
+    "diff": 1,
+    "items": [
+      { "en": "Seine", "de": "Seine", "es": "Sena" },
+      { "en": "Rhine", "de": "Rhein", "es": "Rin" },
+      { "en": "Elbe", "de": "Elbe", "es": "Elba" },
+      { "en": "Danube", "de": "Donau", "es": "Danubio" }
+    ],
+    "why": {
+      "en": "The Rhine, Elbe and Danube flow through Germany; the Seine only flows through France.",
+      "de": "Rhein, Elbe und Donau fließen durch Deutschland, die Seine nur durch Frankreich.",
+      "es": "El Rin, el Elba y el Danubio pasan por Alemania; el Sena solo por Francia."
+    }
+  },
+  {
+    "id": "geography-odd-great-lakes",
+    "diff": 1,
+    "items": [
+      { "en": "Lake Victoria", "de": "Victoriasee", "es": "Lago Victoria" },
+      { "en": "Lake Superior", "de": "Oberer See", "es": "Lago Superior" },
+      { "en": "Lake Michigan", "de": "Michigansee", "es": "Lago Míchigan" },
+      { "en": "Lake Huron", "de": "Huronsee", "es": "Lago Hurón" }
+    ],
+    "why": {
+      "en": "Superior, Michigan and Huron are North American Great Lakes; Lake Victoria is in Africa.",
+      "de": "Oberer See, Michigansee und Huronsee gehören zu den Großen Seen Nordamerikas, der Victoriasee liegt in Afrika.",
+      "es": "Superior, Míchigan y Hurón son Grandes Lagos de Norteamérica; el lago Victoria está en África."
+    }
+  },
+  {
+    "id": "geography-odd-european-mountains",
+    "diff": 1,
+    "items": [
+      { "en": "Andes", "de": "Anden", "es": "Andes" },
+      { "en": "Alps", "de": "Alpen", "es": "Alpes" },
+      { "en": "Pyrenees", "de": "Pyrenäen", "es": "Pirineos" },
+      { "en": "Carpathians", "de": "Karpaten", "es": "Cárpatos" }
+    ],
+    "why": {
+      "en": "The Alps, Pyrenees and Carpathians are in Europe; the Andes are in South America.",
+      "de": "Alpen, Pyrenäen und Karpaten liegen in Europa, die Anden in Südamerika.",
+      "es": "Los Alpes, los Pirineos y los Cárpatos están en Europa; los Andes, en Sudamérica."
+    }
+  },
+  {
+    "id": "geography-odd-deserts",
+    "diff": 1,
+    "items": [
+      { "en": "Serengeti", "de": "Serengeti", "es": "Serengueti" },
+      { "en": "Sahara", "de": "Sahara", "es": "Sahara" },
+      { "en": "Gobi", "de": "Gobi", "es": "Gobi" },
+      { "en": "Atacama", "de": "Atacama", "es": "Atacama" }
+    ],
+    "why": {
+      "en": "The Sahara, Gobi and Atacama are deserts; the Serengeti is a savanna.",
+      "de": "Sahara, Gobi und Atacama sind Wüsten, die Serengeti ist eine Savanne.",
+      "es": "El Sahara, el Gobi y el Atacama son desiertos; el Serengueti es una sabana."
+    }
+  },
+  {
+    "id": "geography-odd-capital-not-largest-city",
+    "diff": 2,
+    "items": [
+      { "en": "Japan", "de": "Japan", "es": "Japón" },
+      { "en": "Australia", "de": "Australien", "es": "Australia" },
+      { "en": "Canada", "de": "Kanada", "es": "Canadá" },
+      { "en": "Turkey", "de": "Türkei", "es": "Turquía" }
+    ],
+    "why": {
+      "en": "Canberra, Ottawa and Ankara are not their country's largest city; Tokyo is.",
+      "de": "Canberra, Ottawa und Ankara sind nicht die größte Stadt ihres Landes, Tokio schon.",
+      "es": "Canberra, Ottawa y Ankara no son la ciudad más grande de su país; Tokio sí."
+    }
+  },
+  {
+    "id": "geography-odd-france-neighbours",
+    "diff": 2,
+    "items": [
+      { "en": "Austria", "de": "Österreich", "es": "Austria" },
+      { "en": "Belgium", "de": "Belgien", "es": "Bélgica" },
+      { "en": "Spain", "de": "Spanien", "es": "España" },
+      { "en": "Italy", "de": "Italien", "es": "Italia" }
+    ],
+    "why": {
+      "en": "Belgium, Spain and Italy border France; Austria doesn't.",
+      "de": "Belgien, Spanien und Italien grenzen an Frankreich, Österreich nicht.",
+      "es": "Bélgica, España e Italia limitan con Francia; Austria no."
+    }
+  },
+  {
+    "id": "geography-odd-andes-countries",
+    "diff": 2,
+    "items": [
+      { "en": "Uruguay", "de": "Uruguay", "es": "Uruguay" },
+      { "en": "Peru", "de": "Peru", "es": "Perú" },
+      { "en": "Chile", "de": "Chile", "es": "Chile" },
+      { "en": "Colombia", "de": "Kolumbien", "es": "Colombia" }
+    ],
+    "why": {
+      "en": "The Andes run through Peru, Chile and Colombia, but not through Uruguay.",
+      "de": "Die Anden verlaufen durch Peru, Chile und Kolumbien, aber nicht durch Uruguay.",
+      "es": "Los Andes atraviesan Perú, Chile y Colombia, pero no Uruguay."
+    }
+  },
+  {
+    "id": "geography-odd-equator",
+    "diff": 2,
+    "items": [
+      { "en": "Nigeria", "de": "Nigeria", "es": "Nigeria" },
+      { "en": "Ecuador", "de": "Ecuador", "es": "Ecuador" },
+      { "en": "Kenya", "de": "Kenia", "es": "Kenia" },
+      { "en": "Indonesia", "de": "Indonesien", "es": "Indonesia" }
+    ],
+    "why": {
+      "en": "The equator crosses Ecuador, Kenya and Indonesia; Nigeria lies entirely north of it.",
+      "de": "Der Äquator verläuft durch Ecuador, Kenia und Indonesien, Nigeria liegt ganz nördlich davon.",
+      "es": "El ecuador cruza Ecuador, Kenia e Indonesia; Nigeria está entera al norte."
+    }
+  },
+  {
+    "id": "geography-odd-black-sea",
+    "diff": 2,
+    "items": [
+      { "en": "Greece", "de": "Griechenland", "es": "Grecia" },
+      { "en": "Romania", "de": "Rumänien", "es": "Rumanía" },
+      { "en": "Bulgaria", "de": "Bulgarien", "es": "Bulgaria" },
+      { "en": "Georgia", "de": "Georgien", "es": "Georgia" }
+    ],
+    "why": {
+      "en": "Romania, Bulgaria and Georgia lie on the Black Sea; Greece doesn't.",
+      "de": "Rumänien, Bulgarien und Georgien liegen am Schwarzen Meer, Griechenland nicht.",
+      "es": "Rumanía, Bulgaria y Georgia tienen costa en el mar Negro; Grecia no."
+    }
+  },
+  {
+    "id": "geography-odd-greek-islands",
+    "diff": 2,
+    "items": [
+      { "en": "Sardinia", "de": "Sardinien", "es": "Cerdeña" },
+      { "en": "Crete", "de": "Kreta", "es": "Creta" },
+      { "en": "Rhodes", "de": "Rhodos", "es": "Rodas" },
+      { "en": "Corfu", "de": "Korfu", "es": "Corfú" }
+    ],
+    "why": {
+      "en": "Crete, Rhodes and Corfu are Greek; Sardinia is Italian.",
+      "de": "Kreta, Rhodos und Korfu sind griechisch, Sardinien ist italienisch.",
+      "es": "Creta, Rodas y Corfú son griegas; Cerdeña es italiana."
+    }
+  },
+  {
+    "id": "geography-odd-continent-high-points",
+    "diff": 2,
+    "items": [
+      { "en": "Matterhorn", "de": "Matterhorn", "es": "Cervino" },
+      { "en": "Kilimanjaro", "de": "Kilimandscharo", "es": "Kilimanjaro" },
+      { "en": "Aconcagua", "de": "Aconcagua", "es": "Aconcagua" },
+      { "en": "Denali", "de": "Denali", "es": "Denali" }
+    ],
+    "why": {
+      "en": "Kilimanjaro, Aconcagua and Denali are the highest peaks of their continents; the Matterhorn isn't.",
+      "de": "Kilimandscharo, Aconcagua und Denali sind die höchsten Berge ihres Kontinents, das Matterhorn nicht.",
+      "es": "El Kilimanjaro, el Aconcagua y el Denali son los picos más altos de su continente; el Cervino no."
+    }
+  },
+  {
+    "id": "geography-odd-drive-on-left",
+    "diff": 2,
+    "items": [
+      { "en": "Canada", "de": "Kanada", "es": "Canadá" },
+      { "en": "Japan", "de": "Japan", "es": "Japón" },
+      { "en": "Australia", "de": "Australien", "es": "Australia" },
+      { "en": "India", "de": "Indien", "es": "India" }
+    ],
+    "why": {
+      "en": "Japan, Australia and India drive on the left; Canada drives on the right.",
+      "de": "In Japan, Australien und Indien fährt man links, in Kanada rechts.",
+      "es": "En Japón, Australia e India se conduce por la izquierda; en Canadá, por la derecha."
+    }
+  },
+  {
+    "id": "geography-odd-north-flowing-rivers",
+    "diff": 3,
+    "items": [
+      { "en": "Mississippi", "de": "Mississippi", "es": "Misisipi" },
+      { "en": "Nile", "de": "Nil", "es": "Nilo" },
+      { "en": "Ob", "de": "Ob", "es": "Obi" },
+      { "en": "Mackenzie", "de": "Mackenzie", "es": "Mackenzie" }
+    ],
+    "why": {
+      "en": "The Nile, Ob and Mackenzie flow northwards; the Mississippi flows south.",
+      "de": "Nil, Ob und Mackenzie fließen nach Norden, der Mississippi nach Süden.",
+      "es": "El Nilo, el Obi y el Mackenzie fluyen hacia el norte; el Misisipi, hacia el sur."
+    }
+  },
+  {
+    "id": "geography-odd-high-capitals",
+    "diff": 3,
+    "items": [
+      { "en": "Lima", "de": "Lima", "es": "Lima" },
+      { "en": "La Paz", "de": "La Paz", "es": "La Paz" },
+      { "en": "Quito", "de": "Quito", "es": "Quito" },
+      { "en": "Bogotá", "de": "Bogotá", "es": "Bogotá" }
+    ],
+    "why": {
+      "en": "La Paz, Quito and Bogotá lie over 2,500 m high; Lima is on the coast.",
+      "de": "La Paz, Quito und Bogotá liegen über 2500 m hoch, Lima liegt an der Küste.",
+      "es": "La Paz, Quito y Bogotá están a más de 2500 m de altura; Lima está en la costa."
+    }
+  },
+  {
+    "id": "geography-odd-caspian-sea",
+    "diff": 3,
+    "items": [
+      { "en": "Armenia", "de": "Armenien", "es": "Armenia" },
+      { "en": "Kazakhstan", "de": "Kasachstan", "es": "Kazajistán" },
+      { "en": "Iran", "de": "Iran", "es": "Irán" },
+      { "en": "Azerbaijan", "de": "Aserbaidschan", "es": "Azerbaiyán" }
+    ],
+    "why": {
+      "en": "Kazakhstan, Iran and Azerbaijan border the Caspian Sea; Armenia doesn't.",
+      "de": "Kasachstan, Iran und Aserbaidschan grenzen ans Kaspische Meer, Armenien nicht.",
+      "es": "Kazajistán, Irán y Azerbaiyán tienen costa en el mar Caspio; Armenia no."
+    }
+  },
+  {
+    "id": "geography-odd-brazil-neighbours",
+    "diff": 3,
+    "items": [
+      { "en": "Ecuador", "de": "Ecuador", "es": "Ecuador" },
+      { "en": "Peru", "de": "Peru", "es": "Perú" },
+      { "en": "Colombia", "de": "Kolumbien", "es": "Colombia" },
+      { "en": "Venezuela", "de": "Venezuela", "es": "Venezuela" }
+    ],
+    "why": {
+      "en": "Peru, Colombia and Venezuela border Brazil; Ecuador doesn't.",
+      "de": "Peru, Kolumbien und Venezuela grenzen an Brasilien, Ecuador nicht.",
+      "es": "Perú, Colombia y Venezuela limitan con Brasil; Ecuador no."
+    }
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "politics-odd-monarchies",
+    "diff": 1,
+    "items": [
+      { "en": "France", "de": "Frankreich", "es": "Francia" },
+      { "en": "Spain", "de": "Spanien", "es": "España" },
+      { "en": "Sweden", "de": "Schweden", "es": "Suecia" },
+      { "en": "Netherlands", "de": "Niederlande", "es": "Países Bajos" }
+    ],
+    "why": {
+      "en": "Spain, Sweden and the Netherlands are monarchies; France is a republic.",
+      "de": "Spanien, Schweden und die Niederlande sind Monarchien, Frankreich ist eine Republik.",
+      "es": "España, Suecia y los Países Bajos son monarquías; Francia es una república."
+    }
+  },
+  {
+    "id": "politics-odd-eu-nordics",
+    "diff": 1,
+    "items": [
+      { "en": "Norway", "de": "Norwegen", "es": "Noruega" },
+      { "en": "Denmark", "de": "Dänemark", "es": "Dinamarca" },
+      { "en": "Finland", "de": "Finnland", "es": "Finlandia" },
+      { "en": "Sweden", "de": "Schweden", "es": "Suecia" }
+    ],
+    "why": {
+      "en": "Denmark, Finland and Sweden are EU members; Norway voted against joining.",
+      "de": "Dänemark, Finnland und Schweden sind in der EU, Norwegen hat gegen den Beitritt gestimmt.",
+      "es": "Dinamarca, Finlandia y Suecia son miembros de la UE; Noruega votó en contra de entrar."
+    }
+  },
+  {
+    "id": "politics-odd-security-council",
+    "diff": 1,
+    "items": [
+      { "en": "Germany", "de": "Deutschland", "es": "Alemania" },
+      { "en": "China", "de": "China", "es": "China" },
+      { "en": "France", "de": "Frankreich", "es": "Francia" },
+      { "en": "Russia", "de": "Russland", "es": "Rusia" }
+    ],
+    "why": {
+      "en": "China, France and Russia are permanent members of the UN Security Council; Germany is not.",
+      "de": "China, Frankreich und Russland sind ständige Mitglieder im UN-Sicherheitsrat, Deutschland nicht.",
+      "es": "China, Francia y Rusia son miembros permanentes del Consejo de Seguridad de la ONU; Alemania no."
+    }
+  },
+  {
+    "id": "politics-odd-g7",
+    "diff": 1,
+    "items": [
+      { "en": "India", "de": "Indien", "es": "India" },
+      { "en": "Canada", "de": "Kanada", "es": "Canadá" },
+      { "en": "Japan", "de": "Japan", "es": "Japón" },
+      { "en": "Italy", "de": "Italien", "es": "Italia" }
+    ],
+    "why": {
+      "en": "Canada, Japan and Italy are G7 members; India is not.",
+      "de": "Kanada, Japan und Italien gehören zu den G7, Indien nicht.",
+      "es": "Canadá, Japón e Italia son miembros del G7; India no."
+    }
+  },
+  {
+    "id": "politics-odd-euro",
+    "diff": 1,
+    "items": [
+      { "en": "Poland", "de": "Polen", "es": "Polonia" },
+      { "en": "Ireland", "de": "Irland", "es": "Irlanda" },
+      { "en": "Portugal", "de": "Portugal", "es": "Portugal" },
+      { "en": "Greece", "de": "Griechenland", "es": "Grecia" }
+    ],
+    "why": {
+      "en": "Ireland, Portugal and Greece pay with the euro; Poland still uses the złoty.",
+      "de": "Irland, Portugal und Griechenland zahlen mit dem Euro, Polen hat weiterhin den Złoty.",
+      "es": "Irlanda, Portugal y Grecia usan el euro; Polonia sigue con el esloti."
+    }
+  },
+  {
+    "id": "politics-odd-nato",
+    "diff": 1,
+    "items": [
+      { "en": "Austria", "de": "Österreich", "es": "Austria" },
+      { "en": "Germany", "de": "Deutschland", "es": "Alemania" },
+      { "en": "Poland", "de": "Polen", "es": "Polonia" },
+      { "en": "Italy", "de": "Italien", "es": "Italia" }
+    ],
+    "why": {
+      "en": "Germany, Poland and Italy are NATO members; Austria is neutral.",
+      "de": "Deutschland, Polen und Italien sind in der NATO, Österreich ist neutral.",
+      "es": "Alemania, Polonia e Italia son miembros de la OTAN; Austria es neutral."
+    }
+  },
+  {
+    "id": "politics-odd-us-presidents",
+    "diff": 1,
+    "items": [
+      { "en": "Winston Churchill", "de": "Winston Churchill", "es": "Winston Churchill" },
+      { "en": "Abraham Lincoln", "de": "Abraham Lincoln", "es": "Abraham Lincoln" },
+      { "en": "George Washington", "de": "George Washington", "es": "George Washington" },
+      { "en": "Thomas Jefferson", "de": "Thomas Jefferson", "es": "Thomas Jefferson" }
+    ],
+    "why": {
+      "en": "Lincoln, Washington and Jefferson were US presidents; Churchill was a British prime minister.",
+      "de": "Lincoln, Washington und Jefferson waren US-Präsidenten, Churchill war britischer Premierminister.",
+      "es": "Lincoln, Washington y Jefferson fueron presidentes de EE. UU.; Churchill fue primer ministro británico."
+    }
+  },
+  {
+    "id": "politics-odd-un-agencies",
+    "diff": 1,
+    "items": [
+      { "en": "NATO", "de": "NATO", "es": "OTAN" },
+      { "en": "UNICEF", "de": "UNICEF", "es": "UNICEF" },
+      { "en": "WHO", "de": "WHO", "es": "OMS" },
+      { "en": "UNHCR", "de": "UNHCR", "es": "ACNUR" }
+    ],
+    "why": {
+      "en": "UNICEF, the WHO and the UNHCR belong to the UN system; NATO is a military alliance.",
+      "de": "UNICEF, WHO und UNHCR gehören zu den Vereinten Nationen, die NATO ist ein Militärbündnis.",
+      "es": "UNICEF, la OMS y ACNUR forman parte de la ONU; la OTAN es una alianza militar."
+    }
+  },
+  {
+    "id": "politics-odd-federal-states",
+    "diff": 2,
+    "items": [
+      { "en": "Japan", "de": "Japan", "es": "Japón" },
+      { "en": "Germany", "de": "Deutschland", "es": "Alemania" },
+      { "en": "USA", "de": "USA", "es": "EE. UU." },
+      { "en": "Brazil", "de": "Brasilien", "es": "Brasil" }
+    ],
+    "why": {
+      "en": "Germany, the USA and Brazil are federal states; Japan is a unitary state.",
+      "de": "Deutschland, die USA und Brasilien sind Bundesstaaten, Japan ist ein Einheitsstaat.",
+      "es": "Alemania, EE. UU. y Brasil son estados federales; Japón es un estado unitario."
+    }
+  },
+  {
+    "id": "politics-odd-soviet-republics",
+    "diff": 2,
+    "items": [
+      { "en": "Poland", "de": "Polen", "es": "Polonia" },
+      { "en": "Ukraine", "de": "Ukraine", "es": "Ucrania" },
+      { "en": "Lithuania", "de": "Litauen", "es": "Lituania" },
+      { "en": "Kazakhstan", "de": "Kasachstan", "es": "Kazajistán" }
+    ],
+    "why": {
+      "en": "Ukraine, Lithuania and Kazakhstan were Soviet republics; Poland was never part of the USSR.",
+      "de": "Ukraine, Litauen und Kasachstan waren Sowjetrepubliken, Polen gehörte nie zur UdSSR.",
+      "es": "Ucrania, Lituania y Kazajistán fueron repúblicas soviéticas; Polonia nunca formó parte de la URSS."
+    }
+  },
+  {
+    "id": "politics-odd-divided-countries",
+    "diff": 2,
+    "items": [
+      { "en": "Italy", "de": "Italien", "es": "Italia" },
+      { "en": "Germany", "de": "Deutschland", "es": "Alemania" },
+      { "en": "Korea", "de": "Korea", "es": "Corea" },
+      { "en": "Vietnam", "de": "Vietnam", "es": "Vietnam" }
+    ],
+    "why": {
+      "en": "Germany, Korea and Vietnam were split into two states during the Cold War; Italy was not.",
+      "de": "Deutschland, Korea und Vietnam waren im Kalten Krieg in zwei Staaten geteilt, Italien nicht.",
+      "es": "Alemania, Corea y Vietnam quedaron divididos en dos estados en la Guerra Fría; Italia no."
+    }
+  },
+  {
+    "id": "politics-odd-un-members",
+    "diff": 2,
+    "items": [
+      { "en": "Vatican City", "de": "Vatikanstadt", "es": "Ciudad del Vaticano" },
+      { "en": "San Marino", "de": "San Marino", "es": "San Marino" },
+      { "en": "Liechtenstein", "de": "Liechtenstein", "es": "Liechtenstein" },
+      { "en": "Andorra", "de": "Andorra", "es": "Andorra" }
+    ],
+    "why": {
+      "en": "San Marino, Liechtenstein and Andorra are UN members; the Vatican is only an observer.",
+      "de": "San Marino, Liechtenstein und Andorra sind UN-Mitglieder, der Vatikan hat nur Beobachterstatus.",
+      "es": "San Marino, Liechtenstein y Andorra son miembros de la ONU; el Vaticano solo es observador."
+    }
+  },
+  {
+    "id": "politics-odd-eec-founders",
+    "diff": 2,
+    "items": [
+      { "en": "Spain", "de": "Spanien", "es": "España" },
+      { "en": "France", "de": "Frankreich", "es": "Francia" },
+      { "en": "Italy", "de": "Italien", "es": "Italia" },
+      { "en": "Germany", "de": "Deutschland", "es": "Alemania" }
+    ],
+    "why": {
+      "en": "France, Italy and (West) Germany founded the EEC in 1957; Spain only joined in 1986.",
+      "de": "Frankreich, Italien und (West-)Deutschland gründeten 1957 die EWG, Spanien trat erst 1986 bei.",
+      "es": "Francia, Italia y Alemania (Occidental) fundaron la CEE en 1957; España no entró hasta 1986."
+    }
+  },
+  {
+    "id": "politics-odd-multilingual",
+    "diff": 2,
+    "items": [
+      { "en": "France", "de": "Frankreich", "es": "Francia" },
+      { "en": "Belgium", "de": "Belgien", "es": "Bélgica" },
+      { "en": "Switzerland", "de": "Schweiz", "es": "Suiza" },
+      { "en": "Luxembourg", "de": "Luxemburg", "es": "Luxemburgo" }
+    ],
+    "why": {
+      "en": "Belgium, Switzerland and Luxembourg have several official languages; France has only French.",
+      "de": "Belgien, die Schweiz und Luxemburg haben mehrere Amtssprachen, Frankreich nur Französisch.",
+      "es": "Bélgica, Suiza y Luxemburgo tienen varias lenguas oficiales; Francia solo el francés."
+    }
+  },
+  {
+    "id": "politics-odd-geneva",
+    "diff": 2,
+    "items": [
+      { "en": "UNESCO", "de": "UNESCO", "es": "UNESCO" },
+      { "en": "WHO", "de": "WHO", "es": "OMS" },
+      { "en": "WTO", "de": "WTO", "es": "OMC" },
+      { "en": "Red Cross", "de": "Rotes Kreuz", "es": "Cruz Roja" }
+    ],
+    "why": {
+      "en": "The WHO, the WTO and the Red Cross are based in Geneva; UNESCO is based in Paris.",
+      "de": "WHO, WTO und Rotes Kreuz haben ihren Sitz in Genf, die UNESCO in Paris.",
+      "es": "La OMS, la OMC y la Cruz Roja tienen su sede en Ginebra; la UNESCO, en París."
+    }
+  },
+  {
+    "id": "politics-odd-bric",
+    "diff": 2,
+    "items": [
+      { "en": "Mexico", "de": "Mexiko", "es": "México" },
+      { "en": "Brazil", "de": "Brasilien", "es": "Brasil" },
+      { "en": "India", "de": "Indien", "es": "India" },
+      { "en": "China", "de": "China", "es": "China" }
+    ],
+    "why": {
+      "en": "Brazil, India and China are founding members of BRICS; Mexico is not a member.",
+      "de": "Brasilien, Indien und China sind Gründungsmitglieder der BRICS, Mexiko ist kein Mitglied.",
+      "es": "Brasil, India y China son miembros fundadores de los BRICS; México no es miembro."
+    }
+  },
+  {
+    "id": "politics-odd-first-female-leaders",
+    "diff": 3,
+    "items": [
+      { "en": "Theresa May", "de": "Theresa May", "es": "Theresa May" },
+      { "en": "Margaret Thatcher", "de": "Margaret Thatcher", "es": "Margaret Thatcher" },
+      { "en": "Angela Merkel", "de": "Angela Merkel", "es": "Angela Merkel" },
+      { "en": "Golda Meir", "de": "Golda Meir", "es": "Golda Meir" }
+    ],
+    "why": {
+      "en": "Thatcher, Merkel and Meir were the first women to lead their country's government; May was Britain's second.",
+      "de": "Thatcher, Merkel und Meir waren die ersten Regierungschefinnen ihres Landes, May war die zweite in Großbritannien.",
+      "es": "Thatcher, Merkel y Meir fueron las primeras mujeres en dirigir el gobierno de su país; May fue la segunda en el Reino Unido."
+    }
+  },
+  {
+    "id": "politics-odd-no-army",
+    "diff": 3,
+    "items": [
+      { "en": "Switzerland", "de": "Schweiz", "es": "Suiza" },
+      { "en": "Costa Rica", "de": "Costa Rica", "es": "Costa Rica" },
+      { "en": "Iceland", "de": "Island", "es": "Islandia" },
+      { "en": "Liechtenstein", "de": "Liechtenstein", "es": "Liechtenstein" }
+    ],
+    "why": {
+      "en": "Costa Rica, Iceland and Liechtenstein have no army; neutral Switzerland does.",
+      "de": "Costa Rica, Island und Liechtenstein haben keine Armee, die neutrale Schweiz schon.",
+      "es": "Costa Rica, Islandia y Liechtenstein no tienen ejército; la neutral Suiza sí."
+    }
+  },
+  {
+    "id": "politics-odd-moved-capital",
+    "diff": 3,
+    "items": [
+      { "en": "Argentina", "de": "Argentinien", "es": "Argentina" },
+      { "en": "Brazil", "de": "Brasilien", "es": "Brasil" },
+      { "en": "Nigeria", "de": "Nigeria", "es": "Nigeria" },
+      { "en": "Kazakhstan", "de": "Kasachstan", "es": "Kazajistán" }
+    ],
+    "why": {
+      "en": "Brazil, Nigeria and Kazakhstan moved their capital to a new city in the 20th century; Argentina kept Buenos Aires.",
+      "de": "Brasilien, Nigeria und Kasachstan verlegten im 20. Jahrhundert ihre Hauptstadt, Argentinien blieb bei Buenos Aires.",
+      "es": "Brasil, Nigeria y Kazajistán trasladaron su capital en el siglo XX; Argentina mantuvo Buenos Aires."
+    }
+  },
+  {
+    "id": "politics-odd-nobel-peace",
+    "diff": 3,
+    "items": [
+      { "en": "Mahatma Gandhi", "de": "Mahatma Gandhi", "es": "Mahatma Gandhi" },
+      { "en": "Nelson Mandela", "de": "Nelson Mandela", "es": "Nelson Mandela" },
+      { "en": "Barack Obama", "de": "Barack Obama", "es": "Barack Obama" },
+      { "en": "Mikhail Gorbachev", "de": "Michail Gorbatschow", "es": "Mijaíl Gorbachov" }
+    ],
+    "why": {
+      "en": "Mandela, Obama and Gorbachev won the Nobel Peace Prize; Gandhi, though nominated several times, never did.",
+      "de": "Mandela, Obama und Gorbatschow erhielten den Friedensnobelpreis, Gandhi trotz mehrerer Nominierungen nie.",
+      "es": "Mandela, Obama y Gorbachov ganaron el Nobel de la Paz; Gandhi, pese a varias nominaciones, nunca lo recibió."
+    }
+  }
+]

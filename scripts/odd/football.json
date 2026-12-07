@@ -1,0 +1,622 @@
+[
+  {
+    "id": "football-odd-madrid-clubs",
+    "diff": 1,
+    "items": [
+      {
+        "en": "Real Betis",
+        "de": "Real Betis",
+        "es": "Real Betis"
+      },
+      {
+        "en": "Real Madrid",
+        "de": "Real Madrid",
+        "es": "Real Madrid"
+      },
+      {
+        "en": "Atlético Madrid",
+        "de": "Atlético Madrid",
+        "es": "Atlético de Madrid"
+      },
+      {
+        "en": "Rayo Vallecano",
+        "de": "Rayo Vallecano",
+        "es": "Rayo Vallecano"
+      }
+    ],
+    "why": {
+      "en": "Real Betis is from Seville; the other three clubs are from Madrid.",
+      "de": "Real Betis kommt aus Sevilla, die anderen drei Klubs aus Madrid.",
+      "es": "El Real Betis es de Sevilla; los otros tres clubes son de Madrid."
+    }
+  },
+  {
+    "id": "football-odd-world-cup-winners",
+    "diff": 1,
+    "items": [
+      {
+        "en": "Netherlands",
+        "de": "Niederlande",
+        "es": "Países Bajos"
+      },
+      {
+        "en": "Spain",
+        "de": "Spanien",
+        "es": "España"
+      },
+      {
+        "en": "Germany",
+        "de": "Deutschland",
+        "es": "Alemania"
+      },
+      {
+        "en": "France",
+        "de": "Frankreich",
+        "es": "Francia"
+      }
+    ],
+    "why": {
+      "en": "The Netherlands have lost three World Cup finals but never won; the others are world champions.",
+      "de": "Die Niederlande verloren drei WM-Finals und wurden nie Weltmeister – die anderen schon.",
+      "es": "Países Bajos perdió tres finales del Mundial y nunca lo ganó; los demás son campeones del mundo."
+    }
+  },
+  {
+    "id": "football-odd-london-clubs",
+    "diff": 1,
+    "items": [
+      {
+        "en": "Manchester City",
+        "de": "Manchester City",
+        "es": "Manchester City"
+      },
+      {
+        "en": "Arsenal",
+        "de": "FC Arsenal",
+        "es": "Arsenal"
+      },
+      {
+        "en": "Chelsea",
+        "de": "FC Chelsea",
+        "es": "Chelsea"
+      },
+      {
+        "en": "Tottenham Hotspur",
+        "de": "Tottenham Hotspur",
+        "es": "Tottenham Hotspur"
+      }
+    ],
+    "why": {
+      "en": "Manchester City is from Manchester; the other three are London clubs.",
+      "de": "Manchester City kommt aus Manchester, die anderen drei sind Londoner Klubs.",
+      "es": "El Manchester City es de Mánchester; los otros tres son clubes de Londres."
+    }
+  },
+  {
+    "id": "football-odd-spanish-stadiums",
+    "diff": 1,
+    "items": [
+      {
+        "en": "San Siro",
+        "de": "San Siro",
+        "es": "San Siro"
+      },
+      {
+        "en": "Camp Nou",
+        "de": "Camp Nou",
+        "es": "Camp Nou"
+      },
+      {
+        "en": "Santiago Bernabéu",
+        "de": "Santiago Bernabéu",
+        "es": "Santiago Bernabéu"
+      },
+      {
+        "en": "Mestalla",
+        "de": "Mestalla",
+        "es": "Mestalla"
+      }
+    ],
+    "why": {
+      "en": "San Siro is in Milan; the other three stadiums are in Spain.",
+      "de": "Das San Siro steht in Mailand, die anderen drei Stadien in Spanien.",
+      "es": "San Siro está en Milán; los otros tres estadios están en España."
+    }
+  },
+  {
+    "id": "football-odd-goalkeepers",
+    "diff": 1,
+    "items": [
+      {
+        "en": "Sergio Ramos",
+        "de": "Sergio Ramos",
+        "es": "Sergio Ramos"
+      },
+      {
+        "en": "Manuel Neuer",
+        "de": "Manuel Neuer",
+        "es": "Manuel Neuer"
+      },
+      {
+        "en": "Gianluigi Buffon",
+        "de": "Gianluigi Buffon",
+        "es": "Gianluigi Buffon"
+      },
+      {
+        "en": "Iker Casillas",
+        "de": "Iker Casillas",
+        "es": "Iker Casillas"
+      }
+    ],
+    "why": {
+      "en": "Sergio Ramos is a defender; the other three are goalkeepers.",
+      "de": "Sergio Ramos ist Verteidiger, die anderen drei sind Torhüter.",
+      "es": "Sergio Ramos es defensa; los otros tres son porteros."
+    }
+  },
+  {
+    "id": "football-odd-ballon-dor",
+    "diff": 1,
+    "items": [
+      {
+        "en": "Thierry Henry",
+        "de": "Thierry Henry",
+        "es": "Thierry Henry"
+      },
+      {
+        "en": "Cristiano Ronaldo",
+        "de": "Cristiano Ronaldo",
+        "es": "Cristiano Ronaldo"
+      },
+      {
+        "en": "Luka Modrić",
+        "de": "Luka Modrić",
+        "es": "Luka Modrić"
+      },
+      {
+        "en": "Karim Benzema",
+        "de": "Karim Benzema",
+        "es": "Karim Benzema"
+      }
+    ],
+    "why": {
+      "en": "Thierry Henry never won the Ballon d'Or; the other three did.",
+      "de": "Thierry Henry hat nie den Ballon d'Or gewonnen, die anderen drei schon.",
+      "es": "Thierry Henry nunca ganó el Balón de Oro; los otros tres sí."
+    }
+  },
+  {
+    "id": "football-odd-red-shirts",
+    "diff": 1,
+    "items": [
+      {
+        "en": "Chelsea",
+        "de": "FC Chelsea",
+        "es": "Chelsea"
+      },
+      {
+        "en": "Liverpool",
+        "de": "FC Liverpool",
+        "es": "Liverpool"
+      },
+      {
+        "en": "Manchester United",
+        "de": "Manchester United",
+        "es": "Manchester United"
+      },
+      {
+        "en": "Bayern Munich",
+        "de": "FC Bayern München",
+        "es": "Bayern de Múnich"
+      }
+    ],
+    "why": {
+      "en": "Chelsea play in blue at home; the other three play in red.",
+      "de": "Chelsea spielt zu Hause in Blau, die anderen drei in Rot.",
+      "es": "El Chelsea juega de azul en casa; los otros tres, de rojo."
+    }
+  },
+  {
+    "id": "football-odd-champions-league-winners",
+    "diff": 1,
+    "items": [
+      {
+        "en": "Arsenal",
+        "de": "FC Arsenal",
+        "es": "Arsenal"
+      },
+      {
+        "en": "Real Madrid",
+        "de": "Real Madrid",
+        "es": "Real Madrid"
+      },
+      {
+        "en": "AC Milan",
+        "de": "AC Mailand",
+        "es": "AC Milan"
+      },
+      {
+        "en": "Liverpool",
+        "de": "FC Liverpool",
+        "es": "Liverpool"
+      }
+    ],
+    "why": {
+      "en": "Arsenal have never won the European Cup / Champions League; the other three have.",
+      "de": "Arsenal hat den Europapokal der Landesmeister bzw. die Champions League nie gewonnen, die anderen drei schon.",
+      "es": "El Arsenal nunca ganó la Copa de Europa ni la Champions; los otros tres sí."
+    }
+  },
+  {
+    "id": "football-odd-euro-winners",
+    "diff": 2,
+    "items": [
+      {
+        "en": "Belgium",
+        "de": "Belgien",
+        "es": "Bélgica"
+      },
+      {
+        "en": "Greece",
+        "de": "Griechenland",
+        "es": "Grecia"
+      },
+      {
+        "en": "Denmark",
+        "de": "Dänemark",
+        "es": "Dinamarca"
+      },
+      {
+        "en": "Portugal",
+        "de": "Portugal",
+        "es": "Portugal"
+      }
+    ],
+    "why": {
+      "en": "Belgium have never won the Euros; Greece (2004), Denmark (1992) and Portugal (2016) have.",
+      "de": "Belgien wurde nie Europameister – Griechenland (2004), Dänemark (1992) und Portugal (2016) schon.",
+      "es": "Bélgica nunca ganó la Eurocopa; Grecia (2004), Dinamarca (1992) y Portugal (2016) sí."
+    }
+  },
+  {
+    "id": "football-odd-lisbon-clubs",
+    "diff": 2,
+    "items": [
+      {
+        "en": "FC Porto",
+        "de": "FC Porto",
+        "es": "Oporto"
+      },
+      {
+        "en": "Benfica",
+        "de": "Benfica Lissabon",
+        "es": "Benfica"
+      },
+      {
+        "en": "Sporting CP",
+        "de": "Sporting Lissabon",
+        "es": "Sporting de Lisboa"
+      },
+      {
+        "en": "Belenenses",
+        "de": "Belenenses",
+        "es": "Belenenses"
+      }
+    ],
+    "why": {
+      "en": "FC Porto is from Porto; the other three clubs are from Lisbon.",
+      "de": "Der FC Porto kommt aus Porto, die anderen drei Klubs aus Lissabon.",
+      "es": "El Oporto es de Oporto; los otros tres clubes son de Lisboa."
+    }
+  },
+  {
+    "id": "football-odd-world-champion-players",
+    "diff": 2,
+    "items": [
+      {
+        "en": "Zlatan Ibrahimović",
+        "de": "Zlatan Ibrahimović",
+        "es": "Zlatan Ibrahimović"
+      },
+      {
+        "en": "Zinedine Zidane",
+        "de": "Zinédine Zidane",
+        "es": "Zinedine Zidane"
+      },
+      {
+        "en": "Andrés Iniesta",
+        "de": "Andrés Iniesta",
+        "es": "Andrés Iniesta"
+      },
+      {
+        "en": "Miroslav Klose",
+        "de": "Miroslav Klose",
+        "es": "Miroslav Klose"
+      }
+    ],
+    "why": {
+      "en": "Zlatan never won the World Cup; Zidane, Iniesta and Klose are world champions.",
+      "de": "Zlatan wurde nie Weltmeister – Zidane, Iniesta und Klose schon.",
+      "es": "Zlatan nunca ganó el Mundial; Zidane, Iniesta y Klose son campeones del mundo."
+    }
+  },
+  {
+    "id": "football-odd-portuguese-players",
+    "diff": 2,
+    "items": [
+      {
+        "en": "Ronaldinho",
+        "de": "Ronaldinho",
+        "es": "Ronaldinho"
+      },
+      {
+        "en": "Cristiano Ronaldo",
+        "de": "Cristiano Ronaldo",
+        "es": "Cristiano Ronaldo"
+      },
+      {
+        "en": "Luís Figo",
+        "de": "Luís Figo",
+        "es": "Luís Figo"
+      },
+      {
+        "en": "Eusébio",
+        "de": "Eusébio",
+        "es": "Eusébio"
+      }
+    ],
+    "why": {
+      "en": "Ronaldinho played for Brazil; the other three played for Portugal.",
+      "de": "Ronaldinho spielte für Brasilien, die anderen drei für Portugal.",
+      "es": "Ronaldinho jugó con Brasil; los otros tres, con Portugal."
+    }
+  },
+  {
+    "id": "football-odd-world-cup-at-home",
+    "diff": 2,
+    "items": [
+      {
+        "en": "Spain",
+        "de": "Spanien",
+        "es": "España"
+      },
+      {
+        "en": "England",
+        "de": "England",
+        "es": "Inglaterra"
+      },
+      {
+        "en": "France",
+        "de": "Frankreich",
+        "es": "Francia"
+      },
+      {
+        "en": "Italy",
+        "de": "Italien",
+        "es": "Italia"
+      }
+    ],
+    "why": {
+      "en": "Spain won their World Cup abroad (2010); England (1966), France (1998) and Italy (1934) won one at home.",
+      "de": "Spanien wurde im Ausland Weltmeister (2010), England (1966), Frankreich (1998) und Italien (1934) im eigenen Land.",
+      "es": "España ganó su Mundial fuera (2010); Inglaterra (1966), Francia (1998) e Italia (1934) lo ganaron en casa."
+    }
+  },
+  {
+    "id": "football-odd-dutch-clubs",
+    "diff": 2,
+    "items": [
+      {
+        "en": "Anderlecht",
+        "de": "RSC Anderlecht",
+        "es": "Anderlecht"
+      },
+      {
+        "en": "Ajax",
+        "de": "Ajax Amsterdam",
+        "es": "Ajax"
+      },
+      {
+        "en": "PSV Eindhoven",
+        "de": "PSV Eindhoven",
+        "es": "PSV Eindhoven"
+      },
+      {
+        "en": "Feyenoord",
+        "de": "Feyenoord Rotterdam",
+        "es": "Feyenoord"
+      }
+    ],
+    "why": {
+      "en": "Anderlecht is a Belgian club; the other three are Dutch.",
+      "de": "Anderlecht ist ein belgischer Klub, die anderen drei sind niederländisch.",
+      "es": "El Anderlecht es belga; los otros tres son neerlandeses."
+    }
+  },
+  {
+    "id": "football-odd-colour-nicknames",
+    "diff": 2,
+    "items": [
+      {
+        "en": "Three Lions",
+        "de": "Three Lions",
+        "es": "Three Lions"
+      },
+      {
+        "en": "Les Bleus",
+        "de": "Les Bleus",
+        "es": "Les Bleus"
+      },
+      {
+        "en": "La Roja",
+        "de": "La Roja",
+        "es": "La Roja"
+      },
+      {
+        "en": "Oranje",
+        "de": "Oranje",
+        "es": "Oranje"
+      }
+    ],
+    "why": {
+      "en": "England's nickname is about lions; France, Spain and the Netherlands are named after a colour.",
+      "de": "Englands Spitzname bezieht sich auf Löwen – Frankreich, Spanien und die Niederlande sind nach einer Farbe benannt.",
+      "es": "El apodo de Inglaterra habla de leones; Francia, España y Países Bajos llevan el nombre de un color."
+    }
+  },
+  {
+    "id": "football-odd-scottish-clubs",
+    "diff": 2,
+    "items": [
+      {
+        "en": "Cardiff City",
+        "de": "Cardiff City",
+        "es": "Cardiff City"
+      },
+      {
+        "en": "Celtic",
+        "de": "Celtic Glasgow",
+        "es": "Celtic"
+      },
+      {
+        "en": "Rangers",
+        "de": "Glasgow Rangers",
+        "es": "Rangers"
+      },
+      {
+        "en": "Aberdeen",
+        "de": "FC Aberdeen",
+        "es": "Aberdeen"
+      }
+    ],
+    "why": {
+      "en": "Cardiff City is a Welsh club; the other three are Scottish.",
+      "de": "Cardiff City ist ein walisischer Klub, die anderen drei sind schottisch.",
+      "es": "El Cardiff City es galés; los otros tres son escoceses."
+    }
+  },
+  {
+    "id": "football-odd-never-relegated",
+    "diff": 3,
+    "items": [
+      {
+        "en": "Real Sociedad",
+        "de": "Real Sociedad",
+        "es": "Real Sociedad"
+      },
+      {
+        "en": "Real Madrid",
+        "de": "Real Madrid",
+        "es": "Real Madrid"
+      },
+      {
+        "en": "FC Barcelona",
+        "de": "FC Barcelona",
+        "es": "FC Barcelona"
+      },
+      {
+        "en": "Athletic Bilbao",
+        "de": "Athletic Bilbao",
+        "es": "Athletic Club"
+      }
+    ],
+    "why": {
+      "en": "Real Sociedad were relegated from La Liga in 2007; the other three have never gone down.",
+      "de": "Real Sociedad stieg 2007 aus La Liga ab, die anderen drei sind nie abgestiegen.",
+      "es": "La Real Sociedad descendió de LaLiga en 2007; los otros tres nunca han bajado."
+    }
+  },
+  {
+    "id": "football-odd-world-cup-final-scorers",
+    "diff": 3,
+    "items": [
+      {
+        "en": "Philipp Lahm",
+        "de": "Philipp Lahm",
+        "es": "Philipp Lahm"
+      },
+      {
+        "en": "Zinedine Zidane",
+        "de": "Zinédine Zidane",
+        "es": "Zinedine Zidane"
+      },
+      {
+        "en": "Andrés Iniesta",
+        "de": "Andrés Iniesta",
+        "es": "Andrés Iniesta"
+      },
+      {
+        "en": "Mario Götze",
+        "de": "Mario Götze",
+        "es": "Mario Götze"
+      }
+    ],
+    "why": {
+      "en": "Lahm never scored in a World Cup final; Zidane, Iniesta and Götze all did.",
+      "de": "Lahm traf nie in einem WM-Finale – Zidane, Iniesta und Götze schon.",
+      "es": "Lahm nunca marcó en una final del Mundial; Zidane, Iniesta y Götze sí."
+    }
+  },
+  {
+    "id": "football-odd-european-cup-outsiders",
+    "diff": 3,
+    "items": [
+      {
+        "en": "Galatasaray",
+        "de": "Galatasaray",
+        "es": "Galatasaray"
+      },
+      {
+        "en": "Steaua Bucharest",
+        "de": "Steaua Bukarest",
+        "es": "Steaua de Bucarest"
+      },
+      {
+        "en": "Red Star Belgrade",
+        "de": "Roter Stern Belgrad",
+        "es": "Estrella Roja"
+      },
+      {
+        "en": "Celtic",
+        "de": "Celtic Glasgow",
+        "es": "Celtic"
+      }
+    ],
+    "why": {
+      "en": "Galatasaray won the UEFA Cup, but never the European Cup like Steaua, Red Star and Celtic.",
+      "de": "Galatasaray gewann den UEFA-Pokal, aber nie wie Steaua, Roter Stern und Celtic den Landesmeister-Pokal.",
+      "es": "El Galatasaray ganó la Copa de la UEFA, pero nunca la Copa de Europa como Steaua, Estrella Roja y Celtic."
+    }
+  },
+  {
+    "id": "football-odd-german-ballon-dor",
+    "diff": 3,
+    "items": [
+      {
+        "en": "Oliver Kahn",
+        "de": "Oliver Kahn",
+        "es": "Oliver Kahn"
+      },
+      {
+        "en": "Gerd Müller",
+        "de": "Gerd Müller",
+        "es": "Gerd Müller"
+      },
+      {
+        "en": "Franz Beckenbauer",
+        "de": "Franz Beckenbauer",
+        "es": "Franz Beckenbauer"
+      },
+      {
+        "en": "Lothar Matthäus",
+        "de": "Lothar Matthäus",
+        "es": "Lothar Matthäus"
+      }
+    ],
+    "why": {
+      "en": "Oliver Kahn never won the Ballon d'Or; Müller, Beckenbauer and Matthäus did.",
+      "de": "Oliver Kahn hat nie den Ballon d'Or gewonnen – Müller, Beckenbauer und Matthäus schon.",
+      "es": "Oliver Kahn nunca ganó el Balón de Oro; Müller, Beckenbauer y Matthäus sí."
+    }
+  }
+]

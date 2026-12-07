@@ -1,0 +1,302 @@
+[
+  {
+    "id": "history-odd-seven-wonders",
+    "diff": 1,
+    "items": [
+      { "en": "Colosseum", "de": "Kolosseum", "es": "Coliseo" },
+      { "en": "Great Pyramid of Giza", "de": "Cheops-Pyramide", "es": "Gran Pirámide de Guiza" },
+      { "en": "Lighthouse of Alexandria", "de": "Leuchtturm von Alexandria", "es": "Faro de Alejandría" },
+      { "en": "Hanging Gardens of Babylon", "de": "Hängende Gärten von Babylon", "es": "Jardines Colgantes de Babilonia" }
+    ],
+    "why": {
+      "en": "The others are among the Seven Wonders of the Ancient World; the Colosseum is not.",
+      "de": "Die anderen gehören zu den sieben Weltwundern der Antike, das Kolosseum nicht.",
+      "es": "Los demás son maravillas del mundo antiguo; el Coliseo no."
+    }
+  },
+  {
+    "id": "history-odd-us-presidents",
+    "diff": 1,
+    "items": [
+      { "en": "Benjamin Franklin", "de": "Benjamin Franklin", "es": "Benjamin Franklin" },
+      { "en": "Abraham Lincoln", "de": "Abraham Lincoln", "es": "Abraham Lincoln" },
+      { "en": "John F. Kennedy", "de": "John F. Kennedy", "es": "John F. Kennedy" },
+      { "en": "Barack Obama", "de": "Barack Obama", "es": "Barack Obama" }
+    ],
+    "why": {
+      "en": "The others were US presidents; Benjamin Franklin never was.",
+      "de": "Die anderen waren US-Präsidenten, Benjamin Franklin nie.",
+      "es": "Los demás fueron presidentes de EE. UU.; Benjamin Franklin nunca lo fue."
+    }
+  },
+  {
+    "id": "history-odd-roman-emperors",
+    "diff": 1,
+    "items": [
+      { "en": "Hannibal", "de": "Hannibal", "es": "Aníbal" },
+      { "en": "Augustus", "de": "Augustus", "es": "Augusto" },
+      { "en": "Nero", "de": "Nero", "es": "Nerón" },
+      { "en": "Trajan", "de": "Trajan", "es": "Trajano" }
+    ],
+    "why": {
+      "en": "The others were Roman emperors; Hannibal was a Carthaginian general who fought Rome.",
+      "de": "Die anderen waren römische Kaiser, Hannibal war ein karthagischer Feldherr und Feind Roms.",
+      "es": "Los demás fueron emperadores romanos; Aníbal fue un general cartaginés enemigo de Roma."
+    }
+  },
+  {
+    "id": "history-odd-allied-leaders",
+    "diff": 1,
+    "items": [
+      { "en": "Benito Mussolini", "de": "Benito Mussolini", "es": "Benito Mussolini" },
+      { "en": "Winston Churchill", "de": "Winston Churchill", "es": "Winston Churchill" },
+      { "en": "Franklin D. Roosevelt", "de": "Franklin D. Roosevelt", "es": "Franklin D. Roosevelt" },
+      { "en": "Joseph Stalin", "de": "Josef Stalin", "es": "Iósif Stalin" }
+    ],
+    "why": {
+      "en": "The others led the Allies in World War II; Mussolini was on the Axis side.",
+      "de": "Die anderen führten im Zweiten Weltkrieg die Alliierten an, Mussolini stand auf der Seite der Achsenmächte.",
+      "es": "Los demás lideraron a los Aliados en la Segunda Guerra Mundial; Mussolini estaba con el Eje."
+    }
+  },
+  {
+    "id": "history-odd-pharaohs",
+    "diff": 1,
+    "items": [
+      { "en": "Hammurabi", "de": "Hammurabi", "es": "Hammurabi" },
+      { "en": "Tutankhamun", "de": "Tutanchamun", "es": "Tutankamón" },
+      { "en": "Ramesses II", "de": "Ramses II.", "es": "Ramsés II" },
+      { "en": "Khufu (Cheops)", "de": "Cheops", "es": "Keops" }
+    ],
+    "why": {
+      "en": "The others were Egyptian pharaohs; Hammurabi was a king of Babylon.",
+      "de": "Die anderen waren ägyptische Pharaonen, Hammurabi war König von Babylon.",
+      "es": "Los demás fueron faraones de Egipto; Hammurabi fue rey de Babilonia."
+    }
+  },
+  {
+    "id": "history-odd-chinese-inventions",
+    "diff": 1,
+    "items": [
+      { "en": "Telescope", "de": "Fernrohr", "es": "Telescopio" },
+      { "en": "Paper", "de": "Papier", "es": "Papel" },
+      { "en": "Gunpowder", "de": "Schießpulver", "es": "Pólvora" },
+      { "en": "Compass", "de": "Kompass", "es": "Brújula" }
+    ],
+    "why": {
+      "en": "The others were invented in ancient China; the telescope came from the Netherlands around 1608.",
+      "de": "Die anderen wurden im alten China erfunden, das Fernrohr um 1608 in den Niederlanden.",
+      "es": "Los demás se inventaron en la antigua China; el telescopio surgió en los Países Bajos hacia 1608."
+    }
+  },
+  {
+    "id": "history-odd-columbus-ships",
+    "diff": 1,
+    "items": [
+      { "en": "Mayflower", "de": "Mayflower", "es": "Mayflower" },
+      { "en": "Niña", "de": "Niña", "es": "La Niña" },
+      { "en": "Pinta", "de": "Pinta", "es": "La Pinta" },
+      { "en": "Santa María", "de": "Santa María", "es": "La Santa María" }
+    ],
+    "why": {
+      "en": "The others sailed with Columbus in 1492; the Mayflower carried the Pilgrims in 1620.",
+      "de": "Die anderen segelten 1492 mit Kolumbus, die Mayflower brachte 1620 die Pilgerväter nach Amerika.",
+      "es": "Las demás navegaron con Colón en 1492; el Mayflower llevó a los peregrinos en 1620."
+    }
+  },
+  {
+    "id": "history-odd-english-queens",
+    "diff": 1,
+    "items": [
+      { "en": "Marie Antoinette", "de": "Marie Antoinette", "es": "María Antonieta" },
+      { "en": "Elizabeth I", "de": "Elisabeth I.", "es": "Isabel I de Inglaterra" },
+      { "en": "Queen Victoria", "de": "Königin Victoria", "es": "Reina Victoria" },
+      { "en": "Elizabeth II", "de": "Elisabeth II.", "es": "Isabel II del Reino Unido" }
+    ],
+    "why": {
+      "en": "The others reigned over England or the UK; Marie Antoinette was Queen of France.",
+      "de": "Die anderen regierten England bzw. Großbritannien, Marie Antoinette war Königin von Frankreich.",
+      "es": "Las demás reinaron en Inglaterra o el Reino Unido; María Antonieta fue reina de Francia."
+    }
+  },
+  {
+    "id": "history-odd-1989",
+    "diff": 2,
+    "items": [
+      { "en": "German reunification", "de": "Deutsche Wiedervereinigung", "es": "Reunificación alemana" },
+      { "en": "Fall of the Berlin Wall", "de": "Fall der Berliner Mauer", "es": "Caída del Muro de Berlín" },
+      { "en": "Velvet Revolution", "de": "Samtene Revolution", "es": "Revolución de Terciopelo" },
+      { "en": "Romanian Revolution", "de": "Rumänische Revolution", "es": "Revolución rumana" }
+    ],
+    "why": {
+      "en": "The others happened in 1989; German reunification came a year later, in 1990.",
+      "de": "Die anderen geschahen 1989, die Wiedervereinigung erst 1990.",
+      "es": "Lo demás ocurrió en 1989; la reunificación alemana llegó en 1990."
+    }
+  },
+  {
+    "id": "history-odd-born-in-vienna",
+    "diff": 2,
+    "items": [
+      { "en": "Mozart", "de": "Mozart", "es": "Mozart" },
+      { "en": "Marie Antoinette", "de": "Marie Antoinette", "es": "María Antonieta" },
+      { "en": "Franz Joseph I", "de": "Franz Joseph I.", "es": "Francisco José I" },
+      { "en": "Franz Schubert", "de": "Franz Schubert", "es": "Franz Schubert" }
+    ],
+    "why": {
+      "en": "The others were born in Vienna; Mozart was born in Salzburg.",
+      "de": "Die anderen wurden in Wien geboren, Mozart in Salzburg.",
+      "es": "Los demás nacieron en Viena; Mozart nació en Salzburgo."
+    }
+  },
+  {
+    "id": "history-odd-1969",
+    "diff": 2,
+    "items": [
+      { "en": "Sputnik launch", "de": "Start von Sputnik", "es": "Lanzamiento del Sputnik" },
+      { "en": "First Moon landing", "de": "Erste Mondlandung", "es": "Primer alunizaje" },
+      { "en": "Woodstock festival", "de": "Woodstock-Festival", "es": "Festival de Woodstock" },
+      { "en": "Concorde's first flight", "de": "Erstflug der Concorde", "es": "Primer vuelo del Concorde" }
+    ],
+    "why": {
+      "en": "The others happened in 1969; Sputnik was launched in 1957.",
+      "de": "Die anderen fanden 1969 statt, Sputnik startete schon 1957.",
+      "es": "Lo demás ocurrió en 1969; el Sputnik se lanzó en 1957."
+    }
+  },
+  {
+    "id": "history-odd-former-capitals",
+    "diff": 2,
+    "items": [
+      { "en": "Canberra", "de": "Canberra", "es": "Canberra" },
+      { "en": "Bonn", "de": "Bonn", "es": "Bonn" },
+      { "en": "Rio de Janeiro", "de": "Rio de Janeiro", "es": "Río de Janeiro" },
+      { "en": "Kyoto", "de": "Kyōto", "es": "Kioto" }
+    ],
+    "why": {
+      "en": "The others are former capitals; Canberra is still Australia's capital today.",
+      "de": "Die anderen sind ehemalige Hauptstädte, Canberra ist bis heute Australiens Hauptstadt.",
+      "es": "Las demás son antiguas capitales; Canberra sigue siendo la capital de Australia."
+    }
+  },
+  {
+    "id": "history-odd-greek-teachers",
+    "diff": 2,
+    "items": [
+      { "en": "Pythagoras", "de": "Pythagoras", "es": "Pitágoras" },
+      { "en": "Socrates", "de": "Sokrates", "es": "Sócrates" },
+      { "en": "Plato", "de": "Platon", "es": "Platón" },
+      { "en": "Aristotle", "de": "Aristoteles", "es": "Aristóteles" }
+    ],
+    "why": {
+      "en": "Socrates taught Plato, who taught Aristotle; Pythagoras lived a century earlier, outside this chain.",
+      "de": "Sokrates lehrte Platon, Platon lehrte Aristoteles; Pythagoras lebte ein Jahrhundert früher.",
+      "es": "Sócrates enseñó a Platón y este a Aristóteles; Pitágoras vivió un siglo antes."
+    }
+  },
+  {
+    "id": "history-odd-napoleon-battles",
+    "diff": 2,
+    "items": [
+      { "en": "Waterloo", "de": "Waterloo", "es": "Waterloo" },
+      { "en": "Austerlitz", "de": "Austerlitz", "es": "Austerlitz" },
+      { "en": "Jena", "de": "Jena", "es": "Jena" },
+      { "en": "Marengo", "de": "Marengo", "es": "Marengo" }
+    ],
+    "why": {
+      "en": "Napoleon won the other battles; at Waterloo he suffered his final defeat.",
+      "de": "Die anderen Schlachten gewann Napoleon, bei Waterloo erlitt er seine endgültige Niederlage.",
+      "es": "Napoleón ganó las demás batallas; en Waterloo sufrió su derrota definitiva."
+    }
+  },
+  {
+    "id": "history-odd-chinese-dynasties",
+    "diff": 2,
+    "items": [
+      { "en": "Meiji", "de": "Meiji", "es": "Meiji" },
+      { "en": "Han", "de": "Han", "es": "Han" },
+      { "en": "Tang", "de": "Tang", "es": "Tang" },
+      { "en": "Ming", "de": "Ming", "es": "Ming" }
+    ],
+    "why": {
+      "en": "The others are Chinese dynasties; Meiji is an era of Japanese history.",
+      "de": "Die anderen sind chinesische Dynastien, Meiji ist eine Epoche der japanischen Geschichte.",
+      "es": "Las demás son dinastías chinas; Meiji es una era de la historia de Japón."
+    }
+  },
+  {
+    "id": "history-odd-nobel-peace",
+    "diff": 2,
+    "items": [
+      { "en": "Mahatma Gandhi", "de": "Mahatma Gandhi", "es": "Mahatma Gandhi" },
+      { "en": "Nelson Mandela", "de": "Nelson Mandela", "es": "Nelson Mandela" },
+      { "en": "Martin Luther King Jr.", "de": "Martin Luther King", "es": "Martin Luther King" },
+      { "en": "Mother Teresa", "de": "Mutter Teresa", "es": "Madre Teresa" }
+    ],
+    "why": {
+      "en": "The others won the Nobel Peace Prize; Gandhi was nominated several times but never won.",
+      "de": "Die anderen erhielten den Friedensnobelpreis, Gandhi wurde mehrfach nominiert, bekam ihn aber nie.",
+      "es": "Los demás ganaron el Nobel de la Paz; Gandhi fue nominado varias veces, pero nunca lo recibió."
+    }
+  },
+  {
+    "id": "history-odd-war-lengths",
+    "diff": 3,
+    "items": [
+      { "en": "Hundred Years' War", "de": "Hundertjähriger Krieg", "es": "Guerra de los Cien Años" },
+      { "en": "Thirty Years' War", "de": "Dreißigjähriger Krieg", "es": "Guerra de los Treinta Años" },
+      { "en": "Seven Years' War", "de": "Siebenjähriger Krieg", "es": "Guerra de los Siete Años" },
+      { "en": "Six-Day War", "de": "Sechstagekrieg", "es": "Guerra de los Seis Días" }
+    ],
+    "why": {
+      "en": "The others lasted as long as their names say; the Hundred Years' War lasted 116 years (1337–1453).",
+      "de": "Die anderen dauerten so lange, wie ihr Name sagt; der Hundertjährige Krieg dauerte 116 Jahre (1337–1453).",
+      "es": "Las demás duraron lo que indica su nombre; la de los Cien Años duró 116 años (1337–1453)."
+    }
+  },
+  {
+    "id": "history-odd-born-1809",
+    "diff": 3,
+    "items": [
+      { "en": "Karl Marx", "de": "Karl Marx", "es": "Karl Marx" },
+      { "en": "Abraham Lincoln", "de": "Abraham Lincoln", "es": "Abraham Lincoln" },
+      { "en": "Charles Darwin", "de": "Charles Darwin", "es": "Charles Darwin" },
+      { "en": "Felix Mendelssohn", "de": "Felix Mendelssohn Bartholdy", "es": "Felix Mendelssohn" }
+    ],
+    "why": {
+      "en": "The others were born in 1809 (Lincoln and Darwin even on the same day); Marx was born in 1818.",
+      "de": "Die anderen wurden 1809 geboren (Lincoln und Darwin sogar am selben Tag), Marx erst 1818.",
+      "es": "Los demás nacieron en 1809 (Lincoln y Darwin, incluso el mismo día); Marx nació en 1818."
+    }
+  },
+  {
+    "id": "history-odd-shot-presidents",
+    "diff": 3,
+    "items": [
+      { "en": "Theodore Roosevelt", "de": "Theodore Roosevelt", "es": "Theodore Roosevelt" },
+      { "en": "Abraham Lincoln", "de": "Abraham Lincoln", "es": "Abraham Lincoln" },
+      { "en": "James A. Garfield", "de": "James A. Garfield", "es": "James A. Garfield" },
+      { "en": "John F. Kennedy", "de": "John F. Kennedy", "es": "John F. Kennedy" }
+    ],
+    "why": {
+      "en": "The others died after being shot; Theodore Roosevelt was shot in 1912 but survived and even finished his speech.",
+      "de": "Die anderen starben nach einem Attentat; Theodore Roosevelt wurde 1912 angeschossen, überlebte aber und hielt sogar seine Rede zu Ende.",
+      "es": "Los demás murieron tras ser tiroteados; Theodore Roosevelt recibió un disparo en 1912, pero sobrevivió e incluso terminó su discurso."
+    }
+  },
+  {
+    "id": "history-odd-ruling-queens",
+    "diff": 3,
+    "items": [
+      { "en": "Anne Boleyn", "de": "Anne Boleyn", "es": "Ana Bolena" },
+      { "en": "Catherine the Great", "de": "Katharina die Große", "es": "Catalina la Grande" },
+      { "en": "Maria Theresa", "de": "Maria Theresia", "es": "María Teresa de Austria" },
+      { "en": "Isabella I of Castile", "de": "Isabella I. von Kastilien", "es": "Isabel la Católica" }
+    ],
+    "why": {
+      "en": "The others ruled in their own right; Anne Boleyn was only the wife of King Henry VIII.",
+      "de": "Die anderen herrschten selbst, Anne Boleyn war nur die Ehefrau von König Heinrich VIII.",
+      "es": "Las demás gobernaron por derecho propio; Ana Bolena solo fue esposa del rey Enrique VIII."
+    }
+  }
+]

@@ -136,10 +136,11 @@ function ScoreShare({ score, best }: { score: number; best?: number }) {
 export default function Arcade() {
   const [run, setRun] = useState<SoloRun | null>(() => loadRun());
   const [level, setLevel] = useState<Level>(() => run?.level ?? 1);
-  const [step, setStep] = useState<'setup' | 'theme' | 'veto' | 'hub'>(() => (run ? 'hub' : 'setup'));
+  const [step, setStep] = useState<'setup' | 'sound' | 'theme' | 'veto' | 'hub'>(() => (run ? 'hub' : 'setup'));
   const [veto, setVeto] = useState<string | null>(null);
   const [theme, setTheme] = useState<string | null>(() => run?.theme ?? null);
   const [busy, setBusy] = useState(false);
+  const [sound, setSound] = useState(false);
   const [err, setErr] = useState('');
   const [playing, setPlaying] = useState<number | null>(null);
   const [best, setBest] = useState(bestScores);
@@ -152,9 +153,9 @@ export default function Arcade() {
     setErr('');
     try {
       const v = theme ? null : veto;
-      const rounds = await buildArcade(level, v ? [v] : [], theme ?? undefined);
+      const rounds = await buildArcade(level, v ? [v] : [], theme ?? undefined, sound);
       sfx.start();
-      setRun({ level, vetoed: v, theme: theme ?? undefined, rounds, results: rounds.map(() => null), startedAt: Date.now() });
+      setRun({ level, vetoed: v, theme: theme ?? undefined, sound, rounds, results: rounds.map(() => null), startedAt: Date.now() });
       setNewBest(false);
       setStep('hub');
     } catch (e) {
@@ -256,11 +257,37 @@ export default function Arcade() {
     );
   }
 
-  if (step === 'theme') {
+  if (step === 'sound') {
+    const answer = (ok: boolean) => {
+      setSound(ok);
+      setStep('theme');
+    };
     return (
       <div className="screen">
         <Logo />
         <button className="back" onClick={() => setStep('setup')}>
+          {t('← Back')}
+        </button>
+        <div className="card center sound-ask">
+          <div className="sound-ask-emoji">🎧</div>
+          <h2>{t('Can you play sound right now?')}</h2>
+          <p className="muted">{t('Some rounds play a few seconds of music. On a train without headphones? Say no and you get no music rounds.')}</p>
+          <button className="btn primary wide big" onClick={() => answer(true)}>
+            {t('🔊 Yes, sound is fine')}
+          </button>
+          <button className="btn ghost wide" onClick={() => answer(false)}>
+            {t('🔇 No, keep it quiet')}
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  if (step === 'theme') {
+    return (
+      <div className="screen">
+        <Logo />
+        <button className="back" onClick={() => setStep('sound')}>
           {t('← Back')}
         </button>
         <h2>{t('Pick a theme')}</h2>
@@ -312,7 +339,7 @@ export default function Arcade() {
         {t('{n} rounds in random order: a Chrono order, a Border Hop, a trivia round and one more geography game. Pick a level, then a theme.', { n: ARCADE_ROUNDS })}
       </p>
       <LevelPicker value={level} onChange={setLevel} best={best} />
-      <button className="btn primary wide big sticky-cta" onClick={() => setStep('theme')}>
+      <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
         {t('Next →')}
       </button>
     </div>

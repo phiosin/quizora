@@ -1,5 +1,5 @@
 import { CATEGORIES, catById, shuffle } from './categories';
-import { cascadeMixRound, generateRound, loadChrono, triviaMixRound } from './generate';
+import { cascadeMixRound, oddMixRound, generateRound, loadChrono, triviaMixRound } from './generate';
 import type { Level, RoundResult, RoundSpec } from './types';
 
 /** Trivia themes players can veto before an arcade game, or pick as the arcade's theme. */
@@ -26,19 +26,33 @@ async function chronoFor(theme: string | undefined): Promise<string> {
  * trivia, timeline and Border Hop missions all lean into the theme.
  */
 /** Share of arcades whose quiz round is a Cascade. */
-const CASCADE_SHARE = 0.35;
+const CASCADE_SHARE = 0.3;
+/** Share of arcades whose quiz round is Odd One Out (the rest: classic trivia). */
+const ODD_SHARE = 0.3;
 
-export async function buildArcade(level: Level, vetoed: string[], theme?: string): Promise<RoundSpec[]> {
+/** Share of arcades (with sound on, mixed / pop / gaming) whose quiz round is a music round. */
+const MUSIC_SHARE = 0.35;
+const MUSIC_THEMES = ['pop', 'gaming'];
+
+/** sound: the player said they can play sound right now (music rounds only then). */
+export async function buildArcade(level: Level, vetoed: string[], theme?: string, sound = false): Promise<RoundSpec[]> {
   const other = OTHERS[Math.floor(Math.random() * OTHERS.length)];
   const themeCat = theme ? TRIVIA_CATS.find((c) => c.trivia === theme) : undefined;
+  const quizKind = Math.random();
   const rounds = await Promise.all([
     chronoFor(themeCat?.trivia).then((id) => generateRound(id, level)),
     generateRound('path', level, undefined, themeCat?.trivia),
-    // The quiz round is sometimes a Cascade (name 1, 2, … 6)
-    Math.random() < CASCADE_SHARE
+    // The quiz round is sometimes music (if sound is OK) or a Cascade (name 1, 2, … 6)
+    sound && (!theme || MUSIC_THEMES.includes(theme)) && !vetoed.includes('tr-pop') && Math.random() < MUSIC_SHARE
+      ? generateRound('mu-mix', level)
+      : quizKind < CASCADE_SHARE
       ? themeCat
         ? generateRound(`cas-${themeCat.trivia}`, level)
         : cascadeMixRound(vetoed, level)
+      : quizKind < CASCADE_SHARE + ODD_SHARE
+      ? themeCat
+        ? generateRound(`odd-${themeCat.trivia}`, level)
+        : oddMixRound(vetoed, level)
       : themeCat
         ? generateRound(themeCat.id, level)
         : triviaMixRound(vetoed, level),
@@ -53,6 +67,8 @@ export interface SoloRun {
   vetoed: string | null;
   /** Theme (trivia slug); none = mixed. */
   theme?: string;
+  /** The player could play sound when the run started. */
+  sound?: boolean;
   rounds: RoundSpec[];
   results: (RoundResult | null)[];
   startedAt: number;

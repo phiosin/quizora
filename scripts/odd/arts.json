@@ -1,0 +1,302 @@
+[
+  {
+    "id": "arts-odd-dutch-painters",
+    "diff": 1,
+    "items": [
+      { "en": "Monet", "de": "Monet", "es": "Monet" },
+      { "en": "Rembrandt", "de": "Rembrandt", "es": "Rembrandt" },
+      { "en": "Vermeer", "de": "Vermeer", "es": "Vermeer" },
+      { "en": "Van Gogh", "de": "Van Gogh", "es": "Van Gogh" }
+    ],
+    "why": {
+      "en": "Rembrandt, Vermeer and Van Gogh were Dutch; Monet was French.",
+      "de": "Rembrandt, Vermeer und Van Gogh waren Niederländer, Monet war Franzose.",
+      "es": "Rembrandt, Vermeer y Van Gogh eran neerlandeses; Monet era francés."
+    }
+  },
+  {
+    "id": "arts-odd-dickens-novels",
+    "diff": 1,
+    "items": [
+      { "en": "Pride and Prejudice", "de": "Stolz und Vorurteil", "es": "Orgullo y prejuicio" },
+      { "en": "Oliver Twist", "de": "Oliver Twist", "es": "Oliver Twist" },
+      { "en": "Great Expectations", "de": "Große Erwartungen", "es": "Grandes esperanzas" },
+      { "en": "David Copperfield", "de": "David Copperfield", "es": "David Copperfield" }
+    ],
+    "why": {
+      "en": "Three novels are by Charles Dickens; Pride and Prejudice is by Jane Austen.",
+      "de": "Drei Romane stammen von Charles Dickens, Stolz und Vorurteil von Jane Austen.",
+      "es": "Tres novelas son de Charles Dickens; Orgullo y prejuicio es de Jane Austen."
+    }
+  },
+  {
+    "id": "arts-odd-shakespeare-plays",
+    "diff": 1,
+    "items": [
+      { "en": "Faust", "de": "Faust", "es": "Fausto" },
+      { "en": "Hamlet", "de": "Hamlet", "es": "Hamlet" },
+      { "en": "Macbeth", "de": "Macbeth", "es": "Macbeth" },
+      { "en": "Othello", "de": "Othello", "es": "Otelo" }
+    ],
+    "why": {
+      "en": "Hamlet, Macbeth and Othello are by Shakespeare; Faust is by Goethe.",
+      "de": "Hamlet, Macbeth und Othello sind von Shakespeare, Faust ist von Goethe.",
+      "es": "Hamlet, Macbeth y Otelo son de Shakespeare; Fausto es de Goethe."
+    }
+  },
+  {
+    "id": "arts-odd-italian-composers",
+    "diff": 1,
+    "items": [
+      { "en": "Chopin", "de": "Chopin", "es": "Chopin" },
+      { "en": "Verdi", "de": "Verdi", "es": "Verdi" },
+      { "en": "Vivaldi", "de": "Vivaldi", "es": "Vivaldi" },
+      { "en": "Puccini", "de": "Puccini", "es": "Puccini" }
+    ],
+    "why": {
+      "en": "Verdi, Vivaldi and Puccini were Italian; Chopin was Polish.",
+      "de": "Verdi, Vivaldi und Puccini waren Italiener, Chopin war Pole.",
+      "es": "Verdi, Vivaldi y Puccini eran italianos; Chopin era polaco."
+    }
+  },
+  {
+    "id": "arts-odd-leonardo-works",
+    "diff": 1,
+    "items": [
+      { "en": "The Starry Night", "de": "Sternennacht", "es": "La noche estrellada" },
+      { "en": "Mona Lisa", "de": "Mona Lisa", "es": "La Gioconda" },
+      { "en": "The Last Supper", "de": "Das Abendmahl", "es": "La última cena" },
+      { "en": "Vitruvian Man", "de": "Der vitruvianische Mensch", "es": "El hombre de Vitruvio" }
+    ],
+    "why": {
+      "en": "Three works are by Leonardo da Vinci; The Starry Night is by Van Gogh.",
+      "de": "Drei Werke stammen von Leonardo da Vinci, die Sternennacht von Van Gogh.",
+      "es": "Tres obras son de Leonardo da Vinci; La noche estrellada es de Van Gogh."
+    }
+  },
+  {
+    "id": "arts-odd-paris-landmarks",
+    "diff": 1,
+    "items": [
+      { "en": "Colosseum", "de": "Kolosseum", "es": "Coliseo" },
+      { "en": "Eiffel Tower", "de": "Eiffelturm", "es": "Torre Eiffel" },
+      { "en": "Notre-Dame", "de": "Notre-Dame", "es": "Notre Dame" },
+      { "en": "Arc de Triomphe", "de": "Triumphbogen", "es": "Arco del Triunfo" }
+    ],
+    "why": {
+      "en": "The Eiffel Tower, Notre-Dame and the Arc de Triomphe are in Paris; the Colosseum is in Rome.",
+      "de": "Eiffelturm, Notre-Dame und Triumphbogen stehen in Paris, das Kolosseum in Rom.",
+      "es": "La Torre Eiffel, Notre Dame y el Arco del Triunfo están en París; el Coliseo, en Roma."
+    }
+  },
+  {
+    "id": "arts-odd-tolkien-books",
+    "diff": 1,
+    "items": [
+      { "en": "The Chronicles of Narnia", "de": "Die Chroniken von Narnia", "es": "Las crónicas de Narnia" },
+      { "en": "The Hobbit", "de": "Der Hobbit", "es": "El hobbit" },
+      { "en": "The Lord of the Rings", "de": "Der Herr der Ringe", "es": "El señor de los anillos" },
+      { "en": "The Silmarillion", "de": "Das Silmarillion", "es": "El Silmarillion" }
+    ],
+    "why": {
+      "en": "Three are by J. R. R. Tolkien; Narnia is by his friend C. S. Lewis.",
+      "de": "Drei stammen von J. R. R. Tolkien, Narnia von seinem Freund C. S. Lewis.",
+      "es": "Tres son de J. R. R. Tolkien; Narnia es de su amigo C. S. Lewis."
+    }
+  },
+  {
+    "id": "arts-odd-beethoven-works",
+    "diff": 1,
+    "items": [
+      { "en": "The Four Seasons", "de": "Die vier Jahreszeiten", "es": "Las cuatro estaciones" },
+      { "en": "Moonlight Sonata", "de": "Mondscheinsonate", "es": "Sonata Claro de luna" },
+      { "en": "Für Elise", "de": "Für Elise", "es": "Para Elisa" },
+      { "en": "Ode to Joy", "de": "Ode an die Freude", "es": "Himno de la alegría" }
+    ],
+    "why": {
+      "en": "Three are music by Beethoven; The Four Seasons is by Vivaldi.",
+      "de": "Drei sind Musik von Beethoven, Die vier Jahreszeiten sind von Vivaldi.",
+      "es": "Tres son obras de Beethoven; Las cuatro estaciones es de Vivaldi."
+    }
+  },
+  {
+    "id": "arts-odd-russian-writers",
+    "diff": 2,
+    "items": [
+      { "en": "Kafka", "de": "Kafka", "es": "Kafka" },
+      { "en": "Tolstoy", "de": "Tolstoi", "es": "Tolstói" },
+      { "en": "Dostoevsky", "de": "Dostojewski", "es": "Dostoyevski" },
+      { "en": "Chekhov", "de": "Tschechow", "es": "Chéjov" }
+    ],
+    "why": {
+      "en": "Tolstoy, Dostoevsky and Chekhov were Russian; Kafka was from Prague and wrote in German.",
+      "de": "Tolstoi, Dostojewski und Tschechow waren Russen, Kafka stammte aus Prag und schrieb auf Deutsch.",
+      "es": "Tolstói, Dostoyevski y Chéjov eran rusos; Kafka era de Praga y escribía en alemán."
+    }
+  },
+  {
+    "id": "arts-odd-gaudi-buildings",
+    "diff": 2,
+    "items": [
+      { "en": "Guggenheim Bilbao", "de": "Guggenheim-Museum Bilbao", "es": "Guggenheim Bilbao" },
+      { "en": "Sagrada Família", "de": "Sagrada Família", "es": "Sagrada Familia" },
+      { "en": "Park Güell", "de": "Park Güell", "es": "Parque Güell" },
+      { "en": "Casa Batlló", "de": "Casa Batlló", "es": "Casa Batlló" }
+    ],
+    "why": {
+      "en": "Three are by Antoni Gaudí in Barcelona; the Guggenheim Bilbao is by Frank Gehry.",
+      "de": "Drei sind Werke von Antoni Gaudí in Barcelona, das Guggenheim Bilbao ist von Frank Gehry.",
+      "es": "Tres son obras de Antoni Gaudí en Barcelona; el Guggenheim Bilbao es de Frank Gehry."
+    }
+  },
+  {
+    "id": "arts-odd-mozart-operas",
+    "diff": 2,
+    "items": [
+      { "en": "Carmen", "de": "Carmen", "es": "Carmen" },
+      { "en": "The Magic Flute", "de": "Die Zauberflöte", "es": "La flauta mágica" },
+      { "en": "Don Giovanni", "de": "Don Giovanni", "es": "Don Giovanni" },
+      { "en": "The Marriage of Figaro", "de": "Die Hochzeit des Figaro", "es": "Las bodas de Fígaro" }
+    ],
+    "why": {
+      "en": "Three are operas by Mozart; Carmen is by Bizet.",
+      "de": "Drei sind Opern von Mozart, Carmen ist von Bizet.",
+      "es": "Tres son óperas de Mozart; Carmen es de Bizet."
+    }
+  },
+  {
+    "id": "arts-odd-spanish-painters",
+    "diff": 2,
+    "items": [
+      { "en": "Botticelli", "de": "Botticelli", "es": "Botticelli" },
+      { "en": "Velázquez", "de": "Velázquez", "es": "Velázquez" },
+      { "en": "Goya", "de": "Goya", "es": "Goya" },
+      { "en": "Dalí", "de": "Dalí", "es": "Dalí" }
+    ],
+    "why": {
+      "en": "Velázquez, Goya and Dalí were Spanish; Botticelli was Italian.",
+      "de": "Velázquez, Goya und Dalí waren Spanier, Botticelli war Italiener.",
+      "es": "Velázquez, Goya y Dalí eran españoles; Botticelli era italiano."
+    }
+  },
+  {
+    "id": "arts-odd-nobel-literature",
+    "diff": 2,
+    "items": [
+      { "en": "Leo Tolstoy", "de": "Leo Tolstoi", "es": "León Tolstói" },
+      { "en": "Thomas Mann", "de": "Thomas Mann", "es": "Thomas Mann" },
+      { "en": "Ernest Hemingway", "de": "Ernest Hemingway", "es": "Ernest Hemingway" },
+      { "en": "García Márquez", "de": "García Márquez", "es": "García Márquez" }
+    ],
+    "why": {
+      "en": "Mann, Hemingway and García Márquez won the Nobel Prize in Literature; Tolstoy never did.",
+      "de": "Mann, Hemingway und García Márquez erhielten den Literaturnobelpreis, Tolstoi nie.",
+      "es": "Mann, Hemingway y García Márquez ganaron el Nobel de Literatura; Tolstói nunca."
+    }
+  },
+  {
+    "id": "arts-odd-gothic-cathedrals",
+    "diff": 2,
+    "items": [
+      { "en": "St. Peter's Basilica", "de": "Petersdom", "es": "Basílica de San Pedro" },
+      { "en": "Cologne Cathedral", "de": "Kölner Dom", "es": "Catedral de Colonia" },
+      { "en": "Milan Cathedral", "de": "Mailänder Dom", "es": "Catedral de Milán" },
+      { "en": "Notre-Dame de Paris", "de": "Notre-Dame de Paris", "es": "Notre Dame de París" }
+    ],
+    "why": {
+      "en": "Cologne, Milan and Notre-Dame are Gothic cathedrals; St. Peter's is Renaissance and Baroque.",
+      "de": "Kölner Dom, Mailänder Dom und Notre-Dame sind gotisch, der Petersdom ist Renaissance und Barock.",
+      "es": "Las catedrales de Colonia, Milán y Notre Dame son góticas; San Pedro es renacentista y barroca."
+    }
+  },
+  {
+    "id": "arts-odd-ninja-turtles",
+    "diff": 2,
+    "items": [
+      { "en": "Titian", "de": "Tizian", "es": "Tiziano" },
+      { "en": "Michelangelo", "de": "Michelangelo", "es": "Miguel Ángel" },
+      { "en": "Raphael", "de": "Raffael", "es": "Rafael" },
+      { "en": "Donatello", "de": "Donatello", "es": "Donatello" }
+    ],
+    "why": {
+      "en": "Michelangelo, Raphael and Donatello gave their names to Ninja Turtles; Titian didn't (the fourth is Leonardo).",
+      "de": "Michelangelo, Raffael und Donatello sind Namensgeber der Ninja Turtles, Tizian nicht (der vierte ist Leonardo).",
+      "es": "Miguel Ángel, Rafael y Donatello dan nombre a las Tortugas Ninja; Tiziano no (la cuarta es Leonardo)."
+    }
+  },
+  {
+    "id": "arts-odd-kafka-works",
+    "diff": 2,
+    "items": [
+      { "en": "The Tin Drum", "de": "Die Blechtrommel", "es": "El tambor de hojalata" },
+      { "en": "The Trial", "de": "Der Prozess", "es": "El proceso" },
+      { "en": "The Castle", "de": "Das Schloss", "es": "El castillo" },
+      { "en": "The Metamorphosis", "de": "Die Verwandlung", "es": "La metamorfosis" }
+    ],
+    "why": {
+      "en": "Three are by Franz Kafka; The Tin Drum is by Günter Grass.",
+      "de": "Drei stammen von Franz Kafka, Die Blechtrommel von Günter Grass.",
+      "es": "Tres son de Franz Kafka; El tambor de hojalata es de Günter Grass."
+    }
+  },
+  {
+    "id": "arts-odd-czech-composers",
+    "diff": 3,
+    "items": [
+      { "en": "Liszt", "de": "Liszt", "es": "Liszt" },
+      { "en": "Dvořák", "de": "Dvořák", "es": "Dvořák" },
+      { "en": "Smetana", "de": "Smetana", "es": "Smetana" },
+      { "en": "Janáček", "de": "Janáček", "es": "Janáček" }
+    ],
+    "why": {
+      "en": "Dvořák, Smetana and Janáček were Czech; Liszt was Hungarian.",
+      "de": "Dvořák, Smetana und Janáček waren Tschechen, Liszt war Ungar.",
+      "es": "Dvořák, Smetana y Janáček eran checos; Liszt era húngaro."
+    }
+  },
+  {
+    "id": "arts-odd-bauhaus-directors",
+    "diff": 3,
+    "items": [
+      { "en": "Le Corbusier", "de": "Le Corbusier", "es": "Le Corbusier" },
+      { "en": "Walter Gropius", "de": "Walter Gropius", "es": "Walter Gropius" },
+      { "en": "Hannes Meyer", "de": "Hannes Meyer", "es": "Hannes Meyer" },
+      { "en": "Mies van der Rohe", "de": "Mies van der Rohe", "es": "Mies van der Rohe" }
+    ],
+    "why": {
+      "en": "Gropius, Meyer and Mies van der Rohe all directed the Bauhaus; Le Corbusier never did.",
+      "de": "Gropius, Meyer und Mies van der Rohe leiteten das Bauhaus, Le Corbusier nie.",
+      "es": "Gropius, Meyer y Mies van der Rohe dirigieron la Bauhaus; Le Corbusier nunca."
+    }
+  },
+  {
+    "id": "arts-odd-flemish-painters",
+    "diff": 3,
+    "items": [
+      { "en": "Dürer", "de": "Dürer", "es": "Durero" },
+      { "en": "Rubens", "de": "Rubens", "es": "Rubens" },
+      { "en": "Bruegel", "de": "Bruegel", "es": "Brueghel" },
+      { "en": "Van Eyck", "de": "Van Eyck", "es": "Van Eyck" }
+    ],
+    "why": {
+      "en": "Rubens, Bruegel and Van Eyck were Flemish painters; Dürer was German.",
+      "de": "Rubens, Bruegel und Van Eyck waren flämische Maler, Dürer war Deutscher.",
+      "es": "Rubens, Brueghel y Van Eyck eran pintores flamencos; Durero era alemán."
+    }
+  },
+  {
+    "id": "arts-odd-wagner-operas",
+    "diff": 3,
+    "items": [
+      { "en": "Fidelio", "de": "Fidelio", "es": "Fidelio" },
+      { "en": "Tannhäuser", "de": "Tannhäuser", "es": "Tannhäuser" },
+      { "en": "Lohengrin", "de": "Lohengrin", "es": "Lohengrin" },
+      { "en": "Parsifal", "de": "Parsifal", "es": "Parsifal" }
+    ],
+    "why": {
+      "en": "Tannhäuser, Lohengrin and Parsifal are operas by Wagner; Fidelio is Beethoven's only opera.",
+      "de": "Tannhäuser, Lohengrin und Parsifal sind Opern von Wagner, Fidelio ist Beethovens einzige Oper.",
+      "es": "Tannhäuser, Lohengrin y Parsifal son óperas de Wagner; Fidelio es la única ópera de Beethoven."
+    }
+  }
+]

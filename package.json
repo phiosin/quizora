@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "data": "node scripts/build-data.mjs",
     "data:extra": "node scripts/build-extra.mjs",
-    "data:cascade": "node scripts/build-cascade.mjs"
+    "data:cascade": "node scripts/build-cascade.mjs",
+    "data:music": "node scripts/build-music.mjs",
+    "data:odd": "node scripts/build-odd.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.118.0",

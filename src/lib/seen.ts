@@ -2,9 +2,9 @@
  * What this device has played recently, so new rounds prefer fresh questions,
  * events and Border Hop countries. Kept in localStorage, newest last.
  */
-export type SeenKind = 'trivia' | 'chrono' | 'path' | 'map' | 'cascade';
+export type SeenKind = 'trivia' | 'chrono' | 'path' | 'map' | 'cascade' | 'music' | 'odd';
 
-const LIMIT: Record<SeenKind, number> = { trivia: 900, chrono: 400, path: 120, map: 300, cascade: 120 };
+const LIMIT: Record<SeenKind, number> = { trivia: 900, chrono: 400, path: 120, map: 300, cascade: 120, music: 120, odd: 160 };
 const key = (k: SeenKind) => `quizora:seen-${k}`;
 
 function read(k: SeenKind): string[] {

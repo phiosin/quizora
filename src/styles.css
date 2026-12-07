@@ -2273,3 +2273,90 @@ input:focus {
   50% { transform: translateX(6px); }
   75% { transform: translateX(-3px); }
 }
+
+/* ---------- Music round ---------- */
+.music-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+.music-disc {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #1d1838 18%, #8b6dff 19%, #5a3fd6 60%, #2a2055 61%);
+  box-shadow: 0 0 0 4px rgba(139, 109, 255, 0.25);
+}
+.music-disc.on {
+  animation: disc-spin 3s linear infinite;
+  box-shadow: 0 0 0 4px rgba(139, 109, 255, 0.5), 0 0 30px rgba(139, 109, 255, 0.6);
+}
+@keyframes disc-spin {
+  to { transform: rotate(360deg); }
+}
+.music-disc .eq {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 22px;
+}
+.music-disc .eq i {
+  width: 4px;
+  height: 6px;
+  border-radius: 2px;
+  background: #fff;
+}
+.music-disc.on .eq i {
+  animation: eq 0.8s ease-in-out infinite alternate;
+}
+.music-disc.on .eq i:nth-child(2) { animation-delay: 0.2s; }
+.music-disc.on .eq i:nth-child(3) { animation-delay: 0.4s; }
+.music-disc.on .eq i:nth-child(4) { animation-delay: 0.1s; }
+.music-disc.on .eq i:nth-child(5) { animation-delay: 0.3s; }
+@keyframes eq {
+  to { height: 22px; }
+}
+.music-cover img {
+  width: 120px;
+  height: 120px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  animation: cascade-in 0.35s ease-out;
+}
+.music-credit {
+  display: block;
+  text-align: center;
+  font-size: 0.75rem;
+  opacity: 0.6;
+  margin-top: 8px;
+  color: inherit;
+}
+.sound-ask {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
+  margin-top: 20px;
+}
+.sound-ask-emoji {
+  font-size: 3.4rem;
+}
+
+/* ---------- Odd One Out explanation ---------- */
+.why {
+  margin: 12px 0 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border-left: 4px solid var(--teal);
+  animation: cascade-in 0.3s ease-out;
+}
+.why.bad {
+  border-left-color: var(--red);
+}
