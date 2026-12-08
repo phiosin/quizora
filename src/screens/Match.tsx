@@ -9,6 +9,7 @@ import { sfx } from '../lib/sound';
 import type { GameRow, RoundSpec } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
 import BoatRace from '../components/BoatRace';
+import FinishScreen from '../components/FinishScreen';
 import { cannotJoin } from '../lib/limits';
 import { buildArcade } from '../lib/arcade';
 import { VetoPicker } from './Arcade';
@@ -654,6 +655,9 @@ function Scoreboard({ g }: { g: GameRow }) {
       /* ignore */
     }
   }, []);
+  // The finish screen: right after your last round, or on request
+  const [finishOpen, setFinishOpen] = useState(false);
+  const fixedLevel = g.settings.difficulty.kind === 'fixed' ? g.settings.difficulty.level : undefined;
   const sumExcept = (res: typeof mine, skip: number) =>
     rounds.reduce((s, _, i) => s + (i !== skip && mine[i] ? res[i]?.score ?? 0 : 0), 0);
 
@@ -674,7 +678,27 @@ function Scoreboard({ g }: { g: GameRow }) {
               ? undefined
               : t("{name} hasn't played round {n} yet.", { name: rightName ?? '', n: raceRound + 1 })
           }
-          onClose={() => setRaceRound(null)}
+          onClose={() => {
+            setRaceRound(null);
+            if (st.myDone) setFinishOpen(true);
+          }}
+        />
+      )}
+      {finishOpen && (
+        <FinishScreen
+          title={`${isArcade(g) ? t('Arcade') : t('Duel')} · ${t('vs {name}', { name: rightName ?? '' })}`}
+          rows={rounds.map((r, i) => {
+            const c = catById(r.category);
+            return { emoji: c.emoji, name: c.name, sub: `${t('Round {n}', { n: i + 1 })} · ${TYPE_LABEL[r.type] ?? ''}`, result: mine[i] };
+          })}
+          total={myTotal}
+          opponent={{ name: rightName ?? t('Opponent'), total: visibleTheirs, finished: st.finished }}
+          rankLevel={isArcade(g) ? fixedLevel : undefined}
+          levelName={isArcade(g) && fixedLevel ? LEVEL_NAMES[fixedLevel] : undefined}
+          counted
+          againLabel={t('⚔️ New duel')}
+          onAgain={() => go('/new')}
+          onClose={() => setFinishOpen(false)}
         />
       )}
       {st.finished && !spectator && (
@@ -751,6 +775,11 @@ function Scoreboard({ g }: { g: GameRow }) {
           }}
         >
           {t('🏳️ Forfeit duel')}
+        </button>
+      )}
+      {!spectator && st.myDone && (
+        <button className="link center" onClick={() => setFinishOpen(true)}>
+          {t('🏁 Show the summary')}
         </button>
       )}
       {spectator && <p className="muted center">{t("This duel already has two players. You're watching.")}</p>}

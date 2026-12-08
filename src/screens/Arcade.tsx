@@ -6,6 +6,8 @@ import { go } from '../lib/router';
 import { sfx } from '../lib/sound';
 import type { Level, RoundResult, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
+import FinishScreen from '../components/FinishScreen';
+import { addSoloScore } from '../lib/finish';
 import { Logo } from './Home';
 
 export const LEVEL_BLURB: Record<Level, string> = {
@@ -145,6 +147,7 @@ export default function Arcade() {
   const [playing, setPlaying] = useState<number | null>(null);
   const [best, setBest] = useState(bestScores);
   const [newBest, setNewBest] = useState(false);
+  const [finish, setFinish] = useState(false);
 
   useEffect(() => saveRun(run), [run]);
 
@@ -177,6 +180,8 @@ export default function Arcade() {
     if (!run || run.recorded || !run.results.every((x) => x?.status === 'done')) return;
     const total = run.results.reduce((s, x) => s + (x?.score ?? 0), 0);
     setNewBest(recordScore(run.level, total));
+    addSoloScore(run.level, total);
+    setFinish(true);
     setBest(bestScores());
     setRun({ ...run, recorded: true });
   }, [run]);
@@ -199,6 +204,31 @@ export default function Arcade() {
     const next = run.results.findIndex((r) => !r);
     const done = next === -1;
     const total = run.results.reduce((s, x) => s + (x?.score ?? 0), 0);
+    const again = () => {
+      setFinish(false);
+      setRun(null);
+      setVeto(null);
+      setStep('setup');
+    };
+    if (done && finish)
+      return (
+        <FinishScreen
+          title={`${t('Arcade')} · ${LEVEL_ICONS[run.level]} ${LEVEL_NAMES[run.level]}`}
+          rows={run.rounds.map((r, i) => {
+            const c = catById(r.category);
+            const where = 'region' in r && r.region ? ` · ${t(r.region)}` : '';
+            return { emoji: c.emoji, name: c.name, sub: t('Round {n}', { n: i + 1 }) + where, result: run.results[i] };
+          })}
+          total={total}
+          rankLevel={run.level}
+          levelName={LEVEL_NAMES[run.level]}
+          counted
+          newBest={newBest}
+          againLabel={t('🔁 Play again')}
+          onAgain={again}
+          onClose={() => setFinish(false)}
+        />
+      );
     return (
       <div className="screen">
         <Logo />
@@ -231,6 +261,9 @@ export default function Arcade() {
               }}
             >
               {t('🔁 Play again')}
+            </button>
+            <button className="link center" onClick={() => setFinish(true)}>
+              {t('🏁 Show the summary')}
             </button>
           </div>
         ) : (
