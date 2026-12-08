@@ -365,6 +365,8 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
               className="type-row"
               onSubmit={(e) => {
                 e.preventDefault();
+                // Keep the keyboard open for the next answer (a finished step still closes it)
+                inputRef.current?.focus();
                 submit();
               }}
             >
@@ -381,7 +383,7 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
                 enterKeyHint="send"
                 disabled={!info}
               />
-              <button className="btn primary" type="submit" disabled={!info}>
+              <button className="btn primary" type="submit" onPointerDown={(e) => e.preventDefault()} disabled={!info}>
                 ↵
               </button>
             </form>

@@ -229,6 +229,8 @@ export default function CascadeRound({ spec, sets, onEnd, onContinue }: Props) {
               className="type-row"
               onSubmit={(e) => {
                 e.preventDefault();
+                // Keep the keyboard open for the next answer (a finished step still closes it)
+                inputRef.current?.focus();
                 submit();
               }}
             >
@@ -244,7 +246,7 @@ export default function CascadeRound({ spec, sets, onEnd, onContinue }: Props) {
                 spellCheck={false}
                 enterKeyHint="send"
               />
-              <button className="btn primary" type="submit">
+              <button className="btn primary" type="submit" onPointerDown={(e) => e.preventDefault()}>
                 ↵
               </button>
             </form>
