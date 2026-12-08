@@ -14,12 +14,15 @@ export interface Region {
   levels: [Level, Level];
   /** Country ids (cca3, lowercase); undefined = every country on the map. */
   members?: string[];
+  /** Only for Border Hop (so a low level has enough areas for three fresh routes), not the map quiz. */
+  hopOnly?: boolean;
 }
 
 const w = (s: string) => s.split(' ');
 
 export const REGIONS: Region[] = [
   { id: 'west-europe', name: 'Western Europe', map: 'europe-countries', levels: [1, 2], members: w('fra deu esp prt ita che aut bel nld lux pol cze dnk gbr irl nor swe fin') },
+  { id: 'central-europe', name: 'Central & Eastern Europe', map: 'europe-countries', levels: [1, 2], hopOnly: true, members: w('deu pol cze svk aut hun rou bgr srb hrv svn ita grc ukr blr ltu lva est') },
   { id: 'americas', name: 'The Americas', map: 'americas-countries', levels: [1, 2], members: w('usa can mex bra arg chl per col ven bol ecu pry ury cub') },
   { id: 'europe', name: 'Europe', map: 'europe-countries', levels: [2, 4] },
   { id: 'south-america', name: 'South America', map: 'americas-countries', levels: [2, 3], members: w('arg bra chl per bol col ven ecu pry ury guy sur') },

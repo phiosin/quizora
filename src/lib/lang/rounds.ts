@@ -164,6 +164,7 @@ export const de: Record<string, string> = {
 
   // Regions
   "Western Europe": "Westeuropa",
+  "Central & Eastern Europe": "Mittel- und Osteuropa",
   "The Americas": "Amerika",
   Europe: "Europa",
   "South America": "Südamerika",
@@ -397,6 +398,7 @@ export const es: Record<string, string> = {
 
   // Regions
   "Western Europe": "Europa occidental",
+  "Central & Eastern Europe": "Europa central y del este",
   "The Americas": "América",
   Europe: "Europa",
   "South America": "Sudamérica",

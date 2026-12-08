@@ -94,6 +94,8 @@ async function chronoEvents(set: string, level: Level): Promise<string[]> {
 
 // ---------------- Border Hop ----------------
 const PATH_PUZZLES = 3;
+/** Most a route may repeat of earlier routes in the same round (share of its in-between countries). */
+const MAX_OVERLAP = 0.3;
 /** Countries in between, per level (short hops are only a fallback). */
 const PATH_LEN: [number, number][] = [[0, 0], [2, 3], [2, 4], [3, 4], [3, 5], [4, 6], [5, 7]];
 /** Guesses allowed on top of the shortest route. */
@@ -184,16 +186,28 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
   const usedEnds = new Set<string>();
   const blindSlots = new Set(shuffle([0, 1, 2]).slice(0, PATH_BLIND[level]));
   const rec = recency('path');
+  /** Share of a route's in-between countries already used by earlier routes. */
+  const overlap = (c: Candidate) => {
+    const inner = [...c.via].filter((x) => x !== c.from && x !== c.to);
+    return inner.filter((x) => usedCountries.has(x)).length / Math.max(1, inner.length);
+  };
   for (let round = 0; round < 3 && out.length < PATH_PUZZLES; round++) {
     // First pass: one region per map; then any unused region; then (few regions at this level) any region again
     for (const region of round === 2 ? shuffle(regions) : regions) {
       if (out.length >= PATH_PUZZLES) break;
       if ((round < 2 && usedRegions.has(region.id)) || (round === 0 && usedMaps.has(region.map))) continue;
       const { map, graph, pool, rank } = await candidates(region, level);
-      // Routes share no countries; in the last pass (few regions at this level) only the ends must be new
-      const fresh = pool.filter((c) =>
-        round < 2 ? ![...c.via].some((x) => usedCountries.has(x)) : !usedEnds.has(c.from) && !usedEnds.has(c.to),
+      // Routes share no countries; in the last pass (few regions at this level) the ends must be new
+      // and under 30% of the countries in between may come from earlier routes, so it feels fresh
+      let fresh = pool.filter((c) =>
+        round < 2 ? ![...c.via].some((x) => usedCountries.has(x)) : !usedEnds.has(c.from) && !usedEnds.has(c.to) && overlap(c) < MAX_OVERLAP,
       );
+      if (!fresh.length && round === 2) {
+        // Nothing that fresh here: take the least repetitive routes
+        const ok = pool.filter((c) => !usedEnds.has(c.from) && !usedEnds.has(c.to));
+        const best = Math.min(...ok.map(overlap));
+        fresh = ok.filter((c) => overlap(c) === best);
+      }
       if (!fresh.length) continue;
       // Mostly start and finish in bigger countries (always on a blind map, where small ones are invisible)
       const blind = blindSlots.has(out.length);
@@ -216,7 +230,9 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
         if (d !== undefined && d >= 3) {
           // Famous journeys keep their real route: no closed countries
           pz = { from: hist.from, to: hist.to, guesses: d - 1 + PATH_SPARE[level], story: `@h:${hist.id}`, history: true };
-          usedCountries.add(hist.from).add(hist.to);
+          // Reserve the whole journey, so later routes don't retrace it
+          const dt = distances(graph, hist.to);
+          for (const [x, da] of distances(graph, hist.from)) if (da + (dt.get(x) ?? 99) === d) usedCountries.add(x);
           usedEnds.add(hist.from).add(hist.to);
         }
       }
@@ -326,7 +342,7 @@ async function mapRound(cat: Category, level: Level, forceType?: MapSpec['type']
     return { type, category: cat.id, level, map: map.id, items: items.map((i) => i.id), timeLimit: MAP_TIME[level] };
   }
   // Countries: the region depends on the level
-  for (const region of shuffle(regionsFor(level))) {
+  for (const region of shuffle(regionsFor(level).filter((r) => !r.hopOnly))) {
     const map = await loadMap(region.map);
     const members = region.members ? new Set(region.members) : null;
     let inRegion = map.items.filter((i) => !members || members.has(i.id));
