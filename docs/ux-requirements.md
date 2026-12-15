@@ -1,6 +1,13 @@
 # Quizora · UX requirements (draft for discussion)
 
-Status: draft, nothing built yet. Visual mock: `docs/ux-concept.html` (open via the dev server at `/quizora/docs/ux-concept.html`).
+Status: decisions taken 2026-12-15 (see section 0). Look foundation and runs are built. Visual mock: `docs/ux-concept.html` (open via the dev server at `/quizora/docs/ux-concept.html`).
+
+## 0. Decisions
+- Look: **B, night cabinet**. Background: drifting gold ink diagrams (science classics, explorer things, mechanics) with motifs floating away.
+- **No emojis** in the UI: our own hand-drawn line icons and boss portraits instead.
+- **Roguelike runs:** each run starts at Bronze with 3 hearts; losing to a boss costs a heart; out of hearts = run over. Unlocked games stay across runs (later: power-ups and achievements too).
+- **Identity:** type a name and play, no PIN (sabotage accepted). Progress stays on the phone, no sync.
+- Order: the look everywhere first, then onboarding and profile.
 
 ## 1. Look and feel
 - **Direction B, "night cabinet of curiosities"** (recommended): today's dark, playful base plus gold hand-drawn line art (compasses, waves, constellations, stars), a serif display font with character (Fraunces) for headings and numbers, a handwritten accent (Caveat) for taunts, hints and annotations, and the current rounded font (Nunito) for everything else.
