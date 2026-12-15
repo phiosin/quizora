@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import type { ChronoEvent, RoundResult, RoundSpec } from '../lib/types';
@@ -17,11 +18,11 @@ interface Props {
 /** Two events, tap the one that happened first. 50 points + up to 50 for speed. */
 export default function FirstRound({ spec, events, onEnd, onContinue }: Props) {
   const byId = useMemo(() => new Map(events.map((e) => [e.id, e])), [events]);
-  const [i, setI] = useState(0);
+  const [answers, setAnswers] = useKept<boolean[]>('answers', []);
+  const [score, setScore] = useKept('score', 0);
+  const [timeUsed, setTimeUsed] = useKept('timeUsed', 0);
+  const [i, setI] = useState(Math.min(answers.length, spec.pairs.length - 1));
   const [picked, setPicked] = useState<number | null>(null);
-  const [answers, setAnswers] = useState<boolean[]>([]);
-  const [score, setScore] = useState(0);
-  const [timeUsed, setTimeUsed] = useState(0);
   const [result, setResult] = useState<RoundResult | null>(null);
   const pair = spec.pairs[i].map((id) => byId.get(id)!);
   const firstIdx = pair[0].year <= pair[1].year ? 0 : 1;
@@ -44,6 +45,10 @@ export default function FirstRound({ spec, events, onEnd, onContinue }: Props) {
         setPicked(null);
         return;
       }
+      done(s, a, used);
+    }, ok ? 1300 : 2000);
+  };
+  const done = (s: number, a: boolean[], used: number) => {
       const r: RoundResult = {
         status: 'done',
         score: s,
@@ -55,8 +60,11 @@ export default function FirstRound({ spec, events, onEnd, onContinue }: Props) {
       setResult(r);
       sfx.finish();
       onEnd(r);
-    }, ok ? 1300 : 2000);
   };
+  // Picked up after a reload with every pair answered: wrap up
+  useEffect(() => {
+    if (answers.length >= spec.pairs.length) done(score, answers, timeUsed);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const left = useCountdown(spec.perPair, picked === null && !result, () => answer(-1, 0), i);
 
   if (result) {

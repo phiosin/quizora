@@ -17,6 +17,7 @@ import MapTypeRound from './MapTypeRound';
 import PathRound, { PATH_MAX } from './PathRound';
 import YearRound from './YearRound';
 import FirstRound from './FirstRound';
+import { makeResumeStore, ResumeCtx, type ResumeStore } from '../lib/resume';
 
 interface Props {
   spec: RoundSpec;
@@ -25,6 +26,10 @@ interface Props {
   onEnd: (r: RoundResult) => void;
   onContinue: () => void;
   onBack: () => void;
+  /** Keep progress on the phone under this key, so a reload can pick the round up again. */
+  resumeKey?: string;
+  /** The round was started before: continue it instead of showing the intro. */
+  resume?: boolean;
 }
 
 const HOW: Record<RoundSpec['type'], string> = {
@@ -69,13 +74,14 @@ function headline(spec: RoundSpec, map: MapData | null) {
   }
 }
 
-export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, onBack }: Props) {
+export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, onBack, resumeKey, resume }: Props) {
   const cat = catById(spec.category);
   const [map, setMap] = useState<MapData | null>(null);
   const [events, setEvents] = useState<ChronoEvent[] | null>(null);
   const [err, setErr] = useState('');
   const [choice, setChoice] = useState<Extract<RoundSpec, { type: 'choice' }> | null>(null);
-  const [started, setStarted] = useState(false);
+  const [store, setStore] = useState<ResumeStore | null>(() => (resumeKey && resume ? makeResumeStore(resumeKey, true) : null));
+  const [started, setStarted] = useState(!!store);
   const [sets, setSets] = useState<Map<string, CascadeSet> | null>(null);
   const [clips, setClips] = useState<Map<string, MusicClip> | null>(null);
 
@@ -138,6 +144,7 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
               if (spec.type === 'first') markSeen('chrono', spec.pairs.flat());
               if (spec.type === 'music') markSeen('music', spec.questions.map((q) => q.clip));
               if (spec.type === 'cascade') markSeen('cascade', spec.steps.map((s) => s.set));
+              if (resumeKey) setStore(makeResumeStore(resumeKey, false));
               setStarted(true);
             }}
           >
@@ -149,13 +156,25 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
     );
   }
 
-  if (spec.type === 'year') return <YearRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
-  if (spec.type === 'first') return <FirstRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
-  if (spec.type === 'music') return <MusicRound spec={spec} clips={clips!} onEnd={onEnd} onContinue={onContinue} />;
-  if (spec.type === 'cascade') return <CascadeRound spec={spec} sets={sets!} onEnd={onEnd} onContinue={onContinue} />;
-  if (spec.type === 'choice') return <ChoiceRound spec={choice!} onEnd={onEnd} onContinue={onContinue} />;
-  if (spec.type === 'chrono') return <ChronoRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
-  if (spec.type === 'path') return <PathRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
-  if (spec.type === 'map-type') return <MapTypeRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
-  return <MapLocateRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
+  if (!ready) {
+    return (
+      <div className="screen">
+        <p className={err ? 'error center' : 'muted center'}>{err || t('Loading…')}</p>
+      </div>
+    );
+  }
+
+  return <ResumeCtx.Provider value={store}>{round()}</ResumeCtx.Provider>;
+
+  function round() {
+    if (spec.type === 'year') return <YearRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'first') return <FirstRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'music') return <MusicRound spec={spec} clips={clips!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'cascade') return <CascadeRound spec={spec} sets={sets!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'choice') return <ChoiceRound spec={choice!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'chrono') return <ChronoRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'path') return <PathRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'map-type') return <MapTypeRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
+    return <MapLocateRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
+  }
 }

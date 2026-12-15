@@ -1,5 +1,6 @@
 import { Icon } from '../components/Icon';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { shownItems } from '../lib/generate';
 import { nameOf, t, tn } from '../lib/i18n';
 import { sfx } from '../lib/sound';
@@ -32,12 +33,13 @@ const emph = (s: string, ph: string, node: React.ReactNode) => {
 /** A name is shown; tap it on the map. */
 export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) {
   const targets = useMemo(() => spec.items.map((id) => map.items.find((i) => i.id === id)!).filter(Boolean), [map, spec]);
-  const [idx, setIdx] = useState(0);
-  const [tries, setTries] = useState(0);
-  const [done, setDone] = useState<Record<string, ItemState>>({});
+  // Kept on the phone in duels, so a reload picks up where it was
+  const [idx, setIdx] = useKept('idx', 0);
+  const [tries, setTries] = useKept('tries', 0);
+  const [done, setDone] = useKept<Record<string, ItemState>>('done', {});
   const [flash, setFlash] = useState<Record<string, ItemState>>({});
-  const [score, setScore] = useState(0);
-  const [errors, setErrors] = useState(0);
+  const [score, setScore] = useKept('score', 0);
+  const [errors, setErrors] = useKept('errors', 0);
   const [result, setResult] = useState<RoundResult | null>(null);
   const busy = useRef(false);
 
@@ -98,6 +100,11 @@ export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) 
       setTimeout(() => setFlash({}), 500);
     }
   };
+
+  // Reloaded while a missed place was being shown: move on from it
+  useEffect(() => {
+    if (tries >= MAX_TRIES && target && !done[target.id]) next({ ...done, [target.id]: 'missed' }, score, errors);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const only = useMemo(() => shownItems(map, spec), [map, spec]);
   const states: Record<string, ItemState> = { ...done, ...flash };

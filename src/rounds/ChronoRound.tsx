@@ -1,5 +1,6 @@
 import { Icon } from '../components/Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import type { ChronoEvent, ChronoSpec, RoundResult } from '../lib/types';
@@ -42,8 +43,9 @@ function rightGap(line: Placed[], ev: ChronoEvent, near: number) {
 /** Drag each event onto the timeline. One point (100) for every card in the right place. */
 export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) {
   const deck = useMemo(() => spec.events.map((id) => events.find((e) => e.id === id)!).filter(Boolean), [spec, events]);
-  const [line, setLine] = useState<Placed[]>(() => [{ ev: deck[0], ok: null }]);
-  const [idx, setIdx] = useState(1);
+  // Kept on the phone in duels, so a reload picks up at the next card
+  const [line, setLine] = useKept<Placed[]>('line', () => [{ ev: deck[0], ok: null }]);
+  const [idx, setIdx] = useState(line.length);
   const [chosen, setChosen] = useState<number | null>(null); // gap picked by tapping
   const [hover, setHover] = useState<number | null>(null); // gap under a dragged card
   const [drag, setDrag] = useState<{ x: number; y: number } | null>(null);
@@ -100,6 +102,11 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
       ok ? 900 : 1800,
     );
   };
+
+  // Picked up after a reload with every card placed: wrap up
+  useEffect(() => {
+    if (line.length >= deck.length) finish(line);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const left = useCountdown(spec.perCard, !result && !busy && !!card, () => place(null), idx);
 

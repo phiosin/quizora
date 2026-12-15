@@ -1,5 +1,6 @@
 import { Icon } from '../components/Icon';
 import { useMemo, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import type { ChronoEvent, RoundResult, RoundSpec } from '../lib/types';
@@ -25,13 +26,14 @@ const yearText = (y: number) => (y < 0 ? t('{n} BC', { n: -y }) : String(y));
 /** Slide to the year an event happened. Close is good, spot on is best. */
 export default function YearRound({ spec, events, onEnd, onContinue }: Props) {
   const byId = useMemo(() => new Map(events.map((e) => [e.id, e])), [events]);
-  const [i, setI] = useState(0);
+  // Kept on the phone in duels, so a reload picks up where it was
+  const [log, setLog] = useKept<{ off: number; pts: number }[]>('log', []);
+  const [locked, setLocked] = useKept<{ off: number; pts: number } | null>('locked', null);
+  const [timeUsed, setTimeUsed] = useKept('timeUsed', 0);
+  const [i, setI] = useState(Math.min(locked ? log.length - 1 : log.length, spec.events.length - 1));
   const [lo, hi] = spec.ranges[i];
   const [guess, setGuess] = useState(() => Math.round((lo + hi) / 2));
-  const [locked, setLocked] = useState<{ off: number; pts: number } | null>(null);
-  const [log, setLog] = useState<{ off: number; pts: number }[]>([]);
   const [result, setResult] = useState<RoundResult | null>(null);
-  const [timeUsed, setTimeUsed] = useState(0);
   const ev = byId.get(spec.events[i])!;
   const tol = spec.tol[i];
 

@@ -1,5 +1,6 @@
 import { CatIcon, Icon } from '../components/Icon';
 import { useMemo, useRef, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { answerName, type CascadeSet } from '../lib/cascade';
 import { CATEGORIES } from '../lib/categories';
 import { pick, t } from '../lib/i18n';
@@ -32,15 +33,16 @@ interface StepResult {
 
 /** Name 1 answer, then 2, … then 6: each step from one set. */
 export default function CascadeRound({ spec, sets, onEnd, onContinue }: Props) {
-  const [si, setSi] = useState(0);
-  const [found, setFound] = useState<number[]>([]);
-  const [results, setResults] = useState<StepResult[]>([]);
-  const [over, setOver] = useState<StepResult | null>(null); // step finished, showing the other answers
+  // Kept on the phone in duels, so a reload picks up where it was
+  const [found, setFound] = useKept<number[]>('found', []);
+  const [results, setResults] = useKept<StepResult[]>('results', []);
+  const [over, setOver] = useKept<StepResult | null>('over', null); // step finished, showing the other answers
+  const [si, setSi] = useState(Math.min(results.length, spec.steps.length - 1));
   const [input, setInput] = useState('');
   const [msg, setMsg] = useState<{ text: string; kind: 'ok' | 'bad' | 'info' } | null>(null);
   const [shake, setShake] = useState(0);
   const [result, setResult] = useState<RoundResult | null>(null);
-  const [timeUsed, setTimeUsed] = useState(0);
+  const [timeUsed, setTimeUsed] = useKept('timeUsed', 0);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const step = spec.steps[si];

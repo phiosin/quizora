@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { t } from '../lib/i18n';
 import { clipAsk, clipLabel, freshPreview, type MusicClip } from '../lib/music';
 import { sfx } from '../lib/sound';
@@ -17,11 +18,12 @@ interface Props {
 /** Hear a few seconds, pick the song / film / series / game. 50 points + up to 50 for speed. */
 export default function MusicRound({ spec, clips, onEnd, onContinue }: Props) {
   const qs = spec.questions;
-  const [i, setI] = useState(0);
-  const [picked, setPicked] = useState<number | null>(null);
-  const [answers, setAnswers] = useState<boolean[]>([]);
-  const [score, setScore] = useState(0);
-  const [timeUsed, setTimeUsed] = useState(0);
+  // Kept on the phone in duels, so a reload picks up where it was
+  const [answers, setAnswers] = useKept<boolean[]>('answers', []);
+  const [picked, setPicked] = useKept<number | null>('picked', null);
+  const [score, setScore] = useKept('score', 0);
+  const [timeUsed, setTimeUsed] = useKept('timeUsed', 0);
+  const [i, setI] = useState(Math.min(picked !== null ? answers.length - 1 : answers.length, qs.length - 1));
   const [playing, setPlaying] = useState(false);
   const [started, setStarted] = useState(false); // the clip has begun, so the clock runs
   const [failed, setFailed] = useState(false);

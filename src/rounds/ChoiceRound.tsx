@@ -3,6 +3,7 @@ import { CatIcon, Icon } from '../components/Icon';
 import { sfx } from '../lib/sound';
 import { t } from '../lib/i18n';
 import { useEffect, useRef, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { CATEGORIES } from '../lib/categories';
 import type { RoundResult, RoundSpec } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
@@ -66,13 +67,14 @@ function SegueCard({ s, count, onSkip }: { s: Segue; count: number; onSkip: () =
 /** Multiple choice: 50 points per right answer + up to 50 for speed. */
 export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   const qs = spec.questions;
-  const [i, setI] = useState(0);
+  // Kept on the phone in duels, so a reload picks up at the next question
+  const [answers, setAnswers] = useKept<boolean[]>('answers', []);
+  const [score, setScore] = useKept('score', 0);
+  const [timeUsed, setTimeUsed] = useKept('timeUsed', 0);
+  const [i, setI] = useState(answers.length);
   const [picked, setPicked] = useState<number | null>(null);
-  const [answers, setAnswers] = useState<boolean[]>([]);
-  const [score, setScore] = useState(0);
-  const [timeUsed, setTimeUsed] = useState(0);
   const [result, setResult] = useState<RoundResult | null>(null);
-  const q = qs[i];
+  const q = qs[Math.min(i, qs.length - 1)];
   // Mixed trivia comes in theme blocks, each introduced with a little card
   const mode = spec.mode;
   const blocks = !mode && qs.length > 1 && !!q.th && qs.some((x) => x.th !== qs[0].th);
@@ -84,7 +86,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   };
   // Questions with an explanation wait for "Next" so it can be read
   const [proceed, setProceed] = useState<(() => void) | null>(null);
-  const [segue, setSegue] = useState<Segue | null>(blocks ? { next: qs[0].th!, flipped: true } : null);
+  const [segue, setSegue] = useState<Segue | null>(blocks ? { next: q.th!, flipped: true } : null);
   useEffect(() => {
     if (!segue) return;
     if (!segue.flipped) {
@@ -151,10 +153,20 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   const doneRef = useRef(false);
   // Blitz: one clock for the whole round
   const blitzOver = useRef(false);
-  const blitzLeft = useCountdown(spec.blitzTime ?? 60, mode === 'blitz' && !result, () => {
-    blitzOver.current = true;
-    if (picked === null) finish(score, answers, timeUsed);
-  });
+  const blitzLeft = useCountdown(
+    spec.blitzTime ?? 60,
+    mode === 'blitz' && !result,
+    () => {
+      blitzOver.current = true;
+      if (picked === null) finish(score, answers, timeUsed);
+    },
+    0,
+    'blitz',
+  );
+  // Picked up after a reload with nothing left to answer: wrap up
+  useEffect(() => {
+    if (answers.length >= qs.length || (mode === 'sudden' && answers.length > 0 && !answers[answers.length - 1])) finish(score, answers, timeUsed);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const left = useCountdown(spec.perQuestion, mode !== 'blitz' && picked === null && !result && !segue, () => answer(-1, 0), i);
 

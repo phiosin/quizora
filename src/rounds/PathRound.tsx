@@ -1,5 +1,6 @@
 import { Icon } from '../components/Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useKept } from '../lib/resume';
 import MapView, { type ItemState } from '../components/MapView';
 import { distances, loadGraph, loadMap } from '../lib/generate';
 import { nameOf, t } from '../lib/i18n';
@@ -82,10 +83,11 @@ function shortestRoute(graph: Graph, from: string, dTo: Map<string, number>): st
 export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Props) {
   const [fullGraph, setGraph] = useState<Graph | null>(null);
   const [maps, setMaps] = useState<Record<string, MapData>>({ [firstMap.id]: firstMap });
-  const [pi, setPi] = useState(0);
-  const [guesses, setGuesses] = useState<string[]>([]);
-  const [done, setDone] = useState<Outcome[]>([]);
-  const [over, setOver] = useState<Outcome | null>(null); // this route finished, waiting for "Next"
+  // Kept on the phone in duels, so a reload picks up where it was
+  const [guesses, setGuesses] = useKept<string[]>('guesses', []);
+  const [done, setDone] = useKept<Outcome[]>('done', []);
+  const [over, setOver] = useKept<Outcome | null>('over', null); // this route finished, waiting for "Next"
+  const [pi, setPi] = useState(Math.min(done.length, spec.puzzles.length - 1));
   const [input, setInput] = useState('');
   const [msg, setMsg] = useState<{ text: string; kind: 'ok' | 'bad' | 'info' } | null>(null);
   const [result, setResult] = useState<RoundResult | null>(null);

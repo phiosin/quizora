@@ -1,5 +1,6 @@
 import { Icon } from '../components/Icon';
 import { useMemo, useRef, useState } from 'react';
+import { useKept } from '../lib/resume';
 import { shownItems } from '../lib/generate';
 import { nameOf, t, tn } from '../lib/i18n';
 import { sfx } from '../lib/sound';
@@ -22,8 +23,9 @@ export function mapTypeScore(correct: number, errors: number, left: number, all:
 /** Highlighted items in red; type their names. */
 export default function MapTypeRound({ spec, map, onEnd, onContinue }: Props) {
   const targets = useMemo(() => map.items.filter((i) => spec.items.includes(i.id)), [map, spec]);
-  const [found, setFound] = useState<string[]>([]);
-  const [errors, setErrors] = useState(0);
+  // Kept on the phone in duels, so a reload picks up where it was
+  const [found, setFound] = useKept<string[]>('found', []);
+  const [errors, setErrors] = useKept('errors', 0);
   const [input, setInput] = useState('');
   const [msg, setMsg] = useState<{ text: string; kind: 'ok' | 'bad' | 'info' } | null>(null);
   const [result, setResult] = useState<RoundResult | null>(null);

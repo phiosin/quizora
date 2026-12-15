@@ -8,13 +8,15 @@ import RoundPlayer from '../rounds/RoundPlayer';
 import { useGame } from './Match';
 import { matchStatus } from './matchStatus';
 import { t } from '../lib/i18n';
+import { clearResume, hasResume } from '../lib/resume';
 
 export default function Play({ code, round }: { code: string; round: number }) {
   const { g } = useGame(code);
   const me = getProfile();
   const local = useRef<Results | null>(null);
   // Keep the round we started with, so later updates can never pull it away mid-round
-  const fixed = useRef<{ spec: RoundSpec; count: number; role: 'host' | 'guest' } | null>(null);
+  const fixed = useRef<{ spec: RoundSpec; count: number; role: 'host' | 'guest'; resume: boolean } | null>(null);
+  const key = `${code}:${round}`;
   const back = () => go(`/m/${code}`);
 
   if (!fixed.current) {
@@ -26,18 +28,21 @@ export default function Play({ code, round }: { code: string; round: number }) {
       return null;
     }
     const existing = st.mine[round];
-    if (existing) {
-      // Already played (or left mid-round): no replays
+    // Left mid-round (reload, app closed): pick it up again if this phone kept the progress
+    const resume = existing?.status === 'started' && hasResume(key);
+    if (existing && !resume) {
+      // Already played: no replays
       back();
       return null;
     }
     local.current = { ...st.mine };
-    fixed.current = { spec, count: g.rounds!.length, role: st.role };
+    fixed.current = { spec, count: g.rounds!.length, role: st.role, resume };
   }
-  const { spec, count, role } = fixed.current;
+  const { spec, count, role, resume } = fixed.current;
 
   const save = (r: RoundResult) => {
     local.current = { ...local.current!, [round]: r };
+    if (r.status === 'done') clearResume(key);
     backend.saveResults(code, role, local.current).catch((e) => alert(t('Could not save your score: {error}', { error: e.message })));
   };
 
@@ -57,6 +62,8 @@ export default function Play({ code, round }: { code: string; round: number }) {
         back();
       }}
       onBack={back}
+      resumeKey={key}
+      resume={resume}
     />
   );
 }
