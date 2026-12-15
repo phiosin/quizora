@@ -2579,3 +2579,76 @@ input:focus {
   .gameover-confetti { display: none; }
   .gameover-again { animation: none; }
 }
+
+/* High score list (from the finish screen) */
+.hs-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(10, 8, 24, 0.7);
+  animation: finish-in 0.2s ease-out;
+}
+.hs-card {
+  width: 100%;
+  max-width: 480px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 20px 16px 24px;
+  border-radius: 22px 22px 0 0;
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  text-align: center;
+  animation: hs-up 0.35s cubic-bezier(0.2, 1.2, 0.4, 1);
+}
+@keyframes hs-up {
+  from { transform: translateY(60%); }
+}
+.hs-card h2 {
+  margin: 0 0 4px;
+}
+.hs-list {
+  display: grid;
+  gap: 6px;
+  margin: 14px 0 18px;
+  text-align: left;
+}
+.hs-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: var(--card);
+}
+.hs-row.mine {
+  background: color-mix(in srgb, var(--teal) 10%, var(--card));
+}
+.hs-row.current {
+  background: color-mix(in srgb, var(--yellow) 22%, var(--card));
+  outline: 2px solid var(--yellow);
+}
+.hs-place {
+  width: 30px;
+  text-align: center;
+  font-weight: 800;
+}
+.hs-name {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.hs-name small {
+  color: var(--muted);
+}
+.hs-score {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.hs-gap {
+  text-align: center;
+  color: var(--muted);
+}

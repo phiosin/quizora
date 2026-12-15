@@ -223,6 +223,13 @@ export const de: Record<string, string> = {
   "Duel": "Duell",
   "I just scored {n} points in the Arcade ({level}). Can you beat that?": "Ich habe gerade {n} Punkte im Arcade ({level}) geholt. Schaffst du mehr?",
   "I found this great trivia game: Quizora! Maps, timelines, music and duels with friends. Free, no ads. Play it yourself:": "Ich hab ein super Quizspiel gefunden: Quizora! Karten, Zeitstrahlen, Musik und Duelle mit Freunden. Kostenlos, ohne Werbung. Spiel selbst:",
+  "🏆 View the high score list": "🏆 Bestenliste ansehen",
+  "{level} Arcade high scores": "Arcade-Bestenliste: {level}",
+  "Place {rank} of {n} games at this level": "Platz {rank} von {n} Spielen auf diesem Level",
+  "solo": "solo",
+  "duel": "Duell",
+  "this game": "dieses Spiel",
+  "Close": "Schließen",
 };
 
 export const es: Record<string, string> = {
@@ -449,4 +456,11 @@ export const es: Record<string, string> = {
   "Duel": "Duelo",
   "I just scored {n} points in the Arcade ({level}). Can you beat that?": "Acabo de hacer {n} puntos en el Arcade ({level}). ¿Puedes superarlo?",
   "I found this great trivia game: Quizora! Maps, timelines, music and duels with friends. Free, no ads. Play it yourself:": "¡He encontrado un juego de preguntas genial: Quizora! Mapas, cronologías, música y duelos con amigos. Gratis y sin anuncios. Pruébalo tú:",
+  "🏆 View the high score list": "🏆 Ver la clasificación",
+  "{level} Arcade high scores": "Clasificación Arcade: {level}",
+  "Place {rank} of {n} games at this level": "Puesto {rank} de {n} partidas en este nivel",
+  "solo": "solo",
+  "duel": "duelo",
+  "this game": "esta partida",
+  "Close": "Cerrar",
 };

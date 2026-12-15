@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { APP_URL, arcadeRank, headlineOf, inviteText, ratingOf } from '../lib/finish';
+import { APP_URL, arcadeBoard, headlineOf, inviteText, ratingOf, type BoardEntry } from '../lib/finish';
 import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
 import type { Level, RoundResult } from '../lib/types';
@@ -23,6 +23,8 @@ interface Props {
   levelName?: string;
   /** The score is already stored where the high score list reads it. */
   counted?: boolean;
+  /** A solo game (not a duel), for the high score list. */
+  solo?: boolean;
   newBest?: boolean;
   againLabel: string;
   onAgain: () => void;
@@ -32,10 +34,12 @@ interface Props {
 const STEP_MS = 750;
 
 /** The end of a game: rounds one by one with a verdict, the total, the high score place, play again and share. */
-export default function FinishScreen({ title, rows, total, opponent, rankLevel, levelName, counted, newBest, againLabel, onAgain, onClose }: Props) {
+export default function FinishScreen({ title, rows, total, opponent, rankLevel, levelName, counted, solo, newBest, againLabel, onAgain, onClose }: Props) {
   const [shown, setShown] = useState(0); // rows revealed so far; rows.length + 1 = total shown too
   const [count, setCount] = useState(0);
-  const [rank, setRank] = useState<{ rank: number; of: number } | null>(null);
+  const [board, setBoard] = useState<{ list: BoardEntry[]; rank: number } | null>(null);
+  const [showBoard, setShowBoard] = useState(false);
+  const rank = board && { rank: board.rank, of: board.list.length };
   const [copied, setCopied] = useState(false);
   const done = shown > rows.length;
   const raf = useRef(0);
@@ -67,11 +71,11 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
   useEffect(() => {
     if (rankLevel === undefined) return;
     let alive = true;
-    arcadeRank(rankLevel, total, !!counted).then((r) => alive && setRank(r));
+    arcadeBoard(rankLevel, total, !!counted, !!solo).then((b) => alive && setBoard(b));
     return () => {
       alive = false;
     };
-  }, [rankLevel, total, counted]);
+  }, [rankLevel, total, counted, solo]);
 
   const skip = () => {
     if (!done) setShown(rows.length + 1);
@@ -165,6 +169,11 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
             <button className="btn primary wide big gameover-again" onClick={onAgain}>
               {againLabel}
             </button>
+            {board && (
+              <button className="btn wide" onClick={() => setShowBoard(true)}>
+                {t('🏆 View the high score list')}
+              </button>
+            )}
             <div className="gameover-share">
               <div className="gameover-share-title">{t('📣 Enjoying Quizora? Tell your friends!')}</div>
               {'share' in navigator && (
@@ -190,6 +199,59 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
           </div>
         )}
         {!done && <div className="muted small gameover-skip">{t('Tap to skip')}</div>}
+      </div>
+      {showBoard && board && <HighScores title={t('{level} Arcade high scores', { level: levelName ?? '' })} board={board} onClose={() => setShowBoard(false)} />}
+    </div>
+  );
+}
+
+const TOP = 20;
+
+/** The whole list of a level, best first; this game is highlighted (and shown even outside the top). */
+function HighScores({ title, board, onClose }: { title: string; board: { list: BoardEntry[]; rank: number }; onClose: () => void }) {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    ref.current?.querySelector('.hs-row.current')?.scrollIntoView({ block: 'center' });
+  }, []);
+  const medal = (i: number) => ['🥇', '🥈', '🥉'][i] ?? String(i + 1);
+  const row = (e: BoardEntry, i: number) => (
+    <div key={i} className={`hs-row ${e.current ? 'current' : ''} ${e.mine ? 'mine' : ''}`}>
+      <span className="hs-place">{medal(i)}</span>
+      <span className="hs-name">
+        {e.name || t('You')}
+        <small>
+          {e.solo ? t('solo') : t('duel')}
+          {e.when ? ` · ${new Date(e.when).toLocaleDateString()}` : ''}
+          {e.current ? ` · ${t('this game')}` : ''}
+        </small>
+      </span>
+      <strong className="hs-score">{e.score}</strong>
+    </div>
+  );
+  const inTop = board.rank <= TOP;
+  return (
+    <div
+      className="hs-sheet"
+      onClick={(e) => {
+        e.stopPropagation();
+        onClose();
+      }}
+    >
+      <div className="hs-card" ref={ref} onClick={(e) => e.stopPropagation()}>
+        <h2>{title}</h2>
+        <p className="muted small">{t('Place {rank} of {n} games at this level', { rank: board.rank, n: board.list.length })}</p>
+        <div className="hs-list">
+          {board.list.slice(0, TOP).map(row)}
+          {!inTop && (
+            <>
+              <div className="hs-gap">⋯</div>
+              {row(board.list[board.rank - 1], board.rank - 1)}
+            </>
+          )}
+        </div>
+        <button className="btn primary wide" onClick={onClose}>
+          {t('Close')}
+        </button>
       </div>
     </div>
   );

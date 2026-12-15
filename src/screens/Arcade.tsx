@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ARCADE_ROUNDS, bestScores, buildArcade, loadRun, recordScore, saveRun, TRIVIA_CATS, type SoloRun } from '../lib/arcade';
 import { catById, LEVEL_ICONS, LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { t } from '../lib/i18n';
@@ -175,9 +175,11 @@ export default function Arcade() {
       return { ...cur, results };
     });
 
-  // Finished: save the score once
+  // Finished: save the score once (the ref also guards against the effect running twice)
+  const recordedAt = useRef(0);
   useEffect(() => {
-    if (!run || run.recorded || !run.results.every((x) => x?.status === 'done')) return;
+    if (!run || run.recorded || recordedAt.current === run.startedAt || !run.results.every((x) => x?.status === 'done')) return;
+    recordedAt.current = run.startedAt;
     const total = run.results.reduce((s, x) => s + (x?.score ?? 0), 0);
     setNewBest(recordScore(run.level, total));
     addSoloScore(run.level, total);
@@ -223,6 +225,7 @@ export default function Arcade() {
           rankLevel={run.level}
           levelName={LEVEL_NAMES[run.level]}
           counted
+          solo
           newBest={newBest}
           againLabel={t('🔁 Play again')}
           onAgain={again}

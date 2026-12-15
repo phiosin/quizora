@@ -2,6 +2,7 @@ import { backend } from './backend';
 import { t } from './i18n';
 import type { GameRow, Level, RoundResult } from './types';
 import { doneCount, total } from '../screens/matchStatus';
+import { getProfile } from './profile';
 
 /** How well a round went: 0 = could do better … 3 = perfect. */
 export function tierOf(r: RoundResult | null | undefined): 0 | 1 | 2 | 3 {
@@ -50,28 +51,54 @@ export function addSoloScore(level: Level, score: number) {
   }
 }
 
+export interface BoardEntry {
+  score: number;
+  name: string;
+  /** ms timestamp, when known */
+  when?: number;
+  solo?: boolean;
+  mine?: boolean;
+  /** The game that just ended. */
+  current?: boolean;
+}
+
 /** Every finished arcade score at this level from online duels (all players). */
-function duelScores(games: GameRow[], level: Level): number[] {
-  const out: number[] = [];
+function duelEntries(games: GameRow[], level: Level, me: string): BoardEntry[] {
+  const out: BoardEntry[] = [];
   for (const g of games) {
     if (g.settings.mode !== 'arcade' || g.settings.difficulty.kind !== 'fixed' || g.settings.difficulty.level !== level) continue;
     const n = g.rounds?.length ?? 0;
     if (!n) continue;
-    for (const r of [g.host_results, g.guest_results]) if (doneCount(r) >= n) out.push(total(r));
+    const when = g.created_at ? Date.parse(g.created_at) : undefined;
+    const sides: [GameRow['host_results'], string, string | null][] = [
+      [g.host_results, g.host_name, g.host_id],
+      [g.guest_results, g.guest_name ?? '?', g.guest_id],
+    ];
+    for (const [r, name, id] of sides) if (doneCount(r) >= n) out.push({ score: total(r), name, when, mine: id === me });
   }
   return out;
 }
 
 /**
- * Where a score lands on the arcade high score list of its level: everyone's duel scores
- * plus your own solo games. `counted` = the score is already in the list (so it isn't added twice).
+ * The arcade high score list of a level: everyone's duel scores plus your own solo games, best first,
+ * with the game that just ended marked (`counted` = it is already among the stored scores).
  */
-export async function arcadeRank(level: Level, score: number, counted: boolean): Promise<{ rank: number; of: number } | null> {
-  const games = await backend.allGames().catch(() => null);
-  if (!games) return null;
-  const list = [...duelScores(games, level), ...(soloHistory()[level] ?? [])];
-  const rank = 1 + list.filter((s) => s > score).length;
-  return { rank, of: Math.max(rank, counted ? list.length : list.length + 1) };
+export async function arcadeBoard(level: Level, score: number, counted: boolean, solo: boolean): Promise<{ list: BoardEntry[]; rank: number }> {
+  const me = getProfile();
+  const games = await backend.allGames().catch(() => [] as GameRow[]);
+  const list: BoardEntry[] = [
+    ...duelEntries(games, level, me.id),
+    ...(soloHistory()[level] ?? []).map((score) => ({ score, name: me.name, solo: true, mine: true })),
+  ];
+  // Mark this game: take its stored copy out (if any), then put it back marked
+  if (counted) {
+    const k = list.findIndex((e) => e.mine && e.score === score && !!e.solo === solo);
+    if (k >= 0) list.splice(k, 1);
+  }
+  list.push({ score, name: me.name, solo, mine: true, current: true, when: Date.now() });
+  // Ties: the older score stays ahead
+  list.sort((a, b) => b.score - a.score || (a.current ? 1 : b.current ? -1 : (a.when ?? 0) - (b.when ?? 0)));
+  return { list, rank: list.findIndex((e) => e.current) + 1 };
 }
 
 // ---------- Sharing ----------
