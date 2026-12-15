@@ -14,6 +14,8 @@ import ChronoRound, { CHRONO_POINTS } from './ChronoRound';
 import MapLocateRound from './MapLocateRound';
 import MapTypeRound from './MapTypeRound';
 import PathRound, { PATH_MAX } from './PathRound';
+import YearRound from './YearRound';
+import FirstRound from './FirstRound';
 
 interface Props {
   spec: RoundSpec;
@@ -25,6 +27,8 @@ interface Props {
 }
 
 const HOW: Record<RoundSpec['type'], string> = {
+  year: t('An event appears. Slide to the year you think it happened and lock it in. Spot on scores 100, close still scores well.'),
+  first: t('Two events: tap the one that happened first. Faster answers score more.'),
   'map-type': t('Some places are highlighted in red. Type their names in English, German or Spanish: typos are mostly forgiven. Wrong guesses cost points; finishing early earns a time bonus.'),
   'map-locate': t('A name appears. Tap it on the map (pinch or use +/− to zoom). Three tries per place: the first try scores most.'),
   choice: t('Pick the right answer. Faster answers score more.'),
@@ -37,11 +41,17 @@ const HOW: Record<RoundSpec['type'], string> = {
 function headline(spec: RoundSpec, map: MapData | null) {
   const line = map?.kind === 'line';
   switch (spec.type) {
+    case 'year':
+      return tn(spec.events.length, 'Guess the year of {n} event', 'Guess the year of {n} events');
+    case 'first':
+      return tn(spec.pairs.length, '{n} pair', '{n} pairs');
     case 'music':
       return tn(spec.questions.length, '{n} clip', '{n} clips');
     case 'cascade':
       return t('Name 1, then 2, … up to {n}', { n: spec.steps[spec.steps.length - 1]?.n ?? 6 });
     case 'choice':
+      if (spec.mode === 'sudden') return t('One wrong answer and it’s over');
+      if (spec.mode === 'blitz') return t('{n} seconds, as many as you can', { n: spec.blitzTime ?? 60 });
       return tn(spec.questions.length, '{n} question', '{n} questions');
     case 'chrono':
       return tn(spec.events.length - 1, 'Put {n} event in order', 'Put {n} events in order');
@@ -71,13 +81,13 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
   useEffect(() => {
     const fail = (e: Error) => setErr(String(e.message ?? e));
     if (spec.type === 'choice') localizeChoice(spec.questions).then((questions) => setChoice({ ...spec, questions }), fail);
-    else if (spec.type === 'chrono') loadChrono().then(setEvents, fail);
+    else if (spec.type === 'chrono' || spec.type === 'year' || spec.type === 'first') loadChrono().then(setEvents, fail);
     else if (spec.type === 'music') loadMusic().then((all) => setClips(new Map(all.map((c) => [c.id, c]))), fail);
     else if (spec.type === 'cascade') loadCascade().then((all) => setSets(new Map(all.map((s) => [s.id, s]))), fail);
     else loadMap(spec.map).then(setMap, fail);
   }, [spec]);
 
-  const ready = spec.type === 'choice' ? !!choice : spec.type === 'chrono' ? !!events : spec.type === 'cascade' ? !!sets : spec.type === 'music' ? !!clips : !!map;
+  const ready = spec.type === 'choice' ? !!choice : spec.type === 'chrono' || spec.type === 'year' || spec.type === 'first' ? !!events : spec.type === 'cascade' ? !!sets : spec.type === 'music' ? !!clips : !!map;
 
   if (!started) {
     return (
@@ -96,14 +106,18 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
           <p className="how">
             <strong>{headline(spec, map)}</strong>
             <br />
-            {HOW[spec.type]}
+            {spec.type === 'choice' && spec.mode === 'sudden'
+              ? t('Questions from every theme keep coming, a little harder as you go. Every right answer in a row is worth more. The first wrong answer (or running out of time) ends the round.')
+              : spec.type === 'choice' && spec.mode === 'blitz'
+                ? t('One clock for the whole round. Answer as many questions as you can: 100 points per right answer, wrong ones only cost time.')
+                : HOW[spec.type]}
             {spec.type === 'chrono' && (
               <>
                 <br />
                 {t('{n} seconds per card', { n: spec.perCard })}
               </>
             )}
-            {spec.type !== 'choice' && spec.type !== 'chrono' && spec.type !== 'cascade' && spec.type !== 'music' && (
+            {(spec.type === 'map-type' || spec.type === 'map-locate' || spec.type === 'path') && (
               <>
                 <br />
                 {t('Time limit: {n} min', { n: Math.round((spec.timeLimit / 60) * 10) / 10 })}
@@ -119,7 +133,8 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
               sfx.start();
               onStart?.();
               if (spec.type === 'choice') markSeen('trivia', spec.questions.flatMap((q) => (q.t ? [q.t] : [])));
-              if (spec.type === 'chrono') markSeen('chrono', spec.events);
+              if (spec.type === 'chrono' || spec.type === 'year') markSeen('chrono', spec.events);
+              if (spec.type === 'first') markSeen('chrono', spec.pairs.flat());
               if (spec.type === 'music') markSeen('music', spec.questions.map((q) => q.clip));
               if (spec.type === 'cascade') markSeen('cascade', spec.steps.map((s) => s.set));
               setStarted(true);
@@ -133,6 +148,8 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
     );
   }
 
+  if (spec.type === 'year') return <YearRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
+  if (spec.type === 'first') return <FirstRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'music') return <MusicRound spec={spec} clips={clips!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'cascade') return <CascadeRound spec={spec} sets={sets!} onEnd={onEnd} onContinue={onContinue} />;
   if (spec.type === 'choice') return <ChoiceRound spec={choice!} onEnd={onEnd} onContinue={onContinue} />;

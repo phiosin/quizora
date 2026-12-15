@@ -452,6 +452,84 @@ export const cascadeMixRound = (vetoed: string[], level: Level) =>
     level,
   );
 
+// ---------------- Year guess & Which came first (timeline events) ----------------
+const YEAR_COUNT = [0, 5, 6, 6, 7, 7, 8];
+const YEAR_TIME = [0, 25, 25, 22, 20, 18, 16];
+/** Years off that still count as right, for a recent event (older events get more slack). */
+const YEAR_TOL = [0, 30, 20, 12, 8, 5, 3];
+const FIRST_COUNT = [0, 8, 10, 10, 12, 12, 14];
+const FIRST_TIME = [0, 12, 11, 10, 9, 8, 7];
+/** Least years between the two events of a pair (closer = harder). */
+const FIRST_GAP = [0, 80, 40, 20, 10, 4, 1];
+
+/** Timeline events for a level: well-known ones first, any set (or one theme's set). */
+async function eventPool(level: Level, set?: string): Promise<ChronoEvent[]> {
+  const all = (await loadChrono()).filter((e) => !set || e.set === set);
+  const tier = CHRONO_TIER[level];
+  const pool = all.filter((e) => e.tier <= tier);
+  return pool.length >= 30 ? pool : all;
+}
+
+export async function yearRound(level: Level, set?: string): Promise<RoundSpec> {
+  const pool = await eventPool(level, set);
+  const events = pickFresh(pool, YEAR_COUNT[level], (e) => e.id, 'chrono');
+  const now = new Date().getFullYear();
+  const tol = events.map((e) => Math.round(YEAR_TOL[level] * (1 + Math.max(0, now - e.year) / 400)));
+  // The slider spans about 10× the tolerance, with the answer somewhere in its middle part
+  const ranges = events.map((e, k): [number, number] => {
+    const width = Math.max(40, tol[k] * 10);
+    let lo = Math.round(e.year - width * (0.15 + Math.random() * 0.7));
+    let hi = lo + width;
+    if (hi > now) [lo, hi] = [now - width, now];
+    return [lo, hi];
+  });
+  return { type: 'year', category: 'year', level, events: events.map((e) => e.id), ranges, tol, perEvent: YEAR_TIME[level] };
+}
+
+export async function firstRound(level: Level, set?: string): Promise<RoundSpec> {
+  const pool = shuffle(await eventPool(level, set));
+  const used = new Set<string>();
+  const pairs: [string, string][] = [];
+  for (const a of pool) {
+    if (pairs.length >= FIRST_COUNT[level]) break;
+    if (used.has(a.id)) continue;
+    // A partner not too far away in time at high levels, never closer than the level's gap
+    const maxGap = FIRST_GAP[level] * 25;
+    const b = pool.find((x) => !used.has(x.id) && x.id !== a.id && Math.abs(x.year - a.year) >= FIRST_GAP[level] && Math.abs(x.year - a.year) <= maxGap);
+    if (!b) continue;
+    used.add(a.id).add(b.id);
+    pairs.push(Math.random() < 0.5 ? [a.id, b.id] : [b.id, a.id]);
+  }
+  return { type: 'first', category: 'first', level, pairs, perPair: FIRST_TIME[level] };
+}
+
+// ---------------- Sudden death & Blitz (trivia from every theme) ----------------
+const SUDDEN_TARGET = [0, 8, 10, 12, 14, 16, 18];
+const BLITZ_TARGET = [0, 8, 9, 10, 11, 12, 13];
+const BLITZ_TIME = 60;
+
+/** Lots of questions from every theme (blocks of one theme are not needed here). */
+async function manyQuestions(level: Level, n: number): Promise<ChoiceQuestion[]> {
+  const out: ChoiceQuestion[] = [];
+  const seen = new Set<string>();
+  for (let k = 0; k < 6 && out.length < n; k++) {
+    const r = await triviaMixRound([], Math.min(6, level + Math.floor(k / 2)) as Level);
+    if (r.type !== 'choice') break;
+    for (const q of r.questions) if (!seen.has(q.t ?? q.text)) (seen.add(q.t ?? q.text), out.push(q));
+  }
+  return shuffle(out).slice(0, n);
+}
+
+export async function suddenRound(level: Level): Promise<RoundSpec> {
+  const questions = await manyQuestions(level, SUDDEN_TARGET[level] + 15);
+  return { type: 'choice', category: 'sudden', level, questions, perQuestion: triviaTime(level), mode: 'sudden', target: SUDDEN_TARGET[level] };
+}
+
+export async function blitzRound(level: Level): Promise<RoundSpec> {
+  const questions = await manyQuestions(level, 40);
+  return { type: 'choice', category: 'blitz', level, questions, perQuestion: 60, mode: 'blitz', blitzTime: BLITZ_TIME, target: BLITZ_TARGET[level] };
+}
+
 /** theme: an arcade theme (trivia slug), so Border Hop missions match it. */
 export async function generateRound(categoryId: string, level: Level, forceType?: MapSpec['type'], theme?: string): Promise<RoundSpec> {
   const cat = catById(categoryId);
@@ -469,6 +547,10 @@ export async function generateRound(categoryId: string, level: Level, forceType?
     const questions = await pickMusic(level);
     return { type: 'music', category: cat.id, level, questions, snippet: MUSIC_SNIPPET[level], perQuestion: MUSIC_TIME[level] };
   }
+  if (cat.kind === 'year') return yearRound(level);
+  if (cat.kind === 'first') return firstRound(level);
+  if (cat.kind === 'sudden') return suddenRound(level);
+  if (cat.kind === 'blitz') return blitzRound(level);
   if (cat.kind === 'odd') return oddRound(cat.id, cat.trivia ? [cat.trivia] : TRIVIA_THEMES.map((c) => c.trivia!), level);
   if (cat.kind === 'cascade') return cat.trivia ? cascadeRound(cat.id, [cat.trivia], level) : cascadeMixRound([], level);
   if (cat.id === 'tr-mix' || !cat.trivia) return triviaMixRound([], level);

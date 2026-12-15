@@ -1,7 +1,7 @@
 import { t } from './i18n';
 import type { DifficultySetting, Level } from './types';
 
-export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade' | 'music' | 'odd';
+export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade' | 'music' | 'odd' | 'year' | 'first' | 'sudden' | 'blitz';
 
 export interface Category {
   id: string;
@@ -78,6 +78,11 @@ export const CATEGORIES: Category[] = [
   { id: 'odd-mix', name: t('Odd One Out'), emoji: '🧩', kind: 'odd' },
   // Music (needs sound): Practice and arcades where the player said sound is OK
   { id: 'mu-mix', name: t('Music quiz'), emoji: '🎧', kind: 'music', hidden: true },
+  // Journey games (unlocked step by step)
+  { id: 'year', name: t('Year guess'), emoji: '📅', kind: 'year' },
+  { id: 'first', name: t('Which came first?'), emoji: '⏮️', kind: 'first' },
+  { id: 'sudden', name: t('Sudden Death'), emoji: '💀', kind: 'sudden' },
+  { id: 'blitz', name: t('Blitz'), emoji: '⚡', kind: 'blitz' },
 ];
 // One Cascade per trivia theme (same look)
 for (const c of CATEGORIES.filter((x) => x.kind === 'trivia' && x.trivia && !x.hidden))
@@ -101,6 +106,10 @@ export const CATEGORY_GROUPS: { kind: CategoryKind; title: string }[] = [
   { kind: 'cascade', title: t('🪜 Cascade') },
   { kind: 'odd', title: t('🧩 Odd One Out') },
   { kind: 'music', title: t('🎧 Music') },
+  { kind: 'year', title: t('📅 Year guess') },
+  { kind: 'first', title: t('⏮️ Which came first?') },
+  { kind: 'sudden', title: t('💀 Sudden Death') },
+  { kind: 'blitz', title: t('⚡ Blitz') },
 ];
 
 export const LEVELS: Level[] = [1, 2, 3, 4, 5, 6];

@@ -2652,3 +2652,133 @@ input:focus {
   text-align: center;
   color: var(--muted);
 }
+
+/* ---------- Year guess ---------- */
+.year-card {
+  margin: 10px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--line);
+  animation: pop-in 0.35s ease-out;
+}
+.year-card .ev-img {
+  aspect-ratio: 16 / 9;
+}
+.year-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px 12px;
+}
+.year-card-text small {
+  color: var(--muted);
+}
+.year-guess {
+  text-align: center;
+  font-size: 44px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  color: var(--yellow);
+  transition: color 0.2s;
+}
+.year-guess.ok { color: var(--teal); }
+.year-guess.bad { color: var(--pink); }
+.year-track {
+  position: relative;
+  margin: 4px 6px 8px;
+}
+.year-track input[type='range'] {
+  width: 100%;
+  accent-color: var(--yellow);
+  height: 34px;
+}
+.year-true {
+  position: absolute;
+  top: 2px;
+  width: 4px;
+  height: 30px;
+  margin-left: -2px;
+  border-radius: 2px;
+  background: var(--teal);
+  box-shadow: 0 0 10px var(--teal);
+  animation: pop-in 0.4s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+.year-ends {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+.year-nudge {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.year-sum {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+  text-align: left;
+}
+
+/* ---------- Which came first ---------- */
+.first-pair {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+.first-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 10px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--card);
+  border: 2px solid var(--line);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  animation: pop-in 0.35s ease-out;
+  transition: transform 0.15s, border-color 0.2s, opacity 0.2s;
+}
+.first-card:active { transform: scale(0.97); }
+.first-card .ev-img { aspect-ratio: 1; }
+.first-title {
+  padding: 8px 10px 0;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.25;
+}
+.first-year {
+  padding: 4px 10px 0;
+  font-weight: 900;
+  font-size: 20px;
+  animation: pop-in 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+.first-card.right { border-color: var(--teal); box-shadow: 0 0 18px color-mix(in srgb, var(--teal) 45%, transparent); }
+.first-card.right .first-year { color: var(--teal); }
+.first-card.wrong { border-color: var(--pink); }
+.first-card.wrong .first-year { color: var(--pink); }
+.first-card.dim { opacity: 0.7; }
+.first-vs {
+  position: absolute;
+  left: 50%;
+  top: 38%;
+  transform: translate(-50%, -50%);
+  padding: 6px 10px;
+  border-radius: 99px;
+  background: var(--purple);
+  font-weight: 900;
+  font-size: 13px;
+  pointer-events: none;
+}
+.sudden-out {
+  font-size: 18px;
+  font-weight: 800;
+  animation: shake 0.4s;
+}

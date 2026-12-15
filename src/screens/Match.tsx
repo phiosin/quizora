@@ -26,6 +26,8 @@ const TYPE_LABEL: Record<string, string> = {
   path: t('route'),
   cascade: t('cascade'),
   music: t('music'),
+  year: t('year guess'),
+  first: t('which first'),
 };
 
 /** Seconds each player gets to pick a category. */

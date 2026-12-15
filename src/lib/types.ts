@@ -37,6 +37,24 @@ export interface MusicQuestion {
 
 export type RoundSpec =
   | {
+      /** Guess the year of each event on a slider. ranges[i] = slider [min, max]; tol[i] = years that still count as right. */
+      type: 'year';
+      category: string;
+      level: Level;
+      events: string[];
+      ranges: [number, number][];
+      tol: number[];
+      perEvent: number;
+    }
+  | {
+      /** Two events: tap the one that happened first. */
+      type: 'first';
+      category: string;
+      level: Level;
+      pairs: [string, string][];
+      perPair: number;
+    }
+  | {
       /** Hear a few seconds of a song or soundtrack, pick what it is. */
       type: 'music';
       category: string;
@@ -72,6 +90,11 @@ export type RoundSpec =
       region?: string;
       questions: ChoiceQuestion[];
       perQuestion: number;
+      /** sudden: the first wrong answer ends the round. blitz: answer as many as you can in `blitzTime` seconds. */
+      mode?: 'sudden' | 'blitz';
+      blitzTime?: number;
+      /** Answers that count as a perfect round (sudden death / blitz), for the rating. */
+      target?: number;
     }
   | {
       /** Put events in chronological order. events[0] starts on the timeline. */

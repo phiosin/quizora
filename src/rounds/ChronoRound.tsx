@@ -291,7 +291,7 @@ function TimelineItem({ p, flash, open, onToggle }: { p: Placed; flash?: boolean
   );
 }
 
-function EvImage({ ev }: { ev: ChronoEvent }) {
+export function EvImage({ ev }: { ev: ChronoEvent }) {
   const [broken, setBroken] = useState(false);
   if (!ev.img || broken) return <div className="ev-img ev-img-none">📜</div>;
   return <img className="ev-img" src={ev.img} alt="" draggable={false} onError={() => setBroken(true)} />;

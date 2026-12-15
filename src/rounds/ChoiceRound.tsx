@@ -1,6 +1,6 @@
 import { sfx } from '../lib/sound';
 import { t } from '../lib/i18n';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { CATEGORIES } from '../lib/categories';
 import type { RoundResult, RoundSpec } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
@@ -67,7 +67,9 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   const [result, setResult] = useState<RoundResult | null>(null);
   const q = qs[i];
   // Mixed trivia comes in theme blocks, each introduced with a little card
-  const blocks = qs.length > 1 && !!q.th && qs.some((x) => x.th !== qs[0].th);
+  const mode = spec.mode;
+  const blocks = !mode && qs.length > 1 && !!q.th && qs.some((x) => x.th !== qs[0].th);
+  const streak = answers.length;
   const blockLen = (from: number) => {
     let n = 0;
     while (from + n < qs.length && qs[from + n].th === qs[from].th) n++;
@@ -93,7 +95,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
     const ok = choice === q.answer;
     if (ok) sfx.correct();
     else sfx.wrong();
-    const gained = ok ? 50 + Math.round((50 * leftNow) / spec.perQuestion) : 0;
+    // Sudden death: every answer in a row is worth a bit more. Blitz: flat points, speed is the volume.
+    const gained = !ok ? 0 : mode === 'sudden' ? 100 + 10 * streak : mode === 'blitz' ? 100 : 50 + Math.round((50 * leftNow) / spec.perQuestion);
     const newScore = score + gained;
     const newAnswers = [...answers, ok];
     const used = timeUsed + (spec.perQuestion - leftNow);
@@ -102,18 +105,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
     setTimeUsed(used);
     const go = () => {
       setProceed(null);
-      if (i + 1 >= qs.length) {
-        const r: RoundResult = {
-          status: 'done',
-          score: newScore,
-          correct: newAnswers.filter(Boolean).length,
-          total: qs.length,
-          errors: newAnswers.filter((a) => !a).length,
-          timeUsed: Math.round(used),
-        };
-        setResult(r);
-        sfx.finish();
-        onEnd(r);
+      if (i + 1 >= qs.length || (mode === 'sudden' && !ok) || (mode === 'blitz' && blitzOver.current)) {
+        finish(newScore, newAnswers, used);
       } else {
         if (blocks && qs[i + 1].th !== q.th) {
           let start = i;
@@ -125,11 +118,34 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         setPicked(null);
       }
     };
-    if (q.why) setProceed(() => go);
-    else setTimeout(go, ok ? 700 : 1400);
+    if (q.why && !mode) setProceed(() => go);
+    else setTimeout(go, mode === 'blitz' ? (ok ? 300 : 800) : mode === 'sudden' && !ok ? 1800 : ok ? 700 : 1400);
   };
 
-  const left = useCountdown(spec.perQuestion, picked === null && !result && !segue, () => answer(-1, 0), i);
+  const finish = (sc: number, ans: boolean[], used: number) => {
+    if (doneRef.current) return;
+    doneRef.current = true;
+    const r: RoundResult = {
+      status: 'done',
+      score: sc,
+      correct: ans.filter(Boolean).length,
+      total: spec.target ?? qs.length,
+      errors: ans.filter((a) => !a).length,
+      timeUsed: Math.round(used),
+    };
+    setResult(r);
+    sfx.finish();
+    onEnd(r);
+  };
+  const doneRef = useRef(false);
+  // Blitz: one clock for the whole round
+  const blitzOver = useRef(false);
+  const blitzLeft = useCountdown(spec.blitzTime ?? 60, mode === 'blitz' && !result, () => {
+    blitzOver.current = true;
+    if (picked === null) finish(score, answers, timeUsed);
+  });
+
+  const left = useCountdown(spec.perQuestion, mode !== 'blitz' && picked === null && !result && !segue, () => answer(-1, 0), i);
 
   if (result) {
     return (
@@ -144,7 +160,13 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
               </span>
             ))}
           </div>
-          <p>{t('{correct} of {total} right', { correct: result.correct, total: result.total })}</p>
+          <p>
+            {mode === 'sudden'
+              ? t('💀 A streak of {n} right answers', { n: result.correct })
+              : mode === 'blitz'
+                ? t('⚡ {n} right answers in {s} seconds', { n: result.correct, s: spec.blitzTime ?? 60 })
+                : t('{correct} of {total} right', { correct: result.correct, total: result.total })}
+          </p>
           <button className="btn primary wide" onClick={onContinue}>
             {t('Continue')}
           </button>
@@ -162,12 +184,22 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
             {theme.emoji} {theme.name}
           </span>
         )}
-        <span className="pill">{t('Question {n}/{total}', { n: i + 1, total: qs.length })}</span>
+        {mode === 'blitz' ? (
+          <span className={`timer ${blitzLeft < 10 ? 'low' : ''}`}>⚡ {Math.ceil(blitzLeft)}s</span>
+        ) : mode === 'sudden' ? (
+          <span className="pill">{t('💀 Streak {n}', { n: answers.filter(Boolean).length })}</span>
+        ) : (
+          <span className="pill">{t('Question {n}/{total}', { n: i + 1, total: qs.length })}</span>
+        )}
         <span className="pill">{t('{n} pts', { n: score })}</span>
       </div>
       <div className="qbar">
-        <div className="qbar-fill" style={{ width: `${(left / spec.perQuestion) * 100}%` }} />
+        <div
+          className="qbar-fill"
+          style={{ width: `${((mode === 'blitz' ? blitzLeft / (spec.blitzTime ?? 60) : left / spec.perQuestion) * 100)}%` }}
+        />
       </div>
+      {mode === 'sudden' && picked !== null && picked !== q.answer && <div className="feedback bad center sudden-out">{t('💀 Out! One wrong answer ends it.')}</div>}
       <div className="question">{q.text}</div>
       <div className="options">
         {q.options.map((o, k) => {
