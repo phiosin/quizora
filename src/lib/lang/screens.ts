@@ -1,5 +1,12 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "That was your last heart: run over. You reached {level}.": "Das war dein letztes Herz: Lauf vorbei. Du bist bis {level} gekommen.",
+  "Your unlocked games stay. The next run starts at Bronze with 3 hearts.": "Deine freigeschalteten Spiele bleiben. Der nächste Lauf startet bei Bronze mit 3 Herzen.",
+  "You lost a heart. The boss rolls its form again, and gets a little weaker.": "Du hast ein Herz verloren. Der Boss würfelt seine Form neu und wird etwas schwächer.",
+  "▶ Start a new run": "▶ Neuen Lauf starten",
+  "{n} of {max} hearts left": "{n} von {max} Herzen übrig",
+  "Run {n}": "Lauf {n}",
+  "Last run: you reached {level}. Unlocked games stay with you.": "Letzter Lauf: bis {level}. Freigeschaltete Spiele bleiben dir.",
   // Match: round types
   'name it': 'benennen',
   'find it': 'finden',
@@ -233,6 +240,13 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "That was your last heart: run over. You reached {level}.": "Era tu último corazón: partida terminada. Llegaste hasta {level}.",
+  "Your unlocked games stay. The next run starts at Bronze with 3 hearts.": "Tus juegos desbloqueados se quedan. La próxima partida empieza en Bronce con 3 corazones.",
+  "You lost a heart. The boss rolls its form again, and gets a little weaker.": "Has perdido un corazón. El jefe vuelve a tirar su forma y se debilita un poco.",
+  "▶ Start a new run": "▶ Empezar una nueva partida",
+  "{n} of {max} hearts left": "Quedan {n} de {max} corazones",
+  "Run {n}": "Partida {n}",
+  "Last run: you reached {level}. Unlocked games stay with you.": "Última partida: llegaste hasta {level}. Los juegos desbloqueados se quedan.",
   // Match: round types
   'name it': 'nómbralo',
   'find it': 'encuéntralo',

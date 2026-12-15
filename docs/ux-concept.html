@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Quizora · look and feel concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Nunito:wght@500;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#16122b; --night:#14112a; --gold:#e8b75a; --cream:#f3e7cf; --paper:#efe2c4; --teal:#2de2c1; --pink:#ff4f8b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Nunito, system-ui, sans-serif; background:#0d0b1c; color:#eee; }
+  h1 { font-family: Fraunces, serif; font-weight:800; margin:28px 24px 4px; }
+  h2 { font-family: Fraunces, serif; font-weight:500; margin:32px 24px 8px; color: var(--gold); }
+  p.lead { margin:0 24px 8px; color:#b9b3d8; max-width: 860px; line-height:1.5; }
+  .row { display:flex; gap:28px; flex-wrap:wrap; padding: 10px 24px 24px; align-items:flex-start; }
+  .phone { width: 300px; height: 620px; border-radius: 36px; overflow:hidden; position:relative; border: 8px solid #000; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+  .cap { width:300px; font-size: 13px; color:#b9b3d8; margin-top:8px; line-height:1.4; }
+  .cap b { color:#fff; }
+
+  /* drifting background doodles (one SVG tile, animated with transform only = cheap on phones) */
+  .bg { position:absolute; inset:-50%; background-size: 360px 360px; animation: drift 90s linear infinite; opacity:.14; }
+  @keyframes drift { to { transform: translate(360px, 180px); } }
+  .twinkle i { position:absolute; width:3px; height:3px; border-radius:50%; background: var(--gold); animation: tw 3s ease-in-out infinite; }
+  @keyframes tw { 50% { opacity:.15; transform: scale(.5);} }
+
+  /* B: night cabinet */
+  .b { background: radial-gradient(circle at 50% 0%, #2e2560, var(--night) 65%); }
+  .b .bg { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' fill='none' stroke='%23e8b75a' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='60' cy='60' r='26'/%3E%3Cpath d='M60 26v68M26 60h68M42 42l36 36M78 42 42 78'/%3E%3Cpath d='M200 40c20 10 40 10 60 0s40-10 60 0'/%3E%3Cpath d='M190 70c20 10 40 10 60 0s40-10 60 0'/%3E%3Ccircle cx='250' cy='200' r='3'/%3E%3Ccircle cx='280' cy='230' r='3'/%3E%3Ccircle cx='310' cy='215' r='3'/%3E%3Ccircle cx='330' cy='250' r='3'/%3E%3Cpath d='M250 200l30 30 30-15 20 35'/%3E%3Cpath d='M70 220q30-40 60 0t60 0'/%3E%3Cpath d='M60 300h40l10-30 10 30h40'/%3E%3Cpath d='M300 320a24 24 0 1 1 0-1'/%3E%3Cpath d='M150 140l14 28 30 4-22 20 6 30-28-15-28 15 6-30-22-20 30-4z'/%3E%3C/svg%3E"); }
+  .b .head { padding: 54px 22px 0; text-align:center; }
+  .logo { font-family: Fraunces, serif; font-weight: 800; font-size: 40px; letter-spacing: .5px; }
+  .logo span { color: var(--gold); }
+  .tag { font-family: Caveat, cursive; font-size: 22px; color: var(--gold); margin-top: -4px; }
+  .trail { position:relative; margin: 18px 18px 0; height: 210px; }
+  .trail svg { position:absolute; inset:0; }
+  .node { position:absolute; width:46px; height:46px; border-radius:50%; display:grid; place-items:center; font-size:22px; background:#231e44; border:2px solid #4a4180; }
+  .node.on { border-color: var(--gold); box-shadow: 0 0 0 6px rgba(232,183,90,.15), 0 0 24px rgba(232,183,90,.5); animation: pulse 2s ease-in-out infinite; }
+  .node.lock { filter: grayscale(1); opacity:.5; }
+  .node.boss { background:#2b1630; border-color:#7a2a5a; }
+  @keyframes pulse { 50% { transform: scale(1.08);} }
+  .stars { margin: 6px 22px 0; font-size: 13px; color:#d9d2ff; }
+  .bar { height:8px; border-radius:99px; background:#2c2654; margin-top:6px; overflow:hidden; }
+  .bar div { height:100%; width:62%; background: linear-gradient(90deg, var(--gold), #ffd23f); }
+  .cta { margin: 18px 22px 0; padding: 16px; border-radius: 18px; text-align:center; font-weight:800; font-size: 18px; background: var(--pink); color:#fff; box-shadow: 0 6px 0 #b8325f; }
+  .daily { margin: 14px 22px 0; padding: 12px 14px; border-radius: 16px; background: rgba(243,231,207,.08); border: 1px dashed rgba(232,183,90,.5); display:flex; gap:10px; align-items:center; font-size: 14px; }
+  .daily b { color: var(--gold); }
+  .avatar { position:absolute; top: 16px; right: 16px; width: 40px; height:40px; border-radius:50%; background: #3a2f6e; display:grid; place-items:center; font-size:20px; border: 2px solid var(--gold); }
+
+  /* A: explorer's journal */
+  .a { background: var(--paper); color: #3a2a18; }
+  .a .bg { opacity: .22; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' fill='none' stroke='%237a5a30' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M20 80c40-30 80 30 120 0s80 30 120 0 60 20 90 0'/%3E%3Cpath d='M20 110c40-30 80 30 120 0s80 30 120 0 60 20 90 0' stroke-dasharray='4 6'/%3E%3Cpath d='M60 200l20-40 20 40M70 180h20'/%3E%3Cpath d='M220 170c-20 40 20 60 0 100'/%3E%3Cpath d='M240 160c10 20 30 20 40 0M245 175c10 20 30 20 40 0'/%3E%3Ccircle cx='300' cy='290' r='30'/%3E%3Cpath d='M300 260v60M270 290h60'/%3E%3Cpath d='M40 300c20-20 50-20 70 0' /%3E%3Cpath d='M130 260l10 10 20-25'/%3E%3C/svg%3E"); }
+  .a .head { padding: 54px 22px 0; text-align:center; }
+  .a .logo span { color: #b5452b; }
+  .a .tag { color: #7a5a30; }
+  .card-a { margin: 16px 18px 0; padding: 14px; border-radius: 6px; background: #f8efdc; border: 1.5px solid #3a2a18; box-shadow: 3px 3px 0 #3a2a18; transform: rotate(-.6deg); }
+  .card-a h4 { font-family: Fraunces, serif; margin: 0 0 6px; }
+  .stamp { display:inline-grid; place-items:center; width:54px; height:54px; border-radius:50%; border:2.5px solid #b5452b; color:#b5452b; font-weight:800; font-size:11px; transform: rotate(-14deg); margin: 4px 6px 0 0; text-align:center; line-height:1.1; }
+  .cta-a { margin: 16px 18px 0; padding: 15px; text-align:center; font-weight:800; font-size: 18px; background: #b5452b; color: #fff6e6; border-radius: 10px; box-shadow: 0 5px 0 #6e2716; }
+  .hand { font-family: Caveat, cursive; font-size: 20px; color:#b5452b; }
+
+  /* level backdrops */
+  .levels { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; padding: 0 24px 30px; max-width: 1100px; }
+  .lv { height: 170px; border-radius: 16px; position:relative; overflow:hidden; padding: 10px 12px; display:flex; flex-direction:column; justify-content:flex-end; font-size: 13px; }
+  .lv b { font-family: Fraunces, serif; font-size: 16px; }
+  .lv .bg { opacity:.25; background-size: 200px 200px; }
+  .l1 { background: linear-gradient(#3b2a1c, #1d140d); }
+  .l2 { background: linear-gradient(#123a4a, #0a1d26); }
+  .l3 { background: linear-gradient(#5a3d12, #2a1b06); }
+  .l4 { background: linear-gradient(#123d22, #07190d); }
+  .l5 { background: linear-gradient(#1d3557, #0b1426); }
+  .l6 { background: linear-gradient(#2b1450, #0d0620); }
+  .motion { padding: 0 24px 40px; max-width: 900px; color:#cfc9ee; line-height:1.6; }
+  .motion code { color: var(--gold); }
+</style>
+</head>
+<body>
+<h1>Quizora · look and feel</h1>
+<p class="lead">Two directions for the overall look. Both keep the app's dark, playful base but add hand-drawn line art that drifts slowly in the background, a serif display font with character, and a "stamp" motif that ties together achievements, stars and the Atlas collection. Below: one backdrop per level, which changes as you climb the Journey.</p>
+
+<h2>B · Night cabinet of curiosities (recommended)</h2>
+<div class="row">
+  <div>
+    <div class="phone b">
+      <div class="bg"></div>
+      <div class="twinkle"><i style="left:30px;top:90px"></i><i style="left:250px;top:60px;animation-delay:1s"></i><i style="left:200px;top:150px;animation-delay:2s"></i><i style="left:60px;top:400px;animation-delay:.5s"></i></div>
+      <div class="avatar">🦉</div>
+      <div class="head">
+        <div class="logo">Quiz<span>ora</span></div>
+        <div class="tag">curious about everything?</div>
+      </div>
+      <div class="trail">
+        <svg viewBox="0 0 264 210"><path d="M30 180 C 90 170, 60 120, 120 110 S 200 80, 160 40 S 230 10, 240 20" stroke="#e8b75a" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round" fill="none"/></svg>
+        <div class="node" style="left:8px;top:156px">🥉</div>
+        <div class="node on" style="left:96px;top:88px">🥈</div>
+        <div class="node boss" style="left:170px;top:70px;width:38px;height:38px;font-size:18px">🦊</div>
+        <div class="node lock" style="left:136px;top:18px">🥇</div>
+        <div class="node lock" style="left:218px;top:0px">💠</div>
+      </div>
+      <div class="stars">⭐ 5 / 8 to summon Madame Renard<div class="bar"><div></div></div></div>
+      <div class="cta">▶ Continue the journey</div>
+      <div class="daily">📅 <span><b>Daily challenge</b><br/>Day 6 streak · 2 min</span></div>
+    </div>
+    <div class="cap"><b>Home.</b> Deep night-blue with gold ink doodles (compass roses, waves, constellations, stars) drifting very slowly. The Journey trail is the hero: you see where you are, the next boss as a silhouette, and locked levels ahead. One big button.</div>
+  </div>
+  <div>
+    <div class="phone b">
+      <div class="bg"></div>
+      <div class="head" style="padding-top:70px">
+        <div style="font-size:64px">🦊</div>
+        <div class="logo" style="font-size:30px">Madame Renard</div>
+        <div class="tag">“Pictures lie, darling. Dates don't.”</div>
+      </div>
+      <div style="margin:26px 22px 0;padding:14px;border-radius:16px;background:rgba(0,0,0,.25);border:1px solid #4a4180;font-size:14px;line-height:1.6">
+        Round 1 · 📅 Year guess<br/>Round 2 · ⏮️ Which came first?<br/><span style="color:#b9b3d8">Beat her total to unlock 🥇 Gold</span>
+      </div>
+      <div class="cta">⚔️ Challenge</div>
+    </div>
+    <div class="cap"><b>Boss card.</b> Full-screen "portrait" moment with a hand-lettered taunt. Every boss has a colour and an ink-drawn frame.</div>
+  </div>
+</div>
+
+<h2>A · Explorer's journal</h2>
+<div class="row">
+  <div>
+    <div class="phone a">
+      <div class="bg"></div>
+      <div class="avatar" style="background:#f8efdc;border-color:#3a2a18">🧭</div>
+      <div class="head">
+        <div class="logo">Quiz<span>ora</span></div>
+        <div class="tag">field notes of a curious mind</div>
+      </div>
+      <div class="card-a">
+        <h4>Expedition II · Silver</h4>
+        <div class="hand">5 of 8 stars — Madame Renard awaits</div>
+        <div class="bar" style="background:#e3d2ad"><div style="background:#b5452b"></div></div>
+      </div>
+      <div class="card-a" style="transform:rotate(.5deg)">
+        <h4>Latest stamps</h4>
+        <span class="stamp">FLAW-<br/>LESS</span><span class="stamp" style="border-color:#2a6a5a;color:#2a6a5a">7 DAY<br/>STREAK</span><span class="stamp" style="border-color:#3a2a18;color:#3a2a18">ATLAS<br/>EUROPE</span>
+      </div>
+      <div class="cta-a">▶ Continue</div>
+    </div>
+    <div class="cap"><b>Warm paper version.</b> Parchment, ink and passport stamps. Very "artsy", but bright: harder on the eyes at night and a bigger break from the current look.</div>
+  </div>
+</div>
+
+<h2>One backdrop per level (same line style, new scenery)</h2>
+<div class="levels">
+  <div class="lv l1"><div class="bg" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' fill='none' stroke='%23e8b75a' stroke-width='1.5'%3E%3Crect x='20' y='60' width='14' height='80'/%3E%3Crect x='36' y='50' width='12' height='90'/%3E%3Crect x='50' y='70' width='16' height='70'/%3E%3Ccircle cx='140' cy='90' r='34'/%3E%3Cpath d='M106 90h68M140 56c-20 20-20 48 0 68M140 56c20 20 20 48 0 68'/%3E%3C/svg%3E&quot;)"></div><b>🥉 The study</b>books, globe, quills · amber</div>
+  <div class="lv l2"><div class="bg" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' fill='none' stroke='%232de2c1' stroke-width='1.5'%3E%3Cpath d='M10 150c20-10 40 10 60 0s40 10 60 0 40 10 60 0'/%3E%3Cpath d='M60 130l20-60 20 60zM80 70v-20'/%3E%3Cpath d='M140 60h20v70h-20zM135 60h30l-15-20z'/%3E%3C/svg%3E&quot;)"></div><b>🥈 The harbour</b>ships, lighthouse, waves · teal</div>
+  <div class="lv l3"><div class="bg" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' fill='none' stroke='%23ffd23f' stroke-width='1.5'%3E%3Cpath d='M10 150q50-40 100 0t90 0'/%3E%3Cpath d='M60 120l40-60 40 60z'/%3E%3Ccircle cx='160' cy='40' r='16'/%3E%3C/svg%3E&quot;)"></div><b>🥇 The desert</b>dunes, pyramids, caravans · gold</div>
+  <div class="lv l4"><div class="bg" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' fill='none' stroke='%2397c459' stroke-width='1.5'%3E%3Cpath d='M30 170c0-60 20-100 60-120M30 170c20-40 60-50 90-40M90 50c-20 0-40 10-50 30M90 50c10 20 30 20 40 10'/%3E%3Cpath d='M140 160h40v-40h-40zM150 120v-20h20v20'/%3E%3C/svg%3E&quot;)"></div><b>💠 The jungle</b>leaves, ruins, parrots · green</div>
+  <div class="lv l5"><div class="bg" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' fill='none' stroke='%2385b7eb' stroke-width='1.5'%3E%3Cpath d='M10 60c40-30 80 20 120-10s50 10 70-10'/%3E%3Cpath d='M30 170l30-50 20 30 20-40 40 60z'/%3E%3C/svg%3E&quot;)"></div><b>💎 The ice</b>aurora, glaciers · icy blue</div>
+  <div class="lv l6"><div class="bg" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' fill='none' stroke='%23e8b75a' stroke-width='1.5'%3E%3Ccircle cx='40' cy='40' r='2'/%3E%3Ccircle cx='70' cy='60' r='2'/%3E%3Ccircle cx='100' cy='45' r='2'/%3E%3Cpath d='M40 40l30 20 30-15'/%3E%3Cpath d='M120 170l20-60h20l20 60zM140 110l10-30 10 30'/%3E%3C/svg%3E&quot;)"></div><b>👑 The observatory</b>constellations, telescope · violet</div>
+</div>
+
+<h2>Motion language</h2>
+<div class="motion">
+  <b>Background:</b> one SVG tile, drifting with <code>transform</code> only over ~90 s, plus a few twinkles. Cheap on every phone, switched off with "reduce motion".<br/>
+  <b>Screens:</b> cards slide up and fade in (200 ms); back slides down.<br/>
+  <b>Rewards:</b> one shared "stamp" animation (thud, slight rotation, ink splash, low sound) for stars, achievements and Atlas stamps.<br/>
+  <b>Quiz segues:</b> the card flip we already have.<br/>
+  <b>Totals:</b> count up (as on the finish screen).<br/>
+  <b>Level up:</b> the backdrop cross-fades into the next scenery while the trail draws itself to the new node.
+</div>
+</body>
+</html>

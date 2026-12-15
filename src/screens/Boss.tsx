@@ -12,6 +12,7 @@ import {
   GAMES,
   loadJourney,
   recordBoss,
+  HEARTS,
 } from '../lib/journey';
 import { go } from '../lib/router';
 import { sfx } from '../lib/sound';
@@ -27,6 +28,9 @@ interface Fight {
   boss: number[];
   startedAt: number;
   recorded?: boolean;
+  /** Hearts left after a lost fight, and whether that ended the run. */
+  hearts?: number;
+  runOver?: boolean;
 }
 const KEY = 'quizora:boss-fight';
 const loadFight = (): Fight | null => {
@@ -99,11 +103,11 @@ export default function BossScreen() {
   useEffect(() => {
     if (!fight || !over || fight.recorded || recordedAt.current === fight.startedAt) return;
     recordedAt.current = fight.startedAt;
-    recordBoss(fight.level, won);
+    const res = recordBoss(fight.level, won);
     if (won) sfx.finish();
     else sfx.wrong();
     setJ(loadJourney());
-    setFight({ ...fight, recorded: true });
+    setFight({ ...fight, recorded: true, hearts: res.hearts, runOver: res.runOver });
   }, [fight, over, won]);
 
   if (fight && playing !== null) {
@@ -215,6 +219,7 @@ export default function BossScreen() {
               )}
         </div>
         <p className="muted small">{t('Beat the boss’s total to win. Its form varies from fight to fight: sometimes you get lucky.')}</p>
+        <Hearts n={j.hearts} />
         {losses > 0 && <p className="small boss-tired">{t('😮‍💨 The boss is getting tired: a little weaker after each lost fight.')}</p>}
         {err && <p className="error">{err}</p>}
         {askSound ? (
@@ -300,7 +305,18 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
             <div className="unlock-head">{t('👑 Journey complete! You beat the Grandmaster.')}</div>
           )
         ) : (
-          <p className="muted">{t('Rematches are free, and the boss rolls its form again.')}</p>
+          <>
+            <Hearts n={fight.hearts ?? 0} lost />
+            {fight.runOver ? (
+              <p className="run-over">
+                {t('That was your last heart: run over. You reached {level}.', { level: LEVEL_NAMES[fight.level] })}
+                <br />
+                <span className="muted">{t('Your unlocked games stay. The next run starts at Bronze with 3 hearts.')}</span>
+              </p>
+            ) : (
+              <p className="muted">{t('You lost a heart. The boss rolls its form again, and gets a little weaker.')}</p>
+            )}
+          </>
         )}
       </div>
 
@@ -334,6 +350,10 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
           <button className="btn primary wide big" onClick={() => leave(() => go('/arcade'))}>
             {next ? t('▶ On to {level}', { level: LEVEL_NAMES[next.level] }) : t('🕹️ Arcade')}
           </button>
+        ) : fight.runOver ? (
+          <button className="btn primary wide big" onClick={() => leave(() => go('/arcade'))}>
+            {t('▶ Start a new run')}
+          </button>
         ) : (
           <button className="btn primary wide big" onClick={onRematch}>
             {t('⚔️ Rematch')}
@@ -348,3 +368,16 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
 }
 
 const catExists = (id: string) => !!catById(id);
+
+/** Hearts left in the run (the lost one shakes). */
+export function Hearts({ n, lost }: { n: number; lost?: boolean }) {
+  return (
+    <div className="hearts" aria-label={t('{n} of {max} hearts left', { n, max: HEARTS })}>
+      {Array.from({ length: HEARTS }, (_, i) => (
+        <svg key={i} viewBox="0 0 24 24" className={`heart ${i < n ? 'full' : 'empty'} ${lost && i === n ? 'just-lost' : ''}`}>
+          <path d="M12 20.5C6.5 16.4 3 13.2 3 9.2 3 6.6 5 4.6 7.5 4.6c1.8 0 3.4 1 4.5 2.6 1.1-1.6 2.7-2.6 4.5-2.6C19 4.6 21 6.6 21 9.2c0 4-3.5 7.2-9 11.3z" />
+        </svg>
+      ))}
+    </div>
+  );
+}

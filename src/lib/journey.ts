@@ -174,17 +174,31 @@ export interface JourneyState {
   played: Partial<Record<Level, number>>;
   /** Games of the last arcade, so the next one varies. */
   last?: GameKey[];
+  /** Hearts left in this run: losing to a boss costs one; at zero the run is over. */
+  hearts: number;
+  /** Which run this is (1, 2, …). */
+  run: number;
+  /** Highest level ever reached: its games stay unlocked across runs. */
+  best: Level;
+  /** How the previous run ended. */
+  lastRun?: { run: number; reached: Level };
 }
+/** Hearts per run. */
+export const HEARTS = 3;
 const KEY = 'quizora:journey';
 
 export function loadJourney(): JourneyState {
   try {
     const j = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (j && Array.isArray(j.beaten)) return { stars: {}, losses: {}, played: {}, ...j };
+    if (j && Array.isArray(j.beaten)) {
+      const s = { stars: {}, losses: {}, played: {}, hearts: HEARTS, run: 1, ...j } as JourneyState;
+      s.best = Math.max(s.best ?? 1, currentLevel(s)) as Level;
+      return s;
+    }
   } catch {
     /* ignore */
   }
-  return { beaten: [], stars: {}, losses: {}, played: {} };
+  return { beaten: [], stars: {}, losses: {}, played: {}, hearts: HEARTS, run: 1, best: 1 };
 }
 export function saveJourney(j: JourneyState) {
   try {
@@ -202,7 +216,9 @@ export const bossReady = (j: JourneyState) => !allBeaten(j) && (j.stars[currentL
 
 /** Level at which a game opens. */
 export const unlockLevel = (g: GameKey): Level => CHAPTERS.find((c) => c.games.includes(g))!.level;
-export const unlockedGames = (j: JourneyState): GameKey[] => CHAPTERS.filter((c) => c.level <= currentLevel(j)).flatMap((c) => c.games);
+/** Games stay unlocked across runs: everything up to the best level you ever reached. */
+export const unlockedGames = (j: JourneyState): GameKey[] =>
+  CHAPTERS.filter((c) => c.level <= Math.max(j.best ?? 1, currentLevel(j))).flatMap((c) => c.games);
 
 /** Image quiz only once its category exists (the data is still being built). */
 const imageCat = (): Category | undefined => CATEGORIES.find((c) => (c.kind as string) === 'image');
@@ -397,12 +413,23 @@ export function bossScore(spec: RoundSpec, level: Level, losses: number): number
   return Math.max(0, Math.round(r * nominalMax(spec)));
 }
 
-export function recordBoss(level: Level, won: boolean) {
+/** Records a boss fight. A loss costs a heart; the last heart ends the run (back to Bronze, unlocked games stay). */
+export function recordBoss(level: Level, won: boolean): { runOver: boolean; hearts: number } {
   const j = loadJourney();
+  let runOver = false;
   if (won) {
     if (!j.beaten.includes(level)) j.beaten.push(level);
-  } else j.losses[level] = (j.losses[level] ?? 0) + 1;
+    j.best = Math.max(j.best, Math.min(6, level + 1)) as Level;
+  } else {
+    j.losses[level] = (j.losses[level] ?? 0) + 1;
+    j.hearts -= 1;
+    if (j.hearts <= 0) {
+      runOver = true;
+      Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, last: undefined, hearts: HEARTS, run: j.run + 1 });
+    }
+  }
   saveJourney(j);
+  return { runOver, hearts: runOver ? 0 : j.hearts };
 }
 
 export const levelName = (l: Level) => LEVEL_NAMES[l];

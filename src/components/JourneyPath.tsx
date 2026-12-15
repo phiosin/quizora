@@ -2,6 +2,7 @@ import { LEVEL_ICONS, LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { t } from '../lib/i18n';
 import { allBeaten, bossReady, chapterOf, currentLevel, STAR_GOAL, type JourneyState } from '../lib/journey';
 import { go } from '../lib/router';
+import { Hearts } from '../screens/Boss';
 
 /** The six levels as a path, the star bar of the current one, and its boss. */
 export default function JourneyPath({ j }: { j: JourneyState }) {
@@ -12,6 +13,13 @@ export default function JourneyPath({ j }: { j: JourneyState }) {
   const ready = bossReady(j);
   return (
     <div className="card journey">
+      <div className="journey-run">
+        <span className="hand">{t('Run {n}', { n: j.run })}</span>
+        <Hearts n={j.hearts} />
+      </div>
+      {j.lastRun && j.run > 1 && !j.beaten.length && (j.stars[1] ?? 0) === 0 && (
+        <p className="muted small center">{t('Last run: you reached {level}. Unlocked games stay with you.', { level: LEVEL_NAMES[j.lastRun.reached] })}</p>
+      )}
       <div className="journey-path">
         {LEVELS.map((l, i) => {
           const state = j.beaten.includes(l) ? 'beaten' : l === cur ? 'current' : 'locked';

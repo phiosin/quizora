@@ -10,8 +10,18 @@ import BossScreen from './screens/Boss';
 import Solo from './screens/Solo';
 import Language from './screens/Language';
 import { hasLang } from './lib/i18n';
+import Backdrop from './components/Backdrop';
 
 export default function App() {
+  return (
+    <>
+      <Backdrop />
+      <Screen />
+    </>
+  );
+}
+
+function Screen() {
   const [a, b, c, d] = useRoute();
   if (!hasLang() || a === 'lang') return <Language />;
   if (a === 'new') return <NewMatch />;
