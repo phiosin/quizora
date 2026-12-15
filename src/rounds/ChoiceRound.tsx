@@ -16,19 +16,24 @@ interface Props {
 /** Look of a trivia theme (emoji, name, colour). */
 const themeOf = (th?: string) => CATEGORIES.find((c) => c.kind === 'trivia' && c.trivia === th && !c.hidden);
 
+/** How long the card takes to turn away (matches .segue-card.leaving). */
+const SEGUE_OUT_MS = 560;
+
 /** Between two theme blocks: the last block's result, then a flip to the next theme. */
 interface Segue {
   prev?: { th: string; ok: number; n: number };
   next: string;
   flipped: boolean;
+  /** Turning away before it disappears. */
+  leaving?: boolean;
 }
 
 function SegueCard({ s, count, onSkip }: { s: Segue; count: number; onSkip: () => void }) {
   const prev = s.prev && themeOf(s.prev.th);
   const next = themeOf(s.next);
   return (
-    <div className="segue" onClick={onSkip}>
-      <div className={`segue-card ${s.flipped ? 'flipped' : ''} ${s.prev ? '' : 'intro'}`}>
+    <div className={`segue ${s.leaving ? 'leaving' : ''}`} onClick={onSkip}>
+      <div className={`segue-card ${s.flipped ? 'flipped' : ''} ${s.prev ? '' : 'intro'} ${s.leaving ? 'leaving' : ''}`}>
         <div className="segue-face front" style={{ '--tc': prev?.color } as React.CSSProperties}>
           {prev && s.prev && (
             <>
@@ -86,7 +91,11 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       const a = setTimeout(() => setSegue((s) => s && { ...s, flipped: true }), 1300);
       return () => clearTimeout(a);
     }
-    const b = setTimeout(() => setSegue(null), segue.prev ? 1300 : 1500);
+    if (segue.leaving) {
+      const c = setTimeout(() => setSegue(null), SEGUE_OUT_MS);
+      return () => clearTimeout(c);
+    }
+    const b = setTimeout(() => setSegue((s) => s && { ...s, leaving: true }), segue.prev ? 1300 : 1500);
     return () => clearTimeout(b);
   }, [segue]);
   const theme = blocks ? themeOf(q.th) : undefined;
@@ -179,7 +188,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
 
   return (
     <div className="round choice">
-      {segue && <SegueCard s={segue} count={blockLen(i)} onSkip={() => setSegue(segue.flipped ? null : { ...segue, flipped: true })} />}
+      {segue && <SegueCard s={segue} count={blockLen(i)} onSkip={() => !segue.leaving && setSegue(segue.flipped ? { ...segue, leaving: true } : { ...segue, flipped: true })} />}
       <div className="round-bar">
         {theme && (
           <span key={q.th} className="pill theme-pill" style={{ '--tc': theme.color } as React.CSSProperties}>

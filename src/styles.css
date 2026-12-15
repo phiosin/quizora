@@ -3372,3 +3372,23 @@ h2 {
   font-size: 11px;
   color: var(--muted);
 }
+
+/* Theme card leaves the way it came: it turns away edge-on, shrinking and fading */
+.segue.leaving {
+  animation: segue-dim-out 0.56s ease-in forwards;
+}
+@keyframes segue-dim-out {
+  to { opacity: 0; }
+}
+.segue-card.leaving,
+.segue-card.intro.leaving {
+  animation: segue-turn-out 0.56s cubic-bezier(0.5, 0, 0.75, 0) forwards;
+}
+@keyframes segue-turn-out {
+  from { transform: rotateY(180deg) scale(1); opacity: 1; }
+  70% { opacity: 1; }
+  to { transform: rotateY(95deg) scale(0.55); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .segue-card.leaving { animation: segue-dim-out 0.3s ease-in forwards; }
+}
