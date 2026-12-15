@@ -1,3 +1,4 @@
+import { SCORES_SINCE } from './reset';
 import { backend } from './backend';
 import { t } from './i18n';
 import type { GameRow, Level, RoundResult } from './types';
@@ -70,6 +71,8 @@ function duelEntries(games: GameRow[], level: Level, me: string): BoardEntry[] {
     const n = g.rounds?.length ?? 0;
     if (!n) continue;
     const when = g.created_at ? Date.parse(g.created_at) : undefined;
+    // Scores from before the last fresh start no longer count
+    if (!when || when < SCORES_SINCE) continue;
     const sides: [GameRow['host_results'], string, string | null][] = [
       [g.host_results, g.host_name, g.host_id],
       [g.guest_results, g.guest_name ?? '?', g.guest_id],

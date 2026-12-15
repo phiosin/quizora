@@ -3358,3 +3358,17 @@ h2 {
 .pic-options .option.dim .pic {
   opacity: 0.4;
 }
+.theme-tile.no-veto {
+  border: 1.5px dashed var(--gold-soft);
+}
+.theme-tile.no-veto.chosen {
+  border: 2px solid var(--teal);
+  box-shadow: 0 0 0 3px rgba(45, 226, 193, 0.18);
+}
+.theme-tile.no-veto.chosen .icon {
+  color: var(--teal);
+}
+.theme-tile .theme-sub {
+  font-size: 11px;
+  color: var(--muted);
+}

@@ -62,6 +62,11 @@ export function LevelPicker({
 export function VetoPicker({ value, onChange, disabled }: { value: string | null; onChange: (id: string | null) => void; disabled?: boolean }) {
   return (
     <div className="tile-grid">
+      <button type="button" disabled={disabled} className={`theme-tile no-veto ${value === null ? 'chosen' : 'dim'}`} onClick={() => onChange(null)}>
+        <span className="theme-emoji"><Icon name="check" size={30} /></span>
+        <span className="theme-name">{t('No veto')}</span>
+        <span className="theme-sub">{t('Everything is fine')}</span>
+      </button>
       {TRIVIA_CATS.map((c) => (
         <button
           key={c.id}
@@ -161,7 +166,11 @@ function ScoreShare({ score, best }: { score: number; best?: number }) {
 export default function Arcade() {
   const [run, setRun] = useState<SoloRun | null>(() => loadRun());
   const [journey, setJourney] = useState(loadJourney);
-  const [level, setLevel] = useState<Level>(() => run?.level ?? currentLevel(loadJourney()));
+  const [level, setLevel] = useState<Level>(() => {
+    const j = loadJourney();
+    // Never start on a level that is locked (e.g. left selected before an update)
+    return run?.level && isOpen(j, run.level) ? run.level : currentLevel(j);
+  });
   const [step, setStep] = useState<'setup' | 'sound' | 'theme' | 'veto' | 'hub'>(() => (run ? 'hub' : 'setup'));
   const [veto, setVeto] = useState<string | null>(null);
   const [theme, setTheme] = useState<string | null>(() => run?.theme ?? null);
@@ -180,9 +189,12 @@ export default function Arcade() {
     setErr('');
     try {
       const v = theme ? null : veto;
-      const rounds = await buildJourneyArcade(isOpen(journey, level) ? level : currentLevel(journey), v ? [v] : [], theme ?? undefined, sound);
+      // The level the game is built and recorded at: never a locked one
+      const lv = isOpen(journey, level) ? level : currentLevel(journey);
+      const rounds = await buildJourneyArcade(lv, v ? [v] : [], theme ?? undefined, sound);
       sfx.start();
-      setRun({ level, vetoed: v, theme: theme ?? undefined, sound, rounds, results: rounds.map(() => null), startedAt: Date.now() });
+      setLevel(lv);
+      setRun({ level: lv, vetoed: v, theme: theme ?? undefined, sound, rounds, results: rounds.map(() => null), startedAt: Date.now() });
       setNewBest(false);
       setStep('hub');
     } catch (e) {

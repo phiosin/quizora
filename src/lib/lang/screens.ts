@@ -1,5 +1,6 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Everything is fine": "Alles ist okay",
   "Image quiz": "Bilderquiz",
   "That was your last heart: run over. You reached {level}.": "Das war dein letztes Herz: Lauf vorbei. Du bist bis {level} gekommen.",
   "Your unlocked games stay. The next run starts at Bronze with 3 hearts.": "Deine freigeschalteten Spiele bleiben. Der nächste Lauf startet bei Bronze mit 3 Herzen.",
@@ -241,6 +242,7 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Everything is fine": "Todo me vale",
   "Image quiz": "Quiz de imágenes",
   "That was your last heart: run over. You reached {level}.": "Era tu último corazón: partida terminada. Llegaste hasta {level}.",
   "Your unlocked games stay. The next run starts at Bronze with 3 hearts.": "Tus juegos desbloqueados se quedan. La próxima partida empieza en Bronce con 3 corazones.",
