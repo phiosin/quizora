@@ -10,7 +10,7 @@ import RoundPlayer from '../rounds/RoundPlayer';
 import FinishScreen from '../components/FinishScreen';
 import { addSoloScore } from '../lib/finish';
 import JourneyPath, { BossCard } from '../components/JourneyPath';
-import { addGameStars, bossReady, buildJourneyArcade, currentLevel, isOpen, loadJourney, STAR_GOAL } from '../lib/journey';
+import { addGameStars, bossReady, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
 import { Logo } from './Home';
 
 export const LEVEL_BLURB: Record<Level, string> = {
@@ -140,6 +140,21 @@ function RoundList({ rounds, results, next, onPlay }: { rounds: RoundSpec[]; res
   );
 }
 
+/** How this score compares with the most points the game could give. */
+function MaxShare({ pct }: { pct: number }) {
+  const [a, b = ''] = t('{pct} of the best possible score').split('{pct}');
+  return (
+    <div className="pct-best">
+      <div className="pct-bar">
+        <div style={{ width: `${pct}%` }} />
+      </div>
+      {a}
+      <strong>{pct}%</strong>
+      {b}
+    </div>
+  );
+}
+
 /** How this score compares with the personal best. */
 function ScoreShare({ score, best }: { score: number; best?: number }) {
   if (!best) return null;
@@ -166,11 +181,6 @@ function ScoreShare({ score, best }: { score: number; best?: number }) {
 export default function Arcade() {
   const [run, setRun] = useState<SoloRun | null>(() => loadRun());
   const [journey, setJourney] = useState(loadJourney);
-  const [level, setLevel] = useState<Level>(() => {
-    const j = loadJourney();
-    // Never start on a level that is locked (e.g. left selected before an update)
-    return run?.level && isOpen(j, run.level) ? run.level : currentLevel(j);
-  });
   const [step, setStep] = useState<'setup' | 'sound' | 'theme' | 'veto' | 'hub'>(() => (run ? 'hub' : 'setup'));
   const [veto, setVeto] = useState<string | null>(null);
   const [theme, setTheme] = useState<string | null>(() => run?.theme ?? null);
@@ -189,11 +199,10 @@ export default function Arcade() {
     setErr('');
     try {
       const v = theme ? null : veto;
-      // The level the game is built and recorded at: never a locked one
-      const lv = isOpen(journey, level) ? level : currentLevel(journey);
+      // One way to progress: the Arcade is always played at your Journey level
+      const lv = currentLevel(journey);
       const rounds = await buildJourneyArcade(lv, v ? [v] : [], theme ?? undefined, sound);
       sfx.start();
-      setLevel(lv);
       setRun({ level: lv, vetoed: v, theme: theme ?? undefined, sound, rounds, results: rounds.map(() => null), startedAt: Date.now() });
       setNewBest(false);
       setStep('hub');
@@ -265,6 +274,7 @@ export default function Arcade() {
           counted
           solo
           newBest={newBest}
+          pct={pctOfMax(total, run.rounds)}
           againLabel={t('🔁 Play again')}
           onAgain={again}
           onClose={() => setFinish(false)}
@@ -290,6 +300,7 @@ export default function Arcade() {
           </div>
           {done && newBest && <div className="new-best">{t('🏆 New personal best!')}</div>}
           {run.vetoed && <div className="muted small">{t('Veto: no {topic} questions', { topic: catById(run.vetoed).name })}</div>}
+          {done && <MaxShare pct={pctOfMax(total, run.rounds)} />}
           {done && <ScoreShare score={total} best={best[run.level]} />}
         </div>
         {done && bossReady(journey) && run.level === currentLevel(journey) && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
@@ -405,6 +416,7 @@ export default function Arcade() {
     );
   }
 
+  const level = currentLevel(journey);
   return (
     <div className="screen">
       <Logo />
@@ -413,15 +425,20 @@ export default function Arcade() {
       </button>
       <h2>{t('🕹️ Arcade')}</h2>
       <p className="muted">
-        {t('{n} rounds from the games you’ve unlocked. Rounds at your current level earn stars: collect {goal} to summon the boss.', { n: ARCADE_ROUNDS, goal: STAR_GOAL })}
+        {t('{n} rounds from the games you’ve unlocked. Good rounds earn stars: collect {goal} to summon the boss.', { n: ARCADE_ROUNDS, goal: STAR_GOAL })}
       </p>
       <JourneyPath j={journey} />
-      <LevelPicker
-        value={level}
-        onChange={setLevel}
-        best={best}
-        locked={(l) => (isOpen(journey, l) ? undefined : t('Beat the {level} boss', { level: LEVEL_NAMES[(l - 1) as Level] }))}
-      />
+      <div className={`card arcade-level l${level}`}>
+        <span className="level-icon"><Icon name={levelIcon(level)} size={34} /></span>
+        <div>
+          <strong>{t('You play at {level}', { level: LEVEL_NAMES[level] })}</strong>
+          <small>
+            {LEVEL_BLURB[level]}
+            {best[level] !== undefined && ` · ${t('best {n}', { n: best[level]! })}`}
+          </small>
+          <small>{t('Beat the boss to move up a level.')}</small>
+        </div>
+      </div>
       <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
         {t('Next →')}
       </button>

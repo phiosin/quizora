@@ -3412,3 +3412,49 @@ h2 {
 @keyframes odd-hint-in {
   from { opacity: 0; transform: translateY(-6px); }
 }
+
+/* Journey: level names under the steps */
+.journey-path {
+  padding-bottom: 16px;
+}
+.jp-name {
+  position: absolute;
+  top: calc(100% + 3px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  white-space: nowrap;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+.jp-step.current .jp-name {
+  color: var(--gold);
+  font-weight: 800;
+}
+.jp-step.beaten .jp-name {
+  color: var(--teal);
+}
+
+/* Arcade: the level you play at (always your Journey level) */
+.arcade-level {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.arcade-level .level-icon {
+  color: var(--gold);
+  flex: none;
+}
+.arcade-level strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.1rem;
+}
+.arcade-level small {
+  display: block;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.gameover-pct {
+  margin-top: 8px;
+}

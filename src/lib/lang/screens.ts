@@ -1,5 +1,7 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "You play at {level}": "Du spielst auf {level}",
+  "Beat the boss to move up a level.": "Besiege den Boss, um eine Stufe aufzusteigen.",
   "Everything is fine": "Alles ist okay",
   "Image quiz": "Bilderquiz",
   "That was your last heart: run over. You reached {level}.": "Das war dein letztes Herz: Lauf vorbei. Du bist bis {level} gekommen.",
@@ -242,6 +244,8 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "You play at {level}": "Juegas en {level}",
+  "Beat the boss to move up a level.": "Vence al jefe para subir de nivel.",
   "Everything is fine": "Todo me vale",
   "Image quiz": "Quiz de imágenes",
   "That was your last heart: run over. You reached {level}.": "Era tu último corazón: partida terminada. Llegaste hasta {level}.",

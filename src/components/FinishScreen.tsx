@@ -33,6 +33,8 @@ interface Props {
   againLabel: string;
   onAgain: () => void;
   onClose: () => void;
+  /** Share of the best possible score (0–100). */
+  pct?: number;
   /** Extra content under the total (journey stars, a boss appearing…). */
   children?: React.ReactNode;
 }
@@ -40,7 +42,7 @@ interface Props {
 const STEP_MS = 750;
 
 /** The end of a game: rounds one by one with a verdict, the total, the high score place, play again and share. */
-export default function FinishScreen({ title, rows, total, opponent, rankLevel, levelName, counted, solo, newBest, againLabel, onAgain, onClose, children }: Props) {
+export default function FinishScreen({ title, rows, total, opponent, rankLevel, levelName, counted, solo, newBest, pct, againLabel, onAgain, onClose, children }: Props) {
   const [shown, setShown] = useState(0); // rows revealed so far; rows.length + 1 = total shown too
   const [count, setCount] = useState(0);
   const [board, setBoard] = useState<{ list: BoardEntry[]; rank: number } | null>(null);
@@ -155,6 +157,23 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
           <div className="gameover-headline">{headlineOf(rows.map((r) => r.result))}</div>
           <div className="big-score">{count}</div>
           <div className="muted">{t('points in total')}</div>
+          {done && pct !== undefined && (
+            <div className="pct-best gameover-pct">
+              <div className="pct-bar">
+                <div style={{ width: `${pct}%` }} />
+              </div>
+              {(() => {
+                const [a, b = ''] = t('{pct} of the best possible score').split('{pct}');
+                return (
+                  <>
+                    {a}
+                    <strong>{pct}%</strong>
+                    {b}
+                  </>
+                );
+              })()}
+            </div>
+          )}
           {done && newBest && <div className="new-best">{t('🏆 New personal best!')}</div>}
           {done && rank && (
             <div className="gameover-rank">

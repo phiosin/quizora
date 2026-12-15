@@ -31,6 +31,7 @@ export default function JourneyPath({ j }: { j: JourneyState }) {
                 <Icon name={state === 'locked' ? 'lock' : levelIcon(l)} size={24} />
               </span>
               {state === 'beaten' && <span className="jp-check">✓</span>}
+              <span className="jp-name">{LEVEL_NAMES[l]}</span>
             </div>
           );
         })}

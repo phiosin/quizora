@@ -371,6 +371,44 @@ export async function buildJourneyArcade(level: Level, vetoed: string[], theme: 
   return shuffle(rounds);
 }
 
+/**
+ * The most points a round can give, for "x% of the best possible score".
+ * Time bonuses on the maps are left out (a perfect map counts as 100%).
+ */
+export function maxScore(spec: RoundSpec): number {
+  switch (spec.type) {
+    case 'choice': {
+      if (spec.mode === 'blitz') return 100 * (spec.target ?? 10);
+      if (spec.mode === 'sudden') {
+        const n = spec.target ?? spec.questions.length;
+        return 100 * n + 5 * n * (n - 1);
+      }
+      return 100 * spec.questions.length;
+    }
+    case 'first':
+      return 100 * spec.pairs.length;
+    case 'music':
+      return 100 * spec.questions.length;
+    case 'chrono':
+      return 100 * (spec.events.length - 1);
+    case 'year':
+      return 100 * spec.events.length;
+    case 'map-type':
+    case 'map-locate':
+      return 100 * spec.items.length;
+    case 'path':
+      return PATH_MAX * spec.puzzles.length;
+    case 'cascade':
+      return cascadeMax(spec);
+  }
+}
+
+/** Share of the best possible score, 0–100. */
+export const pctOfMax = (score: number, rounds: RoundSpec[]) => {
+  const max = rounds.reduce((s, r) => s + maxScore(r), 0);
+  return max > 0 ? Math.min(100, Math.round((100 * score) / max)) : 0;
+};
+
 // ---------- bosses ----------
 /** Rough most points a round can give, to scale the boss's score. */
 export function nominalMax(spec: RoundSpec): number {

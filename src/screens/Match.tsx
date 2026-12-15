@@ -14,6 +14,7 @@ import FinishScreen from '../components/FinishScreen';
 import { cannotJoin } from '../lib/limits';
 import { buildArcade } from '../lib/arcade';
 import { VetoPicker } from './Arcade';
+import { pctOfMax } from '../lib/journey';
 import { Logo, NameCard } from './Home';
 import { matchStatus, total } from './matchStatus';
 import { CategoryChip } from './NewMatch';
@@ -695,6 +696,7 @@ function Scoreboard({ g }: { g: GameRow }) {
             return { icon: catIcon(c), name: c.name, sub: `${t('Round {n}', { n: i + 1 })} · ${TYPE_LABEL[r.type] ?? ''}`, result: mine[i] };
           })}
           total={myTotal}
+          pct={pctOfMax(myTotal, rounds)}
           opponent={{ name: rightName ?? t('Opponent'), total: visibleTheirs, finished: st.finished }}
           rankLevel={isArcade(g) ? fixedLevel : undefined}
           levelName={isArcade(g) && fixedLevel ? LEVEL_NAMES[fixedLevel] : undefined}
