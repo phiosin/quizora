@@ -9,6 +9,8 @@ export interface FinishRow {
   name: string;
   sub?: string;
   result: RoundResult | null | undefined;
+  /** Journey stars this round earned. */
+  stars?: number;
 }
 
 interface Props {
@@ -29,12 +31,14 @@ interface Props {
   againLabel: string;
   onAgain: () => void;
   onClose: () => void;
+  /** Extra content under the total (journey stars, a boss appearing…). */
+  children?: React.ReactNode;
 }
 
 const STEP_MS = 750;
 
 /** The end of a game: rounds one by one with a verdict, the total, the high score place, play again and share. */
-export default function FinishScreen({ title, rows, total, opponent, rankLevel, levelName, counted, solo, newBest, againLabel, onAgain, onClose }: Props) {
+export default function FinishScreen({ title, rows, total, opponent, rankLevel, levelName, counted, solo, newBest, againLabel, onAgain, onClose, children }: Props) {
   const [shown, setShown] = useState(0); // rows revealed so far; rows.length + 1 = total shown too
   const [count, setCount] = useState(0);
   const [board, setBoard] = useState<{ list: BoardEntry[]; rank: number } | null>(null);
@@ -132,7 +136,12 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
                 <div className="gameover-name">
                   <strong>{r.name}</strong>
                   {r.sub && <small>{r.sub}</small>}
-                  {i < shown && <span className={`gameover-rating r${rating.tier}`}>{rating.text}</span>}
+                  {i < shown && (
+                    <span className="gameover-tags">
+                      <span className={`gameover-rating r${rating.tier}`}>{rating.text}</span>
+                      {!!r.stars && <span className="gameover-stars">+{r.stars} ⭐</span>}
+                    </span>
+                  )}
                 </div>
                 <span className="gameover-pts">{r.result?.score ?? 0}</span>
               </div>
@@ -164,6 +173,11 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
           )}
         </div>
 
+        {done && children && (
+          <div className="gameover-extra" onClick={(e) => e.stopPropagation()}>
+            {children}
+          </div>
+        )}
         {done && (
           <div className="gameover-actions" onClick={(e) => e.stopPropagation()}>
             <button className="btn primary wide big gameover-again" onClick={onAgain}>

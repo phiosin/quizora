@@ -1,0 +1,350 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import BoatRace from '../components/BoatRace';
+import { catById, LEVEL_ICONS, LEVEL_NAMES } from '../lib/categories';
+import { t } from '../lib/i18n';
+import {
+  allBeaten,
+  bossReady,
+  bossScore,
+  buildBossRounds,
+  chapterOf,
+  currentLevel,
+  GAMES,
+  loadJourney,
+  recordBoss,
+} from '../lib/journey';
+import { go } from '../lib/router';
+import { sfx } from '../lib/sound';
+import type { Level, RoundResult, RoundSpec } from '../lib/types';
+import RoundPlayer from '../rounds/RoundPlayer';
+import { Logo } from './Home';
+
+interface Fight {
+  level: Level;
+  rounds: RoundSpec[];
+  mine: (RoundResult | null)[];
+  /** The boss's score per round, rolled when the fight starts (shown after each round). */
+  boss: number[];
+  startedAt: number;
+  recorded?: boolean;
+}
+const KEY = 'quizora:boss-fight';
+const loadFight = (): Fight | null => {
+  try {
+    const f = JSON.parse(localStorage.getItem(KEY) || 'null');
+    return f && Array.isArray(f.rounds) ? f : null;
+  } catch {
+    return null;
+  }
+};
+const saveFight = (f: Fight | null) => {
+  try {
+    if (f) localStorage.setItem(KEY, JSON.stringify(f));
+    else localStorage.removeItem(KEY);
+  } catch {
+    /* ignore */
+  }
+};
+
+/** Start a Practice round of a game ("Try it" after an unlock). */
+export function tryInPractice(category: string, level: Level) {
+  try {
+    sessionStorage.setItem('quizora:try', JSON.stringify({ category, level }));
+  } catch {
+    /* ignore */
+  }
+  go('/practice');
+}
+
+const sum = (xs: number[]) => xs.reduce((s, x) => s + x, 0);
+
+/** You against a level's boss: its games, round by round, with a race after each. */
+export default function BossScreen() {
+  const [j, setJ] = useState(loadJourney);
+  const [fight, setFight] = useState<Fight | null>(loadFight);
+  const [playing, setPlaying] = useState<number | null>(null);
+  const [race, setRace] = useState<number | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState('');
+  const [askSound, setAskSound] = useState(false);
+
+  useEffect(() => saveFight(fight), [fight]);
+
+  const level = fight?.level ?? currentLevel(j);
+  const ch = chapterOf(level);
+  const boss = ch.boss;
+  const losses = j.losses[level] ?? 0;
+
+  const start = async (sound: boolean) => {
+    setBusy(true);
+    setErr('');
+    try {
+      const rounds = await buildBossRounds(level, sound);
+      sfx.start();
+      setFight({ level, rounds, mine: rounds.map(() => null), boss: rounds.map((r) => bossScore(r, level, losses)), startedAt: Date.now() });
+      setAskSound(false);
+      setPlaying(0);
+    } catch (e) {
+      setErr(String((e as Error).message));
+    }
+    setBusy(false);
+  };
+
+  // The fight is over once every round is played: record the outcome once
+  const over = !!fight && fight.mine.every((r) => r?.status === 'done') && race === null && playing === null;
+  const myTotal = fight ? sum(fight.mine.map((r) => r?.score ?? 0)) : 0;
+  const bossTotal = fight ? sum(fight.boss) : 0;
+  const won = myTotal >= bossTotal;
+  const recordedAt = useRef(0);
+  useEffect(() => {
+    if (!fight || !over || fight.recorded || recordedAt.current === fight.startedAt) return;
+    recordedAt.current = fight.startedAt;
+    recordBoss(fight.level, won);
+    if (won) sfx.finish();
+    else sfx.wrong();
+    setJ(loadJourney());
+    setFight({ ...fight, recorded: true });
+  }, [fight, over, won]);
+
+  if (fight && playing !== null) {
+    const i = playing;
+    return (
+      <RoundPlayer
+        key={`${fight.startedAt}-${i}`}
+        spec={fight.rounds[i]}
+        title={t('{boss} · round {n} of {total}', { boss: `${boss.emoji} ${boss.name}`, n: i + 1, total: fight.rounds.length })}
+        onStart={() =>
+          setFight((f) => f && { ...f, mine: f.mine.map((r, k) => (k === i ? { status: 'started', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0 } : r)) })
+        }
+        onEnd={(r) => setFight((f) => f && { ...f, mine: f.mine.map((x, k) => (k === i ? r : x)) })}
+        onContinue={() => {
+          setPlaying(null);
+          setRace(i);
+        }}
+        onBack={() => setPlaying(null)}
+      />
+    );
+  }
+
+  if (fight && race !== null) {
+    const i = race;
+    const mineBefore = sum(fight.mine.slice(0, i).map((r) => r?.score ?? 0));
+    const mineAfter = mineBefore + (fight.mine[i]?.score ?? 0);
+    const bossBefore = sum(fight.boss.slice(0, i));
+    const bossAfter = bossBefore + fight.boss[i];
+    const quips = mineAfter >= bossAfter ? boss.ahead : boss.behind;
+    return (
+      <BoatRace
+        key={i}
+        title={t('After round {n} of {total}', { n: i + 1, total: fight.rounds.length })}
+        me={{ name: t('You'), before: mineBefore, after: mineAfter, color: 'var(--teal)' }}
+        them={{ name: `${boss.emoji} ${boss.name}`, before: bossBefore, after: bossAfter, color: 'var(--pink)' }}
+        note={`${boss.emoji} “${quips[(i + fight.startedAt) % quips.length]}”`}
+        onClose={() => {
+          setRace(null);
+          if (i + 1 < fight.rounds.length) setPlaying(i + 1);
+        }}
+      />
+    );
+  }
+
+  if (fight && over) return <BossEnd fight={fight} won={won} myTotal={myTotal} bossTotal={bossTotal} onRematch={() => setFight(null)} />;
+
+  // A fight in progress (e.g. after a reload): carry on
+  if (fight) {
+    const next = fight.mine.findIndex((r) => r?.status !== 'done');
+    return (
+      <div className="screen">
+        <Logo />
+        <button className="back" onClick={() => go('/arcade')}>
+          {t('← Back')}
+        </button>
+        <div className="card center boss-intro">
+          <div className="boss-avatar big">{boss.emoji}</div>
+          <h2>{boss.name}</h2>
+          <p className="muted">{t('The fight is on: round {n} of {total}.', { n: next + 1, total: fight.rounds.length })}</p>
+          <button className="btn primary wide big" onClick={() => setPlaying(next)}>
+            {t('▶ Play round {n}', { n: next + 1 })}
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  if (!bossReady(j) || allBeaten(j)) {
+    return (
+      <div className="screen">
+        <Logo />
+        <button className="back" onClick={() => go('/arcade')}>
+          {t('← Back')}
+        </button>
+        <div className="card center">
+          <p>{allBeaten(j) ? t('👑 Journey complete! You beat the Grandmaster.') : t('Collect more stars in the Arcade to summon the boss.')}</p>
+          <button className="btn primary" onClick={() => go('/arcade')}>
+            {t('🕹️ Arcade')}
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  const games = ch.bossGames.length ? ch.bossGames.map((g) => GAMES[g]) : null;
+  const needsSound = level === 3 || level === 6;
+  return (
+    <div className="screen">
+      <Logo />
+      <button className="back" onClick={() => go('/arcade')}>
+        {t('← Back')}
+      </button>
+      <div className="card center boss-intro">
+        <div className={`level-badge l${level}`}>
+          {LEVEL_ICONS[level]} {LEVEL_NAMES[level]} · {t('Boss')}
+        </div>
+        <div className="boss-avatar big">{boss.emoji}</div>
+        <h2>{boss.name}</h2>
+        <p className="boss-taunt">“{boss.taunt}”</p>
+        <div className="boss-games">
+          {games
+            ? games.map((g) => (
+                <span key={g.name} className="pill">
+                  {g.emoji} {g.name}
+                </span>
+              ))
+            : (
+                <span className="pill">{t('🎲 Anything you’ve unlocked, {n} rounds', { n: boss.rounds })}</span>
+              )}
+        </div>
+        <p className="muted small">{t('Beat the boss’s total to win. Its form varies from fight to fight: sometimes you get lucky.')}</p>
+        {losses > 0 && <p className="small boss-tired">{t('😮‍💨 The boss is getting tired: a little weaker after each lost fight.')}</p>}
+        {err && <p className="error">{err}</p>}
+        {askSound ? (
+          <div className="sound-row">
+            <span>{t('🎧 Can you play sound right now?')}</span>
+            <button className="btn small" disabled={busy} onClick={() => start(true)}>
+              {t('🔊 Yes')}
+            </button>
+            <button className="btn small ghost" disabled={busy} onClick={() => start(false)}>
+              {t('🔇 No')}
+            </button>
+          </div>
+        ) : (
+          <button className="btn primary wide big" disabled={busy} onClick={() => (needsSound ? setAskSound(true) : start(false))}>
+            {busy ? t('The boss is getting ready…') : t('⚔️ Challenge')}
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; won: boolean; myTotal: number; bossTotal: number; onRematch: () => void }) {
+  const boss = chapterOf(fight.level).boss;
+  // Leaving the end screen closes the fight
+  const leave = (to: () => void) => {
+    saveFight(null);
+    to();
+  };
+  const next = fight.level < 6 ? chapterOf((fight.level + 1) as Level) : null;
+  const confetti = useMemo(
+    () =>
+      Array.from({ length: 40 }, (_, i) => ({
+        left: Math.random() * 100,
+        delay: Math.random() * 0.8,
+        dur: 2.2 + Math.random() * 1.6,
+        color: ['var(--pink)', 'var(--teal)', 'var(--yellow)', 'var(--purple)', 'var(--orange)'][i % 5],
+      })),
+    [],
+  );
+  return (
+    <div className="screen boss-end">
+      {won && (
+        <div className="gameover-confetti" aria-hidden>
+          {confetti.map((c, i) => (
+            <i key={i} style={{ left: `${c.left}%`, background: c.color, animationDelay: `${c.delay}s`, animationDuration: `${c.dur}s` }} />
+          ))}
+        </div>
+      )}
+      <Logo />
+      <div className="card center boss-intro">
+        <div className={`boss-avatar big ${won ? 'beaten' : ''}`}>{boss.emoji}</div>
+        <h2 className={won ? 'boss-won' : 'boss-lost'}>{won ? t('🏆 You beat {boss}!', { boss: boss.name }) : t('{boss} wins this time', { boss: boss.name })}</h2>
+        <div className="boss-score">
+          <span>
+            {t('You')} <strong>{myTotal}</strong>
+          </span>
+          <span>:</span>
+          <span>
+            <strong>{bossTotal}</strong> {boss.emoji}
+          </span>
+        </div>
+        <div className="boss-rounds">
+          {fight.rounds.map((r, i) => {
+            const c = catById(r.category);
+            const a = fight.mine[i]?.score ?? 0;
+            return (
+              <div key={i} className={`path-sum-row ${a >= fight.boss[i] ? 'ok' : 'bad'}`}>
+                <span>
+                  {c.emoji} {c.name}
+                </span>
+                <strong>
+                  {a} : {fight.boss[i]}
+                </strong>
+              </div>
+            );
+          })}
+        </div>
+        {won ? (
+          next ? (
+            <div className="unlock-head">{t('{icon} {level} unlocked!', { icon: LEVEL_ICONS[next.level], level: LEVEL_NAMES[next.level] })}</div>
+          ) : (
+            <div className="unlock-head">{t('👑 Journey complete! You beat the Grandmaster.')}</div>
+          )
+        ) : (
+          <p className="muted">{t('Rematches are free, and the boss rolls its form again.')}</p>
+        )}
+      </div>
+
+      {won && next && (
+        <div className="unlock-cards">
+          <h3 className="section-title">{t('✨ New games')}</h3>
+          {next.games.map((g, k) => {
+            const info = GAMES[g];
+            return (
+              <div key={g} className="unlock-card" style={{ animationDelay: `${0.3 + k * 0.25}s` }}>
+                <span className="unlock-emoji">{info.emoji}</span>
+                <div className="unlock-text">
+                  <strong>{info.name}</strong>
+                  <small>{info.how}</small>
+                </div>
+                {g === 'image' && !catExists(info.practice) ? (
+                  <span className="muted small">{t('Coming soon')}</span>
+                ) : (
+                  <button className="btn small" onClick={() => leave(() => tryInPractice(info.practice, next.level))}>
+                    {t('Try it')}
+                  </button>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      <div className="row-gap">
+        {won ? (
+          <button className="btn primary wide big" onClick={() => leave(() => go('/arcade'))}>
+            {next ? t('▶ On to {level}', { level: LEVEL_NAMES[next.level] }) : t('🕹️ Arcade')}
+          </button>
+        ) : (
+          <button className="btn primary wide big" onClick={onRematch}>
+            {t('⚔️ Rematch')}
+          </button>
+        )}
+        <button className="link center" onClick={() => leave(() => go('/arcade'))}>
+          {t('Back to the Arcade')}
+        </button>
+      </div>
+    </div>
+  );
+}
+
+const catExists = (id: string) => !!catById(id);

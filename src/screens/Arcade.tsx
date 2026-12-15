@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ARCADE_ROUNDS, bestScores, buildArcade, loadRun, recordScore, saveRun, TRIVIA_CATS, type SoloRun } from '../lib/arcade';
+import { ARCADE_ROUNDS, bestScores, loadRun, recordScore, saveRun, TRIVIA_CATS, type SoloRun } from '../lib/arcade';
 import { catById, LEVEL_ICONS, LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { t } from '../lib/i18n';
 import { go } from '../lib/router';
@@ -8,6 +8,8 @@ import type { Level, RoundResult, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
 import FinishScreen from '../components/FinishScreen';
 import { addSoloScore } from '../lib/finish';
+import JourneyPath, { BossCard } from '../components/JourneyPath';
+import { addGameStars, bossReady, buildJourneyArcade, currentLevel, isOpen, loadJourney, STAR_GOAL } from '../lib/journey';
 import { Logo } from './Home';
 
 export const LEVEL_BLURB: Record<Level, string> = {
@@ -20,17 +22,37 @@ export const LEVEL_BLURB: Record<Level, string> = {
 };
 
 /** Pick one of the six levels. */
-export function LevelPicker({ value, onChange, best }: { value: Level; onChange: (l: Level) => void; best?: Partial<Record<Level, number>> }) {
+export function LevelPicker({
+  value,
+  onChange,
+  best,
+  locked,
+}: {
+  value: Level;
+  onChange: (l: Level) => void;
+  best?: Partial<Record<Level, number>>;
+  /** Why a level can't be picked yet (journey), or undefined if it can. */
+  locked?: (l: Level) => string | undefined;
+}) {
   return (
     <div className="level-grid">
-      {LEVELS.map((l) => (
-        <button key={l} type="button" className={`level-tile l${l} ${l === value ? 'on' : ''}`} onClick={() => onChange(l)}>
-          <span className="level-icon">{LEVEL_ICONS[l]}</span>
-          <strong>{LEVEL_NAMES[l]}</strong>
-          <small>{LEVEL_BLURB[l]}</small>
-          {best?.[l] !== undefined && <span className="level-best">{t('Best {n}', { n: best[l]! })}</span>}
-        </button>
-      ))}
+      {LEVELS.map((l) => {
+        const lock = locked?.(l);
+        return (
+          <button
+            key={l}
+            type="button"
+            disabled={!!lock}
+            className={`level-tile l${l} ${l === value ? 'on' : ''} ${lock ? 'locked' : ''}`}
+            onClick={() => onChange(l)}
+          >
+            <span className="level-icon">{lock ? '🔒' : LEVEL_ICONS[l]}</span>
+            <strong>{LEVEL_NAMES[l]}</strong>
+            <small>{lock ?? LEVEL_BLURB[l]}</small>
+            {!lock && best?.[l] !== undefined && <span className="level-best">{t('Best {n}', { n: best[l]! })}</span>}
+          </button>
+        );
+      })}
     </div>
   );
 }
@@ -137,7 +159,8 @@ function ScoreShare({ score, best }: { score: number; best?: number }) {
 
 export default function Arcade() {
   const [run, setRun] = useState<SoloRun | null>(() => loadRun());
-  const [level, setLevel] = useState<Level>(() => run?.level ?? 1);
+  const [journey, setJourney] = useState(loadJourney);
+  const [level, setLevel] = useState<Level>(() => run?.level ?? currentLevel(loadJourney()));
   const [step, setStep] = useState<'setup' | 'sound' | 'theme' | 'veto' | 'hub'>(() => (run ? 'hub' : 'setup'));
   const [veto, setVeto] = useState<string | null>(null);
   const [theme, setTheme] = useState<string | null>(() => run?.theme ?? null);
@@ -156,7 +179,7 @@ export default function Arcade() {
     setErr('');
     try {
       const v = theme ? null : veto;
-      const rounds = await buildArcade(level, v ? [v] : [], theme ?? undefined, sound);
+      const rounds = await buildJourneyArcade(isOpen(journey, level) ? level : currentLevel(journey), v ? [v] : [], theme ?? undefined, sound);
       sfx.start();
       setRun({ level, vetoed: v, theme: theme ?? undefined, sound, rounds, results: rounds.map(() => null), startedAt: Date.now() });
       setNewBest(false);
@@ -183,9 +206,11 @@ export default function Arcade() {
     const total = run.results.reduce((s, x) => s + (x?.score ?? 0), 0);
     setNewBest(recordScore(run.level, total));
     addSoloScore(run.level, total);
+    const stars = addGameStars(run.level, run.results);
+    setJourney(loadJourney());
     setFinish(true);
     setBest(bestScores());
-    setRun({ ...run, recorded: true });
+    setRun({ ...run, recorded: true, stars });
   }, [run]);
 
   if (run && playing !== null) {
@@ -219,7 +244,7 @@ export default function Arcade() {
           rows={run.rounds.map((r, i) => {
             const c = catById(r.category);
             const where = 'region' in r && r.region ? ` · ${t(r.region)}` : '';
-            return { emoji: c.emoji, name: c.name, sub: t('Round {n}', { n: i + 1 }) + where, result: run.results[i] };
+            return { emoji: c.emoji, name: c.name, sub: t('Round {n}', { n: i + 1 }) + where, result: run.results[i], stars: run.stars?.[i] };
           })}
           total={total}
           rankLevel={run.level}
@@ -230,7 +255,9 @@ export default function Arcade() {
           againLabel={t('🔁 Play again')}
           onAgain={again}
           onClose={() => setFinish(false)}
-        />
+        >
+          <JourneyGain run={run} ready={bossReady(journey) && run.level === currentLevel(journey)} have={journey.stars[currentLevel(journey)] ?? 0} />
+        </FinishScreen>
       );
     return (
       <div className="screen">
@@ -252,6 +279,7 @@ export default function Arcade() {
           {run.vetoed && <div className="muted small">{t('Veto: no {topic} questions', { topic: catById(run.vetoed).name })}</div>}
           {done && <ScoreShare score={total} best={best[run.level]} />}
         </div>
+        {done && bossReady(journey) && run.level === currentLevel(journey) && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
         <RoundList rounds={run.rounds} results={run.results} next={next} onPlay={setPlaying} />
         {done ? (
           <div className="row-gap">
@@ -372,12 +400,43 @@ export default function Arcade() {
       </button>
       <h2>{t('🕹️ Arcade')}</h2>
       <p className="muted">
-        {t('{n} rounds in random order: a Chrono order, a Border Hop, a trivia round and one more geography game. Pick a level, then a theme.', { n: ARCADE_ROUNDS })}
+        {t('{n} rounds from the games you’ve unlocked. Rounds at your current level earn stars: collect {goal} to summon the boss.', { n: ARCADE_ROUNDS, goal: STAR_GOAL })}
       </p>
-      <LevelPicker value={level} onChange={setLevel} best={best} />
+      <JourneyPath j={journey} />
+      <LevelPicker
+        value={level}
+        onChange={setLevel}
+        best={best}
+        locked={(l) => (isOpen(journey, l) ? undefined : t('Beat the {level} boss', { level: LEVEL_NAMES[(l - 1) as Level] }))}
+      />
       <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
         {t('Next →')}
       </button>
     </div>
+  );
+}
+
+/** Under the finish screen's total: the stars this game earned, and the boss if it's been summoned. */
+function JourneyGain({ run, ready, have }: { run: SoloRun; ready: boolean; have: number }) {
+  const gained = (run.stars ?? []).reduce((s, x) => s + x, 0);
+  if (!run.stars) return null;
+  return (
+    <>
+      {run.stars.length > 0 && (
+        <div className="journey-gain">
+          {gained > 0
+            ? t('+{n} ⭐ for your Journey', { n: gained })
+            : run.level < currentLevel(loadJourney())
+              ? t('No stars here: only rounds at your current level earn them.')
+              : t('No stars this time. Next game!')}
+          {!ready && gained > 0 && (
+            <div className="star-bar">
+              <div style={{ width: `${Math.min(100, (have / STAR_GOAL) * 100)}%` }} />
+            </div>
+          )}
+        </div>
+      )}
+      {ready && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
+    </>
   );
 }

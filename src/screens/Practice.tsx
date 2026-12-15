@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { gameOfCategory, loadJourney, unlockedGames, unlockLevel } from '../lib/journey';
 import { CATEGORIES, CATEGORY_GROUPS, LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { generateRound } from '../lib/generate';
 import { t } from '../lib/i18n';
@@ -22,17 +23,33 @@ export default function Practice() {
   const [err, setErr] = useState('');
   const [run, setRun] = useState(0);
 
-  const start = async (catId: string) => {
+  const [open] = useState(() => new Set(unlockedGames(loadJourney())));
+  const start = async (catId: string, lvl: Level = level) => {
     setBusy(catId);
     setErr('');
     try {
-      setSpec(await generateRound(catId, level, mode === 'random' ? undefined : mode));
+      setSpec(await generateRound(catId, lvl, mode === 'random' ? undefined : mode));
       setRun((r) => r + 1);
     } catch (e) {
       setErr(String((e as Error).message));
     }
     setBusy('');
   };
+
+  // "Try it" after a boss unlocked a game: start that game right away
+  useEffect(() => {
+    try {
+      const raw = sessionStorage.getItem('quizora:try');
+      if (!raw) return;
+      sessionStorage.removeItem('quizora:try');
+      const { category, level: l } = JSON.parse(raw) as { category: string; level: Level };
+      setLevel(l);
+      void start(category, l);
+    } catch {
+      /* ignore */
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   if (spec)
     return (
@@ -82,9 +99,12 @@ export default function Practice() {
         <div key={gr.kind}>
           <h3 className="section-title">{gr.title}</h3>
           <div className="cat-grid">
-            {PRACTICE.filter((c) => c.kind === gr.kind).map((c) => (
-              <CategoryChip key={c.id} id={c.id} onClick={() => start(c.id)} note={busy === c.id ? t('loading…') : undefined} />
-            ))}
+            {PRACTICE.filter((c) => c.kind === gr.kind).map((c) => {
+              const g = gameOfCategory(c);
+              if (g && !open.has(g))
+                return <CategoryChip key={c.id} id={c.id} locked note={t('🔒 Unlocks at {level}', { level: LEVEL_NAMES[unlockLevel(g)] })} />;
+              return <CategoryChip key={c.id} id={c.id} onClick={() => start(c.id)} note={busy === c.id ? t('loading…') : undefined} />;
+            })}
           </div>
         </div>
       ))}

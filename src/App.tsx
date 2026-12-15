@@ -6,6 +6,7 @@ import NewMatch from './screens/NewMatch';
 import Play from './screens/Play';
 import Practice from './screens/Practice';
 import Arcade from './screens/Arcade';
+import BossScreen from './screens/Boss';
 import Solo from './screens/Solo';
 import Language from './screens/Language';
 import { hasLang } from './lib/i18n';
@@ -17,6 +18,7 @@ export default function App() {
   if (a === 'join') return <Join />;
   if (a === 'practice') return <Practice />;
   if (a === 'arcade') return <Arcade />;
+  if (a === 'boss') return <BossScreen />;
   if (a === 'solo') return <Solo />;
   if (a === 'm' && b && c === 'play') return <Play key={`${b}-${d}`} code={b} round={Number(d)} />;
   if (a === 'm' && b) return <Match key={b} code={b} />;

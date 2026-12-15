@@ -19,10 +19,10 @@ export const DIFFICULTY_OPTIONS: { label: string; value: DifficultySetting }[] =
   })),
 ];
 
-export function CategoryChip({ id, vetoed, onClick, note }: { id: string; vetoed?: boolean; onClick?: () => void; note?: string }) {
+export function CategoryChip({ id, vetoed, onClick, note, locked }: { id: string; vetoed?: boolean; onClick?: () => void; note?: string; locked?: boolean }) {
   const c = catById(id);
   return (
-    <button type="button" className={`cat-chip k-${c.kind} ${vetoed ? 'vetoed' : ''}`} onClick={onClick} disabled={!onClick}>
+    <button type="button" className={`cat-chip k-${c.kind} ${vetoed ? 'vetoed' : ''} ${locked ? 'locked' : ''}`} onClick={onClick} disabled={!onClick}>
       <span className="cat-emoji">{c.emoji}</span>
       <span className="cat-name">{c.name}</span>
       {vetoed && <span className="veto-mark">✕</span>}

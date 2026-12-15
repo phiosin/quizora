@@ -12,7 +12,7 @@ export const ARCADE_ROUNDS = 4;
 const OTHERS = ['map', 'map', 'cap-world', 'cap-world', 'map-us', 'map-rivers'];
 
 /** Timeline for a theme: its own event set when there are enough events, else the world one. */
-async function chronoFor(theme: string | undefined): Promise<string> {
+export async function chronoFor(theme: string | undefined): Promise<string> {
   if (!theme || theme === 'history') return 'chr-world';
   const id = `chr-${theme}`;
   if (!CATEGORIES.some((c) => c.id === id)) return 'chr-world';
@@ -74,6 +74,8 @@ export interface SoloRun {
   startedAt: number;
   /** Score already saved to the personal bests. */
   recorded?: boolean;
+  /** Journey stars earned per round (set when the game is recorded). */
+  stars?: number[];
 }
 
 const RUN_KEY = 'quizora:arcade-run';
