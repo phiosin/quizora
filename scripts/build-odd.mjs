@@ -14,7 +14,7 @@ for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.json')).sort()) {
       continue;
     }
     ids.add(q.id);
-    out.push({ id: q.id, th, diff: q.diff || 2, items: q.items, why: q.why });
+    out.push({ id: q.id, th, diff: q.diff || 2, items: q.items, why: q.why, ...(q.hint?.en && q.hint.de && q.hint.es ? { hint: q.hint } : {}) });
   }
 }
 fs.writeFileSync('public/data/odd.json', JSON.stringify(out));

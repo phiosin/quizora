@@ -59,6 +59,11 @@
       "en": "The Netherlands have lost three World Cup finals but never won; the others are world champions.",
       "de": "Die Niederlande verloren drei WM-Finals und wurden nie Weltmeister – die anderen schon.",
       "es": "Países Bajos perdió tres finales del Mundial y nunca lo ganó; los demás son campeones del mundo."
+    },
+    "hint": {
+      "en": "World Cup",
+      "de": "Weltmeisterschaft",
+      "es": "Mundial"
     }
   },
   {
@@ -156,7 +161,7 @@
   },
   {
     "id": "football-odd-ballon-dor",
-    "diff": 1,
+    "diff": 2,
     "items": [
       {
         "en": "Thierry Henry",
@@ -183,6 +188,11 @@
       "en": "Thierry Henry never won the Ballon d'Or; the other three did.",
       "de": "Thierry Henry hat nie den Ballon d'Or gewonnen, die anderen drei schon.",
       "es": "Thierry Henry nunca ganó el Balón de Oro; los otros tres sí."
+    },
+    "hint": {
+      "en": "Ballon d'Or",
+      "de": "Ballon d'Or",
+      "es": "Balón de Oro"
     }
   },
   {
@@ -218,7 +228,7 @@
   },
   {
     "id": "football-odd-champions-league-winners",
-    "diff": 1,
+    "diff": 2,
     "items": [
       {
         "en": "Arsenal",
@@ -245,6 +255,11 @@
       "en": "Arsenal have never won the European Cup / Champions League; the other three have.",
       "de": "Arsenal hat den Europapokal der Landesmeister bzw. die Champions League nie gewonnen, die anderen drei schon.",
       "es": "El Arsenal nunca ganó la Copa de Europa ni la Champions; los otros tres sí."
+    },
+    "hint": {
+      "en": "Champions League",
+      "de": "Champions League",
+      "es": "Champions League"
     }
   },
   {
@@ -276,6 +291,11 @@
       "en": "Belgium have never won the Euros; Greece (2004), Denmark (1992) and Portugal (2016) have.",
       "de": "Belgien wurde nie Europameister – Griechenland (2004), Dänemark (1992) und Portugal (2016) schon.",
       "es": "Bélgica nunca ganó la Eurocopa; Grecia (2004), Dinamarca (1992) y Portugal (2016) sí."
+    },
+    "hint": {
+      "en": "European Championship",
+      "de": "Europameisterschaft",
+      "es": "Eurocopa"
     }
   },
   {
@@ -338,6 +358,11 @@
       "en": "Zlatan never won the World Cup; Zidane, Iniesta and Klose are world champions.",
       "de": "Zlatan wurde nie Weltmeister – Zidane, Iniesta und Klose schon.",
       "es": "Zlatan nunca ganó el Mundial; Zidane, Iniesta y Klose son campeones del mundo."
+    },
+    "hint": {
+      "en": "World Cup",
+      "de": "Weltmeisterschaft",
+      "es": "Mundial"
     }
   },
   {
@@ -400,6 +425,11 @@
       "en": "Spain won their World Cup abroad (2010); England (1966), France (1998) and Italy (1934) won one at home.",
       "de": "Spanien wurde im Ausland Weltmeister (2010), England (1966), Frankreich (1998) und Italien (1934) im eigenen Land.",
       "es": "España ganó su Mundial fuera (2010); Inglaterra (1966), Francia (1998) e Italia (1934) lo ganaron en casa."
+    },
+    "hint": {
+      "en": "Where they became world champions",
+      "de": "Wo sie Weltmeister wurden",
+      "es": "Dónde fueron campeones del mundo"
     }
   },
   {
@@ -462,6 +492,11 @@
       "en": "England's nickname is about lions; France, Spain and the Netherlands are named after a colour.",
       "de": "Englands Spitzname bezieht sich auf Löwen – Frankreich, Spanien und die Niederlande sind nach einer Farbe benannt.",
       "es": "El apodo de Inglaterra habla de leones; Francia, España y Países Bajos llevan el nombre de un color."
+    },
+    "hint": {
+      "en": "Team nicknames",
+      "de": "Spitznamen der Teams",
+      "es": "Apodos de las selecciones"
     }
   },
   {
@@ -524,6 +559,11 @@
       "en": "Real Sociedad were relegated from La Liga in 2007; the other three have never gone down.",
       "de": "Real Sociedad stieg 2007 aus La Liga ab, die anderen drei sind nie abgestiegen.",
       "es": "La Real Sociedad descendió de LaLiga en 2007; los otros tres nunca han bajado."
+    },
+    "hint": {
+      "en": "Relegation",
+      "de": "Abstieg",
+      "es": "Descenso"
     }
   },
   {
@@ -555,6 +595,11 @@
       "en": "Lahm never scored in a World Cup final; Zidane, Iniesta and Götze all did.",
       "de": "Lahm traf nie in einem WM-Finale – Zidane, Iniesta und Götze schon.",
       "es": "Lahm nunca marcó en una final del Mundial; Zidane, Iniesta y Götze sí."
+    },
+    "hint": {
+      "en": "Scored in a World Cup final",
+      "de": "Tor in einem WM-Finale",
+      "es": "Gol en una final del Mundial"
     }
   },
   {
@@ -586,6 +631,11 @@
       "en": "Galatasaray won the UEFA Cup, but never the European Cup like Steaua, Red Star and Celtic.",
       "de": "Galatasaray gewann den UEFA-Pokal, aber nie wie Steaua, Roter Stern und Celtic den Landesmeister-Pokal.",
       "es": "El Galatasaray ganó la Copa de la UEFA, pero nunca la Copa de Europa como Steaua, Estrella Roja y Celtic."
+    },
+    "hint": {
+      "en": "European Cup",
+      "de": "Europapokal der Landesmeister",
+      "es": "Copa de Europa"
     }
   },
   {
@@ -617,6 +667,11 @@
       "en": "Oliver Kahn never won the Ballon d'Or; Müller, Beckenbauer and Matthäus did.",
       "de": "Oliver Kahn hat nie den Ballon d'Or gewonnen – Müller, Beckenbauer und Matthäus schon.",
       "es": "Oliver Kahn nunca ganó el Balón de Oro; Müller, Beckenbauer y Matthäus sí."
+    },
+    "hint": {
+      "en": "Ballon d'Or",
+      "de": "Ballon d'Or",
+      "es": "Balón de Oro"
     }
   }
 ]

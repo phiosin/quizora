@@ -20,6 +20,8 @@ export interface ChoiceQuestion {
   odd?: string;
   /** Explanation shown after answering. */
   why?: string;
+  /** A nudge that fades in halfway through the clock (Odd One Out). */
+  hint?: string;
   /** Image quiz bank id (pictures are added when the round is shown). */
   pic?: string;
   /** The four pictures, in option order (not stored). */

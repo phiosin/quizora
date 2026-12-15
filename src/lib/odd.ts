@@ -9,6 +9,8 @@ export interface OddQuestion {
   diff: 1 | 2 | 3;
   items: { en: string; de: string; es: string }[];
   why: { en: string; de: string; es: string };
+  /** What the three have in common, in a few words: fades in halfway through the clock. */
+  hint?: { en: string; de: string; es: string };
 }
 
 let cache: Promise<OddQuestion[]> | null = null;
@@ -25,7 +27,7 @@ const DIFF: [number, number][] = [[1, 1], [1, 1], [1, 2], [2, 1], [2, 3], [3, 2]
 
 /** Question in the current language; o = item order (o[k] = index in the bank). */
 export function oddQuestion(q: OddQuestion, o: number[], askText: string): ChoiceQuestion {
-  return { text: askText, options: o.map((k) => pick(q.items[k])), answer: o.indexOf(0), odd: q.id, o, th: q.th, why: pick(q.why) };
+  return { text: askText, options: o.map((k) => pick(q.items[k])), answer: o.indexOf(0), odd: q.id, o, th: q.th, why: pick(q.why), ...(q.hint ? { hint: pick(q.hint) } : {}) };
 }
 
 /** Picks Odd One Out questions; mixes come in theme blocks of two. */

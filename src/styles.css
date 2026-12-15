@@ -3392,3 +3392,23 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .segue-card.leaving { animation: segue-dim-out 0.3s ease-in forwards; }
 }
+
+/* Odd One Out: the hint that fades in halfway through the clock */
+.odd-hint {
+  margin: -4px auto 10px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px dashed var(--gold-soft);
+  color: var(--gold);
+  font-family: var(--hand);
+  font-size: 19px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  animation: odd-hint-in 0.6s ease-out;
+}
+@keyframes odd-hint-in {
+  from { opacity: 0; transform: translateY(-6px); }
+}

@@ -27,5 +27,7 @@ The player sees four things and taps the one that doesn't belong. Afterwards the
 
 - `items[0]` is ALWAYS the odd one (the app shuffles). Exactly 4 items, short (1–4 words).
 - The rule must be unambiguous: exactly one item breaks it, and no other obvious rule makes a different item the odd one.
+- `hint` (optional): what the three have in common, in a few words ("Currency", "Ballon d'Or"). It fades in
+  halfway through the clock, for rules that are hard to spot. Give it to every membership or fact-list question.
 - `why`: one short sentence naming the shared trait and why the odd one is different.
 - `diff`: 1 easy, 2 medium, 3 hard.

@@ -3,10 +3,26 @@
     "id": "health-odd-bones",
     "diff": 1,
     "items": [
-      { "en": "Liver", "de": "Leber", "es": "Hígado" },
-      { "en": "Femur", "de": "Oberschenkelknochen", "es": "Fémur" },
-      { "en": "Rib", "de": "Rippe", "es": "Costilla" },
-      { "en": "Collarbone", "de": "Schlüsselbein", "es": "Clavícula" }
+      {
+        "en": "Liver",
+        "de": "Leber",
+        "es": "Hígado"
+      },
+      {
+        "en": "Femur",
+        "de": "Oberschenkelknochen",
+        "es": "Fémur"
+      },
+      {
+        "en": "Rib",
+        "de": "Rippe",
+        "es": "Costilla"
+      },
+      {
+        "en": "Collarbone",
+        "de": "Schlüsselbein",
+        "es": "Clavícula"
+      }
     ],
     "why": {
       "en": "The others are bones; the liver is an organ.",
@@ -18,10 +34,26 @@
     "id": "health-odd-fruits",
     "diff": 1,
     "items": [
-      { "en": "Carrot", "de": "Karotte", "es": "Zanahoria" },
-      { "en": "Apple", "de": "Apfel", "es": "Manzana" },
-      { "en": "Banana", "de": "Banane", "es": "Plátano" },
-      { "en": "Strawberry", "de": "Erdbeere", "es": "Fresa" }
+      {
+        "en": "Carrot",
+        "de": "Karotte",
+        "es": "Zanahoria"
+      },
+      {
+        "en": "Apple",
+        "de": "Apfel",
+        "es": "Manzana"
+      },
+      {
+        "en": "Banana",
+        "de": "Banane",
+        "es": "Plátano"
+      },
+      {
+        "en": "Strawberry",
+        "de": "Erdbeere",
+        "es": "Fresa"
+      }
     ],
     "why": {
       "en": "The others are fruits; the carrot is a root vegetable.",
@@ -33,10 +65,26 @@
     "id": "health-odd-senses",
     "diff": 1,
     "items": [
-      { "en": "Hunger", "de": "Hunger", "es": "Hambre" },
-      { "en": "Sight", "de": "Sehen", "es": "Vista" },
-      { "en": "Hearing", "de": "Hören", "es": "Oído" },
-      { "en": "Taste", "de": "Schmecken", "es": "Gusto" }
+      {
+        "en": "Hunger",
+        "de": "Hunger",
+        "es": "Hambre"
+      },
+      {
+        "en": "Sight",
+        "de": "Sehen",
+        "es": "Vista"
+      },
+      {
+        "en": "Hearing",
+        "de": "Hören",
+        "es": "Oído"
+      },
+      {
+        "en": "Taste",
+        "de": "Schmecken",
+        "es": "Gusto"
+      }
     ],
     "why": {
       "en": "The others are among the five classic senses; hunger is a feeling, not a sense.",
@@ -48,10 +96,26 @@
     "id": "health-odd-water-sports",
     "diff": 1,
     "items": [
-      { "en": "Cycling", "de": "Radfahren", "es": "Ciclismo" },
-      { "en": "Swimming", "de": "Schwimmen", "es": "Natación" },
-      { "en": "Water polo", "de": "Wasserball", "es": "Waterpolo" },
-      { "en": "Diving", "de": "Wasserspringen", "es": "Saltos de trampolín" }
+      {
+        "en": "Cycling",
+        "de": "Radfahren",
+        "es": "Ciclismo"
+      },
+      {
+        "en": "Swimming",
+        "de": "Schwimmen",
+        "es": "Natación"
+      },
+      {
+        "en": "Water polo",
+        "de": "Wasserball",
+        "es": "Waterpolo"
+      },
+      {
+        "en": "Diving",
+        "de": "Wasserspringen",
+        "es": "Saltos de trampolín"
+      }
     ],
     "why": {
       "en": "The others take place in the water; cycling does not.",
@@ -63,10 +127,26 @@
     "id": "health-odd-eye-parts",
     "diff": 1,
     "items": [
-      { "en": "Eardrum", "de": "Trommelfell", "es": "Tímpano" },
-      { "en": "Iris", "de": "Iris", "es": "Iris" },
-      { "en": "Pupil", "de": "Pupille", "es": "Pupila" },
-      { "en": "Retina", "de": "Netzhaut", "es": "Retina" }
+      {
+        "en": "Eardrum",
+        "de": "Trommelfell",
+        "es": "Tímpano"
+      },
+      {
+        "en": "Iris",
+        "de": "Iris",
+        "es": "Iris"
+      },
+      {
+        "en": "Pupil",
+        "de": "Pupille",
+        "es": "Pupila"
+      },
+      {
+        "en": "Retina",
+        "de": "Netzhaut",
+        "es": "Retina"
+      }
     ],
     "why": {
       "en": "The others are parts of the eye; the eardrum is in the ear.",
@@ -78,10 +158,26 @@
     "id": "health-odd-dairy",
     "diff": 1,
     "items": [
-      { "en": "Egg", "de": "Ei", "es": "Huevo" },
-      { "en": "Cheese", "de": "Käse", "es": "Queso" },
-      { "en": "Yogurt", "de": "Joghurt", "es": "Yogur" },
-      { "en": "Butter", "de": "Butter", "es": "Mantequilla" }
+      {
+        "en": "Egg",
+        "de": "Ei",
+        "es": "Huevo"
+      },
+      {
+        "en": "Cheese",
+        "de": "Käse",
+        "es": "Queso"
+      },
+      {
+        "en": "Yogurt",
+        "de": "Joghurt",
+        "es": "Yogur"
+      },
+      {
+        "en": "Butter",
+        "de": "Butter",
+        "es": "Mantequilla"
+      }
     ],
     "why": {
       "en": "The others are made from milk; eggs are not dairy.",
@@ -93,10 +189,26 @@
     "id": "health-odd-muscles",
     "diff": 1,
     "items": [
-      { "en": "Achilles tendon", "de": "Achillessehne", "es": "Tendón de Aquiles" },
-      { "en": "Biceps", "de": "Bizeps", "es": "Bíceps" },
-      { "en": "Triceps", "de": "Trizeps", "es": "Tríceps" },
-      { "en": "Quadriceps", "de": "Quadrizeps", "es": "Cuádriceps" }
+      {
+        "en": "Achilles tendon",
+        "de": "Achillessehne",
+        "es": "Tendón de Aquiles"
+      },
+      {
+        "en": "Biceps",
+        "de": "Bizeps",
+        "es": "Bíceps"
+      },
+      {
+        "en": "Triceps",
+        "de": "Trizeps",
+        "es": "Tríceps"
+      },
+      {
+        "en": "Quadriceps",
+        "de": "Quadrizeps",
+        "es": "Cuádriceps"
+      }
     ],
     "why": {
       "en": "The others are muscles; the Achilles tendon is a tendon that connects muscle to bone.",
@@ -108,10 +220,26 @@
     "id": "health-odd-contagious",
     "diff": 1,
     "items": [
-      { "en": "Diabetes", "de": "Diabetes", "es": "Diabetes" },
-      { "en": "Flu", "de": "Grippe", "es": "Gripe" },
-      { "en": "Measles", "de": "Masern", "es": "Sarampión" },
-      { "en": "Chickenpox", "de": "Windpocken", "es": "Varicela" }
+      {
+        "en": "Diabetes",
+        "de": "Diabetes",
+        "es": "Diabetes"
+      },
+      {
+        "en": "Flu",
+        "de": "Grippe",
+        "es": "Gripe"
+      },
+      {
+        "en": "Measles",
+        "de": "Masern",
+        "es": "Sarampión"
+      },
+      {
+        "en": "Chickenpox",
+        "de": "Windpocken",
+        "es": "Varicela"
+      }
     ],
     "why": {
       "en": "The others are contagious; you can't catch diabetes from someone.",
@@ -123,10 +251,26 @@
     "id": "health-odd-teeth",
     "diff": 2,
     "items": [
-      { "en": "Tonsil", "de": "Mandel", "es": "Amígdala" },
-      { "en": "Incisor", "de": "Schneidezahn", "es": "Incisivo" },
-      { "en": "Canine", "de": "Eckzahn", "es": "Canino" },
-      { "en": "Molar", "de": "Backenzahn", "es": "Molar" }
+      {
+        "en": "Tonsil",
+        "de": "Mandel",
+        "es": "Amígdala"
+      },
+      {
+        "en": "Incisor",
+        "de": "Schneidezahn",
+        "es": "Incisivo"
+      },
+      {
+        "en": "Canine",
+        "de": "Eckzahn",
+        "es": "Canino"
+      },
+      {
+        "en": "Molar",
+        "de": "Backenzahn",
+        "es": "Molar"
+      }
     ],
     "why": {
       "en": "The others are types of teeth; the tonsil is tissue at the back of the throat.",
@@ -138,115 +282,278 @@
     "id": "health-odd-fat-soluble-vitamins",
     "diff": 2,
     "items": [
-      { "en": "Vitamin C", "de": "Vitamin C", "es": "Vitamina C" },
-      { "en": "Vitamin A", "de": "Vitamin A", "es": "Vitamina A" },
-      { "en": "Vitamin D", "de": "Vitamin D", "es": "Vitamina D" },
-      { "en": "Vitamin K", "de": "Vitamin K", "es": "Vitamina K" }
+      {
+        "en": "Vitamin C",
+        "de": "Vitamin C",
+        "es": "Vitamina C"
+      },
+      {
+        "en": "Vitamin A",
+        "de": "Vitamin A",
+        "es": "Vitamina A"
+      },
+      {
+        "en": "Vitamin D",
+        "de": "Vitamin D",
+        "es": "Vitamina D"
+      },
+      {
+        "en": "Vitamin K",
+        "de": "Vitamin K",
+        "es": "Vitamina K"
+      }
     ],
     "why": {
       "en": "The others are fat-soluble; vitamin C dissolves in water.",
       "de": "Die anderen sind fettlöslich, Vitamin C ist wasserlöslich.",
       "es": "Las demás son liposolubles; la vitamina C es hidrosoluble."
+    },
+    "hint": {
+      "en": "Dissolves in fat or in water?",
+      "de": "Fett- oder wasserlöslich?",
+      "es": "¿Soluble en grasa o en agua?"
     }
   },
   {
     "id": "health-odd-organs-you-can-lose",
     "diff": 2,
     "items": [
-      { "en": "Liver", "de": "Leber", "es": "Hígado" },
-      { "en": "Appendix", "de": "Blinddarm", "es": "Apéndice" },
-      { "en": "Spleen", "de": "Milz", "es": "Bazo" },
-      { "en": "Gallbladder", "de": "Gallenblase", "es": "Vesícula biliar" }
+      {
+        "en": "Liver",
+        "de": "Leber",
+        "es": "Hígado"
+      },
+      {
+        "en": "Appendix",
+        "de": "Blinddarm",
+        "es": "Apéndice"
+      },
+      {
+        "en": "Spleen",
+        "de": "Milz",
+        "es": "Bazo"
+      },
+      {
+        "en": "Gallbladder",
+        "de": "Gallenblase",
+        "es": "Vesícula biliar"
+      }
     ],
     "why": {
       "en": "You can live without the others; without a liver you cannot survive.",
       "de": "Ohne die anderen kann man leben, ohne Leber nicht.",
       "es": "Se puede vivir sin los demás; sin hígado, no."
+    },
+    "hint": {
+      "en": "Can you live without it?",
+      "de": "Kann man ohne leben?",
+      "es": "¿Se puede vivir sin él?"
     }
   },
   {
     "id": "health-odd-viral-diseases",
     "diff": 2,
     "items": [
-      { "en": "Tetanus", "de": "Tetanus", "es": "Tétanos" },
-      { "en": "Common cold", "de": "Erkältung", "es": "Resfriado" },
-      { "en": "Mumps", "de": "Mumps", "es": "Paperas" },
-      { "en": "Rubella", "de": "Röteln", "es": "Rubéola" }
+      {
+        "en": "Tetanus",
+        "de": "Tetanus",
+        "es": "Tétanos"
+      },
+      {
+        "en": "Common cold",
+        "de": "Erkältung",
+        "es": "Resfriado"
+      },
+      {
+        "en": "Mumps",
+        "de": "Mumps",
+        "es": "Paperas"
+      },
+      {
+        "en": "Rubella",
+        "de": "Röteln",
+        "es": "Rubéola"
+      }
     ],
     "why": {
       "en": "The others are caused by viruses; tetanus is caused by bacteria.",
       "de": "Die anderen werden von Viren ausgelöst, Tetanus von Bakterien.",
       "es": "Las demás las causan virus; el tétanos lo causa una bacteria."
+    },
+    "hint": {
+      "en": "What causes it",
+      "de": "Krankheitserreger",
+      "es": "Qué la causa"
     }
   },
   {
     "id": "health-odd-minerals",
     "diff": 2,
     "items": [
-      { "en": "Folic acid", "de": "Folsäure", "es": "Ácido fólico" },
-      { "en": "Iron", "de": "Eisen", "es": "Hierro" },
-      { "en": "Calcium", "de": "Kalzium", "es": "Calcio" },
-      { "en": "Magnesium", "de": "Magnesium", "es": "Magnesio" }
+      {
+        "en": "Folic acid",
+        "de": "Folsäure",
+        "es": "Ácido fólico"
+      },
+      {
+        "en": "Iron",
+        "de": "Eisen",
+        "es": "Hierro"
+      },
+      {
+        "en": "Calcium",
+        "de": "Kalzium",
+        "es": "Calcio"
+      },
+      {
+        "en": "Magnesium",
+        "de": "Magnesium",
+        "es": "Magnesio"
+      }
     ],
     "why": {
       "en": "The others are minerals; folic acid is a B vitamin.",
       "de": "Die anderen sind Mineralstoffe, Folsäure ist ein B-Vitamin.",
       "es": "Los demás son minerales; el ácido fólico es una vitamina del grupo B."
+    },
+    "hint": {
+      "en": "Minerals",
+      "de": "Mineralstoffe",
+      "es": "Minerales"
     }
   },
   {
     "id": "health-odd-peanut",
     "diff": 2,
     "items": [
-      { "en": "Peanut", "de": "Erdnuss", "es": "Cacahuete" },
-      { "en": "Walnut", "de": "Walnuss", "es": "Nuez" },
-      { "en": "Almond", "de": "Mandel", "es": "Almendra" },
-      { "en": "Cashew", "de": "Cashewkern", "es": "Anacardo" }
+      {
+        "en": "Peanut",
+        "de": "Erdnuss",
+        "es": "Cacahuete"
+      },
+      {
+        "en": "Walnut",
+        "de": "Walnuss",
+        "es": "Nuez"
+      },
+      {
+        "en": "Almond",
+        "de": "Mandel",
+        "es": "Almendra"
+      },
+      {
+        "en": "Cashew",
+        "de": "Cashewkern",
+        "es": "Anacardo"
+      }
     ],
     "why": {
       "en": "The others grow on trees; the peanut is a legume that ripens underground.",
       "de": "Die anderen wachsen an Bäumen, die Erdnuss ist eine Hülsenfrucht und reift unter der Erde.",
       "es": "Los demás crecen en árboles; el cacahuete es una legumbre que madura bajo tierra."
+    },
+    "hint": {
+      "en": "Where it grows",
+      "de": "Wo sie wachsen",
+      "es": "Dónde crecen"
     }
   },
   {
     "id": "health-odd-hormones",
     "diff": 2,
     "items": [
-      { "en": "Hemoglobin", "de": "Hämoglobin", "es": "Hemoglobina" },
-      { "en": "Insulin", "de": "Insulin", "es": "Insulina" },
-      { "en": "Adrenaline", "de": "Adrenalin", "es": "Adrenalina" },
-      { "en": "Estrogen", "de": "Östrogen", "es": "Estrógeno" }
+      {
+        "en": "Hemoglobin",
+        "de": "Hämoglobin",
+        "es": "Hemoglobina"
+      },
+      {
+        "en": "Insulin",
+        "de": "Insulin",
+        "es": "Insulina"
+      },
+      {
+        "en": "Adrenaline",
+        "de": "Adrenalin",
+        "es": "Adrenalina"
+      },
+      {
+        "en": "Estrogen",
+        "de": "Östrogen",
+        "es": "Estrógeno"
+      }
     ],
     "why": {
       "en": "The others are hormones; hemoglobin carries oxygen in red blood cells.",
       "de": "Die anderen sind Hormone, Hämoglobin transportiert Sauerstoff in den roten Blutkörperchen.",
       "es": "Las demás son hormonas; la hemoglobina transporta oxígeno en los glóbulos rojos."
+    },
+    "hint": {
+      "en": "Hormones",
+      "de": "Hormone",
+      "es": "Hormonas"
     }
   },
   {
     "id": "health-odd-caffeine",
     "diff": 2,
     "items": [
-      { "en": "Rooibos tea", "de": "Rooibostee", "es": "Té rooibos" },
-      { "en": "Coffee", "de": "Kaffee", "es": "Café" },
-      { "en": "Black tea", "de": "Schwarztee", "es": "Té negro" },
-      { "en": "Cola", "de": "Cola", "es": "Cola" }
+      {
+        "en": "Rooibos tea",
+        "de": "Rooibostee",
+        "es": "Té rooibos"
+      },
+      {
+        "en": "Coffee",
+        "de": "Kaffee",
+        "es": "Café"
+      },
+      {
+        "en": "Black tea",
+        "de": "Schwarztee",
+        "es": "Té negro"
+      },
+      {
+        "en": "Cola",
+        "de": "Cola",
+        "es": "Cola"
+      }
     ],
     "why": {
       "en": "The others contain caffeine; rooibos is naturally caffeine-free.",
       "de": "Die anderen enthalten Koffein, Rooibos ist von Natur aus koffeinfrei.",
       "es": "Los demás contienen cafeína; el rooibos no la tiene de forma natural."
+    },
+    "hint": {
+      "en": "Caffeine",
+      "de": "Koffein",
+      "es": "Cafeína"
     }
   },
   {
     "id": "health-odd-ear-bones",
     "diff": 3,
     "items": [
-      { "en": "Kneecap", "de": "Kniescheibe", "es": "Rótula" },
-      { "en": "Hammer", "de": "Hammer", "es": "Martillo" },
-      { "en": "Anvil", "de": "Amboss", "es": "Yunque" },
-      { "en": "Stirrup", "de": "Steigbügel", "es": "Estribo" }
+      {
+        "en": "Kneecap",
+        "de": "Kniescheibe",
+        "es": "Rótula"
+      },
+      {
+        "en": "Hammer",
+        "de": "Hammer",
+        "es": "Martillo"
+      },
+      {
+        "en": "Anvil",
+        "de": "Amboss",
+        "es": "Yunque"
+      },
+      {
+        "en": "Stirrup",
+        "de": "Steigbügel",
+        "es": "Estribo"
+      }
     ],
     "why": {
       "en": "The others are the tiny bones of the middle ear; the kneecap is in the knee.",
@@ -258,45 +565,108 @@
     "id": "health-odd-vaccine-pioneers",
     "diff": 3,
     "items": [
-      { "en": "Alexander Fleming", "de": "Alexander Fleming", "es": "Alexander Fleming" },
-      { "en": "Edward Jenner", "de": "Edward Jenner", "es": "Edward Jenner" },
-      { "en": "Louis Pasteur", "de": "Louis Pasteur", "es": "Louis Pasteur" },
-      { "en": "Jonas Salk", "de": "Jonas Salk", "es": "Jonas Salk" }
+      {
+        "en": "Alexander Fleming",
+        "de": "Alexander Fleming",
+        "es": "Alexander Fleming"
+      },
+      {
+        "en": "Edward Jenner",
+        "de": "Edward Jenner",
+        "es": "Edward Jenner"
+      },
+      {
+        "en": "Louis Pasteur",
+        "de": "Louis Pasteur",
+        "es": "Louis Pasteur"
+      },
+      {
+        "en": "Jonas Salk",
+        "de": "Jonas Salk",
+        "es": "Jonas Salk"
+      }
     ],
     "why": {
       "en": "The others developed vaccines (smallpox, rabies, polio); Fleming discovered penicillin, an antibiotic.",
       "de": "Die anderen entwickelten Impfstoffe (Pocken, Tollwut, Polio), Fleming entdeckte das Antibiotikum Penicillin.",
       "es": "Los demás crearon vacunas (viruela, rabia, polio); Fleming descubrió la penicilina, un antibiótico."
+    },
+    "hint": {
+      "en": "Vaccines",
+      "de": "Impfstoffe",
+      "es": "Vacunas"
     }
   },
   {
     "id": "health-odd-cell-nucleus",
     "diff": 3,
     "items": [
-      { "en": "Red blood cell", "de": "Rotes Blutkörperchen", "es": "Glóbulo rojo" },
-      { "en": "White blood cell", "de": "Weißes Blutkörperchen", "es": "Glóbulo blanco" },
-      { "en": "Nerve cell", "de": "Nervenzelle", "es": "Neurona" },
-      { "en": "Muscle cell", "de": "Muskelzelle", "es": "Célula muscular" }
+      {
+        "en": "Red blood cell",
+        "de": "Rotes Blutkörperchen",
+        "es": "Glóbulo rojo"
+      },
+      {
+        "en": "White blood cell",
+        "de": "Weißes Blutkörperchen",
+        "es": "Glóbulo blanco"
+      },
+      {
+        "en": "Nerve cell",
+        "de": "Nervenzelle",
+        "es": "Neurona"
+      },
+      {
+        "en": "Muscle cell",
+        "de": "Muskelzelle",
+        "es": "Célula muscular"
+      }
     ],
     "why": {
       "en": "The others have a nucleus; mature human red blood cells have none, leaving more room for oxygen.",
       "de": "Die anderen haben einen Zellkern, reife rote Blutkörperchen nicht – so bleibt mehr Platz für Sauerstoff.",
       "es": "Las demás tienen núcleo; los glóbulos rojos maduros no, y así cabe más oxígeno."
+    },
+    "hint": {
+      "en": "Cell nucleus",
+      "de": "Zellkern",
+      "es": "Núcleo celular"
     }
   },
   {
     "id": "health-odd-eradicated",
     "diff": 3,
     "items": [
-      { "en": "Smallpox", "de": "Pocken", "es": "Viruela" },
-      { "en": "Polio", "de": "Kinderlähmung", "es": "Polio" },
-      { "en": "Measles", "de": "Masern", "es": "Sarampión" },
-      { "en": "Rabies", "de": "Tollwut", "es": "Rabia" }
+      {
+        "en": "Smallpox",
+        "de": "Pocken",
+        "es": "Viruela"
+      },
+      {
+        "en": "Polio",
+        "de": "Kinderlähmung",
+        "es": "Polio"
+      },
+      {
+        "en": "Measles",
+        "de": "Masern",
+        "es": "Sarampión"
+      },
+      {
+        "en": "Rabies",
+        "de": "Tollwut",
+        "es": "Rabia"
+      }
     ],
     "why": {
       "en": "The others still occur; smallpox was declared eradicated worldwide in 1980.",
       "de": "Die anderen gibt es noch, die Pocken gelten seit 1980 weltweit als ausgerottet.",
       "es": "Las demás siguen existiendo; la viruela se declaró erradicada en 1980."
+    },
+    "hint": {
+      "en": "Still around today?",
+      "de": "Gibt es das heute noch?",
+      "es": "¿Sigue existiendo hoy?"
     }
   }
 ]

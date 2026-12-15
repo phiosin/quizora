@@ -224,6 +224,11 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       </div>
       {mode === 'sudden' && picked !== null && picked !== q.answer && <div className="feedback bad center sudden-out">{t('💀 Out! One wrong answer ends it.')}</div>}
       <div className="question">{q.text}</div>
+      {q.hint && picked === null && mode !== 'blitz' && left <= spec.perQuestion / 2 && (
+        <div className="odd-hint">
+          <Icon name="hint" size={16} /> {q.hint}
+        </div>
+      )}
       <div className={q.pics ? 'options pic-options' : 'options'}>
         {q.options.map((o, k) => {
           let cls = 'option';
