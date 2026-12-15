@@ -1,0 +1,255 @@
+[
+  {
+    "id": "pol-reichstag",
+    "diff": 1,
+    "q": { "en": "Which one is the Reichstag building in Berlin?", "de": "Welches Bild zeigt das Reichstagsgebäude in Berlin?", "es": "¿Cuál es el edificio del Reichstag de Berlín?" },
+    "opts": [
+      { "wiki": "Reichstag building" },
+      { "wiki": "Palace of Westminster" },
+      { "wiki": "United States Capitol" },
+      { "wiki": "Hungarian Parliament Building" }
+    ]
+  },
+  {
+    "id": "pol-capitol",
+    "diff": 3,
+    "q": { "en": "Which one is the United States Capitol?", "de": "Welches Bild zeigt das Kapitol der Vereinigten Staaten?", "es": "¿Cuál es el Capitolio de los Estados Unidos?" },
+    "opts": [
+      { "wiki": "United States Capitol" },
+      { "wiki": "Texas State Capitol" },
+      { "wiki": "Wisconsin State Capitol" },
+      { "wiki": "Panthéon" }
+    ]
+  },
+  {
+    "id": "pol-hungarian-parliament",
+    "diff": 3,
+    "q": { "en": "Which one is the Hungarian Parliament Building?", "de": "Welches Bild zeigt das ungarische Parlamentsgebäude?", "es": "¿Cuál es el Parlamento de Hungría?" },
+    "opts": [
+      { "wiki": "Hungarian Parliament Building" },
+      { "wiki": "Palace of Westminster" },
+      { "wiki": "Vienna City Hall" },
+      { "wiki": "Brussels Town Hall" }
+    ]
+  },
+  {
+    "id": "pol-white-house",
+    "diff": 1,
+    "q": { "en": "Which one is the White House?", "de": "Welches Bild zeigt das Weiße Haus?", "es": "¿Cuál es la Casa Blanca?" },
+    "opts": [
+      { "wiki": "White House" },
+      { "wiki": "Royal Palace of Madrid" },
+      { "wiki": "Buckingham Palace" },
+      { "wiki": "Federal Chancellery (Berlin)" }
+    ]
+  },
+  {
+    "id": "pol-kremlin",
+    "diff": 2,
+    "q": { "en": "Which one is the Moscow Kremlin?", "de": "Welches Bild zeigt den Moskauer Kreml?", "es": "¿Cuál es el Kremlin de Moscú?" },
+    "opts": [
+      { "wiki": "Moscow Kremlin" },
+      { "wiki": "Prague Castle" },
+      { "wiki": "Hofburg" },
+      { "wiki": "Forbidden City" }
+    ]
+  },
+  {
+    "id": "pol-lenin",
+    "diff": 2,
+    "q": { "en": "Which one is Vladimir Lenin?", "de": "Welches Bild zeigt Wladimir Lenin?", "es": "¿Cuál es Vladímir Lenin?" },
+    "opts": [
+      { "wiki": "Vladimir Lenin" },
+      { "wiki": "Leon Trotsky" },
+      { "wiki": "Joseph Stalin" },
+      { "wiki": "Nicholas II" }
+    ]
+  },
+  {
+    "id": "pol-marx",
+    "diff": 3,
+    "q": { "en": "Which one is Karl Marx?", "de": "Welches Bild zeigt Karl Marx?", "es": "¿Cuál es Karl Marx?" },
+    "opts": [
+      { "wiki": "Karl Marx" },
+      { "wiki": "Friedrich Engels" },
+      { "wiki": "Leo Tolstoy" },
+      { "wiki": "Mikhail Bakunin" }
+    ]
+  },
+  {
+    "id": "pol-kennedy",
+    "diff": 2,
+    "q": { "en": "Which one is John F. Kennedy?", "de": "Welches Bild zeigt John F. Kennedy?", "es": "¿Cuál es John F. Kennedy?" },
+    "opts": [
+      { "wiki": "John F. Kennedy" },
+      { "wiki": "Richard Nixon" },
+      { "wiki": "Lyndon B. Johnson" },
+      { "wiki": "Dwight D. Eisenhower" }
+    ]
+  },
+  {
+    "id": "pol-adenauer",
+    "diff": 3,
+    "q": { "en": "Which one is Konrad Adenauer?", "de": "Welches Bild zeigt Konrad Adenauer?", "es": "¿Cuál es Konrad Adenauer?" },
+    "opts": [
+      { "wiki": "Konrad Adenauer" },
+      { "wiki": "Willy Brandt" },
+      { "wiki": "Helmut Kohl" },
+      { "wiki": "Helmut Schmidt" }
+    ]
+  },
+  {
+    "id": "pol-thatcher",
+    "diff": 2,
+    "q": { "en": "Which one is Margaret Thatcher?", "de": "Welches Bild zeigt Margaret Thatcher?", "es": "¿Cuál es Margaret Thatcher?" },
+    "opts": [
+      { "wiki": "Margaret Thatcher" },
+      { "wiki": "Indira Gandhi" },
+      { "wiki": "Golda Meir" },
+      { "wiki": "Benazir Bhutto" }
+    ]
+  },
+  {
+    "id": "pol-mandela",
+    "diff": 2,
+    "q": { "en": "Which one is Nelson Mandela?", "de": "Welches Bild zeigt Nelson Mandela?", "es": "¿Cuál es Nelson Mandela?" },
+    "opts": [
+      { "wiki": "Nelson Mandela" },
+      { "wiki": "Desmond Tutu" },
+      { "wiki": "Kofi Annan" },
+      { "wiki": "Jomo Kenyatta" }
+    ]
+  },
+  {
+    "id": "pol-de-gaulle",
+    "diff": 3,
+    "q": { "en": "Which one is Charles de Gaulle?", "de": "Welches Bild zeigt Charles de Gaulle?", "es": "¿Cuál es Charles de Gaulle?" },
+    "opts": [
+      { "wiki": "Charles de Gaulle" },
+      { "wiki": "François Mitterrand" },
+      { "wiki": "Valéry Giscard d'Estaing" },
+      { "wiki": "Jacques Chirac" }
+    ]
+  },
+  {
+    "id": "pol-fdr",
+    "diff": 3,
+    "q": { "en": "Which one is Franklin D. Roosevelt?", "de": "Welches Bild zeigt Franklin D. Roosevelt?", "es": "¿Cuál es Franklin D. Roosevelt?" },
+    "opts": [
+      { "wiki": "Franklin D. Roosevelt" },
+      { "wiki": "Harry S. Truman" },
+      { "wiki": "Herbert Hoover" },
+      { "wiki": "Woodrow Wilson" }
+    ]
+  },
+  {
+    "id": "pol-mao",
+    "diff": 3,
+    "q": { "en": "Which one is Mao Zedong?", "de": "Welches Bild zeigt Mao Zedong?", "es": "¿Cuál es Mao Zedong?" },
+    "opts": [
+      { "wiki": "Mao Zedong" },
+      { "wiki": "Zhou Enlai" },
+      { "wiki": "Deng Xiaoping" },
+      { "wiki": "Chiang Kai-shek" }
+    ]
+  },
+  {
+    "id": "pol-gorbachev",
+    "diff": 2,
+    "q": { "en": "Which one is Mikhail Gorbachev?", "de": "Welches Bild zeigt Michail Gorbatschow?", "es": "¿Cuál es Mijaíl Gorbachov?" },
+    "opts": [
+      { "wiki": "Mikhail Gorbachev" },
+      { "wiki": "Boris Yeltsin" },
+      { "wiki": "Leonid Brezhnev" },
+      { "wiki": "Nikita Khrushchev" }
+    ]
+  },
+  {
+    "id": "pol-bolivar",
+    "diff": 3,
+    "q": { "en": "Which one is Simón Bolívar?", "de": "Welches Bild zeigt Simón Bolívar?", "es": "¿Cuál es Simón Bolívar?" },
+    "opts": [
+      { "wiki": "Simón Bolívar" },
+      { "wiki": "José de San Martín" },
+      { "wiki": "Bernardo O'Higgins" },
+      { "wiki": "Miguel Hidalgo y Costilla" }
+    ]
+  },
+  {
+    "id": "pol-ataturk",
+    "diff": 2,
+    "q": { "en": "Which one is Mustafa Kemal Atatürk?", "de": "Welches Bild zeigt Mustafa Kemal Atatürk?", "es": "¿Cuál es Mustafa Kemal Atatürk?" },
+    "opts": [
+      { "wiki": "Mustafa Kemal Atatürk" },
+      { "wiki": "Gamal Abdel Nasser" },
+      { "wiki": "Reza Shah" },
+      { "wiki": "Muhammad Ali Jinnah" }
+    ]
+  },
+  {
+    "id": "pol-washington",
+    "diff": 2,
+    "q": { "en": "Which one is George Washington?", "de": "Welches Bild zeigt George Washington?", "es": "¿Cuál es George Washington?" },
+    "opts": [
+      { "wiki": "George Washington" },
+      { "wiki": "Thomas Jefferson" },
+      { "wiki": "John Adams" },
+      { "wiki": "Benjamin Franklin" }
+    ]
+  },
+  {
+    "id": "pol-imperial-state-crown",
+    "diff": 3,
+    "q": { "en": "Which one is the Imperial State Crown of the United Kingdom?", "de": "Welches Bild zeigt die Imperial State Crown des Vereinigten Königreichs?", "es": "¿Cuál es la Corona Imperial del Estado del Reino Unido?" },
+    "opts": [
+      { "wiki": "Imperial State Crown" },
+      { "wiki": "Imperial Crown of the Holy Roman Empire" },
+      { "wiki": "Great Imperial Crown" },
+      { "wiki": "Iron Crown of Lombardy" }
+    ]
+  },
+  {
+    "id": "pol-lincoln-memorial",
+    "diff": 2,
+    "q": { "en": "Which one is the Lincoln Memorial?", "de": "Welches Bild zeigt das Lincoln Memorial?", "es": "¿Cuál es el Monumento a Lincoln?" },
+    "opts": [
+      { "wiki": "Lincoln Memorial" },
+      { "wiki": "Jefferson Memorial" },
+      { "wiki": "Washington Monument" },
+      { "wiki": "Mount Rushmore" }
+    ]
+  },
+  {
+    "id": "pol-westminster-seating",
+    "diff": 2,
+    "q": { "en": "Which seating plan is the Westminster style, with government and opposition facing each other?", "de": "Welche Sitzordnung ist das Westminster-Modell, bei dem sich Regierung und Opposition gegenübersitzen?", "es": "¿Qué disposición de escaños es el modelo de Westminster, con gobierno y oposición frente a frente?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"46\" y=\"26\" width=\"28\" height=\"60\" stroke-width=\"2\"/><path d=\"M36 20V96M84 20V96\" stroke-width=\"5\"/><path d=\"M27 20V96M93 20V96\" stroke-width=\"5\"/><path d=\"M18 20V96M102 20V96\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"106\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 84h0M37.8 74.8h0M43 67h0M50.8 61.8h0M60 60h0M69.2 61.8h0M77 67h0M82.2 74.8h0M84 84h0M26 84h0M28.6 71h0M36 60h0M47 52.6h0M60 50h0M73 52.6h0M84 60h0M91.4 71h0M94 84h0M16 84h0M19.3 67.2h0M28.9 52.9h0M43.2 43.3h0M60 40h0M76.8 43.3h0M91.1 52.9h0M100.7 67.2h0M104 84h0\" stroke-width=\"6.4\"/><path d=\"M60 92h0\" stroke-width=\"10\" stroke=\"var(--accent)\"/><path d=\"M50 100H70\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 52h0M37.2 44.6h0M40.6 37.9h0M45.9 32.6h0M52.6 29.2h0M60 28h0M67.4 29.2h0M74.1 32.6h0M79.4 37.9h0M82.8 44.6h0M84 52h0M36 63h0M84 63h0M36 74h0M84 74h0M36 85h0M84 85h0M36 96h0M84 96h0M24 52h0M25.8 40.9h0M30.9 30.8h0M38.8 22.9h0M48.9 17.8h0M60 16h0M71.1 17.8h0M81.2 22.9h0M89.1 30.8h0M94.2 40.9h0M96 52h0M24 63h0M96 63h0M24 74h0M96 74h0M24 85h0M96 85h0M24 96h0M96 96h0\" stroke-width=\"6\"/><path d=\"M60 106h0\" stroke-width=\"10\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 44H52M68 44H102\" stroke-width=\"5\"/><path d=\"M18 58H52M68 58H102\" stroke-width=\"5\"/><path d=\"M18 72H52M68 72H102\" stroke-width=\"5\"/><path d=\"M18 86H52M68 86H102\" stroke-width=\"5\"/><path d=\"M18 100H52M68 100H102\" stroke-width=\"5\"/><rect x=\"46\" y=\"14\" width=\"28\" height=\"10\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pol-hemicycle",
+    "diff": 2,
+    "q": { "en": "Which seating plan is a hemicycle, as in most continental European parliaments?", "de": "Welche Sitzordnung ist ein Halbrund (Hemizykel), wie in den meisten kontinentaleuropäischen Parlamenten?", "es": "¿Qué disposición de escaños es un hemiciclo, como en la mayoría de los parlamentos de Europa continental?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 84h0M37.8 74.8h0M43 67h0M50.8 61.8h0M60 60h0M69.2 61.8h0M77 67h0M82.2 74.8h0M84 84h0M26 84h0M28.6 71h0M36 60h0M47 52.6h0M60 50h0M73 52.6h0M84 60h0M91.4 71h0M94 84h0M16 84h0M19.3 67.2h0M28.9 52.9h0M43.2 43.3h0M60 40h0M76.8 43.3h0M91.1 52.9h0M100.7 67.2h0M104 84h0\" stroke-width=\"6.4\"/><path d=\"M60 92h0\" stroke-width=\"10\" stroke=\"var(--accent)\"/><path d=\"M50 100H70\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"46\" y=\"26\" width=\"28\" height=\"60\" stroke-width=\"2\"/><path d=\"M36 20V96M84 20V96\" stroke-width=\"5\"/><path d=\"M27 20V96M93 20V96\" stroke-width=\"5\"/><path d=\"M18 20V96M102 20V96\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"106\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M88 60h0M85.2 72.1h0M77.5 81.9h0M66.2 87.3h0M53.8 87.3h0M42.5 81.9h0M34.8 72.1h0M32 60h0M34.8 47.9h0M42.5 38.1h0M53.8 32.7h0M66.2 32.7h0M77.5 38.1h0M85.2 47.9h0M100 60h0M98 72.4h0M92.4 83.5h0M83.5 92.4h0M72.4 98h0M60 100h0M47.6 98h0M36.5 92.4h0M27.6 83.5h0M22 72.4h0M20 60h0M22 47.6h0M27.6 36.5h0M36.5 27.6h0M47.6 22h0M60 20h0M72.4 22h0M83.5 27.6h0M92.4 36.5h0M98 47.6h0\" stroke-width=\"6\"/><path d=\"M60 60h0\" stroke-width=\"12\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 44H52M68 44H102\" stroke-width=\"5\"/><path d=\"M18 58H52M68 58H102\" stroke-width=\"5\"/><path d=\"M18 72H52M68 72H102\" stroke-width=\"5\"/><path d=\"M18 86H52M68 86H102\" stroke-width=\"5\"/><path d=\"M18 100H52M68 100H102\" stroke-width=\"5\"/><rect x=\"46\" y=\"14\" width=\"28\" height=\"10\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pol-ballot-box",
+    "diff": 1,
+    "q": { "en": "Which one is a ballot box?", "de": "Welches Bild zeigt eine Wahlurne?", "es": "¿Cuál es una urna electoral?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 50L60 38L100 50L60 62Z\"/><path d=\"M20 50V96L60 108L100 96V50M60 62V108\"/><path d=\"M44 50L72 42\" stroke-width=\"4\"/><path d=\"M50 44L56 12L80 18L72 46\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34 46V108H86V46\"/><path d=\"M30 46H90M34 46C34 24 86 24 86 46\" fill=\"var(--accent)\"/><rect x=\"46\" y=\"58\" width=\"28\" height=\"5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M28 108H92\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"20\" width=\"80\" height=\"84\" rx=\"4\"/><rect x=\"28\" y=\"28\" width=\"64\" height=\"68\" stroke-width=\"1.5\"/><circle cx=\"56\" cy=\"62\" r=\"14\" fill=\"var(--accent)\"/><path d=\"M56 48V54M70 62H64M78 54V70\"/><path d=\"M26 104V110M94 104V110\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"58\" cy=\"64\" rx=\"38\" ry=\"28\" fill=\"var(--accent)\" fill-opacity=\".35\"/><ellipse cx=\"96\" cy=\"62\" rx=\"8\" ry=\"10\"/><path d=\"M36 88V102M50 90V104M66 90V104M80 88V102M44 36L50 26L58 36M20 60Q10 56 14 48M50 40H66\"/><circle cx=\"80\" cy=\"54\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  }
+]

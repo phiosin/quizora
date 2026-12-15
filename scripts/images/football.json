@@ -1,0 +1,266 @@
+[
+  {
+    "id": "fb-allianz-arena",
+    "diff": 1,
+    "q": { "en": "Which stadium is the Allianz Arena?", "de": "Welches Stadion ist die Allianz Arena?", "es": "¿Qué estadio es el Allianz Arena?" },
+    "opts": [
+      { "wiki": "Allianz Arena" },
+      { "wiki": "Camp Nou" },
+      { "wiki": "San Siro" },
+      { "wiki": "Maracanã Stadium" }
+    ]
+  },
+  {
+    "id": "fb-wembley",
+    "diff": 2,
+    "q": { "en": "Which stadium is Wembley?", "de": "Welches Stadion ist das Wembley-Stadion?", "es": "¿Qué estadio es Wembley?" },
+    "opts": [
+      { "wiki": "Wembley Stadium" },
+      { "wiki": "Stade de France" },
+      { "wiki": "Estadio Azteca" },
+      { "wiki": "Olympiastadion (Berlin)" }
+    ]
+  },
+  {
+    "id": "fb-maracana",
+    "diff": 3,
+    "q": { "en": "Which stadium is the Maracanã in Rio de Janeiro?", "de": "Welches Stadion ist das Maracanã in Rio de Janeiro?", "es": "¿Qué estadio es el Maracaná de Río de Janeiro?" },
+    "opts": [
+      { "wiki": "Maracanã Stadium" },
+      { "wiki": "La Bombonera" },
+      { "wiki": "Estadio Centenario" },
+      { "wiki": "Estadio Monumental Antonio Vespucio Liberti" }
+    ]
+  },
+  {
+    "id": "fb-san-siro",
+    "diff": 3,
+    "q": { "en": "Which stadium is San Siro in Milan?", "de": "Welches Stadion ist das San Siro in Mailand?", "es": "¿Qué estadio es San Siro, en Milán?" },
+    "opts": [
+      { "wiki": "San Siro" },
+      { "wiki": "Signal Iduna Park" },
+      { "wiki": "Old Trafford" },
+      { "wiki": "Anfield" }
+    ]
+  },
+  {
+    "id": "fb-bernabeu",
+    "diff": 2,
+    "q": { "en": "Which stadium is the Santiago Bernabéu?", "de": "Welches Stadion ist das Santiago Bernabéu?", "es": "¿Qué estadio es el Santiago Bernabéu?" },
+    "opts": [
+      { "wiki": "Santiago Bernabéu Stadium" },
+      { "wiki": "Camp Nou" },
+      { "wiki": "Juventus Stadium" },
+      { "wiki": "Parc des Princes" }
+    ]
+  },
+  {
+    "id": "fb-signal-iduna",
+    "diff": 3,
+    "q": { "en": "Which stadium is Signal Iduna Park in Dortmund?", "de": "Welches Stadion ist der Signal Iduna Park in Dortmund?", "es": "¿Qué estadio es el Signal Iduna Park de Dortmund?" },
+    "opts": [
+      { "wiki": "Signal Iduna Park" },
+      { "wiki": "Veltins-Arena" },
+      { "wiki": "Olympiastadion (Berlin)" },
+      { "wiki": "Volksparkstadion" }
+    ]
+  },
+  {
+    "id": "fb-azteca",
+    "diff": 2,
+    "q": { "en": "Which stadium is the Estadio Azteca in Mexico City?", "de": "Welches Stadion ist das Aztekenstadion in Mexiko-Stadt?", "es": "¿Qué estadio es el Estadio Azteca de Ciudad de México?" },
+    "opts": [
+      { "wiki": "Estadio Azteca" },
+      { "wiki": "Estadio Centenario" },
+      { "wiki": "Rose Bowl (stadium)" },
+      { "wiki": "FNB Stadium" }
+    ]
+  },
+  {
+    "id": "fb-pele",
+    "diff": 2,
+    "q": { "en": "Which one is Pelé?", "de": "Welches Bild zeigt Pelé?", "es": "¿Cuál es Pelé?" },
+    "opts": [
+      { "wiki": "Pelé" },
+      { "wiki": "Garrincha" },
+      { "wiki": "Johan Cruyff" },
+      { "wiki": "Eusébio" }
+    ]
+  },
+  {
+    "id": "fb-beckenbauer",
+    "diff": 3,
+    "q": { "en": "Which one is Franz Beckenbauer?", "de": "Welches Bild zeigt Franz Beckenbauer?", "es": "¿Cuál es Franz Beckenbauer?" },
+    "opts": [
+      { "wiki": "Franz Beckenbauer" },
+      { "wiki": "Gerd Müller" },
+      { "wiki": "Bobby Charlton" },
+      { "wiki": "Bobby Moore" }
+    ]
+  },
+  {
+    "id": "fb-puskas",
+    "diff": 3,
+    "q": { "en": "Which one is Ferenc Puskás?", "de": "Welches Bild zeigt Ferenc Puskás?", "es": "¿Cuál es Ferenc Puskás?" },
+    "opts": [
+      { "wiki": "Ferenc Puskás" },
+      { "wiki": "Alfredo Di Stéfano" },
+      { "wiki": "Lev Yashin" },
+      { "wiki": "Garrincha" }
+    ]
+  },
+  {
+    "id": "fb-george-best",
+    "diff": 3,
+    "q": { "en": "Which one is George Best?", "de": "Welches Bild zeigt George Best?", "es": "¿Cuál es George Best?" },
+    "opts": [
+      { "wiki": "George Best" },
+      { "wiki": "Paolo Rossi" },
+      { "wiki": "Sócrates (footballer)" },
+      { "wiki": "Just Fontaine" }
+    ]
+  },
+  {
+    "id": "fb-futsal",
+    "diff": 2,
+    "q": { "en": "Which one shows futsal?", "de": "Welches Bild zeigt Futsal?", "es": "¿Qué imagen muestra fútbol sala?" },
+    "opts": [
+      { "wiki": "Futsal" },
+      { "wiki": "Beach soccer" },
+      { "wiki": "Footvolley" },
+      { "wiki": "Sepak takraw" }
+    ]
+  },
+  {
+    "id": "fb-table-football",
+    "diff": 1,
+    "q": { "en": "Which one is table football (foosball)?", "de": "Welches Bild zeigt einen Tischkicker?", "es": "¿Cuál es un futbolín?" },
+    "opts": [
+      { "wiki": "Table football" },
+      { "wiki": "Air hockey" },
+      { "wiki": "Pinball" },
+      { "wiki": "Subbuteo" }
+    ]
+  },
+  {
+    "id": "fb-anfield",
+    "diff": 3,
+    "q": { "en": "Which stadium is Anfield in Liverpool?", "de": "Welches Stadion ist Anfield in Liverpool?", "es": "¿Qué estadio es Anfield, en Liverpool?" },
+    "opts": [
+      { "wiki": "Anfield" },
+      { "wiki": "Goodison Park" },
+      { "wiki": "Celtic Park" },
+      { "wiki": "St James' Park" }
+    ]
+  },
+  {
+    "id": "fb-old-trafford",
+    "diff": 3,
+    "q": { "en": "Which stadium is Old Trafford?", "de": "Welches Stadion ist Old Trafford?", "es": "¿Qué estadio es Old Trafford?" },
+    "opts": [
+      { "wiki": "Old Trafford" },
+      { "wiki": "Emirates Stadium" },
+      { "wiki": "Villa Park" },
+      { "wiki": "City of Manchester Stadium" }
+    ]
+  },
+  {
+    "id": "fb-pitch",
+    "diff": 2,
+    "q": { "en": "Which one is a football pitch?", "de": "Welches Bild zeigt ein Fußballfeld?", "es": "¿Cuál es un campo de fútbol?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"56.7\" width=\"4\" height=\"7.4\" stroke=\"var(--accent)\" stroke-width=\"2\"/><rect x=\"110\" y=\"56.7\" width=\"4\" height=\"7.4\" stroke=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64\"/><path d=\"M18 28V92M102 28V92\" stroke=\"var(--accent)\"/><path d=\"M60 28V92M36.5 28V92M83.5 28V92\" stroke-width=\"1.5\"/><path d=\"M51.6 28V92M68.4 28V92\" stroke-dasharray=\"3 4\" stroke-width=\"1.5\"/><path d=\"M18 56V64M102 56V64\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"34\" width=\"8.3\" height=\"52\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".7\"/><rect x=\"101.7\" y=\"34\" width=\"8.3\" height=\"52\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".7\"/><rect x=\"10\" y=\"34\" width=\"100\" height=\"52\"/><path d=\"M26.6 34V86M34.9 34V86M43.3 34V86M51.6 34V86M59.9 34V86M68.3 34V86M76.6 34V86M84.9 34V86M93.2 34V86\" stroke-width=\"1.5\"/><path d=\"M18.3 34V86M101.7 34V86\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"35\" width=\"100\" height=\"50\"/><path d=\"M60 35V85\" stroke-width=\"1.5\"/><path d=\"M10 41.25A15 15 0 0 1 25 56.25V63.75A15 15 0 0 1 10 78.75M110 41.25A15 15 0 0 0 95 56.25V63.75A15 15 0 0 0 110 78.75\" stroke=\"var(--accent)\"/><path d=\"M14 35A22.5 22.5 0 0 1 32.5 56.25V63.75A22.5 22.5 0 0 1 14 85M106 35A22.5 22.5 0 0 0 87.5 56.25V63.75A22.5 22.5 0 0 0 106 85\" stroke-dasharray=\"3 4\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "fb-penalty-area",
+    "diff": 2,
+    "q": { "en": "In which picture is the penalty area highlighted?", "de": "Auf welchem Bild ist der Strafraum markiert?", "es": "¿En qué imagen está resaltada el área de penalti?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"41.4\" width=\"15.7\" height=\"38\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"51.9\" width=\"5.2\" height=\"17\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/><path d=\"M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4\" stroke=\"var(--accent)\" stroke-width=\"4\"/></svg>" }
+    ]
+  },
+  {
+    "id": "fb-goal-area",
+    "diff": 3,
+    "q": { "en": "In which picture is the goal area (six-yard box) highlighted?", "de": "Auf welchem Bild ist der Torraum markiert?", "es": "¿En qué imagen está resaltada el área de meta (área chica)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"51.9\" width=\"5.2\" height=\"17\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"41.4\" width=\"15.7\" height=\"38\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/><path d=\"M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4\" stroke=\"var(--accent)\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "fb-centre-circle",
+    "diff": 1,
+    "q": { "en": "In which picture is the centre circle highlighted?", "de": "Auf welchem Bild ist der Mittelkreis markiert?", "es": "¿En qué imagen está resaltado el círculo central?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"41.4\" width=\"15.7\" height=\"38\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"51.9\" width=\"5.2\" height=\"17\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".8\"/><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/><path d=\"M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4\" stroke=\"var(--accent)\" stroke-width=\"4\"/></svg>" }
+    ]
+  },
+  {
+    "id": "fb-442",
+    "diff": 3,
+    "q": { "en": "Which formation is a 4-4-2 (goalkeeper at the bottom)?", "de": "Welche Formation ist ein 4-4-2 (Torwart unten)?", "es": "¿Qué formación es un 4-4-2 (portero abajo)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"72\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"72\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"54\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"54\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"54\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"34\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "fb-352",
+    "diff": 3,
+    "q": { "en": "Which formation is a 3-5-2 (goalkeeper at the bottom)?", "de": "Welche Formation ist ein 3-5-2 (Torwart unten)?", "es": "¿Qué formación es un 3-5-2 (portero abajo)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "fb-4231",
+    "diff": 3,
+    "q": { "en": "Which formation is a 4-2-3-1 (goalkeeper at the bottom)?", "de": "Welche Formation ist ein 4-2-3-1 (Torwart unten)?", "es": "¿Qué formación es un 4-2-3-1 (portero abajo)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"88\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"72\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"72\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"54\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"54\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"54\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"34\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50.7\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"6\" width=\"76\" height=\"108\" stroke-width=\"1.5\" opacity=\".5\"/><path d=\"M22 60H98\" stroke-width=\"1.5\" opacity=\".5\"/><circle cx=\"60\" cy=\"104\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"32\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"86\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"38\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "fb-ball",
+    "diff": 1,
+    "q": { "en": "Which ball is a football (soccer ball)?", "de": "Welcher Ball ist ein Fußball?", "es": "¿Qué balón es un balón de fútbol?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"42\"/><polygon points=\"60 48 71.4 56.3 67.1 69.7 52.9 69.7 48.6 56.3\" fill=\"var(--accent)\"/><path d=\"M60 48L60 37M71.4 56.3L81.9 52.9M67.1 69.7L73.5 78.6M52.9 69.7L46.5 78.6M48.6 56.3L38.1 52.9\" stroke-width=\"1.5\"/><polygon points=\"73.5 41.4 70.6 32.4 78.2 26.9 85.8 32.4 82.9 41.4\" fill=\"var(--accent)\" stroke=\"none\"/><polygon points=\"81.9 67.1 89.5 61.6 97.1 67.1 94.2 76.1 84.8 76.1\" fill=\"var(--accent)\" stroke=\"none\"/><polygon points=\"60 83 67.6 88.5 64.7 97.5 55.3 97.5 52.4 88.5\" fill=\"var(--accent)\" stroke=\"none\"/><polygon points=\"38.1 67.1 35.2 76.1 25.8 76.1 22.9 67.1 30.5 61.6\" fill=\"var(--accent)\" stroke=\"none\"/><polygon points=\"46.5 41.4 37.1 41.4 34.2 32.4 41.8 26.9 49.4 32.4\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M60 18V102M18 60H102M32 29Q50 60 32 91M88 29Q70 60 88 91\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M30 32C50 50 50 70 30 88M90 32C70 50 70 70 90 88\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-25 60 60)\"><path d=\"M14 60C22 30 98 30 106 60C98 90 22 90 14 60Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M26 50Q60 42 94 50M26 70Q60 78 94 70\" stroke-width=\"1.5\"/></g></svg>" }
+    ]
+  },
+  {
+    "id": "fb-goal",
+    "diff": 1,
+    "q": { "en": "Which one is a football goal?", "de": "Welches Bild zeigt ein Fußballtor?", "es": "¿Cuál es una portería de fútbol?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 98V58H108V98\" stroke-width=\"4\"/><path d=\"M12 58L20 50H100L108 58M20 50V90M100 50V90\" stroke-width=\"1.5\"/><path d=\"M28 58V98M44 58V98M60 58V98M76 58V98M92 58V98M12 72H108M12 86H108\" stroke-width=\"1\" opacity=\".5\"/><path d=\"M4 98H116\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 108V8M82 108V8M38 72H82\" stroke-width=\"4\"/><path d=\"M30 108H90\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"10\" width=\"60\" height=\"38\"/><rect x=\"50\" y=\"26\" width=\"20\" height=\"14\" stroke-width=\"1.5\"/><ellipse cx=\"60\" cy=\"54\" rx=\"16\" ry=\"5\" stroke=\"var(--accent)\"/><path d=\"M44 54L50 74H70L76 54M52 56L56 74M68 56L64 74\" stroke-width=\"1.5\"/><path d=\"M60 10V4M90 30H104V112\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 100V64Q30 52 42 52H78Q90 52 90 64V100\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M30 100L40 108H80L90 100M40 60V104M50 54V104M60 52V104M70 54V104M80 60V104\" stroke-width=\"1\" opacity=\".5\"/><path d=\"M8 104H112\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  }
+]

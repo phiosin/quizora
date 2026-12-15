@@ -1,0 +1,266 @@
+[
+  {
+    "id": "pop-elvis",
+    "diff": 2,
+    "q": { "en": "Which one is Elvis Presley?", "de": "Welches Bild zeigt Elvis Presley?", "es": "¿Cuál es Elvis Presley?" },
+    "opts": [
+      { "wiki": "Elvis Presley" },
+      { "wiki": "Buddy Holly" },
+      { "wiki": "Johnny Cash" },
+      { "wiki": "Jerry Lee Lewis" }
+    ]
+  },
+  {
+    "id": "pop-marilyn",
+    "diff": 2,
+    "q": { "en": "Which one is Marilyn Monroe?", "de": "Welches Bild zeigt Marilyn Monroe?", "es": "¿Cuál es Marilyn Monroe?" },
+    "opts": [
+      { "wiki": "Marilyn Monroe" },
+      { "wiki": "Audrey Hepburn" },
+      { "wiki": "Grace Kelly" },
+      { "wiki": "Elizabeth Taylor" }
+    ]
+  },
+  {
+    "id": "pop-chaplin",
+    "diff": 2,
+    "q": { "en": "Which one is Charlie Chaplin?", "de": "Welches Bild zeigt Charlie Chaplin?", "es": "¿Cuál es Charles Chaplin?" },
+    "opts": [
+      { "wiki": "Charlie Chaplin" },
+      { "wiki": "Buster Keaton" },
+      { "wiki": "Harold Lloyd" },
+      { "wiki": "Stan Laurel" }
+    ]
+  },
+  {
+    "id": "pop-lennon",
+    "diff": 2,
+    "q": { "en": "Which one is John Lennon?", "de": "Welches Bild zeigt John Lennon?", "es": "¿Cuál es John Lennon?" },
+    "opts": [
+      { "wiki": "John Lennon" },
+      { "wiki": "Jim Morrison" },
+      { "wiki": "Brian Jones" },
+      { "wiki": "Jimi Hendrix" }
+    ]
+  },
+  {
+    "id": "pop-freddie",
+    "diff": 2,
+    "q": { "en": "Which one is Freddie Mercury?", "de": "Welches Bild zeigt Freddie Mercury?", "es": "¿Cuál es Freddie Mercury?" },
+    "opts": [
+      { "wiki": "Freddie Mercury" },
+      { "wiki": "David Bowie" },
+      { "wiki": "Prince (musician)" },
+      { "wiki": "George Michael" }
+    ]
+  },
+  {
+    "id": "pop-michael-jackson",
+    "diff": 2,
+    "q": { "en": "Which one is Michael Jackson?", "de": "Welches Bild zeigt Michael Jackson?", "es": "¿Cuál es Michael Jackson?" },
+    "opts": [
+      { "wiki": "Michael Jackson" },
+      { "wiki": "James Brown" },
+      { "wiki": "Marvin Gaye" },
+      { "wiki": "Ray Charles" }
+    ]
+  },
+  {
+    "id": "pop-amy",
+    "diff": 2,
+    "q": { "en": "Which one is Amy Winehouse?", "de": "Welches Bild zeigt Amy Winehouse?", "es": "¿Cuál es Amy Winehouse?" },
+    "opts": [
+      { "wiki": "Amy Winehouse" },
+      { "wiki": "Janis Joplin" },
+      { "wiki": "Whitney Houston" },
+      { "wiki": "Aretha Franklin" }
+    ]
+  },
+  {
+    "id": "pop-james-dean",
+    "diff": 3,
+    "q": { "en": "Which one is James Dean?", "de": "Welches Bild zeigt James Dean?", "es": "¿Cuál es James Dean?" },
+    "opts": [
+      { "wiki": "James Dean" },
+      { "wiki": "Marlon Brando" },
+      { "wiki": "Paul Newman" },
+      { "wiki": "Steve McQueen" }
+    ]
+  },
+  {
+    "id": "pop-bob-marley",
+    "diff": 2,
+    "q": { "en": "Which one is Bob Marley?", "de": "Welches Bild zeigt Bob Marley?", "es": "¿Cuál es Bob Marley?" },
+    "opts": [
+      { "wiki": "Bob Marley" },
+      { "wiki": "Desmond Dekker" },
+      { "wiki": "Fela Kuti" },
+      { "wiki": "Jimi Hendrix" }
+    ]
+  },
+  {
+    "id": "pop-walt-disney",
+    "diff": 3,
+    "q": { "en": "Which one is Walt Disney?", "de": "Welches Bild zeigt Walt Disney?", "es": "¿Cuál es Walt Disney?" },
+    "opts": [
+      { "wiki": "Walt Disney" },
+      { "wiki": "Jim Henson" },
+      { "wiki": "Charles M. Schulz" },
+      { "wiki": "Stan Lee" }
+    ]
+  },
+  {
+    "id": "pop-hitchcock",
+    "diff": 3,
+    "q": { "en": "Which one is Alfred Hitchcock?", "de": "Welches Bild zeigt Alfred Hitchcock?", "es": "¿Cuál es Alfred Hitchcock?" },
+    "opts": [
+      { "wiki": "Alfred Hitchcock" },
+      { "wiki": "Orson Welles" },
+      { "wiki": "Stanley Kubrick" },
+      { "wiki": "Federico Fellini" }
+    ]
+  },
+  {
+    "id": "pop-sinatra",
+    "diff": 3,
+    "q": { "en": "Which one is Frank Sinatra?", "de": "Welches Bild zeigt Frank Sinatra?", "es": "¿Cuál es Frank Sinatra?" },
+    "opts": [
+      { "wiki": "Frank Sinatra" },
+      { "wiki": "Dean Martin" },
+      { "wiki": "Bing Crosby" },
+      { "wiki": "Sammy Davis Jr." }
+    ]
+  },
+  {
+    "id": "pop-stratocaster",
+    "diff": 3,
+    "q": { "en": "Which guitar is a Fender Stratocaster?", "de": "Welche Gitarre ist eine Fender Stratocaster?", "es": "¿Qué guitarra es una Fender Stratocaster?" },
+    "opts": [
+      { "wiki": "Fender Stratocaster" },
+      { "wiki": "Gibson Les Paul" },
+      { "wiki": "Gibson Flying V" },
+      { "wiki": "Gibson SG" }
+    ]
+  },
+  {
+    "id": "pop-theremin",
+    "diff": 3,
+    "q": { "en": "Which instrument is a theremin?", "de": "Welches Instrument ist ein Theremin?", "es": "¿Qué instrumento es un theremín?" },
+    "opts": [
+      { "wiki": "Theremin" },
+      { "wiki": "Moog synthesizer" },
+      { "wiki": "Mellotron" },
+      { "wiki": "Hammond organ" }
+    ]
+  },
+  {
+    "id": "pop-delorean",
+    "diff": 2,
+    "q": { "en": "Which car is the DeLorean from Back to the Future?", "de": "Welches Auto ist der DeLorean aus „Zurück in die Zukunft“?", "es": "¿Qué coche es el DeLorean de «Regreso al futuro»?" },
+    "opts": [
+      { "wiki": "DeLorean DMC-12" },
+      { "wiki": "Lamborghini Countach" },
+      { "wiki": "Ferrari Testarossa" },
+      { "wiki": "Lotus Esprit" }
+    ]
+  },
+  {
+    "id": "pop-beetle",
+    "diff": 2,
+    "q": { "en": "Which car is the Volkswagen Beetle?", "de": "Welches Auto ist der VW Käfer?", "es": "¿Qué coche es el Volkswagen Escarabajo?" },
+    "opts": [
+      { "wiki": "Volkswagen Beetle" },
+      { "wiki": "Mini" },
+      { "wiki": "Renault 4" },
+      { "wiki": "Citroën 2CV" }
+    ]
+  },
+  {
+    "id": "pop-vespa",
+    "diff": 3,
+    "q": { "en": "Which scooter is a Vespa?", "de": "Welcher Roller ist eine Vespa?", "es": "¿Qué escúter es una Vespa?" },
+    "opts": [
+      { "wiki": "Vespa" },
+      { "wiki": "Lambretta" },
+      { "wiki": "Honda Super Cub" },
+      { "wiki": "VéloSoleX" }
+    ]
+  },
+  {
+    "id": "pop-cassette",
+    "diff": 1,
+    "q": { "en": "Which one is a cassette tape?", "de": "Welches Bild zeigt eine Musikkassette?", "es": "¿Cuál es una casete?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64\" rx=\"6\"/><rect x=\"30\" y=\"40\" width=\"60\" height=\"24\" fill=\"var(--accent)\" rx=\"4\"/><circle cx=\"45\" cy=\"52\" r=\"7\"/><circle cx=\"75\" cy=\"52\" r=\"7\"/><path d=\"M30 92L36 78H84L90 92\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"46\"/><circle cx=\"60\" cy=\"60\" r=\"38\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"30\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"46\"/><circle cx=\"60\" cy=\"60\" r=\"16\"/><circle cx=\"60\" cy=\"60\" r=\"6\"/><path d=\"M34 30A38 38 0 0 1 64 22M88 86A38 38 0 0 1 60 98\" stroke=\"var(--accent)\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 14H96L106 24V106H16Z\"/><rect x=\"36\" y=\"14\" width=\"44\" height=\"30\" fill=\"var(--accent)\"/><rect x=\"66\" y=\"20\" width=\"8\" height=\"18\"/><rect x=\"28\" y=\"58\" width=\"64\" height=\"40\" rx=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pop-vinyl",
+    "diff": 1,
+    "q": { "en": "Which one is a vinyl record?", "de": "Welches Bild zeigt eine Schallplatte?", "es": "¿Cuál es un disco de vinilo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"46\"/><circle cx=\"60\" cy=\"60\" r=\"38\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"30\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"46\"/><circle cx=\"60\" cy=\"60\" r=\"16\"/><circle cx=\"60\" cy=\"60\" r=\"6\"/><path d=\"M34 30A38 38 0 0 1 64 22M88 86A38 38 0 0 1 60 98\" stroke=\"var(--accent)\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64\" rx=\"6\"/><rect x=\"30\" y=\"40\" width=\"60\" height=\"24\" fill=\"var(--accent)\" rx=\"4\"/><circle cx=\"45\" cy=\"52\" r=\"7\"/><circle cx=\"75\" cy=\"52\" r=\"7\"/><path d=\"M30 92L36 78H84L90 92\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 14H96L106 24V106H16Z\"/><rect x=\"36\" y=\"14\" width=\"44\" height=\"30\" fill=\"var(--accent)\"/><rect x=\"66\" y=\"20\" width=\"8\" height=\"18\"/><rect x=\"28\" y=\"58\" width=\"64\" height=\"40\" rx=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pop-peace",
+    "diff": 1,
+    "q": { "en": "Which one is the peace sign?", "de": "Welches Zeichen ist das Peace-Zeichen?", "es": "¿Cuál es el símbolo de la paz?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\" stroke=\"var(--accent)\" stroke-width=\"7\"/><path d=\"M60 16V104M60 60L29 91M60 60L91 91\" stroke-width=\"7\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><path d=\"M60 16A44 44 0 0 1 60 104A22 22 0 0 1 60 60A22 22 0 0 0 60 16Z\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"38\" r=\"6\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"82\" r=\"6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M53 47.9L38 21.9A44 44 0 0 1 82 21.9L67 47.9A14 14 0 0 0 53 47.9ZM74 60L104 60A44 44 0 0 1 82 98.1L67 72.1A14 14 0 0 0 74 60ZM53 72.1L38 98.1A44 44 0 0 1 16 60L46 60A14 14 0 0 0 53 72.1Z\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"7\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"44\" cy=\"48\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"76\" cy=\"48\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M38 72Q60 92 82 72\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pop-yin-yang",
+    "diff": 1,
+    "q": { "en": "Which one is the yin and yang symbol?", "de": "Welches Zeichen ist das Yin-und-Yang-Symbol?", "es": "¿Cuál es el símbolo del yin y el yang?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><path d=\"M60 16A44 44 0 0 1 60 104A22 22 0 0 1 60 60A22 22 0 0 0 60 16Z\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"38\" r=\"6\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"82\" r=\"6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\" stroke=\"var(--accent)\" stroke-width=\"7\"/><path d=\"M60 16V104M60 60L29 91M60 60L91 91\" stroke-width=\"7\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"44\" cy=\"48\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"76\" cy=\"48\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M38 72Q60 92 82 72\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M53 47.9L38 21.9A44 44 0 0 1 82 21.9L67 47.9A14 14 0 0 0 53 47.9ZM74 60L104 60A44 44 0 0 1 82 98.1L67 72.1A14 14 0 0 0 74 60ZM53 72.1L38 98.1A44 44 0 0 1 16 60L46 60A14 14 0 0 0 53 72.1Z\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"7\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pop-lava-lamp",
+    "diff": 1,
+    "q": { "en": "Which one is a lava lamp?", "de": "Welches Bild zeigt eine Lavalampe?", "es": "¿Cuál es una lámpara de lava?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 110H82L72 84H48Z\"/><path d=\"M48 84L40 34H80L72 84\"/><path d=\"M42 34L50 12H70L78 34\"/><ellipse cx=\"56\" cy=\"70\" rx=\"8\" ry=\"10\" fill=\"var(--accent)\"/><ellipse cx=\"66\" cy=\"48\" rx=\"6\" ry=\"8\" fill=\"var(--accent)\"/><ellipse cx=\"58\" cy=\"40\" rx=\"4\" ry=\"4\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M28 10H92M28 110H92M34 10V110M86 10V110\" stroke-width=\"4\"/><path d=\"M42 14H78Q78 40 60 60Q42 40 42 14ZM42 106H78Q78 80 60 60Q42 80 42 106Z\"/><path d=\"M50 38H70Q66 50 60 56Q54 50 50 38ZM44 104H76Q72 88 60 84Q48 88 44 104Z\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 82C46 70 30 62 30 44C30 26 44 14 60 14C76 14 90 26 90 44C90 62 74 70 74 82Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M46 82H74M48 90H72M48 98H72M54 106H66\"/><path d=\"M54 82V58L60 50L66 58V82\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"50\" r=\"38\"/><circle cx=\"60\" cy=\"50\" r=\"7\" fill=\"var(--accent)\"/><path d=\"M60 43L54 30L58 24L50 14M66 47L80 40L84 30M64 56L76 68L88 66M55 54L42 62L32 58M58 43L40 38L30 30\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/><path d=\"M38 82L30 108H90L82 82\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pop-slinky",
+    "diff": 1,
+    "q": { "en": "Which toy is a Slinky?", "de": "Welches Spielzeug ist ein Slinky (Treppenläufer)?", "es": "¿Qué juguete es un Slinky?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"28\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"34\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"40\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"46\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"52\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"58\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"64\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"70\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"76\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"82\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"88\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"94\" rx=\"32\" ry=\"9\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 8V40\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"8\" r=\"4\"/><circle cx=\"60\" cy=\"72\" r=\"34\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"60\" cy=\"72\" r=\"10\"/><path d=\"M60 40V62\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 108L28 64Q28 44 60 42Q92 44 92 64Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M60 42V14M28 64H92\"/><path d=\"M50 20Q60 8 70 20\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 8L94 46L60 96L26 46Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M60 8V96M26 46H94\"/><path d=\"M60 96Q50 106 62 112Q72 116 66 120\" stroke-width=\"1.5\"/><path d=\"M54 104L62 106M60 112L68 112\" stroke-width=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "pop-yoyo",
+    "diff": 1,
+    "q": { "en": "Which toy is a yo-yo?", "de": "Welches Spielzeug ist ein Jo-Jo?", "es": "¿Qué juguete es un yoyó?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 8V40\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"8\" r=\"4\"/><circle cx=\"60\" cy=\"72\" r=\"34\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"60\" cy=\"72\" r=\"10\"/><path d=\"M60 40V62\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 108L28 64Q28 44 60 42Q92 44 92 64Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M60 42V14M28 64H92\"/><path d=\"M50 20Q60 8 70 20\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"28\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"34\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"40\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"46\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"52\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"58\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"64\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"70\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"76\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"82\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"88\" rx=\"32\" ry=\"9\"/><ellipse cx=\"60\" cy=\"94\" rx=\"32\" ry=\"9\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 8L94 46L60 96L26 46Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M60 8V96M26 46H94\"/><path d=\"M60 96Q50 106 62 112Q72 116 66 120\" stroke-width=\"1.5\"/><path d=\"M54 104L62 106M60 112L68 112\" stroke-width=\"2\"/></svg>" }
+    ]
+  }
+]

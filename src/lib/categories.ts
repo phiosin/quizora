@@ -1,7 +1,7 @@
 import { t } from './i18n';
 import type { DifficultySetting, Level } from './types';
 
-export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade' | 'music' | 'odd' | 'year' | 'first' | 'sudden' | 'blitz';
+export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade' | 'music' | 'odd' | 'year' | 'first' | 'sudden' | 'blitz' | 'image';
 
 export interface Category {
   id: string;
@@ -83,12 +83,14 @@ export const CATEGORIES: Category[] = [
   { id: 'first', name: t('Which came first?'), emoji: '⏮️', kind: 'first' },
   { id: 'sudden', name: t('Sudden Death'), emoji: '💀', kind: 'sudden' },
   { id: 'blitz', name: t('Blitz'), emoji: '⚡', kind: 'blitz' },
+  { id: 'img-mix', name: t('Image quiz'), emoji: '🖼️', kind: 'image' },
 ];
 // One Cascade per trivia theme (same look)
 for (const c of CATEGORIES.filter((x) => x.kind === 'trivia' && x.trivia && !x.hidden))
   CATEGORIES.push(
     { id: `cas-${c.trivia}`, name: `${t('Cascade')}: ${c.name}`, emoji: c.emoji, kind: 'cascade', trivia: c.trivia, color: c.color, hidden: true },
     { id: `odd-${c.trivia}`, name: `${t('Odd One Out')}: ${c.name}`, emoji: c.emoji, kind: 'odd', trivia: c.trivia, color: c.color, hidden: true },
+    { id: `img-${c.trivia}`, name: `${t('Image quiz')}: ${c.name}`, emoji: c.emoji, kind: 'image', trivia: c.trivia, color: c.color, hidden: true },
   );
 
 /** Categories players can choose. */
@@ -110,6 +112,7 @@ export const CATEGORY_GROUPS: { kind: CategoryKind; title: string }[] = [
   { kind: 'first', title: t('⏮️ Which came first?') },
   { kind: 'sudden', title: t('💀 Sudden Death') },
   { kind: 'blitz', title: t('⚡ Blitz') },
+  { kind: 'image', title: t('Image quiz') },
 ];
 
 export const LEVELS: Level[] = [1, 2, 3, 4, 5, 6];

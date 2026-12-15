@@ -1,0 +1,365 @@
+[
+  {
+    "id": "health-hippocrates",
+    "diff": 3,
+    "q": { "en": "Which one is Hippocrates, the father of medicine?", "de": "Welches Bild zeigt Hippokrates, den Vater der Medizin?", "es": "¿Cuál es Hipócrates, el padre de la medicina?" },
+    "opts": [
+      { "wiki": "Hippocrates" },
+      { "wiki": "Galen" },
+      { "wiki": "Avicenna" },
+      { "wiki": "Paracelsus" }
+    ]
+  },
+  {
+    "id": "health-nightingale",
+    "diff": 3,
+    "q": { "en": "Which one is Florence Nightingale?", "de": "Welches Bild zeigt Florence Nightingale?", "es": "¿Cuál es Florence Nightingale?" },
+    "opts": [
+      { "wiki": "Florence Nightingale" },
+      { "wiki": "Clara Barton" },
+      { "wiki": "Mary Seacole" },
+      { "wiki": "Elizabeth Blackwell" }
+    ]
+  },
+  {
+    "id": "health-pasteur",
+    "diff": 2,
+    "q": { "en": "Which one is Louis Pasteur?", "de": "Welches Bild zeigt Louis Pasteur?", "es": "¿Cuál es Louis Pasteur?" },
+    "opts": [
+      { "wiki": "Louis Pasteur" },
+      { "wiki": "Robert Koch" },
+      { "wiki": "Joseph Lister" },
+      { "wiki": "Edward Jenner" }
+    ]
+  },
+  {
+    "id": "health-freud",
+    "diff": 2,
+    "q": { "en": "Which one is Sigmund Freud?", "de": "Welches Bild zeigt Sigmund Freud?", "es": "¿Cuál es Sigmund Freud?" },
+    "opts": [
+      { "wiki": "Sigmund Freud" },
+      { "wiki": "Carl Jung" },
+      { "wiki": "Ivan Pavlov" },
+      { "wiki": "Wilhelm Wundt" }
+    ]
+  },
+  {
+    "id": "health-foxglove",
+    "diff": 2,
+    "q": { "en": "Which plant is foxglove, the source of the heart drug digitalis?", "de": "Welche Pflanze ist der Fingerhut, aus dem das Herzmittel Digitalis stammt?", "es": "¿Qué planta es la dedalera, de la que procede el fármaco digitalina?" },
+    "opts": [
+      { "wiki": "Digitalis purpurea" },
+      { "wiki": "Atropa belladonna" },
+      { "wiki": "Papaver somniferum" },
+      { "wiki": "Salix alba" }
+    ]
+  },
+  {
+    "id": "health-aloe",
+    "diff": 2,
+    "q": { "en": "Which plant is aloe vera?", "de": "Welche Pflanze ist Aloe vera?", "es": "¿Qué planta es el aloe vera?" },
+    "opts": [
+      { "wiki": "Aloe vera" },
+      { "wiki": "Agave americana" },
+      { "wiki": "Opuntia ficus-indica" },
+      { "wiki": "Dracaena trifasciata" }
+    ]
+  },
+  {
+    "id": "health-chamomile",
+    "diff": 3,
+    "q": { "en": "Which plant is chamomile?", "de": "Welche Pflanze ist die Kamille?", "es": "¿Qué planta es la manzanilla?" },
+    "opts": [
+      { "wiki": "Matricaria chamomilla" },
+      { "wiki": "Bellis perennis" },
+      { "wiki": "Taraxacum officinale" },
+      { "wiki": "Calendula officinalis" }
+    ]
+  },
+  {
+    "id": "health-pomegranate",
+    "diff": 1,
+    "q": { "en": "Which fruit is a pomegranate?", "de": "Welche Frucht ist ein Granatapfel?", "es": "¿Qué fruta es una granada?" },
+    "opts": [
+      { "wiki": "Pomegranate" },
+      { "wiki": "Pitaya" },
+      { "wiki": "Lychee" },
+      { "wiki": "Passion fruit" }
+    ]
+  },
+  {
+    "id": "health-durian",
+    "diff": 2,
+    "q": { "en": "Which fruit is a durian?", "de": "Welche Frucht ist eine Durian?", "es": "¿Qué fruta es un durián?" },
+    "opts": [
+      { "wiki": "Durian" },
+      { "wiki": "Jackfruit" },
+      { "wiki": "Soursop" },
+      { "wiki": "Rambutan" }
+    ]
+  },
+  {
+    "id": "health-broccoli",
+    "diff": 2,
+    "q": { "en": "Which vegetable is broccoli?", "de": "Welches Gemüse ist Brokkoli?", "es": "¿Qué verdura es el brócoli?" },
+    "opts": [
+      { "wiki": "Broccoli" },
+      { "wiki": "Romanesco broccoli" },
+      { "wiki": "Cauliflower" },
+      { "wiki": "Brussels sprout" }
+    ]
+  },
+  {
+    "id": "health-kohlrabi",
+    "diff": 3,
+    "q": { "en": "Which vegetable is kohlrabi?", "de": "Welches Gemüse ist Kohlrabi?", "es": "¿Qué verdura es el colinabo?" },
+    "opts": [
+      { "wiki": "Kohlrabi" },
+      { "wiki": "Turnip" },
+      { "wiki": "Celeriac" },
+      { "wiki": "Fennel" }
+    ]
+  },
+  {
+    "id": "health-acupuncture",
+    "diff": 2,
+    "q": { "en": "Which one shows acupuncture?", "de": "Welches Bild zeigt Akupunktur?", "es": "¿Qué imagen muestra acupuntura?" },
+    "opts": [
+      { "wiki": "Acupuncture" },
+      { "wiki": "Cupping therapy" },
+      { "wiki": "Moxibustion" },
+      { "wiki": "Massage" }
+    ]
+  },
+  {
+    "id": "health-iron-lung",
+    "diff": 2,
+    "q": { "en": "Which one is an iron lung?", "de": "Welches Bild zeigt eine Eiserne Lunge?", "es": "¿Cuál es un pulmón de acero?" },
+    "opts": [
+      { "wiki": "Iron lung" },
+      { "wiki": "Hyperbaric medicine" },
+      { "wiki": "Incubator (culture)" },
+      { "wiki": "Hemodialysis" }
+    ]
+  },
+  {
+    "id": "health-red-crystal",
+    "diff": 2,
+    "q": { "en": "Which emblem is the Red Crystal?", "de": "Welches Schutzzeichen ist der Rote Kristall?", "es": "¿Qué emblema es el Cristal Rojo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 12L108 60L60 108L12 60ZM60 38L38 60L60 82L82 60Z\" fill=\"var(--accent)\" fill-rule=\"evenodd\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M48 22H72V48H98V72H72V98H48V72H22V48H48Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M72 24A38 38 0 1 0 72 96A30 36 0 1 1 72 24Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 12L102 84H18ZM60 108L18 36H102Z\" stroke=\"var(--accent)\" stroke-width=\"8\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-asclepius",
+    "diff": 3,
+    "q": { "en": "Which one is the Rod of Asclepius, the symbol of medicine?", "de": "Welches Bild zeigt den Äskulapstab, das Symbol der Medizin?", "es": "¿Cuál es la vara de Esculapio, símbolo de la medicina?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 10V112\"/><path d=\"M60 24L65 26L69.4 28L72.8 30L74.7 32L74.9 34L73.4 36L70.4 38L66.1 40L61.2 42L56.2 44L51.6 46L47.9 48L45.6 50L45 52L46.1 54L48.8 56L52.8 58L57.6 60L62.6 62L67.4 64L71.3 66L74 68L75 70L74.3 72L72 74L68.3 76L63.6 78L58.6 80L53.7 82L49.5 84L46.5 86L45.1 88L45.4 90L47.3 92\" stroke=\"var(--accent)\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"22\" r=\"4\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14V112\"/><circle cx=\"60\" cy=\"10\" r=\"4\"/><path d=\"M60 34L64.7 35.9L69 37.8L72.3 39.6L74.4 41.5L75 43.4L74.1 45.3L71.8 47.2L68.2 49.1L63.9 50.9L59.1 52.8L54.5 54.7L50.4 56.6L47.2 58.5L45.4 60.4L45.1 62.2L46.2 64.1L48.8 66L52.5 67.9L57 69.8L61.7 71.6L66.3 73.5L70.3 75.4L73.2 77.3L74.8 79.2L74.8 81.1L73.4 82.9L70.6 84.8L66.7 86.7L62.2 88.6L57.4 90.5L52.9 92.4L49.1 94.2L46.4 96.1L45.1 98\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M60 34L55.3 35.9L51 37.8L47.7 39.6L45.6 41.5L45 43.4L45.9 45.3L48.2 47.2L51.8 49.1L56.1 50.9L60.9 52.8L65.5 54.7L69.6 56.6L72.8 58.5L74.6 60.4L74.9 62.2L73.8 64.1L71.2 66L67.5 67.9L63 69.8L58.3 71.6L53.7 73.5L49.7 75.4L46.8 77.3L45.2 79.2L45.2 81.1L46.6 82.9L49.4 84.8L53.3 86.7L57.8 88.6L62.6 90.5L67.1 92.4L70.9 94.2L73.6 96.1L74.9 98\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M60 26C48 12 30 12 14 20C28 24 40 28 52 34M60 26C72 12 90 12 106 20C92 24 80 28 68 34\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34 56H86Q86 78 60 82Q34 78 34 56ZM60 82V102M44 106H76\"/><path d=\"M50 74C30 62 40 40 60 44C80 48 76 28 62 22C54 18 50 24 54 28\" stroke=\"var(--accent)\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 30V112M36 14V36Q36 46 60 46Q84 46 84 36V14M60 10V46\"/><path d=\"M32 20L36 12L40 20M80 20L84 12L88 20M56 16L60 8L64 16\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-lungs",
+    "diff": 1,
+    "q": { "en": "Which picture shows the lungs?", "de": "Welches Bild zeigt die Lunge?", "es": "¿Qué imagen muestra los pulmones?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M52 48C46 34 34 32 26 46C18 60 16 82 20 100C32 104 46 100 54 94Z\" fill=\"var(--accent)\"/><path d=\"M68 48C74 34 86 32 94 46C102 60 104 82 100 100C88 104 74 100 66 94Z\" fill=\"var(--accent)\"/><path d=\"M60 8V40L50 52M60 40L70 52\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 30C18 30 14 60 20 80C26 100 50 100 52 84C54 74 42 68 44 58C46 48 58 46 56 38C54 30 48 30 40 30Z\" fill=\"var(--accent)\"/><path d=\"M80 30C102 30 106 60 100 80C94 100 70 100 68 84C66 74 78 68 76 58C74 48 62 46 64 38C66 30 72 30 80 30Z\" fill=\"var(--accent)\"/><path d=\"M47 64Q54 90 56 112M73 64Q66 90 64 112\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M48 8V30C48 40 30 44 28 64C26 88 50 104 72 100C90 96 100 84 96 72C92 64 84 68 78 72C68 76 60 68 62 56C64 44 64 36 60 30V8\" fill=\"var(--accent)\"/><path d=\"M96 72Q104 70 108 80V96\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 50C28 28 80 24 108 34C106 52 88 62 70 70C54 78 30 86 18 72C10 64 10 56 12 50Z\" fill=\"var(--accent)\"/><path d=\"M62 30Q58 50 66 70\"/><ellipse cx=\"60\" cy=\"84\" rx=\"7\" ry=\"10\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-kidneys",
+    "diff": 2,
+    "q": { "en": "Which picture shows the kidneys?", "de": "Welches Bild zeigt die Nieren?", "es": "¿Qué imagen muestra los riñones?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 30C18 30 14 60 20 80C26 100 50 100 52 84C54 74 42 68 44 58C46 48 58 46 56 38C54 30 48 30 40 30Z\" fill=\"var(--accent)\"/><path d=\"M80 30C102 30 106 60 100 80C94 100 70 100 68 84C66 74 78 68 76 58C74 48 62 46 64 38C66 30 72 30 80 30Z\" fill=\"var(--accent)\"/><path d=\"M47 64Q54 90 56 112M73 64Q66 90 64 112\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M52 48C46 34 34 32 26 46C18 60 16 82 20 100C32 104 46 100 54 94Z\" fill=\"var(--accent)\"/><path d=\"M68 48C74 34 86 32 94 46C102 60 104 82 100 100C88 104 74 100 66 94Z\" fill=\"var(--accent)\"/><path d=\"M60 8V40L50 52M60 40L70 52\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 50C28 28 80 24 108 34C106 52 88 62 70 70C54 78 30 86 18 72C10 64 10 56 12 50Z\" fill=\"var(--accent)\"/><path d=\"M62 30Q58 50 66 70\"/><ellipse cx=\"60\" cy=\"84\" rx=\"7\" ry=\"10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M48 8V30C48 40 30 44 28 64C26 88 50 104 72 100C90 96 100 84 96 72C92 64 84 68 78 72C68 76 60 68 62 56C64 44 64 36 60 30V8\" fill=\"var(--accent)\"/><path d=\"M96 72Q104 70 108 80V96\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-stomach",
+    "diff": 2,
+    "q": { "en": "Which organ is the stomach?", "de": "Welches Organ ist der Magen?", "es": "¿Qué órgano es el estómago?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M48 8V30C48 40 30 44 28 64C26 88 50 104 72 100C90 96 100 84 96 72C92 64 84 68 78 72C68 76 60 68 62 56C64 44 64 36 60 30V8\" fill=\"var(--accent)\"/><path d=\"M96 72Q104 70 108 80V96\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 50C28 28 80 24 108 34C106 52 88 62 70 70C54 78 30 86 18 72C10 64 10 56 12 50Z\" fill=\"var(--accent)\"/><path d=\"M62 30Q58 50 66 70\"/><ellipse cx=\"60\" cy=\"84\" rx=\"7\" ry=\"10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 30C18 30 14 60 20 80C26 100 50 100 52 84C54 74 42 68 44 58C46 48 58 46 56 38C54 30 48 30 40 30Z\" fill=\"var(--accent)\"/><path d=\"M80 30C102 30 106 60 100 80C94 100 70 100 68 84C66 74 78 68 76 58C74 48 62 46 64 38C66 30 72 30 80 30Z\" fill=\"var(--accent)\"/><path d=\"M47 64Q54 90 56 112M73 64Q66 90 64 112\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M52 48C46 34 34 32 26 46C18 60 16 82 20 100C32 104 46 100 54 94Z\" fill=\"var(--accent)\"/><path d=\"M68 48C74 34 86 32 94 46C102 60 104 82 100 100C88 104 74 100 66 94Z\" fill=\"var(--accent)\"/><path d=\"M60 8V40L50 52M60 40L70 52\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-neuron",
+    "diff": 1,
+    "q": { "en": "Which one is a nerve cell (neuron)?", "de": "Welches Bild zeigt eine Nervenzelle (Neuron)?", "es": "¿Cuál es una célula nerviosa (neurona)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"30\" cy=\"38\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M22 28L10 14M10 14L4 16M10 14L10 6M20 46L8 58M30 26L32 10M40 30L52 18M52 18L58 20\"/><path d=\"M39 46L96 96\"/><rect x=\"43\" y=\"51\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 48 54)\" stroke-width=\"2\"/><rect x=\"55\" y=\"61.5\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 60 64.5)\" stroke-width=\"2\"/><rect x=\"67\" y=\"72\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 72 75)\" stroke-width=\"2\"/><rect x=\"79\" y=\"82.5\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 84 85.5)\" stroke-width=\"2\"/><path d=\"M96 96L112 98M96 96L104 110M96 96L94 112\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"20\"/><path d=\"M44 46Q60 38 76 46\" stroke-width=\"1.5\" opacity=\".6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"32\" cy=\"34\" rx=\"15\" ry=\"10\" transform=\"rotate(35 32 34)\" fill=\"var(--accent)\"/><path d=\"M44 44C54 52 50 64 62 70S76 84 84 88S100 104 110 106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"24\" y=\"44\" width=\"72\" height=\"32\" fill=\"var(--accent)\" rx=\"16\"/><path d=\"M24 60C14 56 10 64 4 60M96 52C104 44 108 52 116 46M96 68C104 76 108 68 116 74\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-virus",
+    "diff": 2,
+    "q": { "en": "Which one is a virus?", "de": "Welches Bild zeigt ein Virus?", "es": "¿Cuál es un virus?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"26\" fill=\"var(--accent)\"/><path d=\"M86 60L98 60M82.5 73L92.9 79M73 82.5L79 92.9M60 86L60 98M47 82.5L41 92.9M37.5 73L27.1 79M34 60L22 60M37.5 47L27.1 41M47 37.5L41 27.1M60 34L60 22M73 37.5L79 27.1M82.5 47L92.9 41\"/><circle cx=\"102\" cy=\"60\" r=\"4.5\"/><circle cx=\"96.4\" cy=\"81\" r=\"4.5\"/><circle cx=\"81\" cy=\"96.4\" r=\"4.5\"/><circle cx=\"60\" cy=\"102\" r=\"4.5\"/><circle cx=\"39\" cy=\"96.4\" r=\"4.5\"/><circle cx=\"23.6\" cy=\"81\" r=\"4.5\"/><circle cx=\"18\" cy=\"60\" r=\"4.5\"/><circle cx=\"23.6\" cy=\"39\" r=\"4.5\"/><circle cx=\"39\" cy=\"23.6\" r=\"4.5\"/><circle cx=\"60\" cy=\"18\" r=\"4.5\"/><circle cx=\"81\" cy=\"23.6\" r=\"4.5\"/><circle cx=\"96.4\" cy=\"39\" r=\"4.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"24\" y=\"44\" width=\"72\" height=\"32\" fill=\"var(--accent)\" rx=\"16\"/><path d=\"M24 60C14 56 10 64 4 60M96 52C104 44 108 52 116 46M96 68C104 76 108 68 116 74\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"20\"/><path d=\"M44 46Q60 38 76 46\" stroke-width=\"1.5\" opacity=\".6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><circle cx=\"60\" cy=\"60\" r=\"38\" stroke-width=\"1.5\"/><circle cx=\"68\" cy=\"54\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M36 70q6-8 12 0t12 4M40 46q4 6 10 2M60 86q8-4 14 2\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-red-blood-cell",
+    "diff": 2,
+    "q": { "en": "Which one is a red blood cell?", "de": "Welches Bild zeigt ein rotes Blutkörperchen?", "es": "¿Cuál es un glóbulo rojo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"20\"/><path d=\"M44 46Q60 38 76 46\" stroke-width=\"1.5\" opacity=\".6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"26\" fill=\"var(--accent)\"/><path d=\"M86 60L98 60M82.5 73L92.9 79M73 82.5L79 92.9M60 86L60 98M47 82.5L41 92.9M37.5 73L27.1 79M34 60L22 60M37.5 47L27.1 41M47 37.5L41 27.1M60 34L60 22M73 37.5L79 27.1M82.5 47L92.9 41\"/><circle cx=\"102\" cy=\"60\" r=\"4.5\"/><circle cx=\"96.4\" cy=\"81\" r=\"4.5\"/><circle cx=\"81\" cy=\"96.4\" r=\"4.5\"/><circle cx=\"60\" cy=\"102\" r=\"4.5\"/><circle cx=\"39\" cy=\"96.4\" r=\"4.5\"/><circle cx=\"23.6\" cy=\"81\" r=\"4.5\"/><circle cx=\"18\" cy=\"60\" r=\"4.5\"/><circle cx=\"23.6\" cy=\"39\" r=\"4.5\"/><circle cx=\"39\" cy=\"23.6\" r=\"4.5\"/><circle cx=\"60\" cy=\"18\" r=\"4.5\"/><circle cx=\"81\" cy=\"23.6\" r=\"4.5\"/><circle cx=\"96.4\" cy=\"39\" r=\"4.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"32\" cy=\"34\" rx=\"15\" ry=\"10\" transform=\"rotate(35 32 34)\" fill=\"var(--accent)\"/><path d=\"M44 44C54 52 50 64 62 70S76 84 84 88S100 104 110 106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"30\" cy=\"38\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M22 28L10 14M10 14L4 16M10 14L10 6M20 46L8 58M30 26L32 10M40 30L52 18M52 18L58 20\"/><path d=\"M39 46L96 96\"/><rect x=\"43\" y=\"51\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 48 54)\" stroke-width=\"2\"/><rect x=\"55\" y=\"61.5\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 60 64.5)\" stroke-width=\"2\"/><rect x=\"67\" y=\"72\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 72 75)\" stroke-width=\"2\"/><rect x=\"79\" y=\"82.5\" width=\"10\" height=\"6\" rx=\"3\" transform=\"rotate(41 84 85.5)\" stroke-width=\"2\"/><path d=\"M96 96L112 98M96 96L104 110M96 96L94 112\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-golgi",
+    "diff": 3,
+    "q": { "en": "Which organelle is the Golgi apparatus?", "de": "Welches Organell ist der Golgi-Apparat?", "es": "¿Qué orgánulo es el aparato de Golgi?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 36Q60 16 98 36\"/><path d=\"M27 49Q60 29 93 49\" stroke=\"var(--accent)\"/><path d=\"M32 62Q60 42 88 62\"/><path d=\"M37 75Q60 55 83 75\"/><circle cx=\"16\" cy=\"62\" r=\"4\"/><circle cx=\"104\" cy=\"66\" r=\"4\"/><circle cx=\"24\" cy=\"86\" r=\"3.5\"/><circle cx=\"98\" cy=\"90\" r=\"3\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-20 60 60)\"><ellipse cx=\"60\" cy=\"60\" rx=\"48\" ry=\"27\"/><path d=\"M24 60Q30 42 36 60T48 60T60 60T72 60T84 60T96 60\" stroke=\"var(--accent)\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><circle cx=\"60\" cy=\"60\" r=\"38\" stroke-width=\"1.5\"/><circle cx=\"68\" cy=\"54\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M36 70q6-8 12 0t12 4M40 46q4 6 10 2M60 86q8-4 14 2\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-20 60 60)\"><ellipse cx=\"60\" cy=\"60\" rx=\"48\" ry=\"27\"/><ellipse cx=\"60\" cy=\"60\" rx=\"43\" ry=\"22\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><path d=\"M45 60H53M67 60H75\" stroke-width=\"1.5\"/></g></svg>" }
+    ]
+  },
+  {
+    "id": "health-stethoscope",
+    "diff": 1,
+    "q": { "en": "Which one is a stethoscope?", "de": "Welches Bild zeigt ein Stethoskop?", "es": "¿Cuál es un estetoscopio?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M44 12C40 30 44 46 60 52M76 12C80 30 76 46 60 52M60 52C58 86 74 96 82 80\"/><circle cx=\"84\" cy=\"92\" r=\"11\" fill=\"var(--accent)\"/><circle cx=\"44\" cy=\"12\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"76\" cy=\"12\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"52\" y=\"50\" width=\"32\" height=\"20\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M30 48H86V72H30ZM30 40V80M12 60H30M12 50V70M86 60H112\"/><path d=\"M44 48V56M54 48V56M64 48V56M74 48V56\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"56\" width=\"62\" height=\"10\" rx=\"3\"/><path d=\"M70 56H94C104 56 112 62 112 66H70Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(35 60 60)\"><path d=\"M54 92V18A6 6 0 0 1 66 18V92\"/><circle cx=\"60\" cy=\"100\" r=\"10\" fill=\"var(--accent)\"/><path d=\"M60 92V40\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M66 30H62M66 42H62M66 54H62M66 66H62M66 78H62\" stroke-width=\"1.5\"/></g></svg>" }
+    ]
+  },
+  {
+    "id": "health-syringe",
+    "diff": 1,
+    "q": { "en": "Which one is a syringe?", "de": "Welches Bild zeigt eine Spritze?", "es": "¿Cuál es una jeringa?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"52\" y=\"50\" width=\"32\" height=\"20\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M30 48H86V72H30ZM30 40V80M12 60H30M12 50V70M86 60H112\"/><path d=\"M44 48V56M54 48V56M64 48V56M74 48V56\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(35 60 60)\"><path d=\"M54 92V18A6 6 0 0 1 66 18V92\"/><circle cx=\"60\" cy=\"100\" r=\"10\" fill=\"var(--accent)\"/><path d=\"M60 92V40\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M66 30H62M66 42H62M66 54H62M66 66H62M66 78H62\" stroke-width=\"1.5\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M44 12C40 30 44 46 60 52M76 12C80 30 76 46 60 52M60 52C58 86 74 96 82 80\"/><circle cx=\"84\" cy=\"92\" r=\"11\" fill=\"var(--accent)\"/><circle cx=\"44\" cy=\"12\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"76\" cy=\"12\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"56\" width=\"62\" height=\"10\" rx=\"3\"/><path d=\"M70 56H94C104 56 112 62 112 66H70Z\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-molar",
+    "diff": 3,
+    "q": { "en": "Which tooth is a molar?", "de": "Welcher Zahn ist ein Backenzahn (Molar)?", "es": "¿Qué diente es una muela (molar)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 50C28 30 40 22 50 28C56 32 64 32 70 28C80 22 92 30 90 50C88 62 86 70 84 100C82 106 76 106 74 100L66 72Q60 66 54 72L46 100C44 106 38 106 36 100C34 70 32 62 30 50Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 40C38 28 48 24 52 30Q60 36 68 30C72 24 82 28 82 40C82 56 76 62 72 70L64 104C62 108 58 108 56 104L48 70C44 62 38 56 38 40Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 16H74C76 40 74 56 70 64L64 104C62 108 58 108 56 104L50 64C46 56 44 40 46 16Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 10C70 18 76 38 72 60L64 106C62 110 58 110 56 106L48 60C44 38 50 18 60 10Z\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-canine",
+    "diff": 2,
+    "q": { "en": "Which tooth is a canine?", "de": "Welcher Zahn ist ein Eckzahn?", "es": "¿Qué diente es un colmillo (canino)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 10C70 18 76 38 72 60L64 106C62 110 58 110 56 106L48 60C44 38 50 18 60 10Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 16H74C76 40 74 56 70 64L64 104C62 108 58 108 56 104L50 64C46 56 44 40 46 16Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 50C28 30 40 22 50 28C56 32 64 32 70 28C80 22 92 30 90 50C88 62 86 70 84 100C82 106 76 106 74 100L66 72Q60 66 54 72L46 100C44 106 38 106 36 100C34 70 32 62 30 50Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 40C38 28 48 24 52 30Q60 36 68 30C72 24 82 28 82 40C82 56 76 62 72 70L64 104C62 108 58 108 56 104L48 70C44 62 38 56 38 40Z\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-ecg",
+    "diff": 2,
+    "q": { "en": "Which ECG trace shows a normal heartbeat?", "de": "Welche EKG-Kurve zeigt einen normalen Herzschlag?", "es": "¿Qué trazado de ECG muestra un latido normal?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 30H112M8 60H112M8 90H112\" stroke-width=\"1.5\" opacity=\".25\"/><path d=\"M6 64L10 64L14 64L17 58L20 64L23 64L25 70L28 22L31 82L34 64L40 64L44 54L50 64L48 64L52 64L55 58L58 64L61 64L63 70L66 22L69 82L72 64L78 64L82 54L88 64L86 64L90 64L93 58L96 64L99 64L101 70L104 22L107 82L110 64\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 30H112M8 60H112M8 90H112\" stroke-width=\"1.5\" opacity=\".25\"/><path d=\"M6 64L40 64L44 63L48 64L80 64L84 65L88 64L114 64\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 30H112M8 60H112M8 90H112\" stroke-width=\"1.5\" opacity=\".25\"/><path d=\"M6 69.6L7 81.9L8 86.8L9 83.6L10 78.4L11 76.2L12 76.1L13 72.4L14 62L15 48.9L16 40.9L17 42.3L18 49.5L19 55.3L20 56.1L21 55.3L22 58.4L23 66L24 72.3L25 70.9L26 62L27 52.3L28 48.8L29 51.9L30 56.1L31 56.7L32 55.2L33 57.6L34 67.2L35 80.2L36 88.2L37 87.1L38 79.8L39 73.3L40 70.9L41 69L42 62.4L43 50.8L44 40.5L45 38.5L46 45.3L47 54.3L48 59L49 58.7L50 58.7L51 63.2L52 69.9L53 72.2L54 66.2L55 55.7L56 48.6L57 49.4L58 55.3L59 59.7L60 60.1L61 60.4L62 66L63 77.1L64 87.3L65 89.3L66 82.3L67 72.5L68 66.3L69 64L70 60.6L71 52.4L72 42L73 36.9L74 41.2L75 51.6L76 60.3L77 62.7L78 61.3L79 62.1L80 67L81 71.4L82 69.3L83 60.2L84 50.6L85 47.9L86 53L87 60.5L88 64.3L89 64.6L90 66.6L91 74.2L92 84.3L93 89.3L94 84.7L95 73.5L96 63.3L97 58.5L98 56.8L99 52.5L100 44.4L101 37.6L102 38.5L103 48L104 59.6L105 65.9L106 65.5L107 63.4L108 64.9L109 69.1L110 70.3L111 64.4L112 54.5L113 48.2L114 50.6\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 30H112M8 60H112M8 90H112\" stroke-width=\"1.5\" opacity=\".25\"/><path d=\"M6 72L15 50L24 72L33 50L42 72L51 50L60 72L69 50L78 72L87 50L96 72L105 50L114 72L114 60\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-downward-dog",
+    "diff": 2,
+    "q": { "en": "Which yoga pose is the downward-facing dog?", "de": "Welche Yoga-Haltung ist der herabschauende Hund?", "es": "¿Qué postura de yoga es el perro boca abajo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 104H114\" stroke-width=\"1.5\"/><path d=\"M22 102L38 72L64 32L100 102\"/><circle cx=\"36\" cy=\"84\" r=\"7\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 108H114\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"30\" r=\"8\" fill=\"var(--accent)\"/><path d=\"M60 38V72V106M60 72L42 82L60 88M60 46L46 30L58 10M60 46L74 30L62 10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 106H114\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"22\" r=\"8\" fill=\"var(--accent)\"/><path d=\"M60 30V62M18 42H102M60 62L84 80L86 104M60 62L26 104H18\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 100H114\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"26\" r=\"9\" fill=\"var(--accent)\"/><path d=\"M60 35V72M26 88Q60 66 94 88Q60 100 26 88ZM60 46L36 78M60 46L84 78\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-tree-pose",
+    "diff": 1,
+    "q": { "en": "Which yoga pose is the tree pose?", "de": "Welche Yoga-Haltung ist der Baum?", "es": "¿Qué postura de yoga es la postura del árbol?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 108H114\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"30\" r=\"8\" fill=\"var(--accent)\"/><path d=\"M60 38V72V106M60 72L42 82L60 88M60 46L46 30L58 10M60 46L74 30L62 10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 106H114\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"22\" r=\"8\" fill=\"var(--accent)\"/><path d=\"M60 30V62M18 42H102M60 62L84 80L86 104M60 62L26 104H18\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 104H114\" stroke-width=\"1.5\"/><path d=\"M22 102L38 72L64 32L100 102\"/><circle cx=\"36\" cy=\"84\" r=\"7\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 100H114\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"26\" r=\"9\" fill=\"var(--accent)\"/><path d=\"M60 35V72M26 88Q60 66 94 88Q60 100 26 88ZM60 46L36 78M60 46L84 78\"/></svg>" }
+    ]
+  },
+  {
+    "id": "health-bmi",
+    "diff": 2,
+    "q": { "en": "Which formula gives the body mass index (BMI)?", "de": "Mit welcher Formel berechnet man den Body-Mass-Index (BMI)?", "es": "¿Qué fórmula da el índice de masa corporal (IMC)?" },
+    "opts": [
+      { "formula": "BMI = m / h²" },
+      { "formula": "BMI = m / h" },
+      { "formula": "BMI = h / m²" },
+      { "formula": "BMI = m · h²" }
+    ]
+  },
+  {
+    "id": "health-glucose",
+    "diff": 2,
+    "q": { "en": "Which is the formula of glucose (blood sugar)?", "de": "Welche ist die Summenformel von Glucose (Traubenzucker)?", "es": "¿Cuál es la fórmula de la glucosa (azúcar en sangre)?" },
+    "opts": [
+      { "formula": "C₆H₁₂O₆" },
+      { "formula": "C₁₂H₂₂O₁₁" },
+      { "formula": "C₂H₅OH" },
+      { "formula": "CH₃COOH" }
+    ]
+  },
+  {
+    "id": "health-caffeine",
+    "diff": 3,
+    "q": { "en": "Which is the formula of caffeine?", "de": "Welche ist die Summenformel von Koffein?", "es": "¿Cuál es la fórmula de la cafeína?" },
+    "opts": [
+      { "formula": "C₈H₁₀N₄O₂" },
+      { "formula": "C₉H₈O₄" },
+      { "formula": "C₆H₈O₆" },
+      { "formula": "C₈H₉NO₂" }
+    ]
+  },
+  {
+    "id": "health-ethanol",
+    "diff": 2,
+    "q": { "en": "Which is the formula of ethanol, the alcohol in drinks?", "de": "Welche ist die Formel von Ethanol, dem Alkohol in Getränken?", "es": "¿Cuál es la fórmula del etanol, el alcohol de las bebidas?" },
+    "opts": [
+      { "formula": "C₂H₅OH" },
+      { "formula": "CH₃OH" },
+      { "formula": "CH₃COOH" },
+      { "formula": "C₃H₈O₃" }
+    ]
+  }
+]

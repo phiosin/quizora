@@ -1,0 +1,585 @@
+[
+  {
+    "id": "mint-okapi",
+    "diff": 2,
+    "q": { "en": "Which animal is an okapi?", "de": "Welches Tier ist ein Okapi?", "es": "¿Qué animal es un okapi?" },
+    "opts": [
+      { "wiki": "Okapi" },
+      { "wiki": "Bongo (antelope)" },
+      { "wiki": "Tapir" },
+      { "wiki": "Plains zebra" }
+    ]
+  },
+  {
+    "id": "mint-axolotl",
+    "diff": 2,
+    "q": { "en": "Which animal is an axolotl?", "de": "Welches Tier ist ein Axolotl?", "es": "¿Qué animal es un ajolote?" },
+    "opts": [
+      { "wiki": "Axolotl" },
+      { "wiki": "Fire salamander" },
+      { "wiki": "Mudskipper" },
+      { "wiki": "Common mudpuppy" }
+    ]
+  },
+  {
+    "id": "mint-platypus",
+    "diff": 1,
+    "q": { "en": "Which animal is a platypus?", "de": "Welches Tier ist ein Schnabeltier?", "es": "¿Qué animal es un ornitorrinco?" },
+    "opts": [
+      { "wiki": "Platypus" },
+      { "wiki": "Short-beaked echidna" },
+      { "wiki": "North American beaver" },
+      { "wiki": "Wombat" }
+    ]
+  },
+  {
+    "id": "mint-pangolin",
+    "diff": 2,
+    "q": { "en": "Which animal is a pangolin?", "de": "Welches Tier ist ein Schuppentier?", "es": "¿Qué animal es un pangolín?" },
+    "opts": [
+      { "wiki": "Pangolin" },
+      { "wiki": "Armadillo" },
+      { "wiki": "Aardvark" },
+      { "wiki": "Giant anteater" }
+    ]
+  },
+  {
+    "id": "mint-narwhal",
+    "diff": 2,
+    "q": { "en": "Which animal is a narwhal?", "de": "Welches Tier ist ein Narwal?", "es": "¿Qué animal es un narval?" },
+    "opts": [
+      { "wiki": "Narwhal" },
+      { "wiki": "Beluga whale" },
+      { "wiki": "Walrus" },
+      { "wiki": "Dugong" }
+    ]
+  },
+  {
+    "id": "mint-saturn",
+    "diff": 1,
+    "q": { "en": "Which planet is Saturn?", "de": "Welcher Planet ist der Saturn?", "es": "¿Qué planeta es Saturno?" },
+    "opts": [
+      { "wiki": "Saturn" },
+      { "wiki": "Jupiter" },
+      { "wiki": "Neptune" },
+      { "wiki": "Mars" }
+    ]
+  },
+  {
+    "id": "mint-andromeda",
+    "diff": 2,
+    "q": { "en": "Which one is the Andromeda Galaxy?", "de": "Welches Bild zeigt die Andromedagalaxie?", "es": "¿Cuál es la galaxia de Andrómeda?" },
+    "opts": [
+      { "wiki": "Andromeda Galaxy" },
+      { "wiki": "Crab Nebula" },
+      { "wiki": "Orion Nebula" },
+      { "wiki": "Pillars of Creation" }
+    ]
+  },
+  {
+    "id": "mint-hubble",
+    "diff": 2,
+    "q": { "en": "Which one is the Hubble Space Telescope?", "de": "Welches Bild zeigt das Hubble-Weltraumteleskop?", "es": "¿Cuál es el telescopio espacial Hubble?" },
+    "opts": [
+      { "wiki": "Hubble Space Telescope" },
+      { "wiki": "International Space Station" },
+      { "wiki": "Mir" },
+      { "wiki": "Skylab" }
+    ]
+  },
+  {
+    "id": "mint-einstein",
+    "diff": 1,
+    "q": { "en": "Which one is Albert Einstein?", "de": "Welches Bild zeigt Albert Einstein?", "es": "¿Cuál es Albert Einstein?" },
+    "opts": [
+      { "wiki": "Albert Einstein" },
+      { "wiki": "Isaac Newton" },
+      { "wiki": "Charles Darwin" },
+      { "wiki": "Nikola Tesla" }
+    ]
+  },
+  {
+    "id": "mint-curie",
+    "diff": 2,
+    "q": { "en": "Which one is Marie Curie?", "de": "Welches Bild zeigt Marie Curie?", "es": "¿Cuál es Marie Curie?" },
+    "opts": [
+      { "wiki": "Marie Curie" },
+      { "wiki": "Ada Lovelace" },
+      { "wiki": "Lise Meitner" },
+      { "wiki": "Emmy Noether" }
+    ]
+  },
+  {
+    "id": "mint-parabola",
+    "diff": 1,
+    "q": { "en": "Which graph shows a parabola, y = x²?", "de": "Welcher Graph zeigt eine Parabel, y = x²?", "es": "¿Qué gráfica muestra una parábola, y = x²?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M30.2 10.2L31.7 15.2L33.1 19.9L34.5 24.3L35.9 28.5L37.3 32.5L38.8 36.2L40.2 39.7L41.6 43L43 46L44.4 48.8L45.8 51.3L47.3 53.6L48.7 55.6L50.1 57.4L51.5 59L52.9 60.3L54.3 61.4L55.8 62.2L57.2 62.9L58.6 63.2L60 63.3L61.4 63.2L62.8 62.9L64.3 62.2L65.7 61.4L67.1 60.3L68.5 59L69.9 57.4L71.3 55.6L72.8 53.6L74.2 51.3L75.6 48.8L77 46L78.4 43L79.8 39.7L81.3 36.2L82.7 32.5L84.1 28.5L85.5 24.3L86.9 19.9L88.3 15.2L89.8 10.2\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M20.3 8.4L21.8 10.3L23.2 12.1L24.6 14L26 15.8L27.4 17.6L28.8 19.5L30.2 21.3L31.7 23.2L33.1 25L34.5 26.8L35.9 28.7L37.3 30.5L38.8 32.4L40.2 34.2L41.6 36.1L43 37.9L44.4 39.7L45.8 41.6L47.3 43.4L48.7 45.3L50.1 47.1L51.5 48.9L52.9 50.8L54.3 52.6L55.8 54.5L57.2 56.3L58.6 58.2L60 60L61.4 58.2L62.8 56.3L64.3 54.5L65.7 52.6L67.1 50.8L68.5 48.9L69.9 47.1L71.3 45.3L72.8 43.4L74.2 41.6L75.6 39.7L77 37.9L78.4 36.1L79.8 34.2L81.3 32.4L82.7 30.5L84.1 28.7L85.5 26.9L86.9 25L88.3 23.2L89.8 21.3L91.2 19.5L92.6 17.6L94 15.8L95.4 14L96.8 12.1L98.3 10.3L99.7 8.4\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M27.4 109.8L28.8 103.6L30.2 97.9L31.7 92.8L33.1 88.1L34.5 83.9L35.9 80.1L37.3 76.8L38.8 73.8L40.2 71.2L41.6 69L43 67.1L44.4 65.4L45.8 64.1L47.3 63L48.7 62.1L50.1 61.4L51.5 60.9L52.9 60.5L54.3 60.3L55.8 60.1L57.2 60L58.6 60L60 60L61.4 60L62.8 60L64.3 59.9L65.7 59.7L67.1 59.5L68.5 59.1L69.9 58.6L71.3 57.9L72.8 57L74.2 55.9L75.6 54.6L77 52.9L78.4 51L79.8 48.8L81.3 46.2L82.7 43.2L84.1 39.9L85.5 36.1L86.9 31.9L88.3 27.2L89.8 22.1L91.2 16.4L92.6 10.2\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 89.7L4.8 88.7L6.2 87.7L7.6 86.7L9 85.7L10.4 84.7L11.8 83.7L13.3 82.7L14.7 81.7L16.1 80.7L17.5 79.8L18.9 78.8L20.3 77.8L21.8 76.8L23.2 75.8L24.6 74.8L26 73.8L27.4 72.8L28.8 71.8L30.2 70.8L31.7 69.8L33.1 68.8L34.5 67.8L35.9 66.9L37.3 65.9L38.8 64.9L40.2 63.9L41.6 62.9L43 61.9L44.4 60.9L45.8 59.9L47.3 58.9L48.7 57.9L50.1 56.9L51.5 56L52.9 55L54.3 54L55.8 53L57.2 52L58.6 51L60 50L61.4 49L62.8 48L64.3 47L65.7 46L67.1 45L68.5 44L69.9 43.1L71.3 42.1L72.8 41.1L74.2 40.1L75.6 39.1L77 38.1L78.4 37.1L79.8 36.1L81.3 35.1L82.7 34.1L84.1 33.1L85.5 32.2L86.9 31.2L88.3 30.2L89.8 29.2L91.2 28.2L92.6 27.2L94 26.2L95.4 25.2L96.8 24.2L98.3 23.2L99.7 22.2L101.1 21.2L102.5 20.2L103.9 19.3L105.3 18.3L106.8 17.3L108.2 16.3L109.6 15.3L111 14.3L112.4 13.3L113.8 12.3L115.2 11.3L116.7 10.3\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-sine",
+    "diff": 3,
+    "q": { "en": "Which graph shows y = sin x?", "de": "Welcher Graph zeigt y = sin x?", "es": "¿Qué gráfica muestra y = sen x?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 64.7L4.8 60.4L6.2 56.1L7.6 51.9L9 47.9L10.4 44.3L11.8 41L13.3 38.3L14.7 36.1L16.1 34.5L17.5 33.6L18.9 33.3L20.3 33.8L21.8 35L23.2 36.8L24.6 39.2L26 42.1L27.4 45.5L28.8 49.3L30.2 53.4L31.7 57.6L33.1 61.9L34.5 66.2L35.9 70.3L37.3 74.1L38.8 77.6L40.2 80.6L41.6 83L43 84.9L44.4 86.1L45.8 86.6L47.3 86.5L48.7 85.6L50.1 84.1L51.5 82L52.9 79.3L54.3 76.1L55.8 72.4L57.2 68.5L58.6 64.3L60 60L61.4 55.7L62.8 51.5L64.3 47.6L65.7 43.9L67.1 40.7L68.5 38L69.9 35.9L71.3 34.4L72.8 33.5L74.2 33.4L75.6 33.9L77 35.1L78.4 37L79.8 39.4L81.3 42.4L82.7 45.9L84.1 49.7L85.5 53.8L86.9 58.1L88.3 62.4L89.8 66.6L91.2 70.7L92.6 74.5L94 77.9L95.4 80.8L96.8 83.2L98.3 85L99.7 86.2L101.1 86.7L102.5 86.4L103.9 85.5L105.3 83.9L106.8 81.7L108.2 79L109.6 75.7L111 72.1L112.4 68.1L113.8 63.9L115.2 59.6L116.7 55.3\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 33.7L4.8 33.3L6.2 33.6L7.6 34.6L9 36.2L10.4 38.5L11.8 41.3L13.3 44.6L14.7 48.3L16.1 52.3L17.5 56.5L18.9 60.8L20.3 65L21.8 69.2L23.2 73.1L24.6 76.7L26 79.8L27.4 82.4L28.8 84.4L30.2 85.8L31.7 86.6L33.1 86.6L34.5 85.9L35.9 84.6L37.3 82.6L38.8 80.1L40.2 77L41.6 73.5L43 69.6L44.4 65.4L45.8 61.2L47.3 56.9L48.7 52.7L50.1 48.6L51.5 44.9L52.9 41.6L54.3 38.7L55.8 36.4L57.2 34.7L58.6 33.7L60 33.3L61.4 33.7L62.8 34.7L64.3 36.4L65.7 38.7L67.1 41.6L68.5 44.9L69.9 48.6L71.3 52.7L72.8 56.9L74.2 61.2L75.6 65.4L77 69.6L78.4 73.5L79.8 77L81.3 80.1L82.7 82.6L84.1 84.6L85.5 85.9L86.9 86.6L88.3 86.6L89.8 85.8L91.2 84.4L92.6 82.4L94 79.8L95.4 76.7L96.8 73.1L98.3 69.2L99.7 65L101.1 60.8L102.5 56.5L103.9 52.3L105.3 48.3L106.8 44.6L108.2 41.3L109.6 38.5L111 36.2L112.4 34.6L113.8 33.6L115.2 33.3L116.7 33.7\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 61.2L4.8 60.1L6.2 59L7.6 57.9L9 56.8L10.4 55.7L11.8 54.4L13.3 53.1L14.7 51.7L16.1 50.1L17.5 48.3L18.9 46.3L20.3 43.9L21.8 40.9L23.2 37.2L24.6 32.3L26 25.3L27.4 14.7M37.3 106.6L38.8 95.5L40.2 88.3L41.6 83.2L43 79.4L44.4 76.4L45.8 73.9L47.3 71.9L48.7 70.1L50.1 68.5L51.5 67L52.9 65.7L54.3 64.5L55.8 63.3L57.2 62.2L58.6 61.1L60 60L61.4 58.9L62.8 57.8L64.3 56.7L65.7 55.5L67.1 54.3L68.5 53L69.9 51.5L71.3 49.9L72.8 48.1L74.2 46.1L75.6 43.6L77 40.6L78.4 36.8L79.8 31.7L81.3 24.5L82.7 13.4M92.6 105.3L94 94.7L95.4 87.7L96.8 82.8L98.3 79.1L99.7 76.1L101.1 73.7L102.5 71.7L103.9 69.9L105.3 68.3L106.8 66.9L108.2 65.6L109.6 64.3L111 63.2L112.4 62.1L113.8 61L115.2 59.9L116.7 58.8\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M27.4 109.8L28.8 103.6L30.2 97.9L31.7 92.8L33.1 88.1L34.5 83.9L35.9 80.1L37.3 76.8L38.8 73.8L40.2 71.2L41.6 69L43 67.1L44.4 65.4L45.8 64.1L47.3 63L48.7 62.1L50.1 61.4L51.5 60.9L52.9 60.5L54.3 60.3L55.8 60.1L57.2 60L58.6 60L60 60L61.4 60L62.8 60L64.3 59.9L65.7 59.7L67.1 59.5L68.5 59.1L69.9 58.6L71.3 57.9L72.8 57L74.2 55.9L75.6 54.6L77 52.9L78.4 51L79.8 48.8L81.3 46.2L82.7 43.2L84.1 39.9L85.5 36.1L86.9 31.9L88.3 27.2L89.8 22.1L91.2 16.4L92.6 10.2\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-exp",
+    "diff": 2,
+    "q": { "en": "Which graph shows exponential growth, y = eˣ?", "de": "Welcher Graph zeigt exponentielles Wachstum, y = eˣ?", "es": "¿Qué gráfica muestra un crecimiento exponencial, y = eˣ?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 59.7L4.8 59.7L6.2 59.7L7.6 59.6L9 59.6L10.4 59.6L11.8 59.5L13.3 59.5L14.7 59.5L16.1 59.4L17.5 59.3L18.9 59.3L20.3 59.2L21.8 59.2L23.2 59.1L24.6 59L26 58.9L27.4 58.8L28.8 58.7L30.2 58.6L31.7 58.5L33.1 58.3L34.5 58.2L35.9 58L37.3 57.9L38.8 57.7L40.2 57.5L41.6 57.2L43 57L44.4 56.7L45.8 56.4L47.3 56.1L48.7 55.8L50.1 55.4L51.5 55L52.9 54.6L54.3 54.1L55.8 53.5L57.2 53L58.6 52.3L60 51.7L61.4 50.9L62.8 50.1L64.3 49.2L65.7 48.3L67.1 47.3L68.5 46.1L69.9 44.9L71.3 43.6L72.8 42.1L74.2 40.5L75.6 38.8L77 36.9L78.4 34.8L79.8 32.6L81.3 30.2L82.7 27.5L84.1 24.7L85.5 21.5L86.9 18.1L88.3 14.4L89.8 10.3\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M61.6 103.2L62.3 96.4L63 91.5L63.7 87.6L64.4 84.4L65.1 81.7L65.8 79.3L66.5 77.2L67.2 75.3L67.9 73.6L68.6 72L69.3 70.6L70.1 69.3L70.8 68L71.5 66.9L72.2 65.8L72.9 64.7L73.6 63.7L74.3 62.8L75 61.9L75.7 61.1L76.4 60.3L77.1 59.5L77.8 58.8L78.5 58.1L79.2 57.4L79.9 56.7L80.6 56.1L81.4 55.5L82.1 54.9L82.8 54.3L83.5 53.7L84.2 53.2L84.9 52.7L85.6 52.1L86.3 51.6L87 51.2L87.7 50.7L88.4 50.2L89.1 49.8L89.8 49.3L90.5 48.9L91.2 48.5L91.9 48.1L92.7 47.7L93.4 47.3L94.1 46.9L94.8 46.5L95.5 46.1L96.2 45.8L96.9 45.4L97.6 45.1L98.3 44.7L99 44.4L99.7 44.1L100.4 43.8L101.1 43.4L101.8 43.1L102.5 42.8L103.2 42.5L104 42.2L104.7 41.9L105.4 41.6L106.1 41.4L106.8 41.1L107.5 40.8L108.2 40.5L108.9 40.3L109.6 40L110.3 39.7L111 39.5L111.7 39.2L112.4 39L113.1 38.7L113.8 38.5L114.5 38.3L115.3 38L116 37.8L116.7 37.6\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M60 60L60.7 55.5L61.4 53.7L62.1 52.3L62.8 51.1L63.5 50L64.3 49.1L65 48.2L65.7 47.4L66.4 46.6L67.1 45.9L67.8 45.2L68.5 44.5L69.2 43.9L69.9 43.3L70.6 42.7L71.3 42.1L72 41.6L72.8 41L73.5 40.5L74.2 40L74.9 39.5L75.6 39L76.3 38.6L77 38.1L77.7 37.7L78.4 37.2L79.1 36.8L79.8 36.4L80.5 35.9L81.3 35.5L82 35.1L82.7 34.7L83.4 34.3L84.1 34L84.8 33.6L85.5 33.2L86.2 32.8L86.9 32.5L87.6 32.1L88.3 31.8L89 31.4L89.8 31.1L90.5 30.7L91.2 30.4L91.9 30L92.6 29.7L93.3 29.4L94 29.1L94.7 28.7L95.4 28.4L96.1 28.1L96.8 27.8L97.5 27.5L98.3 27.2L99 26.9L99.7 26.6L100.4 26.3L101.1 26L101.8 25.7L102.5 25.4L103.2 25.1L103.9 24.8L104.6 24.5L105.3 24.3L106 24L106.8 23.7L107.5 23.4L108.2 23.2L108.9 22.9L109.6 22.6L110.3 22.4L111 22.1L111.7 21.8L112.4 21.6L113.1 21.3L113.8 21.1L114.5 20.8L115.3 20.6L116 20.3L116.7 20\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 89.7L4.8 88.7L6.2 87.7L7.6 86.7L9 85.7L10.4 84.7L11.8 83.7L13.3 82.7L14.7 81.7L16.1 80.7L17.5 79.8L18.9 78.8L20.3 77.8L21.8 76.8L23.2 75.8L24.6 74.8L26 73.8L27.4 72.8L28.8 71.8L30.2 70.8L31.7 69.8L33.1 68.8L34.5 67.8L35.9 66.9L37.3 65.9L38.8 64.9L40.2 63.9L41.6 62.9L43 61.9L44.4 60.9L45.8 59.9L47.3 58.9L48.7 57.9L50.1 56.9L51.5 56L52.9 55L54.3 54L55.8 53L57.2 52L58.6 51L60 50L61.4 49L62.8 48L64.3 47L65.7 46L67.1 45L68.5 44L69.9 43.1L71.3 42.1L72.8 41.1L74.2 40.1L75.6 39.1L77 38.1L78.4 37.1L79.8 36.1L81.3 35.1L82.7 34.1L84.1 33.1L85.5 32.2L86.9 31.2L88.3 30.2L89.8 29.2L91.2 28.2L92.6 27.2L94 26.2L95.4 25.2L96.8 24.2L98.3 23.2L99.7 22.2L101.1 21.2L102.5 20.2L103.9 19.3L105.3 18.3L106.8 17.3L108.2 16.3L109.6 15.3L111 14.3L112.4 13.3L113.8 12.3L115.2 11.3L116.7 10.3\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-hyperbola",
+    "diff": 2,
+    "q": { "en": "Which graph shows y = 1/x?", "de": "Welcher Graph zeigt y = 1/x?", "es": "¿Qué gráfica muestra y = 1/x?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 64.9L4.8 65L6.2 65.2L7.6 65.3L9 65.4L10.4 65.6L11.8 65.8L13.3 65.9L14.7 66.1L16.1 66.3L17.5 66.5L18.9 66.8L20.3 67L21.8 67.3L23.2 67.5L24.6 67.8L26 68.2L27.4 68.5L28.8 68.9L30.2 69.3L31.7 69.8L33.1 70.3L34.5 70.9L35.9 71.5L37.3 72.3L38.8 73.1L40.2 74L41.6 75.1L43 76.3L44.4 77.8L45.8 79.6L47.3 81.8L48.7 84.5L50.1 88L51.5 92.7L52.9 99.2L54.3 109M65.7 11L67.1 20.8L68.5 27.3L69.9 32L71.3 35.5L72.8 38.2L74.2 40.4L75.6 42.2L77 43.7L78.4 44.9L79.8 46L81.3 46.9L82.7 47.7L84.1 48.5L85.5 49.1L86.9 49.7L88.3 50.2L89.8 50.7L91.2 51.1L92.6 51.5L94 51.8L95.4 52.2L96.8 52.5L98.3 52.7L99.7 53L101.1 53.2L102.5 53.5L103.9 53.7L105.3 53.9L106.8 54.1L108.2 54.2L109.6 54.4L111 54.6L112.4 54.7L113.8 54.8L115.2 55L116.7 55.1\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M30.2 10.3L31.7 14.4L33.1 18.1L34.5 21.5L35.9 24.7L37.3 27.5L38.8 30.2L40.2 32.6L41.6 34.8L43 36.9L44.4 38.8L45.8 40.5L47.3 42.1L48.7 43.6L50.1 44.9L51.5 46.1L52.9 47.3L54.3 48.3L55.8 49.2L57.2 50.1L58.6 50.9L60 51.7L61.4 52.3L62.8 53L64.3 53.5L65.7 54.1L67.1 54.6L68.5 55L69.9 55.4L71.3 55.8L72.8 56.1L74.2 56.4L75.6 56.7L77 57L78.4 57.2L79.8 57.5L81.3 57.7L82.7 57.9L84.1 58L85.5 58.2L86.9 58.3L88.3 58.5L89.8 58.6L91.2 58.7L92.6 58.8L94 58.9L95.4 59L96.8 59.1L98.3 59.2L99.7 59.2L101.1 59.3L102.5 59.3L103.9 59.4L105.3 59.5L106.8 59.5L108.2 59.5L109.6 59.6L111 59.6L112.4 59.6L113.8 59.7L115.2 59.7L116.7 59.7\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M61.6 103.2L62.3 96.4L63 91.5L63.7 87.6L64.4 84.4L65.1 81.7L65.8 79.3L66.5 77.2L67.2 75.3L67.9 73.6L68.6 72L69.3 70.6L70.1 69.3L70.8 68L71.5 66.9L72.2 65.8L72.9 64.7L73.6 63.7L74.3 62.8L75 61.9L75.7 61.1L76.4 60.3L77.1 59.5L77.8 58.8L78.5 58.1L79.2 57.4L79.9 56.7L80.6 56.1L81.4 55.5L82.1 54.9L82.8 54.3L83.5 53.7L84.2 53.2L84.9 52.7L85.6 52.1L86.3 51.6L87 51.2L87.7 50.7L88.4 50.2L89.1 49.8L89.8 49.3L90.5 48.9L91.2 48.5L91.9 48.1L92.7 47.7L93.4 47.3L94.1 46.9L94.8 46.5L95.5 46.1L96.2 45.8L96.9 45.4L97.6 45.1L98.3 44.7L99 44.4L99.7 44.1L100.4 43.8L101.1 43.4L101.8 43.1L102.5 42.8L103.2 42.5L104 42.2L104.7 41.9L105.4 41.6L106.1 41.4L106.8 41.1L107.5 40.8L108.2 40.5L108.9 40.3L109.6 40L110.3 39.7L111 39.5L111.7 39.2L112.4 39L113.1 38.7L113.8 38.5L114.5 38.3L115.3 38L116 37.8L116.7 37.6\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M27.4 109.8L28.8 103.6L30.2 97.9L31.7 92.8L33.1 88.1L34.5 83.9L35.9 80.1L37.3 76.8L38.8 73.8L40.2 71.2L41.6 69L43 67.1L44.4 65.4L45.8 64.1L47.3 63L48.7 62.1L50.1 61.4L51.5 60.9L52.9 60.5L54.3 60.3L55.8 60.1L57.2 60L58.6 60L60 60L61.4 60L62.8 60L64.3 59.9L65.7 59.7L67.1 59.5L68.5 59.1L69.9 58.6L71.3 57.9L72.8 57L74.2 55.9L75.6 54.6L77 52.9L78.4 51L79.8 48.8L81.3 46.2L82.7 43.2L84.1 39.9L85.5 36.1L86.9 31.9L88.3 27.2L89.8 22.1L91.2 16.4L92.6 10.2\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-log",
+    "diff": 3,
+    "q": { "en": "Which graph shows the logarithm y = ln x?", "de": "Welcher Graph zeigt den Logarithmus y = ln x?", "es": "¿Qué gráfica muestra el logaritmo y = ln x?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M61.6 103.2L62.3 96.4L63 91.5L63.7 87.6L64.4 84.4L65.1 81.7L65.8 79.3L66.5 77.2L67.2 75.3L67.9 73.6L68.6 72L69.3 70.6L70.1 69.3L70.8 68L71.5 66.9L72.2 65.8L72.9 64.7L73.6 63.7L74.3 62.8L75 61.9L75.7 61.1L76.4 60.3L77.1 59.5L77.8 58.8L78.5 58.1L79.2 57.4L79.9 56.7L80.6 56.1L81.4 55.5L82.1 54.9L82.8 54.3L83.5 53.7L84.2 53.2L84.9 52.7L85.6 52.1L86.3 51.6L87 51.2L87.7 50.7L88.4 50.2L89.1 49.8L89.8 49.3L90.5 48.9L91.2 48.5L91.9 48.1L92.7 47.7L93.4 47.3L94.1 46.9L94.8 46.5L95.5 46.1L96.2 45.8L96.9 45.4L97.6 45.1L98.3 44.7L99 44.4L99.7 44.1L100.4 43.8L101.1 43.4L101.8 43.1L102.5 42.8L103.2 42.5L104 42.2L104.7 41.9L105.4 41.6L106.1 41.4L106.8 41.1L107.5 40.8L108.2 40.5L108.9 40.3L109.6 40L110.3 39.7L111 39.5L111.7 39.2L112.4 39L113.1 38.7L113.8 38.5L114.5 38.3L115.3 38L116 37.8L116.7 37.6\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M60 60L60.7 55.5L61.4 53.7L62.1 52.3L62.8 51.1L63.5 50L64.3 49.1L65 48.2L65.7 47.4L66.4 46.6L67.1 45.9L67.8 45.2L68.5 44.5L69.2 43.9L69.9 43.3L70.6 42.7L71.3 42.1L72 41.6L72.8 41L73.5 40.5L74.2 40L74.9 39.5L75.6 39L76.3 38.6L77 38.1L77.7 37.7L78.4 37.2L79.1 36.8L79.8 36.4L80.5 35.9L81.3 35.5L82 35.1L82.7 34.7L83.4 34.3L84.1 34L84.8 33.6L85.5 33.2L86.2 32.8L86.9 32.5L87.6 32.1L88.3 31.8L89 31.4L89.8 31.1L90.5 30.7L91.2 30.4L91.9 30L92.6 29.7L93.3 29.4L94 29.1L94.7 28.7L95.4 28.4L96.1 28.1L96.8 27.8L97.5 27.5L98.3 27.2L99 26.9L99.7 26.6L100.4 26.3L101.1 26L101.8 25.7L102.5 25.4L103.2 25.1L103.9 24.8L104.6 24.5L105.3 24.3L106 24L106.8 23.7L107.5 23.4L108.2 23.2L108.9 22.9L109.6 22.6L110.3 22.4L111 22.1L111.7 21.8L112.4 21.6L113.1 21.3L113.8 21.1L114.5 20.8L115.3 20.6L116 20.3L116.7 20\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 59.7L4.8 59.7L6.2 59.7L7.6 59.6L9 59.6L10.4 59.6L11.8 59.5L13.3 59.5L14.7 59.5L16.1 59.4L17.5 59.3L18.9 59.3L20.3 59.2L21.8 59.2L23.2 59.1L24.6 59L26 58.9L27.4 58.8L28.8 58.7L30.2 58.6L31.7 58.5L33.1 58.3L34.5 58.2L35.9 58L37.3 57.9L38.8 57.7L40.2 57.5L41.6 57.2L43 57L44.4 56.7L45.8 56.4L47.3 56.1L48.7 55.8L50.1 55.4L51.5 55L52.9 54.6L54.3 54.1L55.8 53.5L57.2 53L58.6 52.3L60 51.7L61.4 50.9L62.8 50.1L64.3 49.2L65.7 48.3L67.1 47.3L68.5 46.1L69.9 44.9L71.3 43.6L72.8 42.1L74.2 40.5L75.6 38.8L77 36.9L78.4 34.8L79.8 32.6L81.3 30.2L82.7 27.5L84.1 24.7L85.5 21.5L86.9 18.1L88.3 14.4L89.8 10.3\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112M60 112V8\" stroke-width=\"2\" opacity=\".45\"/><path d=\"M3.3 64.9L4.8 65L6.2 65.2L7.6 65.3L9 65.4L10.4 65.6L11.8 65.8L13.3 65.9L14.7 66.1L16.1 66.3L17.5 66.5L18.9 66.8L20.3 67L21.8 67.3L23.2 67.5L24.6 67.8L26 68.2L27.4 68.5L28.8 68.9L30.2 69.3L31.7 69.8L33.1 70.3L34.5 70.9L35.9 71.5L37.3 72.3L38.8 73.1L40.2 74L41.6 75.1L43 76.3L44.4 77.8L45.8 79.6L47.3 81.8L48.7 84.5L50.1 88L51.5 92.7L52.9 99.2L54.3 109M65.7 11L67.1 20.8L68.5 27.3L69.9 32L71.3 35.5L72.8 38.2L74.2 40.4L75.6 42.2L77 43.7L78.4 44.9L79.8 46L81.3 46.9L82.7 47.7L84.1 48.5L85.5 49.1L86.9 49.7L88.3 50.2L89.8 50.7L91.2 51.1L92.6 51.5L94 51.8L95.4 52.2L96.8 52.5L98.3 52.7L99.7 53L101.1 53.2L102.5 53.5L103.9 53.7L105.3 53.9L106.8 54.1L108.2 54.2L109.6 54.4L111 54.6L112.4 54.7L113.8 54.8L115.2 55L116.7 55.1\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-hexagon",
+    "diff": 2,
+    "q": { "en": "Which shape is a hexagon?", "de": "Welche Form ist ein Sechseck?", "es": "¿Qué figura es un hexágono?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 18 96.4 39 96.4 81 60 102 23.6 81 23.6 39\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 20 101.8 50.4 85.9 99.6 34.1 99.6 18.2 50.4\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 18 94.4 34.6 102.9 71.8 79.1 101.6 40.9 101.6 17.1 71.8 25.6 34.6\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"76.8 19.3 100.7 43.2 100.7 76.8 76.8 100.7 43.2 100.7 19.3 76.8 19.3 43.2 43.2 19.3\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-trapezoid",
+    "diff": 2,
+    "q": { "en": "Which shape is a trapezoid?", "de": "Welche Form ist ein Trapez?", "es": "¿Qué figura es un trapecio?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"14 88 106 88 80 34 36 34\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"10 86 80 86 110 34 40 34\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 12 94 60 60 108 26 60\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 10 90 42 60 110 30 42\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-dodecahedron",
+    "diff": 3,
+    "q": { "en": "Which solid is a dodecahedron?", "de": "Welcher Körper ist ein Dodekaeder?", "es": "¿Qué cuerpo es un dodecaedro?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"44.1 44.7 65.6 23.5 94.1 39.3 90.2 70.3 59.3 73.6\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M94.1 39.3L65.6 23.5M94.1 39.3L100.4 39.9M94.1 39.3L90.2 70.3M75.9 24.5L54.4 14.3M75.9 24.5L100.4 39.9M94.1 90.1L65.6 105.7M94.1 90.1L100.4 71.3M94.1 90.1L90.2 70.3M44.1 44.7L65.6 23.5M44.1 44.7L19.6 48.7M44.1 44.7L59.3 73.6M25.9 29.9L54.4 14.3M25.9 29.9L19.6 48.7M44.1 95.5L65.6 105.7M44.1 95.5L19.6 80.1M44.1 95.5L59.3 73.6M65.6 23.5L54.4 14.3M100.4 39.9L100.4 71.3M19.6 48.7L19.6 80.1M90.2 70.3L59.3 73.6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"31.4 70.7 73.5 47.7 73.5 94.1\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M73.5 47.7L73.5 94.1M73.5 47.7L82.8 20M73.5 47.7L37.2 25M73.5 47.7L105.2 62.8M73.5 47.7L31.4 70.7M73.5 94.1L82.8 95M73.5 94.1L37.2 100M73.5 94.1L105.2 62.8M73.5 94.1L31.4 70.7M82.8 20L37.2 25M82.8 20L105.2 62.8M82.8 95L37.2 100M82.8 95L105.2 62.8M37.2 25L31.4 70.7M37.2 25L14.8 57.2M37.2 100L31.4 70.7M37.2 100L14.8 57.2M31.4 70.7L14.8 57.2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 14 78.8 73.1 15.7 65.5\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M104.3 54.5L78.8 73.1M104.3 54.5L60 14M104.3 54.5L60 106M15.7 65.5L78.8 73.1M15.7 65.5L60 14M15.7 65.5L60 106M78.8 73.1L60 14M78.8 73.1L60 106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"47.6 48.5 95.5 39.9 95.5 89.3 47.6 97.8\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M95.5 39.9L72.4 22.2M95.5 39.9L95.5 89.3M95.5 39.9L47.6 48.5M72.4 22.2L24.5 30.7M95.5 89.3L47.6 97.8M47.6 48.5L24.5 30.7M47.6 48.5L47.6 97.8M24.5 30.7L24.5 80.1M47.6 97.8L24.5 80.1\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-tetrahedron",
+    "diff": 2,
+    "q": { "en": "Which solid is a tetrahedron?", "de": "Welcher Körper ist ein Tetraeder?", "es": "¿Qué cuerpo es un tetraedro?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"58 12 16 92 82 106\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M58 12L16 92L82 106ZM58 12L104 74L82 106\"/><path d=\"M16 92L104 74\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 92H80L100 74L60 16ZM80 92L60 16\"/><path d=\"M20 92L40 74H100M40 74L60 16\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/><polygon points=\"20 92 80 92 60 16\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"16 96 62 96 39 56\" fill=\"var(--accent)\" fill-opacity=\".6\"/><path d=\"M62 96L102 70L80 30L39 56M80 30\"/><path d=\"M16 96L56 70L102 70M56 70L80 30\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 14 78.8 73.1 15.7 65.5\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M104.3 54.5L78.8 73.1M104.3 54.5L60 14M104.3 54.5L60 106M15.7 65.5L78.8 73.1M15.7 65.5L60 14M15.7 65.5L60 106M78.8 73.1L60 14M78.8 73.1L60 106\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-cone",
+    "diff": 1,
+    "q": { "en": "Which solid is a cone?", "de": "Welcher Körper ist ein Kegel?", "es": "¿Qué cuerpo es un cono?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M28 92A32 11 0 0 0 92 92L60 16Z\" fill=\"var(--accent)\" fill-opacity=\".6\"/><path d=\"M28 92A32 11 0 0 1 92 92\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"30\" rx=\"30\" ry=\"10\" fill=\"var(--accent)\"/><path d=\"M30 30V90M90 30V90M30 90A30 10 0 0 0 90 90\"/><path d=\"M30 90A30 10 0 0 1 90 90\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 92H80L100 74L60 16ZM80 92L60 16\"/><path d=\"M20 92L40 74H100M40 74L60 16\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/><polygon points=\"20 92 80 92 60 16\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"42\"/><path d=\"M18 60A42 14 0 0 0 102 60\" stroke=\"var(--accent)\"/><path d=\"M18 60A42 14 0 0 1 102 60\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-prism",
+    "diff": 2,
+    "q": { "en": "Which solid is a triangular prism?", "de": "Welcher Körper ist ein dreiseitiges Prisma?", "es": "¿Qué cuerpo es un prisma triangular?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"16 96 62 96 39 56\" fill=\"var(--accent)\" fill-opacity=\".6\"/><path d=\"M62 96L102 70L80 30L39 56M80 30\"/><path d=\"M16 96L56 70L102 70M56 70L80 30\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"58 12 16 92 82 106\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M58 12L16 92L82 106ZM58 12L104 74L82 106\"/><path d=\"M16 92L104 74\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 92H80L100 74L60 16ZM80 92L60 16\"/><path d=\"M20 92L40 74H100M40 74L60 16\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/><polygon points=\"20 92 80 92 60 16\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"30\" rx=\"30\" ry=\"10\" fill=\"var(--accent)\"/><path d=\"M30 30V90M90 30V90M30 90A30 10 0 0 0 90 90\"/><path d=\"M30 90A30 10 0 0 1 90 90\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-pulley",
+    "diff": 1,
+    "q": { "en": "Which simple machine is a pulley?", "de": "Welche einfache Maschine ist eine Rolle (Flaschenzug)?", "es": "¿Qué máquina simple es una polea?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 12H100M60 12V30\"/><circle cx=\"60\" cy=\"42\" r=\"12\"/><circle cx=\"60\" cy=\"42\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M48 42V92M72 42V100\"/><rect x=\"39\" y=\"92\" width=\"18\" height=\"16\" fill=\"var(--accent)\"/><path d=\"M66 94L72 100L78 94\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 102H110\"/><path d=\"M50 102L60 84L70 102Z\"/><path d=\"M14 92L106 76\"/><rect x=\"18\" y=\"72\" width=\"18\" height=\"16\" fill=\"var(--accent)\" transform=\"rotate(-10 27 80)\"/><path d=\"M100 40V62M94 56L100 62L106 56\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 102H110V46Z\"/><polygon points=\"49.4 80.3 66.9 70.7 57.3 53.2 39.8 62.8\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"94 60 103.8 64.1 102.3 72.3 91.6 72.5 87.5 80 93 89.1 87 94.8 78.2 88.7 70.5 92.3 69.6 102.9 61.4 104 57.9 93.9 49.5 92.3 42.5 100.4 35.3 96.4 38.3 86.2 32.5 80 22.1 82.4 18.6 74.9 27.1 68.5 26 60 16.2 55.9 17.7 47.7 28.4 47.5 32.5 40 27 30.9 33 25.2 41.8 31.3 49.5 27.7 50.4 17.1 58.6 16 62.1 26.1 70.5 27.7 77.5 19.6 84.7 23.6 81.7 33.8 87.5 40 97.9 37.6 101.4 45.1 92.9 51.5\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"12\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-lever",
+    "diff": 1,
+    "q": { "en": "Which simple machine is a lever?", "de": "Welche einfache Maschine ist ein Hebel?", "es": "¿Qué máquina simple es una palanca?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 102H110\"/><path d=\"M50 102L60 84L70 102Z\"/><path d=\"M14 92L106 76\"/><rect x=\"18\" y=\"72\" width=\"18\" height=\"16\" fill=\"var(--accent)\" transform=\"rotate(-10 27 80)\"/><path d=\"M100 40V62M94 56L100 62L106 56\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 12H100M60 12V30\"/><circle cx=\"60\" cy=\"42\" r=\"12\"/><circle cx=\"60\" cy=\"42\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M48 42V92M72 42V100\"/><rect x=\"39\" y=\"92\" width=\"18\" height=\"16\" fill=\"var(--accent)\"/><path d=\"M66 94L72 100L78 94\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 102H110V46Z\"/><polygon points=\"49.4 80.3 66.9 70.7 57.3 53.2 39.8 62.8\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"94 60 103.8 64.1 102.3 72.3 91.6 72.5 87.5 80 93 89.1 87 94.8 78.2 88.7 70.5 92.3 69.6 102.9 61.4 104 57.9 93.9 49.5 92.3 42.5 100.4 35.3 96.4 38.3 86.2 32.5 80 22.1 82.4 18.6 74.9 27.1 68.5 26 60 16.2 55.9 17.7 47.7 28.4 47.5 32.5 40 27 30.9 33 25.2 41.8 31.3 49.5 27.7 50.4 17.1 58.6 16 62.1 26.1 70.5 27.7 77.5 19.6 84.7 23.6 81.7 33.8 87.5 40 97.9 37.6 101.4 45.1 92.9 51.5\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"12\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-erlenmeyer",
+    "diff": 2,
+    "q": { "en": "Which one is an Erlenmeyer flask?", "de": "Welches Gefäß ist ein Erlenmeyerkolben?", "es": "¿Cuál es un matraz Erlenmeyer?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"34 78 86 78 98 102 22 102\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M48 12H72M52 12V46L22 102H98L68 46V12\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34 85A28 28 0 0 0 86 85Z\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M48 10H72M52 10V49A28 28 0 1 0 68 49V10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"32\" y=\"62\" width=\"56\" height=\"38\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M24 16Q30 18 32 24V100H88V18\"/><path d=\"M78 40H88M80 52H88M78 64H88\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"56\" width=\"20\" height=\"46\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M46 12H50V102M74 12H70V102M36 102H84V108H36Z\"/><path d=\"M62 30H70M66 40H70M62 50H70M66 60H70M62 70H70M66 80H70M62 90H70\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-bunsen",
+    "diff": 1,
+    "q": { "en": "Which one is a Bunsen burner?", "de": "Welches Bild zeigt einen Bunsenbrenner?", "es": "¿Cuál es un mechero Bunsen?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 8C50 22 50 32 60 38C70 32 70 22 60 8Z\" fill=\"var(--accent)\"/><path d=\"M30 108H90L84 98H36ZM52 98V42H68V98M68 90H88\"/><circle cx=\"60\" cy=\"82\" r=\"3\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 72V92A10 10 0 0 0 70 92V72Z\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M44 10H76M50 10V92A10 10 0 0 0 70 92V10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 20H102L68 60V106H52V60Z\"/><path d=\"M24 26H96\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"58\" rx=\"46\" ry=\"16\"/><path d=\"M14 58V70A46 16 0 0 0 106 70V58\"/><circle cx=\"46\" cy=\"56\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"66\" cy=\"60\" r=\"5\" fill=\"var(--accent)\" stroke=\"none\"/><circle cx=\"76\" cy=\"54\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"54\" cy=\"63\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-beaker",
+    "diff": 2,
+    "q": { "en": "Which one is a beaker?", "de": "Welches Gefäß ist ein Becherglas?", "es": "¿Cuál es un vaso de precipitados?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"32\" y=\"62\" width=\"56\" height=\"38\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M24 16Q30 18 32 24V100H88V18\"/><path d=\"M78 40H88M80 52H88M78 64H88\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"56\" width=\"20\" height=\"46\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M46 12H50V102M74 12H70V102M36 102H84V108H36Z\"/><path d=\"M62 30H70M66 40H70M62 50H70M66 60H70M62 70H70M66 80H70M62 90H70\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"34 78 86 78 98 102 22 102\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M48 12H72M52 12V46L22 102H98L68 46V12\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 72V92A10 10 0 0 0 70 92V72Z\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M44 10H76M50 10V92A10 10 0 0 0 70 92V10\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-benzene",
+    "diff": 2,
+    "q": { "en": "Which one is a benzene ring?", "de": "Welche Struktur ist ein Benzolring?", "es": "¿Cuál es un anillo de benceno?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 20 94.6 40 94.6 80 60 100 25.4 80 25.4 40\"/><circle cx=\"60\" cy=\"60\" r=\"22\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 24 98 51.6 83.5 96.4 36.5 96.4 22 51.6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"37.5 34 60 47 60 73 37.5 86 15 73 15 47\"/><polygon points=\"82.5 34 105 47 105 73 82.5 86 60 73 60 47\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 26 96.4 89 23.6 89\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-water-molecule",
+    "diff": 2,
+    "q": { "en": "Which one is a water molecule (H₂O)?", "de": "Welches Bild zeigt ein Wassermolekül (H₂O)?", "es": "¿Cuál es una molécula de agua (H₂O)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46.6 56.4L41 60.7M73.4 56.4L79 60.7\"/><circle cx=\"60\" cy=\"46\" r=\"17\" fill=\"var(--accent)\"/><circle cx=\"33.1\" cy=\"66.8\" r=\"10\"/><circle cx=\"86.9\" cy=\"66.8\" r=\"10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 65L47 65M36 55L47 55M73 65L84 65M73 55L84 55\"/><circle cx=\"22\" cy=\"60\" r=\"14\"/><circle cx=\"60\" cy=\"60\" r=\"13\" fill=\"var(--accent)\"/><circle cx=\"98\" cy=\"60\" r=\"14\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 45L60 30M60 75L60 90M45 60L30 60M75 60L90 60\"/><circle cx=\"60\" cy=\"60\" r=\"15\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"20\" r=\"10\"/><circle cx=\"60\" cy=\"100\" r=\"10\"/><circle cx=\"20\" cy=\"60\" r=\"10\"/><circle cx=\"100\" cy=\"60\" r=\"10\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M48.3 53L33.3 67.1M60 58L60 82M71.7 53L86.7 67.1\"/><circle cx=\"60\" cy=\"42\" r=\"16\" fill=\"var(--accent)\"/><circle cx=\"26\" cy=\"74\" r=\"10\"/><circle cx=\"60\" cy=\"92\" r=\"10\"/><circle cx=\"94\" cy=\"74\" r=\"10\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-dna",
+    "diff": 1,
+    "q": { "en": "Which one is a DNA double helix?", "de": "Welches Bild zeigt eine DNA-Doppelhelix?", "es": "¿Cuál es una doble hélice de ADN?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80.8 14L39.2 14M83.7 23L36.3 23M76.2 32L43.8 32M46.3 50L73.7 50M37 59L83 59M37.8 68L82.2 68M48.3 77L71.7 77M77.9 95L42.1 95M84 104L36 104\" stroke-width=\"1.5\"/><path d=\"M73.6 8L76.4 10L78.8 12L80.8 14L82.4 16L83.4 18L83.9 20L83.9 22L83.4 24L82.3 26L80.7 28L78.7 30L76.2 32L73.4 34L70.3 36L66.9 38L63.4 40L59.8 42L56.2 44L52.7 46L49.4 48L46.3 50L43.5 52L41.1 54L39.1 56L37.6 58L36.5 60L36 62L36.1 64L36.7 66L37.8 68L39.4 70L41.5 72L43.9 74L46.8 76L49.9 78L53.3 80L56.8 82L60.4 84L64 86L67.5 88L70.8 90L73.9 92L76.7 94L79 96L81 98L82.5 100L83.5 102L84 104L83.9 106L83.3 108\"/><path d=\"M46.4 8L43.6 10L41.2 12L39.2 14L37.6 16L36.6 18L36.1 20L36.1 22L36.6 24L37.7 26L39.3 28L41.3 30L43.8 32L46.6 34L49.7 36L53.1 38L56.6 40L60.2 42L63.8 44L67.3 46L70.6 48L73.7 50L76.5 52L78.9 54L80.9 56L82.4 58L83.5 60L84 62L83.9 64L83.3 66L82.2 68L80.6 70L78.5 72L76.1 74L73.2 76L70.1 78L66.7 80L63.2 82L59.6 84L56 86L52.5 88L49.2 90L46.1 92L43.3 94L41 96L39 98L37.5 100L36.5 102L36 104L36.1 106L36.7 108\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M84 14L81.1 18L73 21.2L61.7 23.2L50 23.8L40.8 23L36.2 21.3L37.5 19.4L44.3 18.1L54.9 17.8L66.8 19L77 21.6L83 25.2L83.4 29.3L78.1 33L68.3 35.8L56.5 37.1L45.6 37.1L38.1 35.8L36.1 34L39.9 32.2L48.6 31.3L60.1 31.7L71.6 33.5L80.3 36.6L83.9 40.5L81.8 44.5L74.3 47.8L63.3 50L51.5 50.8L41.8 50.2L36.5 48.6L37 46.7L43.1 45.2L53.4 44.8L65.3 45.8L75.8 48.2L82.5 51.7L83.7 55.7L79.1 59.6L69.8 62.5L58.1 64.1L46.9 64.2L38.8 63.1L36 61.2L39 59.5L47.2 58.4L58.5 58.5L70.2 60.2L79.4 63.1L83.8 67L82.4 71L75.5 74.5L64.9 76.9L53 77.8L42.8 77.3L36.9 75.8L36.6 73.9L42 72.4L51.9 71.8L63.7 72.6L74.6 74.8L82 78.2L83.9 82.2L80 86.1L71.2 89.2L59.7 90.9L48.2 91.3L39.6 90.3L36 88.5L38.3 86.7L45.9 85.5L56.9 85.4L68.7 86.9L78.4 89.7L83.5 93.4L82.9 97.5L76.7 101.1L66.4 103.6L54.5 104.8L44 104.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 8V112M82 8V112\"/><path d=\"M38 20H82M38 38H82M38 56H82M38 74H82M38 92H82\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 100L30 20L46 100L62 20L78 100L94 20L106 80\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-mitochondrion",
+    "diff": 2,
+    "q": { "en": "Which organelle is a mitochondrion?", "de": "Welches Organell ist ein Mitochondrium?", "es": "¿Qué orgánulo es una mitocondria?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-20 60 60)\"><ellipse cx=\"60\" cy=\"60\" rx=\"48\" ry=\"27\"/><path d=\"M24 60Q30 42 36 60T48 60T60 60T72 60T84 60T96 60\" stroke=\"var(--accent)\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-20 60 60)\"><ellipse cx=\"60\" cy=\"60\" rx=\"48\" ry=\"27\"/><ellipse cx=\"60\" cy=\"60\" rx=\"43\" ry=\"22\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><path d=\"M45 60H53M67 60H75\" stroke-width=\"1.5\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 36Q60 16 98 36\"/><path d=\"M27 49Q60 29 93 49\" stroke=\"var(--accent)\"/><path d=\"M32 62Q60 42 88 62\"/><path d=\"M37 75Q60 55 83 75\"/><circle cx=\"16\" cy=\"62\" r=\"4\"/><circle cx=\"104\" cy=\"66\" r=\"4\"/><circle cx=\"24\" cy=\"86\" r=\"3.5\"/><circle cx=\"98\" cy=\"90\" r=\"3\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><circle cx=\"60\" cy=\"60\" r=\"38\" stroke-width=\"1.5\"/><circle cx=\"68\" cy=\"54\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M36 70q6-8 12 0t12 4M40 46q4 6 10 2M60 86q8-4 14 2\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-chloroplast",
+    "diff": 3,
+    "q": { "en": "Which organelle is a chloroplast?", "de": "Welches Organell ist ein Chloroplast?", "es": "¿Qué orgánulo es un cloroplasto?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-20 60 60)\"><ellipse cx=\"60\" cy=\"60\" rx=\"48\" ry=\"27\"/><ellipse cx=\"60\" cy=\"60\" rx=\"43\" ry=\"22\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"31\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"53\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"50\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"57\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"64\" width=\"14\" height=\"5\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><path d=\"M45 60H53M67 60H75\" stroke-width=\"1.5\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-20 60 60)\"><ellipse cx=\"60\" cy=\"60\" rx=\"48\" ry=\"27\"/><path d=\"M24 60Q30 42 36 60T48 60T60 60T72 60T84 60T96 60\" stroke=\"var(--accent)\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><circle cx=\"60\" cy=\"60\" r=\"38\" stroke-width=\"1.5\"/><circle cx=\"68\" cy=\"54\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M36 70q6-8 12 0t12 4M40 46q4 6 10 2M60 86q8-4 14 2\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 36Q60 16 98 36\"/><path d=\"M27 49Q60 29 93 49\" stroke=\"var(--accent)\"/><path d=\"M32 62Q60 42 88 62\"/><path d=\"M37 75Q60 55 83 75\"/><circle cx=\"16\" cy=\"62\" r=\"4\"/><circle cx=\"104\" cy=\"66\" r=\"4\"/><circle cx=\"24\" cy=\"86\" r=\"3.5\"/><circle cx=\"98\" cy=\"90\" r=\"3\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-orion",
+    "diff": 2,
+    "q": { "en": "Which constellation is Orion?", "de": "Welches Sternbild ist der Orion?", "es": "¿Qué constelación es Orión?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 20L82 26M36 20L50 62M82 26L70 54M50 62L60 58M60 58L70 54M50 62L40 96M70 54L86 100M36 20L58 12M82 26L58 12\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"36\" cy=\"20\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"82\" cy=\"26\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"58\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"54\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"40\" cy=\"96\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"100\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"12\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 40L28 62M28 62L52 68M52 68L56 48M56 48L30 40M56 48L74 44M74 44L90 48M90 48L106 62\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"30\" cy=\"40\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"28\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"52\" cy=\"68\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"56\" cy=\"48\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"44\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"90\" cy=\"48\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 44L34 72M34 72L56 52M56 52L80 76M80 76L106 46\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"12\" cy=\"44\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"34\" cy=\"72\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"56\" cy=\"52\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"80\" cy=\"76\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"46\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14L58 104M30 50L88 58\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"60\" cy=\"14\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"104\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"50\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"58\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"76\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-big-dipper",
+    "diff": 3,
+    "q": { "en": "Which one is the Big Dipper (Plough)?", "de": "Welches Sternbild ist der Große Wagen?", "es": "¿Cuál es el Carro de la Osa Mayor?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 40L28 62M28 62L52 68M52 68L56 48M56 48L30 40M56 48L74 44M74 44L90 48M90 48L106 62\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"30\" cy=\"40\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"28\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"52\" cy=\"68\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"56\" cy=\"48\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"44\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"90\" cy=\"48\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 36L30 44M30 44L44 52M44 52L58 60M58 60L80 56M80 56L86 76M86 76L64 80M64 80L58 60\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"14\" cy=\"36\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"44\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"44\" cy=\"52\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"80\" cy=\"56\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"76\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"64\" cy=\"80\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 12L60 50M60 50L60 106M24 66L60 50M60 50L96 36M24 66L16 84M96 36L104 22\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"60\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"50\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"106\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"24\" cy=\"66\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"96\" cy=\"36\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"84\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"104\" cy=\"22\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 44L34 72M34 72L56 52M56 52L80 76M80 76L106 46\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"12\" cy=\"44\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"34\" cy=\"72\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"56\" cy=\"52\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"80\" cy=\"76\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"46\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-cassiopeia",
+    "diff": 2,
+    "q": { "en": "Which constellation is Cassiopeia?", "de": "Welches Sternbild ist die Kassiopeia?", "es": "¿Qué constelación es Casiopea?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 44L34 72M34 72L56 52M56 52L80 76M80 76L106 46\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"12\" cy=\"44\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"34\" cy=\"72\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"56\" cy=\"52\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"80\" cy=\"76\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"46\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 20L82 26M36 20L50 62M82 26L70 54M50 62L60 58M60 58L70 54M50 62L40 96M70 54L86 100M36 20L58 12M82 26L58 12\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"36\" cy=\"20\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"82\" cy=\"26\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"58\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"54\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"40\" cy=\"96\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"100\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"12\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 12L60 50M60 50L60 106M24 66L60 50M60 50L96 36M24 66L16 84M96 36L104 22\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"60\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"50\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"106\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"24\" cy=\"66\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"96\" cy=\"36\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"84\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"104\" cy=\"22\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 40L28 62M28 62L52 68M52 68L56 48M56 48L30 40M56 48L74 44M74 44L90 48M90 48L106 62\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"30\" cy=\"40\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"28\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"52\" cy=\"68\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"56\" cy=\"48\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"44\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"90\" cy=\"48\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-waxing-crescent",
+    "diff": 3,
+    "q": { "en": "Which one is a waxing crescent moon (seen from the Northern Hemisphere)?", "de": "Welches Bild zeigt eine zunehmende Mondsichel (von der Nordhalbkugel aus)?", "es": "¿Cuál es una luna creciente (vista desde el hemisferio norte)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M60 20A40 40 0 0 1 60 100A28 40 0 0 0 60 20Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M60 20A40 40 0 0 0 60 100A28 40 0 0 1 60 20Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M60 20A40 40 0 0 1 60 100A28 40 0 0 1 60 20Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M60 20A40 40 0 0 1 60 100Z\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-last-quarter",
+    "diff": 3,
+    "q": { "en": "Which one is the last quarter moon (seen from the Northern Hemisphere)?", "de": "Welches Bild zeigt den abnehmenden Halbmond (von der Nordhalbkugel aus)?", "es": "¿Cuál es el cuarto menguante (visto desde el hemisferio norte)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M60 20A40 40 0 0 0 60 100Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M60 20A40 40 0 0 1 60 100Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M60 20A40 40 0 0 0 60 100A28 40 0 0 1 60 20Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-diode",
+    "diff": 2,
+    "q": { "en": "Which circuit symbol is a diode?", "de": "Welches Schaltzeichen ist eine Diode?", "es": "¿Qué símbolo eléctrico es un diodo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H112\"/><path d=\"M44 40V80L76 60Z\" fill=\"var(--accent)\"/><path d=\"M77 40V80\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H54M66 60H112M54 36V84M66 36V84\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H36M84 60H112\"/><rect x=\"36\" y=\"50\" width=\"48\" height=\"20\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H42M78 60H112\"/><circle cx=\"60\" cy=\"60\" r=\"18\"/><path d=\"M47 47L73 73M73 47L47 73\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-capacitor",
+    "diff": 3,
+    "q": { "en": "Which circuit symbol is a capacitor?", "de": "Welches Schaltzeichen ist ein Kondensator?", "es": "¿Qué símbolo eléctrico es un condensador?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H54M66 60H112M54 36V84M66 36V84\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H54M66 60H112M54 32V88\"/><path d=\"M66 46V74\" stroke-width=\"7\" stroke-linecap=\"butt\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H30a7.5 9 0 0 1 15 0a7.5 9 0 0 1 15 0a7.5 9 0 0 1 15 0a7.5 9 0 0 1 15 0H112\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 60H40M80 60H112M42 58L76 40\"/><circle cx=\"40\" cy=\"60\" r=\"3\"/><circle cx=\"80\" cy=\"60\" r=\"3\"/></svg>" }
+    ]
+  },
+  {
+    "id": "mint-ohm",
+    "diff": 1,
+    "q": { "en": "Which formula is Ohm's law?", "de": "Welche Formel ist das ohmsche Gesetz?", "es": "¿Qué fórmula es la ley de Ohm?" },
+    "opts": [
+      { "formula": "U = R · I" },
+      { "formula": "P = U · I" },
+      { "formula": "F = m · a" },
+      { "formula": "E = m · c²" }
+    ]
+  },
+  {
+    "id": "mint-emc2",
+    "diff": 2,
+    "q": { "en": "Which formula is Einstein's mass–energy equivalence?", "de": "Welche Formel ist Einsteins Äquivalenz von Masse und Energie?", "es": "¿Qué fórmula es la equivalencia masa-energía de Einstein?" },
+    "opts": [
+      { "formula": "E = m · c²" },
+      { "formula": "E = ½ · m · v²" },
+      { "formula": "E = m · g · h" },
+      { "formula": "E = h · f" }
+    ]
+  },
+  {
+    "id": "mint-pythagoras",
+    "diff": 1,
+    "q": { "en": "Which formula is the Pythagorean theorem?", "de": "Welche Formel ist der Satz des Pythagoras?", "es": "¿Qué fórmula es el teorema de Pitágoras?" },
+    "opts": [
+      { "formula": "a² + b² = c²" },
+      { "formula": "a + b = c" },
+      { "formula": "a · b = c²" },
+      { "formula": "a² − b² = c" }
+    ]
+  },
+  {
+    "id": "mint-newton-2",
+    "diff": 2,
+    "q": { "en": "Which formula is Newton's second law?", "de": "Welche Formel ist das zweite newtonsche Gesetz?", "es": "¿Qué fórmula es la segunda ley de Newton?" },
+    "opts": [
+      { "formula": "F = m · a" },
+      { "formula": "p = m · v" },
+      { "formula": "W = F · s" },
+      { "formula": "P = W / t" }
+    ]
+  },
+  {
+    "id": "mint-ideal-gas",
+    "diff": 2,
+    "q": { "en": "Which formula is the ideal gas law?", "de": "Welche Formel ist die allgemeine Gasgleichung?", "es": "¿Qué fórmula es la ley de los gases ideales?" },
+    "opts": [
+      { "formula": "p · V = n · R · T" },
+      { "formula": "p = ρ · g · h" },
+      { "formula": "F = p · A" },
+      { "formula": "Q = c · m · ΔT" }
+    ]
+  },
+  {
+    "id": "mint-circle-area",
+    "diff": 2,
+    "q": { "en": "Which formula gives the area of a circle?", "de": "Mit welcher Formel berechnet man die Fläche eines Kreises?", "es": "¿Qué fórmula da el área de un círculo?" },
+    "opts": [
+      { "formula": "A = π · r²" },
+      { "formula": "A = 2 · π · r" },
+      { "formula": "A = π · d" },
+      { "formula": "A = 4 · π · r²" }
+    ]
+  },
+  {
+    "id": "mint-kinetic",
+    "diff": 2,
+    "q": { "en": "Which formula gives kinetic energy?", "de": "Mit welcher Formel berechnet man die kinetische Energie?", "es": "¿Qué fórmula da la energía cinética?" },
+    "opts": [
+      { "formula": "E = ½ · m · v²" },
+      { "formula": "E = m · g · h" },
+      { "formula": "E = ½ · D · s²" },
+      { "formula": "p = m · v" }
+    ]
+  },
+  {
+    "id": "mint-photosynthesis",
+    "diff": 3,
+    "q": { "en": "Which equation describes photosynthesis?", "de": "Welche Gleichung beschreibt die Fotosynthese?", "es": "¿Qué ecuación describe la fotosíntesis?" },
+    "opts": [
+      { "formula": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂" },
+      { "formula": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O" },
+      { "formula": "CH₄ + 2 O₂ → CO₂ + 2 H₂O" },
+      { "formula": "2 H₂ + O₂ → 2 H₂O" }
+    ]
+  },
+  {
+    "id": "mint-table-salt",
+    "diff": 1,
+    "q": { "en": "Which is the chemical formula of table salt?", "de": "Welche ist die Summenformel von Kochsalz?", "es": "¿Cuál es la fórmula química de la sal de mesa?" },
+    "opts": [
+      { "formula": "NaCl" },
+      { "formula": "KCl" },
+      { "formula": "NaOH" },
+      { "formula": "HCl" }
+    ]
+  },
+  {
+    "id": "mint-quadratic",
+    "diff": 3,
+    "q": { "en": "Which one is the quadratic formula?", "de": "Welche ist die Lösungsformel für quadratische Gleichungen (Mitternachtsformel)?", "es": "¿Cuál es la fórmula general de la ecuación de segundo grado?" },
+    "opts": [
+      { "formula": "x = (−b ± √(b² − 4ac)) / 2a" },
+      { "formula": "x = (−b ± √(b² + 4ac)) / 2a" },
+      { "formula": "x = (b ± √(b² − 4ac)) / 2a" },
+      { "formula": "x = (−b ± √(b² − 4ac)) / a" }
+    ]
+  },
+  {
+    "id": "mint-binomial",
+    "diff": 1,
+    "q": { "en": "Which expansion of (a + b)² is correct?", "de": "Welche Umformung von (a + b)² ist richtig?", "es": "¿Qué desarrollo de (a + b)² es correcto?" },
+    "opts": [
+      { "formula": "(a + b)² = a² + 2ab + b²" },
+      { "formula": "(a + b)² = a² + b²" },
+      { "formula": "(a + b)² = a² + ab + b²" },
+      { "formula": "(a + b)² = 2a + 2b" }
+    ]
+  },
+  {
+    "id": "mint-gravitation",
+    "diff": 3,
+    "q": { "en": "Which formula is Newton's law of universal gravitation?", "de": "Welche Formel ist Newtons Gravitationsgesetz?", "es": "¿Qué fórmula es la ley de gravitación universal de Newton?" },
+    "opts": [
+      { "formula": "F = G · m₁ · m₂ / r²" },
+      { "formula": "F = k · q₁ · q₂ / r²" },
+      { "formula": "F = G · m₁ · m₂ / r" },
+      { "formula": "F = m · g" }
+    ]
+  },
+  {
+    "id": "mint-wave",
+    "diff": 2,
+    "q": { "en": "Which formula links wave speed, wavelength and frequency?", "de": "Welche Formel verbindet Wellengeschwindigkeit, Wellenlänge und Frequenz?", "es": "¿Qué fórmula relaciona la velocidad, la longitud de onda y la frecuencia de una onda?" },
+    "opts": [
+      { "formula": "c = λ · f" },
+      { "formula": "c = λ / f" },
+      { "formula": "E = h · f" },
+      { "formula": "ω = 2 · π · f" }
+    ]
+  },
+  {
+    "id": "mint-density",
+    "diff": 1,
+    "q": { "en": "Which formula gives density?", "de": "Mit welcher Formel berechnet man die Dichte?", "es": "¿Qué fórmula da la densidad?" },
+    "opts": [
+      { "formula": "ρ = m / V" },
+      { "formula": "p = F / A" },
+      { "formula": "v = s / t" },
+      { "formula": "a = Δv / Δt" }
+    ]
+  },
+  {
+    "id": "mint-sulfuric-acid",
+    "diff": 2,
+    "q": { "en": "Which is the formula of sulfuric acid?", "de": "Welche ist die Formel von Schwefelsäure?", "es": "¿Cuál es la fórmula del ácido sulfúrico?" },
+    "opts": [
+      { "formula": "H₂SO₄" },
+      { "formula": "HNO₃" },
+      { "formula": "H₃PO₄" },
+      { "formula": "H₂CO₃" }
+    ]
+  }
+]

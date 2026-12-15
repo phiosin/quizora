@@ -1,0 +1,354 @@
+[
+  {
+    "id": "geo-eiffel-tower",
+    "diff": 1,
+    "q": { "en": "Which one is the Eiffel Tower?", "de": "Welches Bild zeigt den Eiffelturm?", "es": "¿Cuál es la Torre Eiffel?" },
+    "opts": [
+      { "wiki": "Eiffel Tower" },
+      { "wiki": "Big Ben" },
+      { "wiki": "Leaning Tower of Pisa" },
+      { "wiki": "Space Needle" }
+    ]
+  },
+  {
+    "id": "geo-colosseum",
+    "diff": 1,
+    "q": { "en": "Which one is the Colosseum?", "de": "Welches Bild zeigt das Kolosseum?", "es": "¿Cuál es el Coliseo?" },
+    "opts": [
+      { "wiki": "Colosseum" },
+      { "wiki": "Parthenon" },
+      { "wiki": "Stonehenge" },
+      { "wiki": "Machu Picchu" }
+    ]
+  },
+  {
+    "id": "geo-taj-mahal",
+    "diff": 1,
+    "q": { "en": "Which one is the Taj Mahal?", "de": "Welches Bild zeigt das Taj Mahal?", "es": "¿Cuál es el Taj Mahal?" },
+    "opts": [
+      { "wiki": "Taj Mahal" },
+      { "wiki": "Sagrada Família" },
+      { "wiki": "Angkor Wat" },
+      { "wiki": "Christ the Redeemer (statue)" }
+    ]
+  },
+  {
+    "id": "geo-statue-of-liberty",
+    "diff": 1,
+    "q": { "en": "Which one is the Statue of Liberty?", "de": "Welches Bild zeigt die Freiheitsstatue?", "es": "¿Cuál es la Estatua de la Libertad?" },
+    "opts": [
+      { "wiki": "Statue of Liberty" },
+      { "wiki": "Spring Temple Buddha" },
+      { "wiki": "Christ the Redeemer (statue)" },
+      { "wiki": "Great Sphinx of Giza" }
+    ]
+  },
+  {
+    "id": "geo-great-wall",
+    "diff": 1,
+    "q": { "en": "Which one is the Great Wall of China?", "de": "Welches Bild zeigt die Chinesische Mauer?", "es": "¿Cuál es la Gran Muralla China?" },
+    "opts": [
+      { "wiki": "Great Wall of China" },
+      { "wiki": "Walls of Dubrovnik" },
+      { "wiki": "Petra" },
+      { "wiki": "Chichen Itza" }
+    ]
+  },
+  {
+    "id": "geo-sydney-opera-house",
+    "diff": 1,
+    "q": { "en": "Which one is the Sydney Opera House?", "de": "Welches Bild zeigt das Opernhaus von Sydney?", "es": "¿Cuál es la Ópera de Sídney?" },
+    "opts": [
+      { "wiki": "Sydney Opera House" },
+      { "wiki": "Elbphilharmonie" },
+      { "wiki": "Guggenheim Museum Bilbao" },
+      { "wiki": "Burj Al Arab" }
+    ]
+  },
+  {
+    "id": "geo-golden-gate",
+    "diff": 1,
+    "q": { "en": "Which one is the Golden Gate Bridge?", "de": "Welches Bild zeigt die Golden Gate Bridge?", "es": "¿Cuál es el puente Golden Gate?" },
+    "opts": [
+      { "wiki": "Golden Gate Bridge" },
+      { "wiki": "Tower Bridge" },
+      { "wiki": "Charles Bridge" },
+      { "wiki": "Rialto Bridge" }
+    ]
+  },
+  {
+    "id": "geo-mount-fuji",
+    "diff": 1,
+    "q": { "en": "Which one is Mount Fuji?", "de": "Welches Bild zeigt den Fuji?", "es": "¿Cuál es el monte Fuji?" },
+    "opts": [
+      { "wiki": "Mount Fuji" },
+      { "wiki": "Matterhorn" },
+      { "wiki": "Table Mountain" },
+      { "wiki": "Uluru" }
+    ]
+  },
+  {
+    "id": "geo-st-basils",
+    "diff": 1,
+    "q": { "en": "Which one is Saint Basil's Cathedral in Moscow?", "de": "Welches Bild zeigt die Basilius-Kathedrale in Moskau?", "es": "¿Cuál es la catedral de San Basilio de Moscú?" },
+    "opts": [
+      { "wiki": "Saint Basil's Cathedral" },
+      { "wiki": "Hagia Sophia" },
+      { "wiki": "Neuschwanstein Castle" },
+      { "wiki": "Westminster Abbey" }
+    ]
+  },
+  {
+    "id": "geo-machu-picchu",
+    "diff": 1,
+    "q": { "en": "Which one is Machu Picchu?", "de": "Welches Bild zeigt Machu Picchu?", "es": "¿Cuál es Machu Picchu?" },
+    "opts": [
+      { "wiki": "Machu Picchu" },
+      { "wiki": "Angkor Wat" },
+      { "wiki": "Borobudur" },
+      { "wiki": "Mont-Saint-Michel" }
+    ]
+  },
+  {
+    "id": "geo-moai",
+    "diff": 1,
+    "q": { "en": "Which one shows the Moai of Easter Island?", "de": "Welches Bild zeigt die Moai der Osterinsel?", "es": "¿Qué imagen muestra los moáis de la Isla de Pascua?" },
+    "opts": [
+      { "wiki": "Moai" },
+      { "wiki": "Terracotta Army" },
+      { "wiki": "Stonehenge" },
+      { "wiki": "Great Sphinx of Giza" }
+    ]
+  },
+  {
+    "id": "geo-great-pyramid",
+    "diff": 2,
+    "q": { "en": "Which one is the Great Pyramid of Giza?", "de": "Welches Bild zeigt die Cheops-Pyramide in Gizeh?", "es": "¿Cuál es la Gran Pirámide de Guiza?" },
+    "opts": [
+      { "wiki": "Great Pyramid of Giza" },
+      { "wiki": "Pyramid of Djoser" },
+      { "wiki": "Chichen Itza" },
+      { "wiki": "Pyramid of the Sun" }
+    ]
+  },
+  {
+    "id": "geo-neuschwanstein",
+    "diff": 2,
+    "q": { "en": "Which one is Neuschwanstein Castle?", "de": "Welches Bild zeigt Schloss Neuschwanstein?", "es": "¿Cuál es el castillo de Neuschwanstein?" },
+    "opts": [
+      { "wiki": "Neuschwanstein Castle" },
+      { "wiki": "Hohenzollern Castle" },
+      { "wiki": "Château de Chambord" },
+      { "wiki": "Bran Castle" }
+    ]
+  },
+  {
+    "id": "geo-al-khazneh",
+    "diff": 2,
+    "q": { "en": "Which one is the Treasury of Petra (Al-Khazneh)?", "de": "Welches Bild zeigt das Schatzhaus von Petra (Al-Khazneh)?", "es": "¿Cuál es el Tesoro de Petra (Al-Khazneh)?" },
+    "opts": [
+      { "wiki": "Al-Khazneh" },
+      { "wiki": "Abu Simbel" },
+      { "wiki": "Kailasa temple, Ellora" },
+      { "wiki": "Persepolis" }
+    ]
+  },
+  {
+    "id": "geo-sagrada-familia",
+    "diff": 2,
+    "q": { "en": "Which one is the Sagrada Família?", "de": "Welches Bild zeigt die Sagrada Família?", "es": "¿Cuál es la Sagrada Família?" },
+    "opts": [
+      { "wiki": "Sagrada Família" },
+      { "wiki": "Cologne Cathedral" },
+      { "wiki": "Milan Cathedral" },
+      { "wiki": "Notre-Dame de Paris" }
+    ]
+  },
+  {
+    "id": "geo-burj-khalifa",
+    "diff": 2,
+    "q": { "en": "Which one is the Burj Khalifa?", "de": "Welches Bild zeigt den Burj Khalifa?", "es": "¿Cuál es el Burj Khalifa?" },
+    "opts": [
+      { "wiki": "Burj Khalifa" },
+      { "wiki": "Shanghai Tower" },
+      { "wiki": "Lotte World Tower" },
+      { "wiki": "Willis Tower" }
+    ]
+  },
+  {
+    "id": "geo-uluru",
+    "diff": 2,
+    "q": { "en": "Which one is Uluru?", "de": "Welches Bild zeigt den Uluru?", "es": "¿Cuál es Uluru?" },
+    "opts": [
+      { "wiki": "Uluru" },
+      { "wiki": "Monument Valley" },
+      { "wiki": "Sugarloaf Mountain" },
+      { "wiki": "Ha Long Bay" }
+    ]
+  },
+  {
+    "id": "geo-grand-canyon",
+    "diff": 2,
+    "q": { "en": "Which one is the Grand Canyon?", "de": "Welches Bild zeigt den Grand Canyon?", "es": "¿Cuál es el Gran Cañón?" },
+    "opts": [
+      { "wiki": "Grand Canyon" },
+      { "wiki": "Antelope Canyon" },
+      { "wiki": "Fish River Canyon" },
+      { "wiki": "Bryce Canyon National Park" }
+    ]
+  },
+  {
+    "id": "geo-brandenburg-gate",
+    "diff": 2,
+    "q": { "en": "Which one is the Brandenburg Gate?", "de": "Welches Bild zeigt das Brandenburger Tor?", "es": "¿Cuál es la Puerta de Brandeburgo?" },
+    "opts": [
+      { "wiki": "Brandenburg Gate" },
+      { "wiki": "Arc de Triomphe" },
+      { "wiki": "Arch of Constantine" },
+      { "wiki": "Gateway of India" }
+    ]
+  },
+  {
+    "id": "geo-forbidden-city",
+    "diff": 2,
+    "q": { "en": "Which one is the Forbidden City in Beijing?", "de": "Welches Bild zeigt die Verbotene Stadt in Peking?", "es": "¿Cuál es la Ciudad Prohibida de Pekín?" },
+    "opts": [
+      { "wiki": "Forbidden City" },
+      { "wiki": "Potala Palace" },
+      { "wiki": "Himeji Castle" },
+      { "wiki": "Gyeongbokgung" }
+    ]
+  },
+  {
+    "id": "geo-mont-saint-michel",
+    "diff": 2,
+    "q": { "en": "Which one is Mont-Saint-Michel?", "de": "Welches Bild zeigt den Mont-Saint-Michel?", "es": "¿Cuál es el Mont-Saint-Michel?" },
+    "opts": [
+      { "wiki": "Mont-Saint-Michel" },
+      { "wiki": "St Michael's Mount" },
+      { "wiki": "Skellig Michael" },
+      { "wiki": "Chillon Castle" }
+    ]
+  },
+  {
+    "id": "geo-iguazu",
+    "diff": 3,
+    "q": { "en": "Which one is Iguazu Falls?", "de": "Welches Bild zeigt die Iguazú-Wasserfälle?", "es": "¿Cuáles son las cataratas del Iguazú?" },
+    "opts": [
+      { "wiki": "Iguazu Falls" },
+      { "wiki": "Niagara Falls" },
+      { "wiki": "Victoria Falls" },
+      { "wiki": "Angel Falls" }
+    ]
+  },
+  {
+    "id": "geo-angkor-wat",
+    "diff": 3,
+    "q": { "en": "Which one is Angkor Wat?", "de": "Welches Bild zeigt Angkor Wat?", "es": "¿Cuál es Angkor Wat?" },
+    "opts": [
+      { "wiki": "Angkor Wat" },
+      { "wiki": "Borobudur" },
+      { "wiki": "Prambanan" },
+      { "wiki": "Shwedagon Pagoda" }
+    ]
+  },
+  {
+    "id": "geo-cologne-cathedral",
+    "diff": 3,
+    "q": { "en": "Which one is Cologne Cathedral?", "de": "Welches Bild zeigt den Kölner Dom?", "es": "¿Cuál es la catedral de Colonia?" },
+    "opts": [
+      { "wiki": "Cologne Cathedral" },
+      { "wiki": "Ulm Minster" },
+      { "wiki": "Reims Cathedral" },
+      { "wiki": "Chartres Cathedral" }
+    ]
+  },
+  {
+    "id": "geo-himeji",
+    "diff": 3,
+    "q": { "en": "Which one is Himeji Castle?", "de": "Welches Bild zeigt die Burg Himeji?", "es": "¿Cuál es el castillo de Himeji?" },
+    "opts": [
+      { "wiki": "Himeji Castle" },
+      { "wiki": "Osaka Castle" },
+      { "wiki": "Matsumoto Castle" },
+      { "wiki": "Kumamoto Castle" }
+    ]
+  },
+  {
+    "id": "geo-chichen-itza",
+    "diff": 3,
+    "q": { "en": "Which one is the pyramid of Chichén Itzá?", "de": "Welches Bild zeigt die Pyramide von Chichén Itzá?", "es": "¿Cuál es la pirámide de Chichén Itzá?" },
+    "opts": [
+      { "wiki": "El Castillo, Chichen Itza" },
+      { "wiki": "Tikal" },
+      { "wiki": "Palenque" },
+      { "wiki": "Uxmal" }
+    ]
+  },
+  {
+    "id": "geo-southern-cross",
+    "diff": 2,
+    "q": { "en": "Which constellation is the Southern Cross?", "de": "Welches Sternbild ist das Kreuz des Südens?", "es": "¿Qué constelación es la Cruz del Sur?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14L58 104M30 50L88 58\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"60\" cy=\"14\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"104\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"50\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"88\" cy=\"58\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"74\" cy=\"76\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 12L60 50M60 50L60 106M24 66L60 50M60 50L96 36M24 66L16 84M96 36L104 22\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"60\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"50\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"106\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"24\" cy=\"66\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"96\" cy=\"36\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"16\" cy=\"84\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"104\" cy=\"22\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 20L82 26M36 20L50 62M82 26L70 54M50 62L60 58M60 58L70 54M50 62L40 96M70 54L86 100M36 20L58 12M82 26L58 12\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"36\" cy=\"20\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"82\" cy=\"26\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"58\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"54\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"40\" cy=\"96\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"100\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"12\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 36L30 44M30 44L44 52M44 52L58 60M58 60L80 56M80 56L86 76M86 76L64 80M64 80L58 60\" stroke-width=\"1.5\" opacity=\".55\"/><circle cx=\"14\" cy=\"36\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"44\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"44\" cy=\"52\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"80\" cy=\"56\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"76\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"64\" cy=\"80\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "geo-cold-front",
+    "diff": 2,
+    "q": { "en": "Which symbol marks a cold front on a weather map?", "de": "Welches Symbol kennzeichnet auf der Wetterkarte eine Kaltfront?", "es": "¿Qué símbolo indica un frente frío en un mapa del tiempo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><polygon points=\"12 74 26 74 19 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"40 74 54 74 47 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"68 74 82 74 75 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"96 74 110 74 103 60\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><path d=\"M12 74A7 7 0 0 1 26 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M40 74A7 7 0 0 1 54 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M68 74A7 7 0 0 1 82 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M96 74A7 7 0 0 1 110 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><polygon points=\"12 74 26 74 19 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"68 74 82 74 75 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M40 74A7 7 0 0 1 54 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M96 74A7 7 0 0 1 110 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><polygon points=\"12 74 26 74 19 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"68 74 82 74 75 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M40 74A7 7 0 0 0 54 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M96 74A7 7 0 0 0 110 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "geo-occluded-front",
+    "diff": 3,
+    "q": { "en": "Which symbol marks an occluded front on a weather map?", "de": "Welches Symbol kennzeichnet auf der Wetterkarte eine Okklusion?", "es": "¿Qué símbolo indica un frente ocluido en un mapa del tiempo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><polygon points=\"12 74 26 74 19 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"68 74 82 74 75 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M40 74A7 7 0 0 1 54 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M96 74A7 7 0 0 1 110 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><polygon points=\"12 74 26 74 19 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"68 74 82 74 75 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M40 74A7 7 0 0 0 54 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M96 74A7 7 0 0 0 110 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><polygon points=\"12 74 26 74 19 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"40 74 54 74 47 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"68 74 82 74 75 60\" fill=\"var(--accent)\" stroke-width=\"2\"/><polygon points=\"96 74 110 74 103 60\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 74H114\"/><path d=\"M12 74A7 7 0 0 1 26 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M40 74A7 7 0 0 1 54 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M68 74A7 7 0 0 1 82 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/><path d=\"M96 74A7 7 0 0 1 110 74Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "geo-atoll",
+    "diff": 2,
+    "q": { "en": "Which one is an atoll?", "de": "Welches Bild zeigt ein Atoll?", "es": "¿Cuál es un atolón?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14C88 14 108 34 106 60C104 88 86 106 58 106C30 106 12 86 14 58C16 32 34 14 60 14ZM60 30C40 30 30 44 30 60C30 78 42 90 60 90C78 90 90 78 90 60C90 42 80 30 60 30Z\" fill=\"var(--accent)\" fill-rule=\"evenodd\"/><path d=\"M96 30l10-6\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 8H112V30C96 34 84 30 78 40C72 52 80 64 74 78C68 92 62 104 54 102C46 100 50 84 44 70C38 58 30 52 30 42C30 34 18 32 8 34Z\" fill=\"var(--accent)\"/><path d=\"M14 70q4-4 8 0t8 0M86 64q4-4 8 0t8 0M70 104q4-4 8 0t8 0M18 96q4-4 8 0t8 0\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 36L12 98Q60 114 108 98Z\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".55\"/><path d=\"M60 6V36\" stroke-width=\"5\"/><path d=\"M60 36Q42 62 22 100M60 36Q54 70 46 106M60 36Q66 70 74 106M60 36Q78 62 98 100M40 64Q34 84 32 104M80 64Q86 84 88 104\"/><path d=\"M6 92Q60 120 114 92\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"30\" cy=\"34\" rx=\"14\" ry=\"9\" fill=\"var(--accent)\"/><ellipse cx=\"62\" cy=\"50\" rx=\"11\" ry=\"7\" fill=\"var(--accent)\"/><ellipse cx=\"88\" cy=\"40\" rx=\"9\" ry=\"6\" fill=\"var(--accent)\"/><ellipse cx=\"40\" cy=\"76\" rx=\"10\" ry=\"7\" fill=\"var(--accent)\"/><ellipse cx=\"76\" cy=\"84\" rx=\"15\" ry=\"9\" fill=\"var(--accent)\"/><ellipse cx=\"100\" cy=\"68\" rx=\"6\" ry=\"4\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "geo-delta",
+    "diff": 2,
+    "q": { "en": "Which one is a river delta?", "de": "Welches Bild zeigt ein Flussdelta?", "es": "¿Cuál es un delta fluvial?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 36L12 98Q60 114 108 98Z\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".55\"/><path d=\"M60 6V36\" stroke-width=\"5\"/><path d=\"M60 36Q42 62 22 100M60 36Q54 70 46 106M60 36Q66 70 74 106M60 36Q78 62 98 100M40 64Q34 84 32 104M80 64Q86 84 88 104\"/><path d=\"M6 92Q60 120 114 92\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14C88 14 108 34 106 60C104 88 86 106 58 106C30 106 12 86 14 58C16 32 34 14 60 14ZM60 30C40 30 30 44 30 60C30 78 42 90 60 90C78 90 90 78 90 60C90 42 80 30 60 30Z\" fill=\"var(--accent)\" fill-rule=\"evenodd\"/><path d=\"M96 30l10-6\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 8H112V30C96 34 84 30 78 40C72 52 80 64 74 78C68 92 62 104 54 102C46 100 50 84 44 70C38 58 30 52 30 42C30 34 18 32 8 34Z\" fill=\"var(--accent)\"/><path d=\"M14 70q4-4 8 0t8 0M86 64q4-4 8 0t8 0M70 104q4-4 8 0t8 0M18 96q4-4 8 0t8 0\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"30\" cy=\"34\" rx=\"14\" ry=\"9\" fill=\"var(--accent)\"/><ellipse cx=\"62\" cy=\"50\" rx=\"11\" ry=\"7\" fill=\"var(--accent)\"/><ellipse cx=\"88\" cy=\"40\" rx=\"9\" ry=\"6\" fill=\"var(--accent)\"/><ellipse cx=\"40\" cy=\"76\" rx=\"10\" ry=\"7\" fill=\"var(--accent)\"/><ellipse cx=\"76\" cy=\"84\" rx=\"15\" ry=\"9\" fill=\"var(--accent)\"/><ellipse cx=\"100\" cy=\"68\" rx=\"6\" ry=\"4\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "geo-peninsula",
+    "diff": 1,
+    "q": { "en": "Which one is a peninsula?", "de": "Welches Bild zeigt eine Halbinsel?", "es": "¿Cuál es una península?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 8H112V30C96 34 84 30 78 40C72 52 80 64 74 78C68 92 62 104 54 102C46 100 50 84 44 70C38 58 30 52 30 42C30 34 18 32 8 34Z\" fill=\"var(--accent)\"/><path d=\"M14 70q4-4 8 0t8 0M86 64q4-4 8 0t8 0M70 104q4-4 8 0t8 0M18 96q4-4 8 0t8 0\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"30\" cy=\"34\" rx=\"14\" ry=\"9\" fill=\"var(--accent)\"/><ellipse cx=\"62\" cy=\"50\" rx=\"11\" ry=\"7\" fill=\"var(--accent)\"/><ellipse cx=\"88\" cy=\"40\" rx=\"9\" ry=\"6\" fill=\"var(--accent)\"/><ellipse cx=\"40\" cy=\"76\" rx=\"10\" ry=\"7\" fill=\"var(--accent)\"/><ellipse cx=\"76\" cy=\"84\" rx=\"15\" ry=\"9\" fill=\"var(--accent)\"/><ellipse cx=\"100\" cy=\"68\" rx=\"6\" ry=\"4\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14C88 14 108 34 106 60C104 88 86 106 58 106C30 106 12 86 14 58C16 32 34 14 60 14ZM60 30C40 30 30 44 30 60C30 78 42 90 60 90C78 90 90 78 90 60C90 42 80 30 60 30Z\" fill=\"var(--accent)\" fill-rule=\"evenodd\"/><path d=\"M96 30l10-6\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 36L12 98Q60 114 108 98Z\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".55\"/><path d=\"M60 6V36\" stroke-width=\"5\"/><path d=\"M60 36Q42 62 22 100M60 36Q54 70 46 106M60 36Q66 70 74 106M60 36Q78 62 98 100M40 64Q34 84 32 104M80 64Q86 84 88 104\"/><path d=\"M6 92Q60 120 114 92\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  }
+]

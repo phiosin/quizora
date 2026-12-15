@@ -1,3 +1,4 @@
+import type { ImgOpt } from '../lib/images';
 import { CatIcon, Icon } from '../components/Icon';
 import { sfx } from '../lib/sound';
 import { t } from '../lib/i18n';
@@ -202,7 +203,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       </div>
       {mode === 'sudden' && picked !== null && picked !== q.answer && <div className="feedback bad center sudden-out">{t('💀 Out! One wrong answer ends it.')}</div>}
       <div className="question">{q.text}</div>
-      <div className="options">
+      <div className={q.pics ? 'options pic-options' : 'options'}>
         {q.options.map((o, k) => {
           let cls = 'option';
           if (picked !== null) {
@@ -211,8 +212,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
             else cls += ' dim';
           }
           return (
-            <button key={k} className={cls} data-sfx="off" onClick={() => answer(k, left)}>
-              {o}
+            <button key={k} className={cls} data-sfx="off" onClick={() => answer(k, left)} aria-label={o || undefined}>
+              {q.pics ? <PicOption p={q.pics[k]} /> : o}
             </button>
           );
         })}
@@ -230,4 +231,13 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       )}
     </div>
   );
+}
+
+/** One picture answer: a photo, our own sketch or a formula card. */
+function PicOption({ p }: { p: ImgOpt }) {
+  const [broken, setBroken] = useState(false);
+  if ('svg' in p) return <span className="pic pic-svg" dangerouslySetInnerHTML={{ __html: p.svg }} />;
+  if ('formula' in p) return <span className="pic pic-formula">{p.formula}</span>;
+  if (broken) return <span className="pic pic-formula">{p.wiki}</span>;
+  return <img className="pic pic-photo" src={p.img} alt="" loading="eager" referrerPolicy="no-referrer" onError={() => setBroken(true)} />;
 }

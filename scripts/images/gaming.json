@@ -1,0 +1,321 @@
+[
+  {
+    "id": "game-nes",
+    "diff": 2,
+    "q": { "en": "Which console is the Nintendo Entertainment System (NES)?", "de": "Welche Konsole ist das Nintendo Entertainment System (NES)?", "es": "¿Qué consola es la Nintendo Entertainment System (NES)?" },
+    "opts": [
+      { "wiki": "Nintendo Entertainment System" },
+      { "wiki": "Sega Genesis" },
+      { "wiki": "Atari 2600" },
+      { "wiki": "Super Nintendo Entertainment System" }
+    ]
+  },
+  {
+    "id": "game-game-boy",
+    "diff": 2,
+    "q": { "en": "Which handheld is the original Game Boy?", "de": "Welcher Handheld ist der originale Game Boy?", "es": "¿Qué portátil es la Game Boy original?" },
+    "opts": [
+      { "wiki": "Game Boy" },
+      { "wiki": "Game Gear" },
+      { "wiki": "Atari Lynx" },
+      { "wiki": "Nintendo DS" }
+    ]
+  },
+  {
+    "id": "game-wii",
+    "diff": 2,
+    "q": { "en": "Which console is the Wii?", "de": "Welche Konsole ist die Wii?", "es": "¿Qué consola es la Wii?" },
+    "opts": [
+      { "wiki": "Wii" },
+      { "wiki": "Xbox (console)" },
+      { "wiki": "PlayStation 3" },
+      { "wiki": "GameCube" }
+    ]
+  },
+  {
+    "id": "game-arcade",
+    "diff": 1,
+    "q": { "en": "Which one is an arcade cabinet?", "de": "Welches Bild zeigt einen Arcade-Automaten?", "es": "¿Cuál es una máquina recreativa (arcade)?" },
+    "opts": [
+      { "wiki": "Arcade cabinet" },
+      { "wiki": "Vending machine" },
+      { "wiki": "Slot machine" },
+      { "wiki": "Pinball" }
+    ]
+  },
+  {
+    "id": "game-virtual-boy",
+    "diff": 2,
+    "q": { "en": "Which one is the Virtual Boy?", "de": "Welches Bild zeigt den Virtual Boy?", "es": "¿Cuál es la Virtual Boy?" },
+    "opts": [
+      { "wiki": "Virtual Boy" },
+      { "wiki": "View-Master" },
+      { "wiki": "Power Glove" },
+      { "wiki": "R.O.B." }
+    ]
+  },
+  {
+    "id": "game-c64",
+    "diff": 3,
+    "q": { "en": "Which computer is the Commodore 64?", "de": "Welcher Computer ist der Commodore 64?", "es": "¿Qué ordenador es el Commodore 64?" },
+    "opts": [
+      { "wiki": "Commodore 64" },
+      { "wiki": "ZX Spectrum" },
+      { "wiki": "Amiga 500" },
+      { "wiki": "Apple II" }
+    ]
+  },
+  {
+    "id": "game-odyssey",
+    "diff": 3,
+    "q": { "en": "Which one is the Magnavox Odyssey, the first home video game console?", "de": "Welches Bild zeigt die Magnavox Odyssey, die erste Heimvideospielkonsole?", "es": "¿Cuál es la Magnavox Odyssey, la primera videoconsola doméstica?" },
+    "opts": [
+      { "wiki": "Magnavox Odyssey" },
+      { "wiki": "Intellivision" },
+      { "wiki": "ColecoVision" },
+      { "wiki": "Vectrex" }
+    ]
+  },
+  {
+    "id": "game-kinect",
+    "diff": 3,
+    "q": { "en": "Which one is the Kinect?", "de": "Welches Bild zeigt die Kinect?", "es": "¿Cuál es Kinect?" },
+    "opts": [
+      { "wiki": "Kinect" },
+      { "wiki": "EyeToy" },
+      { "wiki": "Wii Balance Board" },
+      { "wiki": "PlayStation Move" }
+    ]
+  },
+  {
+    "id": "game-rubiks-cube",
+    "diff": 1,
+    "q": { "en": "Which puzzle is a Rubik's Cube?", "de": "Welches Puzzle ist ein Zauberwürfel?", "es": "¿Qué rompecabezas es un cubo de Rubik?" },
+    "opts": [
+      { "wiki": "Rubik's Cube" },
+      { "wiki": "Pyraminx" },
+      { "wiki": "Megaminx" },
+      { "wiki": "Tangram" }
+    ]
+  },
+  {
+    "id": "game-mahjong",
+    "diff": 1,
+    "q": { "en": "Which game is mahjong?", "de": "Welches Spiel ist Mahjong?", "es": "¿Qué juego es el mahjong?" },
+    "opts": [
+      { "wiki": "Mahjong" },
+      { "wiki": "Dominoes" },
+      { "wiki": "Rummikub" },
+      { "wiki": "Scrabble" }
+    ]
+  },
+  {
+    "id": "game-ps5",
+    "diff": 2,
+    "q": { "en": "Which console is the PlayStation 5?", "de": "Welche Konsole ist die PlayStation 5?", "es": "¿Qué consola es la PlayStation 5?" },
+    "opts": [
+      { "wiki": "PlayStation 5" },
+      { "wiki": "PlayStation 4" },
+      { "wiki": "Xbox One" },
+      { "wiki": "PlayStation 2" }
+    ]
+  },
+  {
+    "id": "game-bishop",
+    "diff": 2,
+    "q": { "en": "Which chess piece is the bishop?", "de": "Welche Schachfigur ist der Läufer?", "es": "¿Qué pieza de ajedrez es el alfil?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 54Q48 72 42 94H78Q72 72 70 54\"/><path d=\"M60 14C74 24 74 42 66 50H54C46 42 46 24 60 14Z\" fill=\"var(--accent)\"/><path d=\"M65 24L56 36\"/><circle cx=\"60\" cy=\"9\" r=\"3.5\"/><path d=\"M46 54H74\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 50Q48 72 42 94H78Q72 72 70 50\"/><circle cx=\"60\" cy=\"37\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M46 50H74\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 46Q48 72 42 94H78Q72 72 70 46\"/><path d=\"M42 40L46 20L53 34L60 16L67 34L74 20L78 40Z\" fill=\"var(--accent)\"/><circle cx=\"46\" cy=\"16\" r=\"3.5\"/><circle cx=\"60\" cy=\"11\" r=\"3.5\"/><circle cx=\"74\" cy=\"16\" r=\"3.5\"/><path d=\"M44 46H76\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 48Q48 72 42 94H78Q72 72 70 48\"/><path d=\"M46 44C44 30 52 22 60 22C68 22 76 30 74 44Z\" fill=\"var(--accent)\"/><path d=\"M60 4V20M53 11H67M44 48H76\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-knight",
+    "diff": 1,
+    "q": { "en": "Which chess piece is the knight?", "de": "Welche Schachfigur ist der Springer?", "es": "¿Qué pieza de ajedrez es el caballo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M44 94C44 76 52 66 56 58C48 60 38 62 34 54C30 46 44 36 50 26L48 14L58 22C74 22 84 40 82 60C80 74 76 84 76 94Z\" fill=\"var(--accent)\"/><circle cx=\"54\" cy=\"33\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M40 16V34H80V16H72V24H64V16H56V24H48V16Z\" fill=\"var(--accent)\"/><path d=\"M44 34L48 86H72L76 34M42 86H78M44 86L42 94M76 86L78 94\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 54Q48 72 42 94H78Q72 72 70 54\"/><path d=\"M60 14C74 24 74 42 66 50H54C46 42 46 24 60 14Z\" fill=\"var(--accent)\"/><path d=\"M65 24L56 36\"/><circle cx=\"60\" cy=\"9\" r=\"3.5\"/><path d=\"M46 54H74\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 50Q48 72 42 94H78Q72 72 70 50\"/><circle cx=\"60\" cy=\"37\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M46 50H74\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-queen",
+    "diff": 2,
+    "q": { "en": "Which chess piece is the queen?", "de": "Welche Schachfigur ist die Dame?", "es": "¿Qué pieza de ajedrez es la dama (reina)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 46Q48 72 42 94H78Q72 72 70 46\"/><path d=\"M42 40L46 20L53 34L60 16L67 34L74 20L78 40Z\" fill=\"var(--accent)\"/><circle cx=\"46\" cy=\"16\" r=\"3.5\"/><circle cx=\"60\" cy=\"11\" r=\"3.5\"/><circle cx=\"74\" cy=\"16\" r=\"3.5\"/><path d=\"M44 46H76\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 48Q48 72 42 94H78Q72 72 70 48\"/><path d=\"M46 44C44 30 52 22 60 22C68 22 76 30 74 44Z\" fill=\"var(--accent)\"/><path d=\"M60 4V20M53 11H67M44 48H76\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 54Q48 72 42 94H78Q72 72 70 54\"/><path d=\"M60 14C74 24 74 42 66 50H54C46 42 46 24 60 14Z\" fill=\"var(--accent)\"/><path d=\"M65 24L56 36\"/><circle cx=\"60\" cy=\"9\" r=\"3.5\"/><path d=\"M46 54H74\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M40 16V34H80V16H72V24H64V16H56V24H48V16Z\" fill=\"var(--accent)\"/><path d=\"M44 34L48 86H72L76 34M42 86H78M44 86L42 94M76 86L78 94\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-rook",
+    "diff": 1,
+    "q": { "en": "Which chess piece is the rook?", "de": "Welche Schachfigur ist der Turm?", "es": "¿Qué pieza de ajedrez es la torre?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M40 16V34H80V16H72V24H64V16H56V24H48V16Z\" fill=\"var(--accent)\"/><path d=\"M44 34L48 86H72L76 34M42 86H78M44 86L42 94M76 86L78 94\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 50Q48 72 42 94H78Q72 72 70 50\"/><circle cx=\"60\" cy=\"37\" r=\"12\" fill=\"var(--accent)\"/><path d=\"M46 50H74\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M44 94C44 76 52 66 56 58C48 60 38 62 34 54C30 46 44 36 50 26L48 14L58 22C74 22 84 40 82 60C80 74 76 84 76 94Z\" fill=\"var(--accent)\"/><circle cx=\"54\" cy=\"33\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 104H84V98Q84 94 78 94H42Q36 94 36 98Z\"/><path d=\"M50 48Q48 72 42 94H78Q72 72 70 48\"/><path d=\"M46 44C44 30 52 22 60 22C68 22 76 30 74 44Z\" fill=\"var(--accent)\"/><path d=\"M60 4V20M53 11H67M44 48H76\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-tetromino-s",
+    "diff": 2,
+    "q": { "en": "Which one is the S-tetromino (Tetris block)?", "de": "Welcher Stein ist das S-Tetromino (Tetris-Stein)?", "es": "¿Cuál es el tetrominó S (pieza de Tetris)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"71\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"27\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"27\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"71\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"27\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"71\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"38\" y=\"27\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"38\" y=\"49\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"38\" y=\"71\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"60\" y=\"71\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-tetromino-l",
+    "diff": 3,
+    "q": { "en": "Which one is the L-tetromino (Tetris block)?", "de": "Welcher Stein ist das L-Tetromino (Tetris-Stein)?", "es": "¿Cuál es el tetrominó L (pieza de Tetris)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"38\" y=\"27\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"38\" y=\"49\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"38\" y=\"71\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"60\" y=\"71\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"27\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"60\" y=\"49\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"60\" y=\"71\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"38\" y=\"71\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"27\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"71\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"27\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"71\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-tetromino-t",
+    "diff": 1,
+    "q": { "en": "Which one is the T-tetromino (Tetris block)?", "de": "Welcher Stein ist das T-Tetromino (Tetris-Stein)?", "es": "¿Cuál es el tetrominó T (pieza de Tetris)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"27\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"71\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"38\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"60\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"38\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"60\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"16\" y=\"49\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"38\" y=\"49\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"60\" y=\"49\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"82\" y=\"49\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"49\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"71\" y=\"38\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"27\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"60\" width=\"22\" height=\"22\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-clubs",
+    "diff": 1,
+    "q": { "en": "Which card suit is clubs?", "de": "Welche Spielkartenfarbe ist Kreuz?", "es": "¿Qué palo de la baraja francesa es tréboles?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"36\" r=\"17\" fill=\"var(--accent)\"/><circle cx=\"38\" cy=\"64\" r=\"17\" fill=\"var(--accent)\"/><circle cx=\"82\" cy=\"64\" r=\"17\" fill=\"var(--accent)\"/><path d=\"M60 58L50 104H70Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14C30 44 14 60 28 76C40 88 54 80 58 72L50 102H70L62 72C66 80 80 88 92 76C106 60 90 44 60 14Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 100C20 70 14 40 34 28C48 20 58 30 60 40C62 30 72 20 86 28C106 40 100 70 60 100Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 12L92 60L60 108L28 60Z\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-spades",
+    "diff": 1,
+    "q": { "en": "Which card suit is spades?", "de": "Welche Spielkartenfarbe ist Pik?", "es": "¿Qué palo de la baraja francesa es picas?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 14C30 44 14 60 28 76C40 88 54 80 58 72L50 102H70L62 72C66 80 80 88 92 76C106 60 90 44 60 14Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"36\" r=\"17\" fill=\"var(--accent)\"/><circle cx=\"38\" cy=\"64\" r=\"17\" fill=\"var(--accent)\"/><circle cx=\"82\" cy=\"64\" r=\"17\" fill=\"var(--accent)\"/><path d=\"M60 58L50 104H70Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 12L92 60L60 108L28 60Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 100C20 70 14 40 34 28C48 20 58 30 60 40C62 30 72 20 86 28C106 40 100 70 60 100Z\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-d8",
+    "diff": 2,
+    "q": { "en": "Which die has eight faces (a d8)?", "de": "Welcher Würfel hat acht Seiten (W8)?", "es": "¿Qué dado tiene ocho caras (d8)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 14 78.8 73.1 15.7 65.5\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M104.3 54.5L78.8 73.1M104.3 54.5L60 14M104.3 54.5L60 106M15.7 65.5L78.8 73.1M15.7 65.5L60 14M15.7 65.5L60 106M78.8 73.1L60 14M78.8 73.1L60 106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"58 12 16 92 82 106\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M58 12L16 92L82 106ZM58 12L104 74L82 106\"/><path d=\"M16 92L104 74\" stroke-dasharray=\"3 6\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"47.6 48.5 95.5 39.9 95.5 89.3 47.6 97.8\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M95.5 39.9L72.4 22.2M95.5 39.9L95.5 89.3M95.5 39.9L47.6 48.5M72.4 22.2L24.5 30.7M95.5 89.3L47.6 97.8M47.6 48.5L24.5 30.7M47.6 48.5L47.6 97.8M24.5 30.7L24.5 80.1M47.6 97.8L24.5 80.1\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"44.1 44.7 65.6 23.5 94.1 39.3 90.2 70.3 59.3 73.6\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M94.1 39.3L65.6 23.5M94.1 39.3L100.4 39.9M94.1 39.3L90.2 70.3M75.9 24.5L54.4 14.3M75.9 24.5L100.4 39.9M94.1 90.1L65.6 105.7M94.1 90.1L100.4 71.3M94.1 90.1L90.2 70.3M44.1 44.7L65.6 23.5M44.1 44.7L19.6 48.7M44.1 44.7L59.3 73.6M25.9 29.9L54.4 14.3M25.9 29.9L19.6 48.7M44.1 95.5L65.6 105.7M44.1 95.5L19.6 80.1M44.1 95.5L59.3 73.6M65.6 23.5L54.4 14.3M100.4 39.9L100.4 71.3M19.6 48.7L19.6 80.1M90.2 70.3L59.3 73.6\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-d20",
+    "diff": 2,
+    "q": { "en": "Which die has twenty faces (a d20)?", "de": "Welcher Würfel hat zwanzig Seiten (W20)?", "es": "¿Qué dado tiene veinte caras (d20)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"31.4 70.7 73.5 47.7 73.5 94.1\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M73.5 47.7L73.5 94.1M73.5 47.7L82.8 20M73.5 47.7L37.2 25M73.5 47.7L105.2 62.8M73.5 47.7L31.4 70.7M73.5 94.1L82.8 95M73.5 94.1L37.2 100M73.5 94.1L105.2 62.8M73.5 94.1L31.4 70.7M82.8 20L37.2 25M82.8 20L105.2 62.8M82.8 95L37.2 100M82.8 95L105.2 62.8M37.2 25L31.4 70.7M37.2 25L14.8 57.2M37.2 100L31.4 70.7M37.2 100L14.8 57.2M31.4 70.7L14.8 57.2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"44.1 44.7 65.6 23.5 94.1 39.3 90.2 70.3 59.3 73.6\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M94.1 39.3L65.6 23.5M94.1 39.3L100.4 39.9M94.1 39.3L90.2 70.3M75.9 24.5L54.4 14.3M75.9 24.5L100.4 39.9M94.1 90.1L65.6 105.7M94.1 90.1L100.4 71.3M94.1 90.1L90.2 70.3M44.1 44.7L65.6 23.5M44.1 44.7L19.6 48.7M44.1 44.7L59.3 73.6M25.9 29.9L54.4 14.3M25.9 29.9L19.6 48.7M44.1 95.5L65.6 105.7M44.1 95.5L19.6 80.1M44.1 95.5L59.3 73.6M65.6 23.5L54.4 14.3M100.4 39.9L100.4 71.3M19.6 48.7L19.6 80.1M90.2 70.3L59.3 73.6\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60 14 78.8 73.1 15.7 65.5\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M104.3 54.5L78.8 73.1M104.3 54.5L60 14M104.3 54.5L60 106M15.7 65.5L78.8 73.1M15.7 65.5L60 14M15.7 65.5L60 106M78.8 73.1L60 14M78.8 73.1L60 106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"47.6 48.5 95.5 39.9 95.5 89.3 47.6 97.8\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".6\"/><path d=\"M95.5 39.9L72.4 22.2M95.5 39.9L95.5 89.3M95.5 39.9L47.6 48.5M72.4 22.2L24.5 30.7M95.5 89.3L47.6 97.8M47.6 48.5L24.5 30.7M47.6 48.5L47.6 97.8M24.5 30.7L24.5 80.1M47.6 97.8L24.5 80.1\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-dpad",
+    "diff": 1,
+    "q": { "en": "Which one is a D-pad?", "de": "Welches Bild zeigt ein Steuerkreuz (D-Pad)?", "es": "¿Cuál es una cruceta (D-pad)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M48 18H72V48H102V72H72V102H48V72H18V48H48Z\" fill=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"6\"/><path d=\"M60 24L56 30H64ZM60 96L56 90H64ZM24 60L30 56V64ZM96 60L90 56V64Z\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 104H98L90 82H30Z\"/><path d=\"M60 82V38\"/><circle cx=\"60\" cy=\"30\" r=\"12\" fill=\"var(--accent)\"/><circle cx=\"84\" cy=\"92\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"62\" width=\"92\" height=\"40\" rx=\"16\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"var(--accent)\"/><path d=\"M24 74H40M80 74H96\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 18C86 18 92 44 92 70C92 96 78 108 60 108C42 108 28 96 28 70C28 44 34 18 60 18ZM60 18V50M29 50H91\"/><rect x=\"56\" y=\"28\" width=\"8\" height=\"14\" fill=\"var(--accent)\" rx=\"4\"/><path d=\"M60 18C60 10 68 6 76 4\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-backgammon",
+    "diff": 1,
+    "q": { "en": "Which board is for backgammon?", "de": "Welches Spielbrett gehört zu Backgammon?", "es": "¿Qué tablero es de backgammon?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 16l3.835 36l3.835 -36zM62 16l3.835 36l3.835 -36zM19.7 104l3.835 -36l3.835 36zM69.7 104l3.835 -36l3.835 36zM27.3 16l3.835 36l3.835 -36zM77.3 16l3.835 36l3.835 -36zM35 104l3.835 -36l3.835 36zM85 104l3.835 -36l3.835 36zM42.7 16l3.835 36l3.835 -36zM92.7 16l3.835 36l3.835 -36zM50.4 104l3.835 -36l3.835 36zM100.3 104l3.835 -36l3.835 36z\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><path d=\"M12 104l3.835 -36l3.835 36zM62 104l3.835 -36l3.835 36zM19.7 16l3.835 36l3.835 -36zM69.7 16l3.835 36l3.835 -36zM27.3 104l3.835 -36l3.835 36zM77.3 104l3.835 -36l3.835 36zM35 16l3.835 36l3.835 -36zM85 16l3.835 36l3.835 -36zM42.7 104l3.835 -36l3.835 36zM92.7 104l3.835 -36l3.835 36zM50.4 16l3.835 36l3.835 -36zM100.3 16l3.835 36l3.835 -36z\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"14\" width=\"100\" height=\"92\"/><path d=\"M60 14V106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24 12h12v12h-12zM48 12h12v12h-12zM72 12h12v12h-12zM96 12h12v12h-12zM12 24h12v12h-12zM36 24h12v12h-12zM60 24h12v12h-12zM84 24h12v12h-12zM24 36h12v12h-12zM48 36h12v12h-12zM72 36h12v12h-12zM96 36h12v12h-12zM12 48h12v12h-12zM36 48h12v12h-12zM60 48h12v12h-12zM84 48h12v12h-12zM24 60h12v12h-12zM48 60h12v12h-12zM72 60h12v12h-12zM96 60h12v12h-12zM12 72h12v12h-12zM36 72h12v12h-12zM60 72h12v12h-12zM84 72h12v12h-12zM24 84h12v12h-12zM48 84h12v12h-12zM72 84h12v12h-12zM96 84h12v12h-12zM12 96h12v12h-12zM36 96h12v12h-12zM60 96h12v12h-12zM84 96h12v12h-12z\" fill=\"var(--accent)\" stroke=\"none\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"96\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 16V104M16 16H104M27 16V104M16 27H104M38 16V104M16 38H104M49 16V104M16 49H104M60 16V104M16 60H104M71 16V104M16 71H104M82 16V104M16 82H104M93 16V104M16 93H104M104 16V104M16 104H104\" stroke-width=\"1.5\"/><path d=\"M38 38h0M49 49h0M60 38h0M71 71h0\" stroke-width=\"11\"/><path d=\"M49 38h0M60 49h0M60 60h0M82 60h0\" stroke-width=\"11\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"14\" width=\"92\" height=\"92\"/><rect x=\"29\" y=\"29\" width=\"62\" height=\"62\"/><rect x=\"44\" y=\"44\" width=\"32\" height=\"32\"/><path d=\"M60 14V44M60 76V106M14 60H44M76 60H106\"/><path d=\"M14 14h0M60 14h0M106 14h0M14 60h0M106 60h0M14 106h0M60 106h0M106 106h0M29 29h0M60 29h0M91 29h0M29 60h0M91 60h0M29 91h0M60 91h0M91 91h0M44 44h0M60 44h0M76 44h0M44 60h0M76 60h0M44 76h0M60 76h0M76 76h0\" stroke-width=\"7\"/><path d=\"M91 60h0M29 29h0M60 106h0\" stroke-width=\"12\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-morris",
+    "diff": 2,
+    "q": { "en": "Which board is for Nine Men's Morris?", "de": "Welches Spielbrett gehört zu Mühle?", "es": "¿Qué tablero es del juego del molino?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"14\" width=\"92\" height=\"92\"/><rect x=\"29\" y=\"29\" width=\"62\" height=\"62\"/><rect x=\"44\" y=\"44\" width=\"32\" height=\"32\"/><path d=\"M60 14V44M60 76V106M14 60H44M76 60H106\"/><path d=\"M14 14h0M60 14h0M106 14h0M14 60h0M106 60h0M14 106h0M60 106h0M106 106h0M29 29h0M60 29h0M91 29h0M29 60h0M91 60h0M29 91h0M60 91h0M91 91h0M44 44h0M60 44h0M76 44h0M44 60h0M76 60h0M44 76h0M60 76h0M76 76h0\" stroke-width=\"7\"/><path d=\"M91 60h0M29 29h0M60 106h0\" stroke-width=\"12\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"32\" width=\"108\" height=\"56\" rx=\"14\"/><ellipse cx=\"18\" cy=\"60\" rx=\"7\" ry=\"18\"/><ellipse cx=\"102\" cy=\"60\" rx=\"7\" ry=\"18\"/><circle cx=\"33\" cy=\"48\" r=\"5\"/><circle cx=\"33\" cy=\"72\" r=\"5\"/><circle cx=\"43.8\" cy=\"48\" r=\"5\"/><circle cx=\"43.8\" cy=\"72\" r=\"5\"/><circle cx=\"54.6\" cy=\"48\" r=\"5\"/><circle cx=\"54.6\" cy=\"72\" r=\"5\"/><circle cx=\"65.4\" cy=\"48\" r=\"5\"/><circle cx=\"65.4\" cy=\"72\" r=\"5\"/><circle cx=\"76.2\" cy=\"48\" r=\"5\"/><circle cx=\"76.2\" cy=\"72\" r=\"5\"/><circle cx=\"87\" cy=\"48\" r=\"5\"/><circle cx=\"87\" cy=\"72\" r=\"5\"/><circle cx=\"33\" cy=\"48\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"54.6\" cy=\"72\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"76.2\" cy=\"48\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"102\" cy=\"54\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"102\" cy=\"66\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 16V104M16 16H104M27 16V104M16 27H104M38 16V104M16 38H104M49 16V104M16 49H104M60 16V104M16 60H104M71 16V104M16 71H104M82 16V104M16 82H104M93 16V104M16 93H104M104 16V104M16 104H104\" stroke-width=\"1.5\"/><path d=\"M38 38h0M49 49h0M60 38h0M71 71h0\" stroke-width=\"11\"/><path d=\"M49 38h0M60 49h0M60 60h0M82 60h0\" stroke-width=\"11\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24 12h12v12h-12zM48 12h12v12h-12zM72 12h12v12h-12zM96 12h12v12h-12zM12 24h12v12h-12zM36 24h12v12h-12zM60 24h12v12h-12zM84 24h12v12h-12zM24 36h12v12h-12zM48 36h12v12h-12zM72 36h12v12h-12zM96 36h12v12h-12zM12 48h12v12h-12zM36 48h12v12h-12zM60 48h12v12h-12zM84 48h12v12h-12zM24 60h12v12h-12zM48 60h12v12h-12zM72 60h12v12h-12zM96 60h12v12h-12zM12 72h12v12h-12zM36 72h12v12h-12zM60 72h12v12h-12zM84 72h12v12h-12zM24 84h12v12h-12zM48 84h12v12h-12zM72 84h12v12h-12zM96 84h12v12h-12zM12 96h12v12h-12zM36 96h12v12h-12zM60 96h12v12h-12zM84 96h12v12h-12z\" fill=\"var(--accent)\" stroke=\"none\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"96\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-mancala",
+    "diff": 2,
+    "q": { "en": "Which board is for mancala?", "de": "Welches Spielbrett gehört zu Mancala (Bohnenspiel)?", "es": "¿Qué tablero es de mancala?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"32\" width=\"108\" height=\"56\" rx=\"14\"/><ellipse cx=\"18\" cy=\"60\" rx=\"7\" ry=\"18\"/><ellipse cx=\"102\" cy=\"60\" rx=\"7\" ry=\"18\"/><circle cx=\"33\" cy=\"48\" r=\"5\"/><circle cx=\"33\" cy=\"72\" r=\"5\"/><circle cx=\"43.8\" cy=\"48\" r=\"5\"/><circle cx=\"43.8\" cy=\"72\" r=\"5\"/><circle cx=\"54.6\" cy=\"48\" r=\"5\"/><circle cx=\"54.6\" cy=\"72\" r=\"5\"/><circle cx=\"65.4\" cy=\"48\" r=\"5\"/><circle cx=\"65.4\" cy=\"72\" r=\"5\"/><circle cx=\"76.2\" cy=\"48\" r=\"5\"/><circle cx=\"76.2\" cy=\"72\" r=\"5\"/><circle cx=\"87\" cy=\"48\" r=\"5\"/><circle cx=\"87\" cy=\"72\" r=\"5\"/><circle cx=\"33\" cy=\"48\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"54.6\" cy=\"72\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"76.2\" cy=\"48\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"102\" cy=\"54\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"102\" cy=\"66\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 16l3.835 36l3.835 -36zM62 16l3.835 36l3.835 -36zM19.7 104l3.835 -36l3.835 36zM69.7 104l3.835 -36l3.835 36zM27.3 16l3.835 36l3.835 -36zM77.3 16l3.835 36l3.835 -36zM35 104l3.835 -36l3.835 36zM85 104l3.835 -36l3.835 36zM42.7 16l3.835 36l3.835 -36zM92.7 16l3.835 36l3.835 -36zM50.4 104l3.835 -36l3.835 36zM100.3 104l3.835 -36l3.835 36z\" fill=\"var(--accent)\" stroke-width=\"1.5\"/><path d=\"M12 104l3.835 -36l3.835 36zM62 104l3.835 -36l3.835 36zM19.7 16l3.835 36l3.835 -36zM69.7 16l3.835 36l3.835 -36zM27.3 104l3.835 -36l3.835 36zM77.3 104l3.835 -36l3.835 36zM35 16l3.835 36l3.835 -36zM85 16l3.835 36l3.835 -36zM42.7 104l3.835 -36l3.835 36zM92.7 104l3.835 -36l3.835 36zM50.4 16l3.835 36l3.835 -36zM100.3 16l3.835 36l3.835 -36z\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"14\" width=\"100\" height=\"92\"/><path d=\"M60 14V106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"14\" width=\"92\" height=\"92\"/><rect x=\"29\" y=\"29\" width=\"62\" height=\"62\"/><rect x=\"44\" y=\"44\" width=\"32\" height=\"32\"/><path d=\"M60 14V44M60 76V106M14 60H44M76 60H106\"/><path d=\"M14 14h0M60 14h0M106 14h0M14 60h0M106 60h0M14 106h0M60 106h0M106 106h0M29 29h0M60 29h0M91 29h0M29 60h0M91 60h0M29 91h0M60 91h0M91 91h0M44 44h0M60 44h0M76 44h0M44 60h0M76 60h0M44 76h0M60 76h0M76 76h0\" stroke-width=\"7\"/><path d=\"M91 60h0M29 29h0M60 106h0\" stroke-width=\"12\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 16V104M16 16H104M27 16V104M16 27H104M38 16V104M16 38H104M49 16V104M16 49H104M60 16V104M16 60H104M71 16V104M16 71H104M82 16V104M16 82H104M93 16V104M16 93H104M104 16V104M16 104H104\" stroke-width=\"1.5\"/><path d=\"M38 38h0M49 49h0M60 38h0M71 71h0\" stroke-width=\"11\"/><path d=\"M49 38h0M60 49h0M60 60h0M82 60h0\" stroke-width=\"11\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-go",
+    "diff": 2,
+    "q": { "en": "Which board is for Go?", "de": "Welches Spielbrett gehört zu Go?", "es": "¿Qué tablero es de go?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 16V104M16 16H104M27 16V104M16 27H104M38 16V104M16 38H104M49 16V104M16 49H104M60 16V104M16 60H104M71 16V104M16 71H104M82 16V104M16 82H104M93 16V104M16 93H104M104 16V104M16 104H104\" stroke-width=\"1.5\"/><path d=\"M38 38h0M49 49h0M60 38h0M71 71h0\" stroke-width=\"11\"/><path d=\"M49 38h0M60 49h0M60 60h0M82 60h0\" stroke-width=\"11\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24 12h12v12h-12zM48 12h12v12h-12zM72 12h12v12h-12zM96 12h12v12h-12zM12 24h12v12h-12zM36 24h12v12h-12zM60 24h12v12h-12zM84 24h12v12h-12zM24 36h12v12h-12zM48 36h12v12h-12zM72 36h12v12h-12zM96 36h12v12h-12zM12 48h12v12h-12zM36 48h12v12h-12zM60 48h12v12h-12zM84 48h12v12h-12zM24 60h12v12h-12zM48 60h12v12h-12zM72 60h12v12h-12zM96 60h12v12h-12zM12 72h12v12h-12zM36 72h12v12h-12zM60 72h12v12h-12zM84 72h12v12h-12zM24 84h12v12h-12zM48 84h12v12h-12zM72 84h12v12h-12zM96 84h12v12h-12zM12 96h12v12h-12zM36 96h12v12h-12zM60 96h12v12h-12zM84 96h12v12h-12z\" fill=\"var(--accent)\" stroke=\"none\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"96\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"14\" width=\"92\" height=\"92\"/><rect x=\"29\" y=\"29\" width=\"62\" height=\"62\"/><rect x=\"44\" y=\"44\" width=\"32\" height=\"32\"/><path d=\"M60 14V44M60 76V106M14 60H44M76 60H106\"/><path d=\"M14 14h0M60 14h0M106 14h0M14 60h0M106 60h0M14 106h0M60 106h0M106 106h0M29 29h0M60 29h0M91 29h0M29 60h0M91 60h0M29 91h0M60 91h0M91 91h0M44 44h0M60 44h0M76 44h0M44 60h0M76 60h0M44 76h0M60 76h0M76 76h0\" stroke-width=\"7\"/><path d=\"M91 60h0M29 29h0M60 106h0\" stroke-width=\"12\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"32\" width=\"108\" height=\"56\" rx=\"14\"/><ellipse cx=\"18\" cy=\"60\" rx=\"7\" ry=\"18\"/><ellipse cx=\"102\" cy=\"60\" rx=\"7\" ry=\"18\"/><circle cx=\"33\" cy=\"48\" r=\"5\"/><circle cx=\"33\" cy=\"72\" r=\"5\"/><circle cx=\"43.8\" cy=\"48\" r=\"5\"/><circle cx=\"43.8\" cy=\"72\" r=\"5\"/><circle cx=\"54.6\" cy=\"48\" r=\"5\"/><circle cx=\"54.6\" cy=\"72\" r=\"5\"/><circle cx=\"65.4\" cy=\"48\" r=\"5\"/><circle cx=\"65.4\" cy=\"72\" r=\"5\"/><circle cx=\"76.2\" cy=\"48\" r=\"5\"/><circle cx=\"76.2\" cy=\"72\" r=\"5\"/><circle cx=\"87\" cy=\"48\" r=\"5\"/><circle cx=\"87\" cy=\"72\" r=\"5\"/><circle cx=\"33\" cy=\"48\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"54.6\" cy=\"72\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"76.2\" cy=\"48\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"102\" cy=\"54\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"102\" cy=\"66\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-pong",
+    "diff": 1,
+    "q": { "en": "Which screen shows Pong?", "de": "Welcher Bildschirm zeigt Pong?", "es": "¿Qué pantalla muestra Pong?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><rect x=\"17\" y=\"38\" width=\"4\" height=\"20\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"99\" y=\"62\" width=\"4\" height=\"20\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"60\" y=\"50\" width=\"6\" height=\"6\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M60 20V100\" stroke-dasharray=\"4 6\" stroke-width=\"1.5\" opacity=\".5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><path d=\"M14 22h14v6h-14zM30 22h14v6h-14zM46 22h14v6h-14zM62 22h14v6h-14zM78 22h14v6h-14zM94 22h14v6h-14zM14 38h14v6h-14zM30 38h14v6h-14zM46 38h14v6h-14zM62 38h14v6h-14zM78 38h14v6h-14zM94 38h14v6h-14z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M14 30h14v6h-14zM30 30h14v6h-14zM46 30h14v6h-14zM62 30h14v6h-14zM78 30h14v6h-14zM94 30h14v6h-14z\" fill=\"var(--accent)\" stroke=\"none\"/><rect x=\"48\" y=\"94\" width=\"24\" height=\"4\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"66\" y=\"70\" width=\"5\" height=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><path d=\"M24 86H58V54H90V40\" stroke-width=\"7\" stroke-linecap=\"butt\" stroke-linejoin=\"miter\"/><rect x=\"36\" y=\"34\" width=\"7\" height=\"7\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><polygon points=\"60 52 52 72 60 67 68 72\" fill=\"var(--accent)\"/><polygon points=\"22 30 34 26 42 34 36 44 24 42\" stroke-width=\"2\"/><polygon points=\"84 76 96 72 102 84 92 94 80 88\" stroke-width=\"2\"/><polygon points=\"86 28 94 30 92 38 84 36\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"40\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  },
+  {
+    "id": "game-snake",
+    "diff": 1,
+    "q": { "en": "Which screen shows Snake?", "de": "Welcher Bildschirm zeigt Snake?", "es": "¿Qué pantalla muestra Snake?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><path d=\"M24 86H58V54H90V40\" stroke-width=\"7\" stroke-linecap=\"butt\" stroke-linejoin=\"miter\"/><rect x=\"36\" y=\"34\" width=\"7\" height=\"7\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><rect x=\"17\" y=\"38\" width=\"4\" height=\"20\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"99\" y=\"62\" width=\"4\" height=\"20\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"60\" y=\"50\" width=\"6\" height=\"6\" fill=\"var(--accent)\" stroke=\"none\"/><path d=\"M60 20V100\" stroke-dasharray=\"4 6\" stroke-width=\"1.5\" opacity=\".5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><polygon points=\"60 52 52 72 60 67 68 72\" fill=\"var(--accent)\"/><polygon points=\"22 30 34 26 42 34 36 44 24 42\" stroke-width=\"2\"/><polygon points=\"84 76 96 72 102 84 92 94 80 88\" stroke-width=\"2\"/><polygon points=\"86 28 94 30 92 38 84 36\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"40\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"16\" width=\"104\" height=\"88\" rx=\"4\"/><path d=\"M14 22h14v6h-14zM30 22h14v6h-14zM46 22h14v6h-14zM62 22h14v6h-14zM78 22h14v6h-14zM94 22h14v6h-14zM14 38h14v6h-14zM30 38h14v6h-14zM46 38h14v6h-14zM62 38h14v6h-14zM78 38h14v6h-14zM94 38h14v6h-14z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M14 30h14v6h-14zM30 30h14v6h-14zM46 30h14v6h-14zM62 30h14v6h-14zM78 30h14v6h-14zM94 30h14v6h-14z\" fill=\"var(--accent)\" stroke=\"none\"/><rect x=\"48\" y=\"94\" width=\"24\" height=\"4\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"66\" y=\"70\" width=\"5\" height=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  }
+]

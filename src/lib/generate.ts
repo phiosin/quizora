@@ -1,4 +1,5 @@
 import { localizeOdd, pickOdd } from './odd';
+import { localizeImages, pickImages } from './images';
 import { MUSIC_SNIPPET, MUSIC_TIME, pickMusic } from './music';
 import { CASCADE_BASE, CASCADE_PER, pickCascade } from './cascade';
 import { CATEGORIES, catById, shuffle, type Category } from './categories';
@@ -395,6 +396,7 @@ function capitalQuestion(c: Capital, rev: boolean, opts: Capital[]): ChoiceQuest
 export async function localizeChoice(qs: ChoiceQuestion[]): Promise<ChoiceQuestion[]> {
   qs = await localizeQuestions(qs);
   qs = await localizeOdd(qs, t('Which one is the odd one out?'));
+  qs = await localizeImages(qs);
   if (!qs.some((q) => q.cap)) return qs;
   const caps = await loadCapitals().catch(() => null);
   if (!caps) return qs;
@@ -433,6 +435,16 @@ async function oddRound(catId: string, themes: string[], level: Level): Promise<
   const questions = await pickOdd(themes, level, t('Which one is the odd one out?'));
   return { type: 'choice', category: catId, level, questions, perQuestion: triviaTime(level) + 3 };
 }
+
+/** Image quiz: four pictures (photos, our sketches or formulas), tap the right one. */
+async function imageRound(catId: string, themes: string[], level: Level): Promise<RoundSpec> {
+  const questions = await pickImages(themes, level);
+  return { type: 'choice', category: catId, level, questions, perQuestion: triviaTime(level) + 2 };
+}
+
+/** Image quiz over every theme except the vetoed ones. */
+export const imageMixRound = (vetoed: string[], level: Level) =>
+  imageRound('img-mix', TRIVIA_THEMES.filter((c) => !vetoed.includes(c.id)).map((c) => c.trivia!), level);
 
 /** Odd One Out over every theme except the vetoed ones. */
 export const oddMixRound = (vetoed: string[], level: Level) =>
@@ -551,6 +563,7 @@ export async function generateRound(categoryId: string, level: Level, forceType?
   if (cat.kind === 'first') return firstRound(level);
   if (cat.kind === 'sudden') return suddenRound(level);
   if (cat.kind === 'blitz') return blitzRound(level);
+  if (cat.kind === 'image') return imageRound(cat.id, cat.trivia ? [cat.trivia] : TRIVIA_THEMES.map((c) => c.trivia!), level);
   if (cat.kind === 'odd') return oddRound(cat.id, cat.trivia ? [cat.trivia] : TRIVIA_THEMES.map((c) => c.trivia!), level);
   if (cat.kind === 'cascade') return cat.trivia ? cascadeRound(cat.id, [cat.trivia], level) : cascadeMixRound([], level);
   if (cat.id === 'tr-mix' || !cat.trivia) return triviaMixRound([], level);

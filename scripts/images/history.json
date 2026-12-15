@@ -1,0 +1,343 @@
+[
+  {
+    "id": "hist-napoleon",
+    "diff": 2,
+    "q": { "en": "Which one is Napoleon Bonaparte?", "de": "Welches Bild zeigt Napoleon Bonaparte?", "es": "¿Cuál es Napoleón Bonaparte?" },
+    "opts": [
+      { "wiki": "Napoleon" },
+      { "wiki": "Louis XIV" },
+      { "wiki": "Frederick the Great" },
+      { "wiki": "George Washington" }
+    ]
+  },
+  {
+    "id": "hist-lincoln",
+    "diff": 2,
+    "q": { "en": "Which one is Abraham Lincoln?", "de": "Welches Bild zeigt Abraham Lincoln?", "es": "¿Cuál es Abraham Lincoln?" },
+    "opts": [
+      { "wiki": "Abraham Lincoln" },
+      { "wiki": "Ulysses S. Grant" },
+      { "wiki": "Theodore Roosevelt" },
+      { "wiki": "Andrew Jackson" }
+    ]
+  },
+  {
+    "id": "hist-elizabeth-i",
+    "diff": 2,
+    "q": { "en": "Which one is Queen Elizabeth I of England?", "de": "Welches Bild zeigt Königin Elisabeth I. von England?", "es": "¿Cuál es la reina Isabel I de Inglaterra?" },
+    "opts": [
+      { "wiki": "Elizabeth I" },
+      { "wiki": "Queen Victoria" },
+      { "wiki": "Catherine the Great" },
+      { "wiki": "Maria Theresa" }
+    ]
+  },
+  {
+    "id": "hist-tutankhamun",
+    "diff": 1,
+    "q": { "en": "Which one is Tutankhamun's golden mask?", "de": "Welches Bild zeigt die Goldmaske des Tutanchamun?", "es": "¿Cuál es la máscara de oro de Tutankamón?" },
+    "opts": [
+      { "wiki": "Mask of Tutankhamun" },
+      { "wiki": "Nefertiti Bust" },
+      { "wiki": "Mask of Agamemnon" },
+      { "wiki": "Rosetta Stone" }
+    ]
+  },
+  {
+    "id": "hist-rosetta-stone",
+    "diff": 3,
+    "q": { "en": "Which one is the Rosetta Stone?", "de": "Welches Bild zeigt den Stein von Rosette?", "es": "¿Cuál es la piedra de Rosetta?" },
+    "opts": [
+      { "wiki": "Rosetta Stone" },
+      { "wiki": "Code of Hammurabi" },
+      { "wiki": "Cyrus Cylinder" },
+      { "wiki": "Mesha Stele" }
+    ]
+  },
+  {
+    "id": "hist-terracotta-army",
+    "diff": 1,
+    "q": { "en": "Which one shows the Terracotta Army?", "de": "Welches Bild zeigt die Terrakotta-Armee?", "es": "¿Qué imagen muestra los Guerreros de terracota?" },
+    "opts": [
+      { "wiki": "Terracotta Army" },
+      { "wiki": "Lamassu" },
+      { "wiki": "Leshan Giant Buddha" },
+      { "wiki": "Great Sphinx of Giza" }
+    ]
+  },
+  {
+    "id": "hist-bayeux",
+    "diff": 2,
+    "q": { "en": "Which one is the Bayeux Tapestry?", "de": "Welches Bild zeigt den Teppich von Bayeux?", "es": "¿Cuál es el tapiz de Bayeux?" },
+    "opts": [
+      { "wiki": "Bayeux Tapestry" },
+      { "wiki": "Book of Kells" },
+      { "wiki": "Très Riches Heures du Duc de Berry" },
+      { "wiki": "The Lady and the Unicorn" }
+    ]
+  },
+  {
+    "id": "hist-titanic",
+    "diff": 2,
+    "q": { "en": "Which ship is the Titanic?", "de": "Welches Schiff ist die Titanic?", "es": "¿Qué barco es el Titanic?" },
+    "opts": [
+      { "wiki": "Titanic" },
+      { "wiki": "RMS Queen Mary" },
+      { "wiki": "SS Great Eastern" },
+      { "wiki": "Cutty Sark" }
+    ]
+  },
+  {
+    "id": "hist-wright-flyer",
+    "diff": 2,
+    "q": { "en": "Which one is the Wright Flyer?", "de": "Welches Bild zeigt den Wright Flyer?", "es": "¿Cuál es el Wright Flyer?" },
+    "opts": [
+      { "wiki": "Wright Flyer" },
+      { "wiki": "Spirit of St. Louis" },
+      { "wiki": "Blériot XI" },
+      { "wiki": "Supermarine Spitfire" }
+    ]
+  },
+  {
+    "id": "hist-caesar",
+    "diff": 2,
+    "q": { "en": "Which one is Julius Caesar?", "de": "Welches Bild zeigt Julius Cäsar?", "es": "¿Cuál es Julio César?" },
+    "opts": [
+      { "wiki": "Julius Caesar" },
+      { "wiki": "Augustus of Prima Porta" },
+      { "wiki": "Nero" },
+      { "wiki": "Hannibal" }
+    ]
+  },
+  {
+    "id": "hist-churchill",
+    "diff": 2,
+    "q": { "en": "Which one is Winston Churchill?", "de": "Welches Bild zeigt Winston Churchill?", "es": "¿Cuál es Winston Churchill?" },
+    "opts": [
+      { "wiki": "Winston Churchill" },
+      { "wiki": "Franklin D. Roosevelt" },
+      { "wiki": "Joseph Stalin" },
+      { "wiki": "Neville Chamberlain" }
+    ]
+  },
+  {
+    "id": "hist-gandhi",
+    "diff": 1,
+    "q": { "en": "Which one is Mahatma Gandhi?", "de": "Welches Bild zeigt Mahatma Gandhi?", "es": "¿Cuál es Mahatma Gandhi?" },
+    "opts": [
+      { "wiki": "Mahatma Gandhi" },
+      { "wiki": "Jawaharlal Nehru" },
+      { "wiki": "Martin Luther King Jr." },
+      { "wiki": "Nelson Mandela" }
+    ]
+  },
+  {
+    "id": "hist-columbus",
+    "diff": 3,
+    "q": { "en": "Which one is Christopher Columbus?", "de": "Welches Bild zeigt Christoph Kolumbus?", "es": "¿Cuál es Cristóbal Colón?" },
+    "opts": [
+      { "wiki": "Christopher Columbus" },
+      { "wiki": "Ferdinand Magellan" },
+      { "wiki": "Vasco da Gama" },
+      { "wiki": "Hernán Cortés" }
+    ]
+  },
+  {
+    "id": "hist-joan-of-arc",
+    "diff": 2,
+    "q": { "en": "Which one is Joan of Arc?", "de": "Welches Bild zeigt Jeanne d’Arc?", "es": "¿Cuál es Juana de Arco?" },
+    "opts": [
+      { "wiki": "Joan of Arc" },
+      { "wiki": "Marie Antoinette" },
+      { "wiki": "Isabella I of Castile" },
+      { "wiki": "Catherine de' Medici" }
+    ]
+  },
+  {
+    "id": "hist-luther",
+    "diff": 3,
+    "q": { "en": "Which one is Martin Luther?", "de": "Welches Bild zeigt Martin Luther?", "es": "¿Cuál es Martín Lutero?" },
+    "opts": [
+      { "wiki": "Martin Luther" },
+      { "wiki": "John Calvin" },
+      { "wiki": "Erasmus" },
+      { "wiki": "Thomas More" }
+    ]
+  },
+  {
+    "id": "hist-versailles",
+    "diff": 2,
+    "q": { "en": "Which one is the Palace of Versailles?", "de": "Welches Bild zeigt das Schloss Versailles?", "es": "¿Cuál es el palacio de Versalles?" },
+    "opts": [
+      { "wiki": "Palace of Versailles" },
+      { "wiki": "Schönbrunn Palace" },
+      { "wiki": "Buckingham Palace" },
+      { "wiki": "Winter Palace" }
+    ]
+  },
+  {
+    "id": "hist-tower-of-london",
+    "diff": 3,
+    "q": { "en": "Which one is the Tower of London?", "de": "Welches Bild zeigt den Tower of London?", "es": "¿Cuál es la Torre de Londres?" },
+    "opts": [
+      { "wiki": "Tower of London" },
+      { "wiki": "Edinburgh Castle" },
+      { "wiki": "Windsor Castle" },
+      { "wiki": "Warwick Castle" }
+    ]
+  },
+  {
+    "id": "hist-peter-the-great",
+    "diff": 3,
+    "q": { "en": "Which one is Peter the Great?", "de": "Welches Bild zeigt Peter den Großen?", "es": "¿Cuál es Pedro el Grande?" },
+    "opts": [
+      { "wiki": "Peter the Great" },
+      { "wiki": "Ivan the Terrible" },
+      { "wiki": "Nicholas II" },
+      { "wiki": "Alexander II of Russia" }
+    ]
+  },
+  {
+    "id": "hist-genghis-khan",
+    "diff": 3,
+    "q": { "en": "Which one is Genghis Khan?", "de": "Welches Bild zeigt Dschingis Khan?", "es": "¿Cuál es Gengis Kan?" },
+    "opts": [
+      { "wiki": "Genghis Khan" },
+      { "wiki": "Kublai Khan" },
+      { "wiki": "Timur" },
+      { "wiki": "Suleiman the Magnificent" }
+    ]
+  },
+  {
+    "id": "hist-sutton-hoo",
+    "diff": 3,
+    "q": { "en": "Which one is the Sutton Hoo helmet?", "de": "Welches Bild zeigt den Helm von Sutton Hoo?", "es": "¿Cuál es el yelmo de Sutton Hoo?" },
+    "opts": [
+      { "wiki": "Sutton Hoo helmet" },
+      { "wiki": "Coppergate Helmet" },
+      { "wiki": "Corinthian helmet" },
+      { "wiki": "Kabuto" }
+    ]
+  },
+  {
+    "id": "hist-liberty-bell",
+    "diff": 2,
+    "q": { "en": "Which one is the Liberty Bell?", "de": "Welches Bild zeigt die Liberty Bell?", "es": "¿Cuál es la Campana de la Libertad?" },
+    "opts": [
+      { "wiki": "Liberty Bell" },
+      { "wiki": "Tsar Bell" },
+      { "wiki": "Mingun Bell" },
+      { "wiki": "Big Ben" }
+    ]
+  },
+  {
+    "id": "hist-bismarck",
+    "diff": 3,
+    "q": { "en": "Which one is Otto von Bismarck?", "de": "Welches Bild zeigt Otto von Bismarck?", "es": "¿Cuál es Otto von Bismarck?" },
+    "opts": [
+      { "wiki": "Otto von Bismarck" },
+      { "wiki": "Wilhelm I" },
+      { "wiki": "Wilhelm II" },
+      { "wiki": "Paul von Hindenburg" }
+    ]
+  },
+  {
+    "id": "hist-aztec-sun-stone",
+    "diff": 2,
+    "q": { "en": "Which one is the Aztec Sun Stone?", "de": "Welches Bild zeigt den aztekischen Sonnenstein?", "es": "¿Cuál es la Piedra del Sol azteca?" },
+    "opts": [
+      { "wiki": "Aztec sun stone" },
+      { "wiki": "Phaistos Disc" },
+      { "wiki": "Antikythera mechanism" },
+      { "wiki": "Nebra sky disc" }
+    ]
+  },
+  {
+    "id": "hist-ziggurat",
+    "diff": 3,
+    "q": { "en": "Which one is a Mesopotamian ziggurat?", "de": "Welches Bild zeigt eine mesopotamische Zikkurat?", "es": "¿Cuál es un zigurat mesopotámico?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"86\" width=\"96\" height=\"20\"/><rect x=\"26\" y=\"66\" width=\"68\" height=\"20\"/><rect x=\"40\" y=\"48\" width=\"40\" height=\"18\"/><rect x=\"52\" y=\"36\" width=\"16\" height=\"12\"/><polygon points=\"53 106 67 106 63 48 57 48\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"10 106 110 106 106 92 14 92\"/><polygon points=\"18 92 102 92 98 78 22 78\"/><polygon points=\"26 78 94 78 90 64 30 64\"/><polygon points=\"34 64 86 64 82 50 38 50\"/><polygon points=\"42 50 78 50 74 36 46 36\"/><polygon points=\"50 36 70 36 66 22 54 22\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 20L74 100L110 100Z\" fill=\"var(--accent)\"/><path d=\"M10 100L60 20L110 100ZM60 20L74 100\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 104L54 30L60 18L66 30L70 104Z\"/><path d=\"M54 30L60 18L66 30Z\" fill=\"var(--accent)\"/><path d=\"M40 104H80V112H40Z\"/></svg>" }
+    ]
+  },
+  {
+    "id": "hist-obelisk",
+    "diff": 1,
+    "q": { "en": "Which one is an obelisk?", "de": "Welches Bild zeigt einen Obelisken?", "es": "¿Cuál es un obelisco?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 104L54 30L60 18L66 30L70 104Z\"/><path d=\"M54 30L60 18L66 30Z\" fill=\"var(--accent)\"/><path d=\"M40 104H80V112H40Z\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 20L74 100L110 100Z\" fill=\"var(--accent)\"/><path d=\"M10 100L60 20L110 100ZM60 20L74 100\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"86\" width=\"96\" height=\"20\"/><rect x=\"26\" y=\"66\" width=\"68\" height=\"20\"/><rect x=\"40\" y=\"48\" width=\"40\" height=\"18\"/><rect x=\"52\" y=\"36\" width=\"16\" height=\"12\"/><polygon points=\"53 106 67 106 63 48 57 48\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"10 106 110 106 106 92 14 92\"/><polygon points=\"18 92 102 92 98 78 22 78\"/><polygon points=\"26 78 94 78 90 64 30 64\"/><polygon points=\"34 64 86 64 82 50 38 50\"/><polygon points=\"42 50 78 50 74 36 46 36\"/><polygon points=\"50 36 70 36 66 22 54 22\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "hist-trebuchet",
+    "diff": 3,
+    "q": { "en": "Which siege engine is a trebuchet?", "de": "Welche Belagerungsmaschine ist ein Trebuchet (Blide)?", "es": "¿Qué máquina de asedio es un trebuchet (fundíbulo)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 106H106M36 106L58 50L80 106M46 82H70\"/><path d=\"M58 50L104 20M58 50L40 62\"/><rect x=\"30\" y=\"62\" width=\"18\" height=\"18\" fill=\"var(--accent)\"/><path d=\"M104 20L96 44\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"48\" r=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"82\" width=\"92\" height=\"10\"/><circle cx=\"30\" cy=\"100\" r=\"8\"/><circle cx=\"90\" cy=\"100\" r=\"8\"/><path d=\"M64 82V52M54 52H76\"/><path d=\"M40 82L90 30\"/><path d=\"M82 30A9 9 0 0 0 100 30Z\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 48Q60 24 98 48\"/><path d=\"M22 48L60 72L98 48\" stroke-width=\"1.5\"/><path d=\"M60 30V96\"/><path d=\"M60 18V70\" stroke=\"var(--accent)\"/><path d=\"M54 26L60 16L66 26\" stroke=\"var(--accent)\"/><path d=\"M60 96L42 112M60 96L78 112\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 42L60 18L100 42Z\"/><path d=\"M26 42V92M94 42V92\"/><rect x=\"4\" y=\"56\" width=\"96\" height=\"14\" fill=\"var(--accent)\" rx=\"7\"/><circle cx=\"32\" cy=\"98\" r=\"9\"/><circle cx=\"88\" cy=\"98\" r=\"9\"/></svg>" }
+    ]
+  },
+  {
+    "id": "hist-battering-ram",
+    "diff": 1,
+    "q": { "en": "Which one is a battering ram?", "de": "Welches Bild zeigt einen Rammbock?", "es": "¿Cuál es un ariete?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 42L60 18L100 42Z\"/><path d=\"M26 42V92M94 42V92\"/><rect x=\"4\" y=\"56\" width=\"96\" height=\"14\" fill=\"var(--accent)\" rx=\"7\"/><circle cx=\"32\" cy=\"98\" r=\"9\"/><circle cx=\"88\" cy=\"98\" r=\"9\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 106H106M36 106L58 50L80 106M46 82H70\"/><path d=\"M58 50L104 20M58 50L40 62\"/><rect x=\"30\" y=\"62\" width=\"18\" height=\"18\" fill=\"var(--accent)\"/><path d=\"M104 20L96 44\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"48\" r=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 48Q60 24 98 48\"/><path d=\"M22 48L60 72L98 48\" stroke-width=\"1.5\"/><path d=\"M60 30V96\"/><path d=\"M60 18V70\" stroke=\"var(--accent)\"/><path d=\"M54 26L60 16L66 26\" stroke=\"var(--accent)\"/><path d=\"M60 96L42 112M60 96L78 112\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"82\" width=\"92\" height=\"10\"/><circle cx=\"30\" cy=\"100\" r=\"8\"/><circle cx=\"90\" cy=\"100\" r=\"8\"/><path d=\"M64 82V52M54 52H76\"/><path d=\"M40 82L90 30\"/><path d=\"M82 30A9 9 0 0 0 100 30Z\" fill=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "hist-longship",
+    "diff": 2,
+    "q": { "en": "Which ship is a Viking longship?", "de": "Welches Schiff ist ein Wikinger-Langschiff?", "es": "¿Qué barco es un drakkar vikingo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 34C10 50 20 70 32 74H88C100 70 110 50 106 34M32 74Q60 84 88 74\"/><circle cx=\"14\" cy=\"30\" r=\"4\"/><path d=\"M60 74V12\"/><rect x=\"38\" y=\"18\" width=\"44\" height=\"34\" fill=\"var(--accent)\"/><path d=\"M38 30H82M38 42H82\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"70\" r=\"4\"/><circle cx=\"51\" cy=\"70\" r=\"4\"/><circle cx=\"62\" cy=\"70\" r=\"4\"/><circle cx=\"73\" cy=\"70\" r=\"4\"/><circle cx=\"84\" cy=\"70\" r=\"4\"/><path d=\"M40 78L32 96M56 80L50 98M72 80L68 98M86 78L84 96\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 66L20 62H98Q110 58 112 44L106 66L96 74H22Z\"/><path d=\"M58 62V18\"/><rect x=\"46\" y=\"22\" width=\"24\" height=\"22\" fill=\"var(--accent)\"/><path d=\"M26 70L18 96M34 70L26 96M42 70L34 96M50 70L42 96M58 70L50 96M66 70L58 96M74 70L66 96M82 70L74 96M90 70L82 96M28 68L22 88M36 68L30 88M44 68L38 88M52 68L46 88M60 68L54 88M68 68L62 88M76 68L70 88M84 68L78 88M92 68L86 88\" stroke-width=\"1\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 70H92L104 54V74L92 90H24Z\"/><path d=\"M92 54H104V40H92Z\"/><path d=\"M36 70V12M62 70V8M84 54V22\"/><path d=\"M24 18Q36 14 48 18Q50 30 48 40Q36 36 24 40Q22 30 24 18ZM50 14Q62 10 74 14Q76 28 74 40Q62 36 50 40Q48 28 50 14ZM52 46Q62 42 72 46Q74 56 72 62Q62 58 52 62Q50 54 52 46ZM76 28Q84 24 92 28Q94 38 92 46Q84 42 76 46Q74 38 76 28Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 72Q16 86 30 88H92Q104 86 112 64Q96 72 60 72Z\"/><path d=\"M52 72V10M84 72V24\"/><path d=\"M28 14L52 12V66L16 62Z\" fill=\"var(--accent)\"/><path d=\"M24 28H52M21 40H52M18 52H52M68 26L84 24V68L62 66Z\" stroke-width=\"1.5\"/><path d=\"M68 26L62 66\"/></svg>" }
+    ]
+  },
+  {
+    "id": "hist-junk",
+    "diff": 2,
+    "q": { "en": "Which ship is a Chinese junk?", "de": "Welches Schiff ist eine chinesische Dschunke?", "es": "¿Qué barco es un junco chino?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 72Q16 86 30 88H92Q104 86 112 64Q96 72 60 72Z\"/><path d=\"M52 72V10M84 72V24\"/><path d=\"M28 14L52 12V66L16 62Z\" fill=\"var(--accent)\"/><path d=\"M24 28H52M21 40H52M18 52H52M68 26L84 24V68L62 66Z\" stroke-width=\"1.5\"/><path d=\"M68 26L62 66\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 70H92L104 54V74L92 90H24Z\"/><path d=\"M92 54H104V40H92Z\"/><path d=\"M36 70V12M62 70V8M84 54V22\"/><path d=\"M24 18Q36 14 48 18Q50 30 48 40Q36 36 24 40Q22 30 24 18ZM50 14Q62 10 74 14Q76 28 74 40Q62 36 50 40Q48 28 50 14ZM52 46Q62 42 72 46Q74 56 72 62Q62 58 52 62Q50 54 52 46ZM76 28Q84 24 92 28Q94 38 92 46Q84 42 76 46Q74 38 76 28Z\" fill=\"var(--accent)\" stroke-width=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 34C10 50 20 70 32 74H88C100 70 110 50 106 34M32 74Q60 84 88 74\"/><circle cx=\"14\" cy=\"30\" r=\"4\"/><path d=\"M60 74V12\"/><rect x=\"38\" y=\"18\" width=\"44\" height=\"34\" fill=\"var(--accent)\"/><path d=\"M38 30H82M38 42H82\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"70\" r=\"4\"/><circle cx=\"51\" cy=\"70\" r=\"4\"/><circle cx=\"62\" cy=\"70\" r=\"4\"/><circle cx=\"73\" cy=\"70\" r=\"4\"/><circle cx=\"84\" cy=\"70\" r=\"4\"/><path d=\"M40 78L32 96M56 80L50 98M72 80L68 98M86 78L84 96\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 66L20 62H98Q110 58 112 44L106 66L96 74H22Z\"/><path d=\"M58 62V18\"/><rect x=\"46\" y=\"22\" width=\"24\" height=\"22\" fill=\"var(--accent)\"/><path d=\"M26 70L18 96M34 70L26 96M42 70L34 96M50 70L42 96M58 70L50 96M66 70L58 96M74 70L66 96M82 70L74 96M90 70L82 96M28 68L22 88M36 68L30 88M44 68L38 88M52 68L46 88M60 68L54 88M68 68L62 88M76 68L70 88M84 68L78 88M92 68L86 88\" stroke-width=\"1\"/></svg>" }
+    ]
+  },
+  {
+    "id": "hist-sundial",
+    "diff": 1,
+    "q": { "en": "Which one is a sundial?", "de": "Welches Bild zeigt eine Sonnenuhr?", "es": "¿Cuál es un reloj de sol?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"82\" rx=\"48\" ry=\"18\"/><path d=\"M12 82V90A48 18 0 0 0 108 90V82\"/><path d=\"M60 82L60 44L90 82Z\" fill=\"var(--accent)\"/><path d=\"M60 82L24 74M60 82L34 92M60 82L60 100M60 82L88 96M60 82L104 82\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M28 10H92M28 110H92M34 10V110M86 10V110\" stroke-width=\"4\"/><path d=\"M42 14H78Q78 40 60 60Q42 40 42 14ZM42 106H78Q78 80 60 60Q42 80 42 106Z\"/><path d=\"M50 38H70Q66 50 60 56Q54 50 50 38ZM44 104H76Q72 88 60 84Q48 88 44 104Z\" fill=\"var(--accent)\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"66\" r=\"42\"/><circle cx=\"60\" cy=\"66\" r=\"34\" stroke-width=\"1.5\"/><path d=\"M60 24V16\"/><circle cx=\"60\" cy=\"11\" r=\"5\"/><path d=\"M26 66H94M60 32V100\" stroke-width=\"1.5\"/><circle cx=\"66\" cy=\"58\" r=\"18\" stroke=\"var(--accent)\"/><path d=\"M34 86L86 46\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><path d=\"M60 22L68 60L60 98L52 60Z\"/><path d=\"M60 22L68 60H52Z\" fill=\"var(--accent)\"/><path d=\"M60 10V18M60 102V110M10 60H18M102 60H110\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "hist-astrolabe",
+    "diff": 2,
+    "q": { "en": "Which one is an astrolabe?", "de": "Welches Bild zeigt ein Astrolabium?", "es": "¿Cuál es un astrolabio?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"66\" r=\"42\"/><circle cx=\"60\" cy=\"66\" r=\"34\" stroke-width=\"1.5\"/><path d=\"M60 24V16\"/><circle cx=\"60\" cy=\"11\" r=\"5\"/><path d=\"M26 66H94M60 32V100\" stroke-width=\"1.5\"/><circle cx=\"66\" cy=\"58\" r=\"18\" stroke=\"var(--accent)\"/><path d=\"M34 86L86 46\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><path d=\"M60 22L68 60L60 98L52 60Z\"/><path d=\"M60 22L68 60H52Z\" fill=\"var(--accent)\"/><path d=\"M60 10V18M60 102V110M10 60H18M102 60H110\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"82\" rx=\"48\" ry=\"18\"/><path d=\"M12 82V90A48 18 0 0 0 108 90V82\"/><path d=\"M60 82L60 44L90 82Z\" fill=\"var(--accent)\"/><path d=\"M60 82L24 74M60 82L34 92M60 82L60 100M60 82L88 96M60 82L104 82\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"46\"/><path d=\"M96 60L102 60M91.2 78L96.4 81M78 91.2L81 96.4M60 96L60 102M42 91.2L39 96.4M28.8 78L23.6 81M24 60L18 60M28.8 42L23.6 39M42 28.8L39 23.6M60 24L60 18M78 28.8L81 23.6M91.2 42L96.4 39\"/><path d=\"M60 60V30M60 60L80 70\" stroke=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/></svg>" }
+    ]
+  }
+]

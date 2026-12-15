@@ -3301,3 +3301,60 @@ h2 {
   color: var(--gold);
   line-height: 1.15;
 }
+
+/* ================= Image quiz ================= */
+.pic-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.pic-options .option {
+  padding: 6px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  min-height: 0;
+}
+.pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.pic-photo {
+  object-fit: cover;
+  background: #0d0a1f;
+}
+.pic-svg {
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  --accent: var(--pink);
+  background: radial-gradient(circle at 50% 40%, rgba(232, 183, 90, 0.08), transparent 70%);
+}
+.pic-svg svg {
+  width: 88%;
+  height: 88%;
+}
+.pic-formula {
+  display: grid;
+  place-items: center;
+  padding: 8px;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(14px, 4.2vw, 19px);
+  line-height: 1.25;
+  text-align: center;
+  color: var(--text);
+  background: repeating-linear-gradient(0deg, transparent 0 21px, rgba(232, 183, 90, 0.1) 21px 22px);
+  overflow-wrap: anywhere;
+}
+.pic-options .option.right {
+  box-shadow: 0 0 0 3px var(--teal);
+}
+.pic-options .option.wrong {
+  box-shadow: 0 0 0 3px var(--red);
+}
+.pic-options .option.dim .pic {
+  opacity: 0.4;
+}

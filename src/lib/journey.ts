@@ -1,6 +1,6 @@
 import { chronoFor, TRIVIA_CATS } from './arcade';
 import { CATEGORIES, LEVEL_NAMES, shuffle, type Category } from './categories';
-import { blitzRound, cascadeMixRound, firstRound, generateRound, oddMixRound, suddenRound, triviaMixRound, yearRound } from './generate';
+import { blitzRound, cascadeMixRound, firstRound, generateRound, imageMixRound, oddMixRound, suddenRound, triviaMixRound, yearRound } from './generate';
 import { t } from './i18n';
 import type { Level, RoundResult, RoundSpec } from './types';
 import { cascadeMax } from '../rounds/CascadeRound';
@@ -310,7 +310,7 @@ async function buildGame(g: GameKey, o: Opts): Promise<RoundSpec> {
     case 'first':
       return firstRound(level);
     case 'image':
-      return generateRound(imageCat()!.id, level);
+      return themeCat ? generateRound(`img-${themeCat.trivia}`, level) : imageMixRound(vetoed, level);
     case 'music':
       return generateRound('mu-mix', level);
     case 'odd':

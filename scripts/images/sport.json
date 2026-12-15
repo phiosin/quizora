@@ -1,0 +1,299 @@
+[
+  {
+    "id": "sport-curling",
+    "diff": 1,
+    "q": { "en": "Which sport is curling?", "de": "Welche Sportart ist Curling?", "es": "¿Qué deporte es el curling?" },
+    "opts": [
+      { "wiki": "Curling" },
+      { "wiki": "Bowls" },
+      { "wiki": "Ice hockey" },
+      { "wiki": "Shuffleboard" }
+    ]
+  },
+  {
+    "id": "sport-fencing",
+    "diff": 1,
+    "q": { "en": "Which sport is fencing?", "de": "Welche Sportart ist Fechten?", "es": "¿Qué deporte es la esgrima?" },
+    "opts": [
+      { "wiki": "Fencing" },
+      { "wiki": "Kendo" },
+      { "wiki": "Sumo" },
+      { "wiki": "Judo" }
+    ]
+  },
+  {
+    "id": "sport-javelin",
+    "diff": 2,
+    "q": { "en": "Which one shows the javelin throw?", "de": "Welches Bild zeigt Speerwurf?", "es": "¿Qué imagen muestra el lanzamiento de jabalina?" },
+    "opts": [
+      { "wiki": "Javelin throw" },
+      { "wiki": "Discus throw" },
+      { "wiki": "Hammer throw" },
+      { "wiki": "Shot put" }
+    ]
+  },
+  {
+    "id": "sport-pole-vault",
+    "diff": 2,
+    "q": { "en": "Which one shows the pole vault?", "de": "Welches Bild zeigt Stabhochsprung?", "es": "¿Qué imagen muestra el salto con pértiga?" },
+    "opts": [
+      { "wiki": "Pole vault" },
+      { "wiki": "High jump" },
+      { "wiki": "Long jump" },
+      { "wiki": "Hurdling" }
+    ]
+  },
+  {
+    "id": "sport-dressage",
+    "diff": 2,
+    "q": { "en": "Which one shows dressage?", "de": "Welches Bild zeigt Dressurreiten?", "es": "¿Qué imagen muestra doma clásica?" },
+    "opts": [
+      { "wiki": "Dressage" },
+      { "wiki": "Show jumping" },
+      { "wiki": "Polo" },
+      { "wiki": "Horse racing" }
+    ]
+  },
+  {
+    "id": "sport-water-polo",
+    "diff": 2,
+    "q": { "en": "Which one shows water polo?", "de": "Welches Bild zeigt Wasserball?", "es": "¿Qué imagen muestra waterpolo?" },
+    "opts": [
+      { "wiki": "Water polo" },
+      { "wiki": "Artistic swimming" },
+      { "wiki": "Diving (sport)" },
+      { "wiki": "Underwater hockey" }
+    ]
+  },
+  {
+    "id": "sport-rugby",
+    "diff": 3,
+    "q": { "en": "Which sport is rugby union?", "de": "Welche Sportart ist Rugby Union?", "es": "¿Qué deporte es el rugby union?" },
+    "opts": [
+      { "wiki": "Rugby union" },
+      { "wiki": "American football" },
+      { "wiki": "Australian rules football" },
+      { "wiki": "Gaelic football" }
+    ]
+  },
+  {
+    "id": "sport-snooker",
+    "diff": 3,
+    "q": { "en": "Which one shows snooker?", "de": "Welches Bild zeigt Snooker?", "es": "¿Qué imagen muestra snooker?" },
+    "opts": [
+      { "wiki": "Snooker" },
+      { "wiki": "Pool (cue sports)" },
+      { "wiki": "Carom billiards" },
+      { "wiki": "Bagatelle" }
+    ]
+  },
+  {
+    "id": "sport-panathenaic",
+    "diff": 2,
+    "q": { "en": "Which one is the Panathenaic Stadium in Athens, venue of the first modern Olympics?", "de": "Welches Bild zeigt das Panathenäische Stadion in Athen, Schauplatz der ersten modernen Olympischen Spiele?", "es": "¿Cuál es el estadio Panathinaikó de Atenas, sede de los primeros Juegos Olímpicos modernos?" },
+    "opts": [
+      { "wiki": "Panathenaic Stadium" },
+      { "wiki": "Arena of Nîmes" },
+      { "wiki": "Roman Theatre of Mérida" },
+      { "wiki": "Circus Maximus" }
+    ]
+  },
+  {
+    "id": "sport-jesse-owens",
+    "diff": 3,
+    "q": { "en": "Which one is Jesse Owens?", "de": "Welches Bild zeigt Jesse Owens?", "es": "¿Cuál es Jesse Owens?" },
+    "opts": [
+      { "wiki": "Jesse Owens" },
+      { "wiki": "Paavo Nurmi" },
+      { "wiki": "Jim Thorpe" },
+      { "wiki": "Emil Zátopek" }
+    ]
+  },
+  {
+    "id": "sport-muhammad-ali",
+    "diff": 2,
+    "q": { "en": "Which one is Muhammad Ali?", "de": "Welches Bild zeigt Muhammad Ali?", "es": "¿Cuál es Muhammad Ali?" },
+    "opts": [
+      { "wiki": "Muhammad Ali" },
+      { "wiki": "Joe Frazier" },
+      { "wiki": "Joe Louis" },
+      { "wiki": "Rocky Marciano" }
+    ]
+  },
+  {
+    "id": "sport-senna",
+    "diff": 3,
+    "q": { "en": "Which one is Ayrton Senna?", "de": "Welches Bild zeigt Ayrton Senna?", "es": "¿Cuál es Ayrton Senna?" },
+    "opts": [
+      { "wiki": "Ayrton Senna" },
+      { "wiki": "Niki Lauda" },
+      { "wiki": "Juan Manuel Fangio" },
+      { "wiki": "Jim Clark" }
+    ]
+  },
+  {
+    "id": "sport-munich-olympic-stadium",
+    "diff": 2,
+    "q": { "en": "Which one is the Olympic Stadium in Munich?", "de": "Welches Bild zeigt das Münchner Olympiastadion?", "es": "¿Cuál es el Estadio Olímpico de Múnich?" },
+    "opts": [
+      { "wiki": "Olympiastadion (Munich)" },
+      { "wiki": "Beijing National Stadium" },
+      { "wiki": "London Stadium" },
+      { "wiki": "Stadium Australia" }
+    ]
+  },
+  {
+    "id": "sport-ski-jumping",
+    "diff": 2,
+    "q": { "en": "Which one shows ski jumping?", "de": "Welches Bild zeigt Skispringen?", "es": "¿Qué imagen muestra salto de esquí?" },
+    "opts": [
+      { "wiki": "Ski jumping" },
+      { "wiki": "Biathlon" },
+      { "wiki": "Cross-country skiing" },
+      { "wiki": "Snowboarding" }
+    ]
+  },
+  {
+    "id": "sport-tennis-court",
+    "diff": 3,
+    "q": { "en": "Which one is a tennis court?", "de": "Welches Bild zeigt einen Tennisplatz?", "es": "¿Cuál es una pista de tenis?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"38\" width=\"96\" height=\"44\"/><path d=\"M12 43.5H108M12 76.5H108M34.2 43.5V76.5M85.8 43.5V76.5M34.2 60H85.8\" stroke-width=\"1.5\"/><path d=\"M60 32V88\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"38\" width=\"96\" height=\"44\"/><path d=\"M12 41.3H108M12 78.7H108M45.8 38V82M74.2 38V82M17.4 38V82M102.6 38V82M12 60H45.8M74.2 60H108\" stroke-width=\"1.5\"/><path d=\"M60 32V88\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"37\" width=\"92\" height=\"46\"/><path d=\"M44.7 37V83M75.3 37V83\" stroke-width=\"1.5\"/><path d=\"M60 31V89\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"32\" width=\"100\" height=\"54\"/><path d=\"M60 32V86\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"59\" r=\"6.4\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"50.3\" width=\"20.7\" height=\"17.5\" stroke-width=\"1.5\"/><rect x=\"89.3\" y=\"50.3\" width=\"20.7\" height=\"17.5\" stroke-width=\"1.5\"/><path d=\"M10 35.5H24A24.5 24.5 0 0 1 24 82.5H10M110 35.5H96A24.5 24.5 0 0 0 96 82.5H110\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-basketball-court",
+    "diff": 2,
+    "q": { "en": "Which one is a basketball court?", "de": "Welches Bild zeigt ein Basketballfeld?", "es": "¿Cuál es una cancha de baloncesto?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"32\" width=\"100\" height=\"54\"/><path d=\"M60 32V86\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"59\" r=\"6.4\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"50.3\" width=\"20.7\" height=\"17.5\" stroke-width=\"1.5\"/><rect x=\"89.3\" y=\"50.3\" width=\"20.7\" height=\"17.5\" stroke-width=\"1.5\"/><path d=\"M10 35.5H24A24.5 24.5 0 0 1 24 82.5H10M110 35.5H96A24.5 24.5 0 0 0 96 82.5H110\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"35\" width=\"100\" height=\"50\"/><path d=\"M60 35V85\" stroke-width=\"1.5\"/><path d=\"M10 41.25A15 15 0 0 1 25 56.25V63.75A15 15 0 0 1 10 78.75M110 41.25A15 15 0 0 0 95 56.25V63.75A15 15 0 0 0 110 78.75\" stroke=\"var(--accent)\"/><path d=\"M14 35A22.5 22.5 0 0 1 32.5 56.25V63.75A22.5 22.5 0 0 1 14 85M106 35A22.5 22.5 0 0 0 87.5 56.25V63.75A22.5 22.5 0 0 0 106 85\" stroke-dasharray=\"3 4\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"32\" width=\"100\" height=\"56\" rx=\"16\"/><path d=\"M44 32V88M76 32V88\" stroke=\"var(--accent)\"/><path d=\"M60 32V88M18 34V86M102 34V86\" stroke-width=\"1.5\"/><circle cx=\"28\" cy=\"46\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"28\" cy=\"74\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"92\" cy=\"46\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"92\" cy=\"74\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"37\" width=\"92\" height=\"46\"/><path d=\"M44.7 37V83M75.3 37V83\" stroke-width=\"1.5\"/><path d=\"M60 31V89\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-ice-rink",
+    "diff": 1,
+    "q": { "en": "Which one is an ice hockey rink?", "de": "Welches Bild zeigt ein Eishockeyfeld?", "es": "¿Cuál es una pista de hockey sobre hielo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"32\" width=\"100\" height=\"56\" rx=\"16\"/><path d=\"M44 32V88M76 32V88\" stroke=\"var(--accent)\"/><path d=\"M60 32V88M18 34V86M102 34V86\" stroke-width=\"1.5\"/><circle cx=\"28\" cy=\"46\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"28\" cy=\"74\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"92\" cy=\"46\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"92\" cy=\"74\" r=\"7\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"7\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"32\" width=\"100\" height=\"54\"/><path d=\"M60 32V86\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"59\" r=\"6.4\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"50.3\" width=\"20.7\" height=\"17.5\" stroke-width=\"1.5\"/><rect x=\"89.3\" y=\"50.3\" width=\"20.7\" height=\"17.5\" stroke-width=\"1.5\"/><path d=\"M10 35.5H24A24.5 24.5 0 0 1 24 82.5H10M110 35.5H96A24.5 24.5 0 0 0 96 82.5H110\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"35\" width=\"100\" height=\"50\"/><path d=\"M60 35V85\" stroke-width=\"1.5\"/><path d=\"M10 41.25A15 15 0 0 1 25 56.25V63.75A15 15 0 0 1 10 78.75M110 41.25A15 15 0 0 0 95 56.25V63.75A15 15 0 0 0 110 78.75\" stroke=\"var(--accent)\"/><path d=\"M14 35A22.5 22.5 0 0 1 32.5 56.25V63.75A22.5 22.5 0 0 1 14 85M106 35A22.5 22.5 0 0 0 87.5 56.25V63.75A22.5 22.5 0 0 0 106 85\" stroke-dasharray=\"3 4\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"28\" width=\"100\" height=\"64.8\"/><path d=\"M60 28V92.8M10 41.4H25.7V79.4H10M10 51.9H15.2V68.9H10M25.7 53.4A8.7 8.7 0 0 1 25.7 67.4M110 41.4H94.3V79.4H110M110 51.9H104.8V68.9H110M94.3 53.4A8.7 8.7 0 0 0 94.3 67.4\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60.4\" r=\"8.7\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"56.7\" width=\"4\" height=\"7.4\" stroke=\"var(--accent)\" stroke-width=\"2\"/><rect x=\"110\" y=\"56.7\" width=\"4\" height=\"7.4\" stroke=\"var(--accent)\" stroke-width=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-baseball",
+    "diff": 1,
+    "q": { "en": "Which one is a baseball field?", "de": "Welches Bild zeigt ein Baseballfeld?", "es": "¿Cuál es un campo de béisbol?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 104L14 58A65 65 0 0 1 106 58Z\"/><polygon points=\"60 104 88 76 60 48 32 76\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"60\" cy=\"76\" r=\"4\"/><rect x=\"85\" y=\"73\" width=\"6\" height=\"6\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"57\" y=\"45\" width=\"6\" height=\"6\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"29\" y=\"73\" width=\"6\" height=\"6\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"57\" y=\"101\" width=\"6\" height=\"6\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"60\" rx=\"50\" ry=\"44\"/><ellipse cx=\"60\" cy=\"60\" rx=\"28\" ry=\"24\" stroke-dasharray=\"3 4\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"46\" width=\"10\" height=\"28\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 28H82A32 32 0 0 1 82 92H38A32 32 0 0 1 38 28Z\"/><path d=\"M38 36H82A24 24 0 0 1 82 84H38A24 24 0 0 1 38 36Z\" stroke=\"var(--accent)\"/><path d=\"M38 44H82A16 16 0 0 1 82 76H38A16 16 0 0 1 38 44Z\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"34\" width=\"8.3\" height=\"52\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".7\"/><rect x=\"101.7\" y=\"34\" width=\"8.3\" height=\"52\" fill=\"var(--accent)\" stroke=\"none\" opacity=\".7\"/><rect x=\"10\" y=\"34\" width=\"100\" height=\"52\"/><path d=\"M26.6 34V86M34.9 34V86M43.3 34V86M51.6 34V86M59.9 34V86M68.3 34V86M76.6 34V86M84.9 34V86M93.2 34V86\" stroke-width=\"1.5\"/><path d=\"M18.3 34V86M101.7 34V86\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-shuttlecock",
+    "diff": 1,
+    "q": { "en": "Which one is a shuttlecock?", "de": "Welches Bild zeigt einen Federball?", "es": "¿Cuál es un volante de bádminton?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M48 90H72A12 12 0 0 1 48 90Z\" fill=\"var(--accent)\"/><path d=\"M48 90L28 22M72 90L92 22M54 90L48 22M60 90V20M66 90L72 22M38 56Q60 64 82 56\"/><ellipse cx=\"60\" cy=\"21\" rx=\"32\" ry=\"7\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M30 32C50 50 50 70 30 88M90 32C70 50 70 70 90 88\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"34\"/><circle cx=\"48\" cy=\"46\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"42\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"72\" cy=\"46\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"44\" cy=\"58\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"56\" cy=\"56\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"68\" cy=\"56\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"78\" cy=\"60\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"70\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"62\" cy=\"70\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"72\" r=\"2.5\" stroke-width=\"1.5\"/><circle cx=\"58\" cy=\"82\" r=\"2.5\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"54\" rx=\"40\" ry=\"14\" fill=\"var(--accent)\"/><path d=\"M20 54V70A40 14 0 0 0 100 70V54\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-curling-stone",
+    "diff": 2,
+    "q": { "en": "Which one is a curling stone?", "de": "Welches Bild zeigt einen Curlingstein?", "es": "¿Cuál es una piedra de curling?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 70V82A40 14 0 0 0 100 82V70\"/><ellipse cx=\"60\" cy=\"70\" rx=\"40\" ry=\"14\"/><path d=\"M48 66V50H86Q94 50 94 56\" stroke=\"var(--accent)\" stroke-width=\"6\"/><path d=\"M24 80A36 10 0 0 0 96 80\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"78\" r=\"30\" fill=\"var(--accent)\"/><path d=\"M40 58C34 22 86 22 80 58\" stroke-width=\"7\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"54\" rx=\"40\" ry=\"14\" fill=\"var(--accent)\"/><path d=\"M20 54V70A40 14 0 0 0 100 70V54\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\"/><circle cx=\"52\" cy=\"44\" r=\"4\"/><circle cx=\"66\" cy=\"42\" r=\"4\"/><circle cx=\"62\" cy=\"56\" r=\"5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-kettlebell",
+    "diff": 1,
+    "q": { "en": "Which one is a kettlebell?", "de": "Welches Bild zeigt eine Kettlebell (Kugelhantel)?", "es": "¿Cuál es una pesa rusa (kettlebell)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"78\" r=\"30\" fill=\"var(--accent)\"/><path d=\"M40 58C34 22 86 22 80 58\" stroke-width=\"7\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34 60H86\" stroke-width=\"6\"/><rect x=\"16\" y=\"38\" width=\"18\" height=\"44\" fill=\"var(--accent)\" rx=\"4\"/><rect x=\"86\" y=\"38\" width=\"18\" height=\"44\" fill=\"var(--accent)\" rx=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 60H114\" stroke-width=\"4\"/><rect x=\"18\" y=\"30\" width=\"10\" height=\"60\" fill=\"var(--accent)\" rx=\"3\"/><rect x=\"30\" y=\"38\" width=\"8\" height=\"44\" fill=\"var(--accent)\" rx=\"3\"/><rect x=\"92\" y=\"30\" width=\"10\" height=\"60\" fill=\"var(--accent)\" rx=\"3\"/><rect x=\"82\" y=\"38\" width=\"8\" height=\"44\" fill=\"var(--accent)\" rx=\"3\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\"/><circle cx=\"52\" cy=\"44\" r=\"4\"/><circle cx=\"66\" cy=\"42\" r=\"4\"/><circle cx=\"62\" cy=\"56\" r=\"5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-tt-bat",
+    "diff": 2,
+    "q": { "en": "Which one is a table tennis bat?", "de": "Welches Bild zeigt einen Tischtennisschläger?", "es": "¿Cuál es una pala de tenis de mesa?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-35 60 60)\"><circle cx=\"60\" cy=\"40\" r=\"30\" fill=\"var(--accent)\"/><rect x=\"53\" y=\"68\" width=\"14\" height=\"40\" rx=\"4\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-35 60 60)\"><ellipse cx=\"60\" cy=\"36\" rx=\"22\" ry=\"28\"/><path d=\"M50 13V59M60 9V63M70 13V59M42 26H78M39 36H81M42 46H78\" stroke-width=\"1\" opacity=\".7\"/><path d=\"M48 60L56 80M72 60L64 80M56 80V112M64 80V112\"/><rect x=\"55\" y=\"92\" width=\"10\" height=\"22\" fill=\"var(--accent)\" rx=\"2\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-35 60 60)\"><ellipse cx=\"60\" cy=\"28\" rx=\"15\" ry=\"20\"/><path d=\"M53 12V44M60 9V47M67 12V44M47 22H73M46 30H74M48 38H72\" stroke-width=\"1\" opacity=\".7\"/><path d=\"M60 48V96\"/><rect x=\"55\" y=\"94\" width=\"10\" height=\"20\" fill=\"var(--accent)\" rx=\"2\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-35 60 60)\"><path d=\"M46 8Q60 0 74 8L76 40Q60 54 44 40Z\"/><path d=\"M50 16L70 36M60 12L74 26M46 22L66 42M70 14L48 36M58 42L74 22\" stroke-width=\"1\" opacity=\".7\"/><path d=\"M60 46V116\" stroke=\"var(--accent)\"/></g></svg>" }
+    ]
+  },
+  {
+    "id": "sport-pommel-horse",
+    "diff": 2,
+    "q": { "en": "Which gymnastics apparatus is the pommel horse?", "de": "Welches Turngerät ist das Pauschenpferd?", "es": "¿Qué aparato de gimnasia es el caballo con arcos?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 106H114\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"44\" width=\"88\" height=\"20\" rx=\"10\"/><path d=\"M42 44V32H54V44M66 44V32H78V44\" stroke=\"var(--accent)\"/><path d=\"M34 64L28 106M86 64L92 106M54 64V106M66 64V106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 106H114\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"40\" width=\"108\" height=\"8\" fill=\"var(--accent)\" rx=\"2\"/><path d=\"M26 48L20 106M94 48L100 106M12 106H34M86 106H108\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 108H114\" stroke-width=\"1.5\"/><path d=\"M8 40H96M24 52H112\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M18 40V108M86 40V108M34 52V108M102 52V108M12 108H40M80 108H108\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 108H114\" stroke-width=\"1.5\"/><path d=\"M28 42Q60 30 92 42V54Q60 48 28 54Z\" fill=\"var(--accent)\"/><path d=\"M54 52V96M66 52V96M36 108L50 96H70L84 108\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-balance-beam",
+    "diff": 1,
+    "q": { "en": "Which gymnastics apparatus is the balance beam?", "de": "Welches Turngerät ist der Schwebebalken?", "es": "¿Qué aparato de gimnasia es la barra de equilibrio?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 106H114\" stroke-width=\"1.5\"/><rect x=\"6\" y=\"40\" width=\"108\" height=\"8\" fill=\"var(--accent)\" rx=\"2\"/><path d=\"M26 48L20 106M94 48L100 106M12 106H34M86 106H108\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 108H114\" stroke-width=\"1.5\"/><path d=\"M8 40H96M24 52H112\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M18 40V108M86 40V108M34 52V108M102 52V108M12 108H40M80 108H108\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 106H114\" stroke-width=\"1.5\"/><rect x=\"16\" y=\"44\" width=\"88\" height=\"20\" rx=\"10\"/><path d=\"M42 44V32H54V44M66 44V32H78V44\" stroke=\"var(--accent)\"/><path d=\"M34 64L28 106M86 64L92 106M54 64V106M66 64V106\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 108H114\" stroke-width=\"1.5\"/><path d=\"M28 42Q60 30 92 42V54Q60 48 28 54Z\" fill=\"var(--accent)\"/><path d=\"M54 52V96M66 52V96M36 108L50 96H70L84 108\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-hurdle",
+    "diff": 1,
+    "q": { "en": "Which one is a hurdle?", "de": "Welches Bild zeigt eine Hürde?", "es": "¿Cuál es una valla de atletismo?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"26\" y=\"32\" width=\"68\" height=\"10\" fill=\"var(--accent)\"/><path d=\"M32 42V98M88 42V98M32 98H12M88 98H68\"/><path d=\"M4 98H116\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 16V102M102 16V102M10 102H26M94 102H110\"/><path d=\"M18 44H102\" stroke=\"var(--accent)\"/><rect x=\"34\" y=\"80\" width=\"70\" height=\"22\" rx=\"3\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 96H112\"/><polygon points=\"30 96 46 96 46 74\" fill=\"var(--accent)\"/><polygon points=\"58 96 74 96 74 70\" fill=\"var(--accent)\"/><path d=\"M20 96V90H90V96\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"30\" cy=\"88\" r=\"14\" fill=\"var(--accent)\"/><path d=\"M40 78L90 28\"/><path d=\"M86 18Q104 16 100 34Q98 26 86 18Z\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-rugby-ball",
+    "diff": 3,
+    "q": { "en": "Which ball is a rugby ball?", "de": "Welcher Ball ist ein Rugbyball?", "es": "¿Qué balón es un balón de rugby?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-25 60 60)\"><path d=\"M14 60C22 30 98 30 106 60C98 90 22 90 14 60Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M26 50Q60 42 94 50M26 70Q60 78 94 70\" stroke-width=\"1.5\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(-25 60 60)\"><path d=\"M10 60C30 32 90 32 110 60C90 88 30 88 10 60Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M42 54H78M48 48V60M56 48V60M64 48V60M72 48V60\"/></g></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M60 18V102M18 60H102M32 29Q50 60 32 91M88 29Q70 60 88 91\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"40\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M30 32C50 50 50 70 30 88M90 32C70 50 70 70 90 88\"/></svg>" }
+    ]
+  },
+  {
+    "id": "sport-archery-target",
+    "diff": 1,
+    "q": { "en": "Which one is an archery target?", "de": "Welches Bild zeigt eine Bogenschießscheibe?", "es": "¿Cuál es una diana de tiro con arco?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><circle cx=\"60\" cy=\"60\" r=\"35\"/><circle cx=\"60\" cy=\"60\" r=\"26\"/><circle cx=\"60\" cy=\"60\" r=\"17\"/><circle cx=\"60\" cy=\"60\" r=\"8\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"44\"/><circle cx=\"60\" cy=\"60\" r=\"34\"/><circle cx=\"60\" cy=\"60\" r=\"30\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"16\" stroke-width=\"1.5\"/><path d=\"M65.9 60.9L93.6 65.3M65.3 62.7L90.3 75.4M64.2 64.2L84 84M62.7 65.3L75.4 90.3M60.9 65.9L65.3 93.6M59.1 65.9L54.7 93.6M57.3 65.3L44.6 90.3M55.8 64.2L36 84M54.7 62.7L29.7 75.4M54.1 60.9L26.4 65.3M54.1 59.1L26.4 54.7M54.7 57.3L29.7 44.6M55.8 55.8L36 36M57.3 54.7L44.6 29.7M59.1 54.1L54.7 26.4M60.9 54.1L65.3 26.4M62.7 54.7L75.4 29.7M64.2 55.8L84 36M65.3 57.3L90.3 44.6M65.9 59.1L93.6 54.7\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"60\" r=\"5\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"46\"/><path d=\"M96 60L102 60M91.2 78L96.4 81M78 91.2L81 96.4M60 96L60 102M42 91.2L39 96.4M28.8 78L23.6 81M24 60L18 60M28.8 42L23.6 39M42 28.8L39 23.6M60 24L60 18M78 28.8L81 23.6M91.2 42L96.4 39\"/><path d=\"M60 60V30M60 60L80 70\" stroke=\"var(--accent)\"/><circle cx=\"60\" cy=\"60\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"60\" r=\"46\" stroke=\"var(--accent)\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"60\" r=\"40\"/><path d=\"M65 60L100 60M64.6 61.9L97 75.3M63.5 63.5L88.3 88.3M61.9 64.6L75.3 97M60 65L60 100M58.1 64.6L44.7 97M56.5 63.5L31.7 88.3M55.4 61.9L23 75.3M55 60L20 60M55.4 58.1L23 44.7M56.5 56.5L31.7 31.7M58.1 55.4L44.7 23M60 55L60 20M61.9 55.4L75.3 23M63.5 56.5L88.3 31.7M64.6 58.1L97 44.7\" stroke-width=\"1\"/><circle cx=\"60\" cy=\"60\" r=\"6\"/></svg>" }
+    ]
+  }
+]

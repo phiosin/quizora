@@ -1,0 +1,343 @@
+[
+  {
+    "id": "arts-mona-lisa",
+    "diff": 1,
+    "q": { "en": "Which one is the Mona Lisa?", "de": "Welches Bild ist die Mona Lisa?", "es": "¿Cuál es la Mona Lisa?" },
+    "opts": [
+      { "wiki": "Mona Lisa" },
+      { "wiki": "Girl with a Pearl Earring" },
+      { "wiki": "Lady with an Ermine" },
+      { "wiki": "The Birth of Venus" }
+    ]
+  },
+  {
+    "id": "arts-starry-night",
+    "diff": 1,
+    "q": { "en": "Which one is The Starry Night by Van Gogh?", "de": "Welches Bild ist „Die Sternennacht“ von Van Gogh?", "es": "¿Cuál es «La noche estrellada» de Van Gogh?" },
+    "opts": [
+      { "wiki": "The Starry Night" },
+      { "wiki": "Impression, Sunrise" },
+      { "wiki": "The Scream" },
+      { "wiki": "The Great Wave off Kanagawa" }
+    ]
+  },
+  {
+    "id": "arts-rembrandt",
+    "diff": 2,
+    "q": { "en": "Which painting is by Rembrandt?", "de": "Welches Gemälde ist von Rembrandt?", "es": "¿Qué cuadro es de Rembrandt?" },
+    "opts": [
+      { "wiki": "The Night Watch" },
+      { "wiki": "The Milkmaid (Vermeer)" },
+      { "wiki": "Las Meninas" },
+      { "wiki": "The Laughing Cavalier" }
+    ]
+  },
+  {
+    "id": "arts-pearl-earring",
+    "diff": 3,
+    "q": { "en": "Which one is Girl with a Pearl Earring?", "de": "Welches Bild ist „Das Mädchen mit dem Perlenohrgehänge“?", "es": "¿Cuál es «La joven de la perla»?" },
+    "opts": [
+      { "wiki": "Girl with a Pearl Earring" },
+      { "wiki": "Study of a Young Woman" },
+      { "wiki": "Girl with a Red Hat" },
+      { "wiki": "The Lacemaker (Vermeer)" }
+    ]
+  },
+  {
+    "id": "arts-klimt",
+    "diff": 1,
+    "q": { "en": "Which painting is by Gustav Klimt?", "de": "Welches Gemälde ist von Gustav Klimt?", "es": "¿Qué cuadro es de Gustav Klimt?" },
+    "opts": [
+      { "wiki": "The Kiss (Klimt)" },
+      { "wiki": "The Garden of Earthly Delights" },
+      { "wiki": "Liberty Leading the People" },
+      { "wiki": "The Hay Wain" }
+    ]
+  },
+  {
+    "id": "arts-birth-of-venus",
+    "diff": 3,
+    "q": { "en": "Which one is The Birth of Venus by Botticelli?", "de": "Welches Bild ist „Die Geburt der Venus“ von Botticelli?", "es": "¿Cuál es «El nacimiento de Venus» de Botticelli?" },
+    "opts": [
+      { "wiki": "The Birth of Venus" },
+      { "wiki": "Primavera (Botticelli)" },
+      { "wiki": "Venus of Urbino" },
+      { "wiki": "Rokeby Venus" }
+    ]
+  },
+  {
+    "id": "arts-last-supper",
+    "diff": 2,
+    "q": { "en": "Which one is Leonardo da Vinci's The Last Supper?", "de": "Welches Bild ist „Das Abendmahl“ von Leonardo da Vinci?", "es": "¿Cuál es «La última cena» de Leonardo da Vinci?" },
+    "opts": [
+      { "wiki": "The Last Supper (Leonardo)" },
+      { "wiki": "The School of Athens" },
+      { "wiki": "The Creation of Adam" },
+      { "wiki": "The Wedding at Cana" }
+    ]
+  },
+  {
+    "id": "arts-david",
+    "diff": 1,
+    "q": { "en": "Which one is Michelangelo's David?", "de": "Welches Bild zeigt den David von Michelangelo?", "es": "¿Cuál es el David de Miguel Ángel?" },
+    "opts": [
+      { "wiki": "David (Michelangelo)" },
+      { "wiki": "Discobolus" },
+      { "wiki": "Venus de Milo" },
+      { "wiki": "The Thinker" }
+    ]
+  },
+  {
+    "id": "arts-rodin",
+    "diff": 2,
+    "q": { "en": "Which sculpture is by Auguste Rodin?", "de": "Welche Skulptur ist von Auguste Rodin?", "es": "¿Qué escultura es de Auguste Rodin?" },
+    "opts": [
+      { "wiki": "The Thinker" },
+      { "wiki": "Ecstasy of Saint Teresa" },
+      { "wiki": "Laocoön and His Sons" },
+      { "wiki": "Apollo and Daphne (Bernini)" }
+    ]
+  },
+  {
+    "id": "arts-winged-victory",
+    "diff": 2,
+    "q": { "en": "Which one is the Winged Victory of Samothrace?", "de": "Welches Bild zeigt die Nike von Samothrake?", "es": "¿Cuál es la Victoria alada de Samotracia?" },
+    "opts": [
+      { "wiki": "Winged Victory of Samothrace" },
+      { "wiki": "Venus de Milo" },
+      { "wiki": "Dying Gaul" },
+      { "wiki": "Augustus of Prima Porta" }
+    ]
+  },
+  {
+    "id": "arts-van-gogh",
+    "diff": 3,
+    "q": { "en": "Which painting is by Vincent van Gogh?", "de": "Welches Gemälde ist von Vincent van Gogh?", "es": "¿Qué cuadro es de Vincent van Gogh?" },
+    "opts": [
+      { "wiki": "Sunflowers (Van Gogh series)" },
+      { "wiki": "Bal du moulin de la Galette" },
+      { "wiki": "A Sunday Afternoon on the Island of La Grande Jatte" },
+      { "wiki": "The Card Players" }
+    ]
+  },
+  {
+    "id": "arts-monet",
+    "diff": 3,
+    "q": { "en": "Which painting is by Claude Monet?", "de": "Welches Gemälde ist von Claude Monet?", "es": "¿Qué cuadro es de Claude Monet?" },
+    "opts": [
+      { "wiki": "Woman with a Parasol – Madame Monet and Her Son" },
+      { "wiki": "Luncheon of the Boating Party" },
+      { "wiki": "Paris Street; Rainy Day" },
+      { "wiki": "The Floor Scrapers" }
+    ]
+  },
+  {
+    "id": "arts-great-wave",
+    "diff": 2,
+    "q": { "en": "Which one is The Great Wave off Kanagawa?", "de": "Welches Bild ist „Die große Welle vor Kanagawa“?", "es": "¿Cuál es «La gran ola de Kanagawa»?" },
+    "opts": [
+      { "wiki": "The Great Wave off Kanagawa" },
+      { "wiki": "Fine Wind, Clear Morning" },
+      { "wiki": "Sudden Shower over Shin-Ōhashi bridge and Atake" },
+      { "wiki": "Plum Park in Kameido" }
+    ]
+  },
+  {
+    "id": "arts-velazquez",
+    "diff": 3,
+    "q": { "en": "Which painting is by Diego Velázquez?", "de": "Welches Gemälde ist von Diego Velázquez?", "es": "¿Qué cuadro es de Diego Velázquez?" },
+    "opts": [
+      { "wiki": "Las Meninas" },
+      { "wiki": "The Third of May 1808" },
+      { "wiki": "The Burial of the Count of Orgaz" },
+      { "wiki": "The Garden of Earthly Delights" }
+    ]
+  },
+  {
+    "id": "arts-liberty",
+    "diff": 2,
+    "q": { "en": "Which one is Liberty Leading the People?", "de": "Welches Bild ist „Die Freiheit führt das Volk“?", "es": "¿Cuál es «La Libertad guiando al pueblo»?" },
+    "opts": [
+      { "wiki": "Liberty Leading the People" },
+      { "wiki": "The Raft of the Medusa" },
+      { "wiki": "The Death of Marat" },
+      { "wiki": "Oath of the Horatii" }
+    ]
+  },
+  {
+    "id": "arts-friedrich",
+    "diff": 2,
+    "q": { "en": "Which painting is by Caspar David Friedrich?", "de": "Welches Gemälde ist von Caspar David Friedrich?", "es": "¿Qué cuadro es de Caspar David Friedrich?" },
+    "opts": [
+      { "wiki": "Wanderer above the Sea of Fog" },
+      { "wiki": "The Hay Wain" },
+      { "wiki": "The Fighting Temeraire" },
+      { "wiki": "Rain, Steam and Speed – The Great Western Railway" }
+    ]
+  },
+  {
+    "id": "arts-bruegel",
+    "diff": 3,
+    "q": { "en": "Which painting is by Pieter Bruegel the Elder?", "de": "Welches Gemälde ist von Pieter Bruegel dem Älteren?", "es": "¿Qué cuadro es de Pieter Brueghel el Viejo?" },
+    "opts": [
+      { "wiki": "The Hunters in the Snow" },
+      { "wiki": "The Garden of Earthly Delights" },
+      { "wiki": "Ghent Altarpiece" },
+      { "wiki": "Arnolfini Portrait" }
+    ]
+  },
+  {
+    "id": "arts-beethoven",
+    "diff": 2,
+    "q": { "en": "Which one is Ludwig van Beethoven?", "de": "Welches Bild zeigt Ludwig van Beethoven?", "es": "¿Cuál es Ludwig van Beethoven?" },
+    "opts": [
+      { "wiki": "Ludwig van Beethoven" },
+      { "wiki": "Johann Sebastian Bach" },
+      { "wiki": "Joseph Haydn" },
+      { "wiki": "Frédéric Chopin" }
+    ]
+  },
+  {
+    "id": "arts-shakespeare",
+    "diff": 2,
+    "q": { "en": "Which one is William Shakespeare?", "de": "Welches Bild zeigt William Shakespeare?", "es": "¿Cuál es William Shakespeare?" },
+    "opts": [
+      { "wiki": "William Shakespeare" },
+      { "wiki": "Johann Wolfgang von Goethe" },
+      { "wiki": "Miguel de Cervantes" },
+      { "wiki": "Dante Alighieri" }
+    ]
+  },
+  {
+    "id": "arts-eighth-note",
+    "diff": 2,
+    "q": { "en": "Which one is an eighth note (quaver)?", "de": "Welches Zeichen ist eine Achtelnote?", "es": "¿Cuál es una corchea?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"86\" rx=\"12\" ry=\"8.5\" transform=\"rotate(-20 50 86)\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M61 82V20\"/><path d=\"M61 20C64 40 86 44 80 68\" stroke=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"86\" rx=\"12\" ry=\"8.5\" transform=\"rotate(-20 50 86)\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M61 82V20\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"86\" rx=\"12\" ry=\"8.5\" transform=\"rotate(-20 50 86)\" /><path d=\"M61 82V20\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"86\" rx=\"12\" ry=\"8.5\" transform=\"rotate(-20 50 86)\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M61 82V20\"/><path d=\"M61 20C64 38 86 42 80 62M61 36C64 54 86 58 80 80\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-half-note",
+    "diff": 2,
+    "q": { "en": "Which one is a half note (minim)?", "de": "Welches Zeichen ist eine halbe Note?", "es": "¿Cuál es una blanca?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"86\" rx=\"12\" ry=\"8.5\" transform=\"rotate(-20 50 86)\" /><path d=\"M61 82V20\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M42 60a18 12 0 1 0 36 0a18 12 0 1 0 -36 0ZM54.3 64A7 11 -35 1 0 65.7 56A7 11 -35 1 0 54.3 64Z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"86\" rx=\"12\" ry=\"8.5\" transform=\"rotate(-20 50 86)\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M61 82V20\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"86\" rx=\"12\" ry=\"8.5\" transform=\"rotate(-20 50 86)\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M61 82V20\"/><path d=\"M61 20C64 40 86 44 80 68\" stroke=\"var(--accent)\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-fermata",
+    "diff": 2,
+    "q": { "en": "Which musical symbol is a fermata?", "de": "Welches Musikzeichen ist eine Fermate?", "es": "¿Qué signo musical es un calderón (fermata)?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 76A40 40 0 0 1 100 76\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"68\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 48C34 28 64 22 78 38C90 54 76 82 34 104\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"48\" r=\"8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"94\" cy=\"40\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"94\" cy=\"62\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 18V102M70 12V96\" stroke-width=\"3\"/><path d=\"M38 50L82 38M38 76L82 64\" stroke-width=\"7\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 14V86L74 78M74 106V34L46 42\" stroke-width=\"4\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-bass-clef",
+    "diff": 1,
+    "q": { "en": "Which musical symbol is a bass clef?", "de": "Welches Musikzeichen ist ein Bassschlüssel?", "es": "¿Qué signo musical es la clave de fa?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 48C34 28 64 22 78 38C90 54 76 82 34 104\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"48\" r=\"8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"94\" cy=\"40\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"94\" cy=\"62\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 76A40 40 0 0 1 100 76\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"68\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 10V102C62 92 84 78 78 64C72 54 56 58 46 72\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 18V102M70 12V96\" stroke-width=\"3\"/><path d=\"M38 50L82 38M38 76L82 64\" stroke-width=\"7\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-flat",
+    "diff": 2,
+    "q": { "en": "Which musical symbol is a flat?", "de": "Welches Musikzeichen ist ein b (Erniedrigungszeichen)?", "es": "¿Qué signo musical es un bemol?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 10V102C62 92 84 78 78 64C72 54 56 58 46 72\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 18V102M70 12V96\" stroke-width=\"3\"/><path d=\"M38 50L82 38M38 76L82 64\" stroke-width=\"7\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 14V86L74 78M74 106V34L46 42\" stroke-width=\"4\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 38L82 82M82 38L38 82\" stroke-width=\"7\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-lute",
+    "diff": 2,
+    "q": { "en": "Which instrument is a lute?", "de": "Welches Instrument ist eine Laute?", "es": "¿Qué instrumento es un laúd?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 40C40 42 30 70 34 88C38 104 82 104 86 88C90 70 80 42 60 40Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"60\" cy=\"72\" r=\"7\"/><path d=\"M55 41L53 18M65 41L63 18M53 18H63L46 4L40 8Z\"/><path d=\"M52 94H68\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 36C48 36 42 44 44 54C46 60 38 62 38 80C38 98 50 106 60 106C70 106 82 98 82 80C82 62 74 60 76 54C78 44 72 36 60 36Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"60\" cy=\"70\" r=\"7\"/><path d=\"M56 36V12M64 36V12M52 92H68\"/><rect x=\"53\" y=\"2\" width=\"14\" height=\"10\" rx=\"2\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"92\" r=\"20\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M55 74V8H65V74\"/><circle cx=\"76\" cy=\"30\" r=\"9\"/><path d=\"M55 20H65M55 30H65M55 40H65M55 50H65M55 60H65\" stroke-width=\"1.5\"/><path d=\"M65 30H67\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"82\" r=\"28\"/><circle cx=\"60\" cy=\"82\" r=\"23\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M56 54V6M64 54V6M56 6H64M56 30L50 28\"/><path d=\"M52 96H68\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-sitar",
+    "diff": 2,
+    "q": { "en": "Which instrument is a sitar?", "de": "Welches Instrument ist eine Sitar?", "es": "¿Qué instrumento es un sitar?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"92\" r=\"20\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M55 74V8H65V74\"/><circle cx=\"76\" cy=\"30\" r=\"9\"/><path d=\"M55 20H65M55 30H65M55 40H65M55 50H65M55 60H65\" stroke-width=\"1.5\"/><path d=\"M65 30H67\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"82\" r=\"28\"/><circle cx=\"60\" cy=\"82\" r=\"23\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M56 54V6M64 54V6M56 6H64M56 30L50 28\"/><path d=\"M52 96H68\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 40C40 42 30 70 34 88C38 104 82 104 86 88C90 70 80 42 60 40Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"60\" cy=\"72\" r=\"7\"/><path d=\"M55 41L53 18M65 41L63 18M53 18H63L46 4L40 8Z\"/><path d=\"M52 94H68\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 36C48 36 42 44 44 54C46 60 38 62 38 80C38 98 50 106 60 106C70 106 82 98 82 80C82 62 74 60 76 54C78 44 72 36 60 36Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><circle cx=\"60\" cy=\"70\" r=\"7\"/><path d=\"M56 36V12M64 36V12M52 92H68\"/><rect x=\"53\" y=\"2\" width=\"14\" height=\"10\" rx=\"2\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-harp",
+    "diff": 1,
+    "q": { "en": "Which instrument is a harp?", "de": "Welches Instrument ist eine Harfe?", "es": "¿Qué instrumento es un arpa?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 15V104M48 16.4V95.7M56 18.4V85.4M64 20.8V75.1M72 23.8V64.9M80 27.4V54.6M88 31.4V44.3\" stroke-width=\"1.5\"/><path d=\"M30 106V14C60 8 72 40 96 34L40 106M22 106H50\" stroke-width=\"4\"/><path d=\"M96 34L40 106\" stroke=\"var(--accent)\" stroke-width=\"5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 100C18 70 30 40 42 14M82 100C102 70 90 40 78 14\" stroke-width=\"5\"/><path d=\"M34 26H86\" stroke=\"var(--accent)\"/><path d=\"M38 100H82Q82 110 60 110Q38 110 38 100Z\" fill=\"var(--accent)\"/><path d=\"M48 26V100M56 26V100M64 26V100M72 26V100\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24 104V20H58C66 20 70 36 82 52C94 68 96 80 96 104Z\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M24 92H96\"/><path d=\"M30 92V104M36 92V104M42 92V104M48 92V104M54 92V104M60 92V104M66 92V104M72 92V104M78 92V104M84 92V104M90 92V104\" stroke-width=\"1\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"52\" rx=\"38\" ry=\"12\" fill=\"var(--accent)\" fill-opacity=\".35\"/><path d=\"M22 52V88A38 12 0 0 0 98 88V52M30 60L46 98M54 64L70 100M78 62L90 94\"/><path d=\"M40 40L20 10M80 40L104 14\" stroke-width=\"4\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-ionic",
+    "diff": 2,
+    "q": { "en": "Which column has an Ionic capital?", "de": "Welche Säule hat ein ionisches Kapitell?", "es": "¿Qué columna tiene un capitel jónico?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 52V102M74 52V102\"/><path d=\"M55 54V102M65 54V102\" stroke-width=\"1.5\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M44 52Q50 46 60 46Q70 46 76 52\"/><rect x=\"34\" y=\"36\" width=\"52\" height=\"6\" fill=\"var(--accent)\"/><path d=\"M38 42C26 42 24 56 34 58C42 60 44 50 37 49M82 42C94 42 96 56 86 58C78 60 76 50 83 49\" stroke-width=\"3\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 52V102M74 52V102\"/><path d=\"M55 54V102M65 54V102\" stroke-width=\"1.5\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M44 52Q42 46 36 44H84Q78 46 76 52Z\"/><rect x=\"34\" y=\"34\" width=\"52\" height=\"10\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 52V102M74 52V102\"/><path d=\"M55 54V102M65 54V102\" stroke-width=\"1.5\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M46 52L40 24H80L74 52\"/><path d=\"M44 52Q48 42 52 52Q56 42 60 52Q64 42 68 52Q72 42 76 52M42 38Q47 28 52 38Q56 28 60 38Q64 28 68 38Q73 28 78 38\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><path d=\"M40 24Q32 24 34 32M80 24Q88 24 86 32\"/><rect x=\"34\" y=\"16\" width=\"52\" height=\"8\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 54V102M74 54V102\"/><path d=\"M46 60L74 50M46 74L74 62M46 88L74 76M46 102L74 90\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M44 54Q42 48 36 46H84Q78 48 76 54Z\"/><rect x=\"34\" y=\"36\" width=\"52\" height=\"10\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-corinthian",
+    "diff": 3,
+    "q": { "en": "Which column has a Corinthian capital?", "de": "Welche Säule hat ein korinthisches Kapitell?", "es": "¿Qué columna tiene un capitel corintio?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 52V102M74 52V102\"/><path d=\"M55 54V102M65 54V102\" stroke-width=\"1.5\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M46 52L40 24H80L74 52\"/><path d=\"M44 52Q48 42 52 52Q56 42 60 52Q64 42 68 52Q72 42 76 52M42 38Q47 28 52 38Q56 28 60 38Q64 28 68 38Q73 28 78 38\" stroke=\"var(--accent)\" stroke-width=\"2.5\"/><path d=\"M40 24Q32 24 34 32M80 24Q88 24 86 32\"/><rect x=\"34\" y=\"16\" width=\"52\" height=\"8\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 52V102M74 52V102\"/><path d=\"M55 54V102M65 54V102\" stroke-width=\"1.5\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M44 52Q50 46 60 46Q70 46 76 52\"/><rect x=\"34\" y=\"36\" width=\"52\" height=\"6\" fill=\"var(--accent)\"/><path d=\"M38 42C26 42 24 56 34 58C42 60 44 50 37 49M82 42C94 42 96 56 86 58C78 60 76 50 83 49\" stroke-width=\"3\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 52V102M74 52V102\"/><path d=\"M55 54V102M65 54V102\" stroke-width=\"1.5\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M44 52Q42 46 36 44H84Q78 46 76 52Z\"/><rect x=\"34\" y=\"34\" width=\"52\" height=\"10\" fill=\"var(--accent)\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 54V102M74 54V102\"/><path d=\"M46 60L74 50M46 74L74 62M46 88L74 76M46 102L74 90\" stroke=\"var(--accent)\" stroke-width=\"4\"/><path d=\"M40 102H80V110H40Z\"/><path d=\"M44 54Q42 48 36 46H84Q78 48 76 54Z\"/><rect x=\"34\" y=\"36\" width=\"52\" height=\"10\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-gothic-arch",
+    "diff": 2,
+    "q": { "en": "Which one is a Gothic pointed arch?", "de": "Welches Bild zeigt einen gotischen Spitzbogen?", "es": "¿Cuál es un arco apuntado gótico?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 112V60A60 60 0 0 1 60 8A60 60 0 0 1 90 60V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 112V56A30 30 0 0 1 90 56V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 112V74A30 30 0 1 1 82 74V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 112V62C30 30 58 40 60 8C62 40 90 30 90 62V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  },
+  {
+    "id": "arts-horseshoe-arch",
+    "diff": 3,
+    "q": { "en": "Which one is a horseshoe arch, typical of Moorish architecture?", "de": "Welches Bild zeigt einen Hufeisenbogen, typisch für maurische Architektur?", "es": "¿Cuál es un arco de herradura, típico de la arquitectura morisca?" },
+    "opts": [
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38 112V74A30 30 0 1 1 82 74V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 112V56A30 30 0 0 1 90 56V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 112V60A60 60 0 0 1 60 8A60 60 0 0 1 90 60V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" },
+      { "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 112V62C30 30 58 40 60 8C62 40 90 30 90 62V112\" fill=\"var(--accent)\" fill-opacity=\".3\"/><path d=\"M14 112H106\" stroke-width=\"1.5\"/></svg>" }
+    ]
+  }
+]

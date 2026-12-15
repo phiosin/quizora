@@ -20,6 +20,10 @@ export interface ChoiceQuestion {
   odd?: string;
   /** Explanation shown after answering. */
   why?: string;
+  /** Image quiz bank id (pictures are added when the round is shown). */
+  pic?: string;
+  /** The four pictures, in option order (not stored). */
+  pics?: import('./images').ImgOpt[];
 }
 
 /** One Cascade step: name n answers from a set. */
