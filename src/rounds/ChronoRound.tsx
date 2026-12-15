@@ -117,42 +117,63 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
     return items.length;
   };
 
+  // While a card is dragged, follow the finger on the whole window, so the drag
+  // always ends, even if the finger leaves the card or the card goes away.
+  const dragging = !!drag && !!card && !busy && !result;
+  const startRef = useRef<{ x: number; y: number } | null>(null);
+  const placeRef = useRef(place);
+  placeRef.current = place;
   useEffect(() => {
-    if (!drag) return;
+    if (!dragging) {
+      // Timer ran out or the card changed mid-drag: drop the drag quietly
+      if (drag) setDrag(null);
+      setHover(null);
+      scrollVel.current = 0;
+      return;
+    }
     let raf = 0;
     const tick = () => {
       if (scrollVel.current && listRef.current) listRef.current.scrollTop += scrollVel.current;
       raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [!!drag]); // eslint-disable-line react-hooks/exhaustive-deps
+    const move = (e: PointerEvent) => {
+      setDrag({ x: e.clientX, y: e.clientY });
+      setHover(gapAt(e.clientX, e.clientY));
+      const box = listRef.current?.getBoundingClientRect();
+      if (box) {
+        const edge = 56;
+        scrollVel.current =
+          e.clientY < box.top + edge ? -Math.ceil((box.top + edge - e.clientY) / 6) : e.clientY > box.bottom - edge ? Math.ceil((e.clientY - box.bottom + edge) / 6) : 0;
+      }
+    };
+    const end = (e: PointerEvent, drop: boolean) => {
+      const g = drop ? gapAt(e.clientX, e.clientY) : null;
+      setDrag(null);
+      setHover(null);
+      scrollVel.current = 0;
+      startRef.current = null;
+      if (g !== null) placeRef.current(g);
+    };
+    const up = (e: PointerEvent) => end(e, true);
+    const cancel = (e: PointerEvent) => end(e, false);
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', cancel);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', cancel);
+    };
+  }, [dragging]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const onDown = (e: React.PointerEvent) => {
-    if (busy || result) return;
-    (e.target as Element).setPointerCapture?.(e.pointerId);
+    if (busy || result || !e.isPrimary) return;
+    e.preventDefault();
+    startRef.current = { x: e.clientX, y: e.clientY };
     setDrag({ x: e.clientX, y: e.clientY });
     setChosen(null);
-  };
-  const onMove = (e: React.PointerEvent) => {
-    if (!drag) return;
-    setDrag({ x: e.clientX, y: e.clientY });
-    setHover(gapAt(e.clientX, e.clientY));
-    const box = listRef.current?.getBoundingClientRect();
-    if (box) {
-      const edge = 56;
-      scrollVel.current =
-        e.clientY < box.top + edge ? -Math.ceil((box.top + edge - e.clientY) / 6) : e.clientY > box.bottom - edge ? Math.ceil((e.clientY - box.bottom + edge) / 6) : 0;
-    }
-  };
-  const onUp = (e: React.PointerEvent) => {
-    if (!drag) return;
-    const moved = Math.hypot(e.clientX - drag.x, e.clientY - drag.y);
-    const g = gapAt(e.clientX, e.clientY);
-    setDrag(null);
-    setHover(null);
-    scrollVel.current = 0;
-    if (g !== null && moved >= 0) place(g);
   };
 
   if (result) {
@@ -175,7 +196,7 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
     );
   }
 
-  const activeGap = drag ? hover : chosen;
+  const activeGap = dragging ? hover : chosen;
 
   return (
     <div className="round chrono">
@@ -193,11 +214,8 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
           {card && !busy ? (
             <>
               <div
-                className={`ev-card ${drag ? 'lifted' : ''}`}
+                className={`ev-card ${dragging ? 'lifted' : ''}`}
                 onPointerDown={onDown}
-                onPointerMove={onMove}
-                onPointerUp={onUp}
-                onPointerCancel={onUp}
               >
                 <EvImage ev={card} />
                 <div className="ev-text">
@@ -230,7 +248,7 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
         <div className="tl" ref={listRef}>
           <div className="tl-end">{t('older ▲')}</div>
           {line.map((p, i) => (
-            <Gapped key={p.ev.id} gap={i} active={activeGap} canTap={!busy && !drag} onTap={setChosen}>
+            <Gapped key={p.ev.id} gap={i} active={activeGap} canTap={!busy && !dragging} onTap={setChosen}>
               <TimelineItem
                 p={p}
                 flash={flash?.id === p.ev.id ? flash.ok : undefined}
@@ -239,12 +257,12 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
               />
             </Gapped>
           ))}
-          <GapSlot gap={line.length} active={activeGap} canTap={!busy && !drag} onTap={setChosen} />
+          <GapSlot gap={line.length} active={activeGap} canTap={!busy && !dragging} onTap={setChosen} />
           <div className="tl-end">{t('▼ newer')}</div>
         </div>
       </div>
 
-      {drag && card && (
+      {dragging && drag && (
         <div className="ev-ghost" style={{ left: drag.x, top: drag.y }}>
           <strong>{card.title}</strong>
         </div>
