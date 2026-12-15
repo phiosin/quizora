@@ -1,3 +1,4 @@
+import { Icon } from './Icon';
 import { useEffect, useState } from 'react';
 import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
@@ -63,7 +64,7 @@ export default function BoatRace({ title, me, them, note, onClose }: Props) {
       <div className="river">
         <div className="waves" />
         <div className="finish">
-          <span>🏁</span>
+          <Icon name="flag" size={26} />
         </div>
         {[me, them].map((r, i) => {
           const lead = done && r.after > (i === 0 ? them.after : me.after);
@@ -78,7 +79,7 @@ export default function BoatRace({ title, me, them, note, onClose }: Props) {
             >
               <div className={`boat ${go && !done ? 'moving' : ''}`}>
                 <Boat color={r.color} />
-                {lead && <span className="crown">👑</span>}
+                {lead && <span className="crown"><Icon name="crown" size={22} /></span>}
               </div>
               <div className="boat-tag" style={{ borderColor: r.color }}>
                 <strong>{r.name}</strong>

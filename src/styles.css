@@ -3083,7 +3083,7 @@ input:focus {
 .backdrop {
   position: fixed;
   inset: 0;
-  z-index: 0;
+  z-index: -1;
   overflow: hidden;
   pointer-events: none;
   background: var(--bg);
@@ -3100,7 +3100,7 @@ input:focus {
   position: absolute;
   inset: -480px;
   background-size: 480px 480px;
-  opacity: 0.11;
+  opacity: 0.15;
   animation: ink-drift 140s linear infinite;
   will-change: transform;
 }
@@ -3231,4 +3231,73 @@ h2 {
 .run-over {
   font-weight: 700;
   line-height: 1.5;
+}
+
+/* ================= Drawn icons ================= */
+.icon {
+  display: inline-block;
+  vertical-align: -0.2em;
+  flex-shrink: 0;
+  color: var(--gold);
+}
+.icon .ac,
+.boss-face .ac {
+  color: var(--pink);
+  stroke: var(--pink);
+}
+.btn.primary .icon,
+.menu-btn .icon {
+  color: currentColor;
+}
+.menu-emoji .icon,
+.intro-emoji .icon,
+.segue-emoji .icon,
+.unlock-emoji .icon,
+.sound-ask-emoji .icon,
+.theme-emoji .icon,
+.cat-emoji .icon,
+.level-icon .icon,
+.gameover-emoji .icon {
+  color: var(--gold);
+  filter: drop-shadow(0 0 8px rgba(232, 183, 90, 0.25));
+}
+.boss-face {
+  display: block;
+  color: var(--gold);
+  filter: drop-shadow(0 0 14px rgba(232, 183, 90, 0.25));
+}
+.boss-avatar.boss-face,
+.boss-avatar.big.boss-face {
+  margin: 0 auto 6px;
+  background: none;
+  border: none;
+  box-shadow: none;
+  width: auto;
+  height: auto;
+  font-size: 0;
+}
+.boss-avatar.beaten {
+  color: var(--teal);
+}
+.jb-emoji.boss-face {
+  margin: 0 auto;
+}
+.medal-0 { color: #ffd23f; }
+.medal-1 { color: #c9d1e8; }
+.medal-2 { color: #d08a4a; }
+.logo .logo-q { color: var(--gold); vertical-align: -0.25em; }
+.timer .icon { color: currentColor; vertical-align: -0.25em; }
+.mute .icon { color: var(--gold); }
+
+.menu-btn .menu-emoji .icon {
+  color: currentColor;
+  filter: none;
+}
+.boss-taunt,
+.boss-text em {
+  font-family: var(--hand);
+  font-style: normal;
+  font-size: 1.45em;
+  color: var(--gold);
+  line-height: 1.15;
 }

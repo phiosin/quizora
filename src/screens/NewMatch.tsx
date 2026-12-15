@@ -1,6 +1,7 @@
+import { CatIcon, Icon } from '../components/Icon';
 import { useState } from 'react';
 import { backend } from '../lib/backend';
-import { catById, FORMATS, LEVEL_ICONS, LEVEL_NAMES, LEVELS, randomPresets, roundsFor } from '../lib/categories';
+import { catById, FORMATS, LEVEL_NAMES, LEVELS, randomPresets, roundsFor } from '../lib/categories';
 import { newCode } from '../lib/codes';
 import { getProfile, rememberGame } from '../lib/profile';
 import { go } from '../lib/router';
@@ -12,7 +13,7 @@ import { Logo } from './Home';
 import { t, tn } from '../lib/i18n';
 
 export const DIFFICULTY_OPTIONS: { label: string; value: DifficultySetting }[] = [
-  ...LEVELS.map((l) => ({ label: `${LEVEL_ICONS[l]} ${LEVEL_NAMES[l]}`, value: { kind: 'fixed', level: l } as DifficultySetting })),
+  ...LEVELS.map((l) => ({ label: LEVEL_NAMES[l], value: { kind: 'fixed', level: l } as DifficultySetting })),
   ...([1, 3, 4] as Level[]).map((start) => ({
     label: t('Rising ↗ {a}→{b}', { a: LEVEL_NAMES[start], b: LEVEL_NAMES[(start + 2) as Level] }),
     value: { kind: 'rising', start } as DifficultySetting,
@@ -23,7 +24,7 @@ export function CategoryChip({ id, vetoed, onClick, note, locked }: { id: string
   const c = catById(id);
   return (
     <button type="button" className={`cat-chip k-${c.kind} ${vetoed ? 'vetoed' : ''} ${locked ? 'locked' : ''}`} onClick={onClick} disabled={!onClick}>
-      <span className="cat-emoji">{c.emoji}</span>
+      <span className="cat-emoji"><CatIcon c={c} /></span>
       <span className="cat-name">{c.name}</span>
       {vetoed && <span className="veto-mark">✕</span>}
       {note && <span className="cat-note">{note}</span>}
@@ -92,12 +93,12 @@ export default function NewMatch() {
 
       <div className="mode-pick">
         <button className={`mode-tile ${mode === 'arcade' ? 'on' : ''}`} onClick={() => setMode('arcade')}>
-          <span className="menu-emoji">🕹️</span>
+          <span className="menu-emoji"><Icon name="gaming" size={34} /></span>
           <strong>{t('Arcade')}</strong>
           <small>{t('A random mix of {n} games. Just pick a level.', { n: ARCADE_ROUNDS })}</small>
         </button>
         <button className={`mode-tile ${mode === 'custom' ? 'on' : ''}`} onClick={() => setMode('custom')}>
-          <span className="menu-emoji">🎛️</span>
+          <span className="menu-emoji"><Icon name="settings" size={34} /></span>
           <strong>{t('Custom')}</strong>
           <small>{t('You and your opponent pick the categories.')}</small>
         </button>

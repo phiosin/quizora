@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import MapView, { type ItemState } from '../components/MapView';
 import { distances, loadGraph, loadMap } from '../lib/generate';
@@ -271,7 +272,7 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
   return (
     <div className="round path">
       <div className="round-bar">
-        <span className={`timer ${timeLeft < 15 ? 'low' : ''}`}>⏱ {fmtTime(timeLeft)}</span>
+        <span className={`timer ${timeLeft < 15 ? 'low' : ''}`}><Icon name="clock" size={16} /> {fmtTime(timeLeft)}</span>
         <span className="pill">{t('Route {n}/{total}', { n: pi + 1, total: left })}</span>
         <span className="pill">{t('{n} pts', { n: done.reduce((s, o) => s + o.score, 0) + (over?.score ?? 0) })}</span>
         {!over && info && (
@@ -282,7 +283,7 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
       </div>
 
       <div className="path-body">
-        {pz.region && <div className="path-region">📍 {t(pz.region)}</div>}
+        {pz.region && <div className="path-region"><Icon name="map" size={16} /> {t(pz.region)}</div>}
         <div className="path-map">
           {map && (
             <MapView

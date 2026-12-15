@@ -1,3 +1,5 @@
+import type { IconName } from '../assets/icons';
+import { Icon } from './Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { APP_URL, arcadeBoard, headlineOf, inviteText, ratingOf, type BoardEntry } from '../lib/finish';
 import { t } from '../lib/i18n';
@@ -5,7 +7,7 @@ import { sfx } from '../lib/sound';
 import type { Level, RoundResult } from '../lib/types';
 
 export interface FinishRow {
-  emoji: string;
+  icon: IconName;
   name: string;
   sub?: string;
   result: RoundResult | null | undefined;
@@ -14,7 +16,7 @@ export interface FinishRow {
 }
 
 interface Props {
-  /** e.g. "Arcade · 🥇 Gold" */
+  /** e.g. "Arcade · Gold" */
   title: string;
   rows: FinishRow[];
   total: number;
@@ -123,7 +125,7 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
         ))}
       </div>
       <div className="gameover-inner">
-        <div className="gameover-flag">🏁</div>
+        <div className="gameover-flag"><Icon name="flag" size={56} /></div>
         <h1 className="gameover-title">{t('Game over!')}</h1>
         <div className="muted small">{title}</div>
 
@@ -132,14 +134,14 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
             const rating = ratingOf(r.result, i);
             return (
               <div key={i} className={`gameover-row ${i < shown ? 'in' : ''}`} style={{ '--d': `${i * 0.05}s` } as React.CSSProperties}>
-                <span className="gameover-emoji">{r.emoji}</span>
+                <span className="gameover-emoji"><Icon name={r.icon} size={30} /></span>
                 <div className="gameover-name">
                   <strong>{r.name}</strong>
                   {r.sub && <small>{r.sub}</small>}
                   {i < shown && (
                     <span className="gameover-tags">
                       <span className={`gameover-rating r${rating.tier}`}>{rating.text}</span>
-                      {!!r.stars && <span className="gameover-stars">+{r.stars} ⭐</span>}
+                      {!!r.stars && <span className="gameover-stars">+{r.stars} <Icon name="star" size={16} /></span>}
                     </span>
                   )}
                 </div>
@@ -227,7 +229,7 @@ function HighScores({ title, board, onClose }: { title: string; board: { list: B
   useEffect(() => {
     ref.current?.querySelector('.hs-row.current')?.scrollIntoView({ block: 'center' });
   }, []);
-  const medal = (i: number) => ['🥇', '🥈', '🥉'][i] ?? String(i + 1);
+  const medal = (i: number) => (i < 3 ? <Icon name="medal" size={20} className={`medal-${i}`} /> : String(i + 1));
   const row = (e: BoardEntry, i: number) => (
     <div key={i} className={`hs-row ${e.current ? 'current' : ''} ${e.mine ? 'mine' : ''}`}>
       <span className="hs-place">{medal(i)}</span>

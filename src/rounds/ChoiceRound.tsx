@@ -1,3 +1,4 @@
+import { CatIcon, Icon } from '../components/Icon';
 import { sfx } from '../lib/sound';
 import { t } from '../lib/i18n';
 import { useEffect, useRef, useState } from 'react';
@@ -30,7 +31,7 @@ function SegueCard({ s, count, onSkip }: { s: Segue; count: number; onSkip: () =
         <div className="segue-face front" style={{ '--tc': prev?.color } as React.CSSProperties}>
           {prev && s.prev && (
             <>
-              <div className="segue-emoji">{prev.emoji}</div>
+              <div className="segue-emoji"><CatIcon c={prev} size={56} /></div>
               <div className="segue-name">{prev.name}</div>
               <div className="segue-score">
                 {t('{ok} of {n} right', { ok: s.prev.ok, n: s.prev.n })}
@@ -47,7 +48,7 @@ function SegueCard({ s, count, onSkip }: { s: Segue; count: number; onSkip: () =
         </div>
         <div className="segue-face back" style={{ '--tc': next?.color } as React.CSSProperties}>
           <div className="segue-up">{t('Up next')}</div>
-          <div className="segue-emoji">{next?.emoji}</div>
+          <div className="segue-emoji">{next && <CatIcon c={next} size={56} />}</div>
           <div className="segue-name">{next?.name}</div>
           <div className="segue-score">{t(count === 1 ? '{n} question' : '{n} questions', { n: count })}</div>
         </div>
@@ -181,11 +182,11 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       <div className="round-bar">
         {theme && (
           <span key={q.th} className="pill theme-pill" style={{ '--tc': theme.color } as React.CSSProperties}>
-            {theme.emoji} {theme.name}
+            <CatIcon c={theme} size={18} /> {theme.name}
           </span>
         )}
         {mode === 'blitz' ? (
-          <span className={`timer ${blitzLeft < 10 ? 'low' : ''}`}>⚡ {Math.ceil(blitzLeft)}s</span>
+          <span className={`timer ${blitzLeft < 10 ? 'low' : ''}`}><Icon name="blitz" size={16} /> {Math.ceil(blitzLeft)}s</span>
         ) : mode === 'sudden' ? (
           <span className="pill">{t('💀 Streak {n}', { n: answers.filter(Boolean).length })}</span>
         ) : (
@@ -219,7 +220,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       {picked === -1 && <div className="feedback bad center">{t("⏰ Time's up!")}</div>}
       {picked !== null && q.why && (
         <>
-          <div className={`why ${picked === q.answer ? 'ok' : 'bad'}`}>💡 {q.why}</div>
+          <div className={`why ${picked === q.answer ? 'ok' : 'bad'}`}><Icon name="hint" size={18} /> {q.why}</div>
           {proceed && (
             <button className="btn primary wide" onClick={proceed}>
               {i + 1 >= qs.length ? t('See results') : t('Next →')}

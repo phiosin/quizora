@@ -1,3 +1,4 @@
+import { CatIcon, catIcon, Icon } from '../components/Icon';
 import { useEffect, useRef, useState } from 'react';
 import { backend } from '../lib/backend';
 import { PICKABLE, CATEGORY_GROUPS, catById, describeDifficulty, LEVEL_NAMES, levelForRound, roundsFor } from '../lib/categories';
@@ -184,7 +185,7 @@ function Lobby({ g }: { g: GameRow }) {
   return (
     <Shell>
       <div className="card center">
-        <div className="intro-emoji">📣</div>
+        <div className="intro-emoji"><Icon name="users" size={72} /></div>
         <h3>{t('Your game is open')}</h3>
         <p className="muted small">
           {t("It shows up under Open games on everyone's menu. The first person to join plays you.")}
@@ -267,7 +268,7 @@ function JoinView({ g, onJoined }: { g: GameRow; onJoined: () => Promise<void> }
   return (
     <Shell>
       <div className="card center">
-        <div className="intro-emoji">{isArcade(g) ? '🕹️' : '⚔️'}</div>
+        <div className="intro-emoji"><Icon name={isArcade(g) ? 'gaming' : 'sword'} size={72} /></div>
         <h2>{t('{name} challenges you!', { name: g.host_name })}</h2>
         <p className="muted">
           {isArcade(g) ? `${t('Arcade')} · ` : ''}
@@ -603,7 +604,7 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
       {myTurn && pending && (
         <div className="confirm-backdrop" onClick={() => setPending(null)}>
           <div className="confirm" onClick={(e) => e.stopPropagation()}>
-            <div className="intro-emoji">{catById(pending).emoji}</div>
+            <div className="intro-emoji"><CatIcon c={catById(pending)} size={72} /></div>
             <h3>{t('Add {name}?', { name: catById(pending).name })}</h3>
             <span className={`veto-timer ${shown <= 3 ? 'low' : ''}`}>{shown}s</span>
             <div className="row-gap">
@@ -691,7 +692,7 @@ function Scoreboard({ g }: { g: GameRow }) {
           title={`${isArcade(g) ? t('Arcade') : t('Duel')} · ${t('vs {name}', { name: rightName ?? '' })}`}
           rows={rounds.map((r, i) => {
             const c = catById(r.category);
-            return { emoji: c.emoji, name: c.name, sub: `${t('Round {n}', { n: i + 1 })} · ${TYPE_LABEL[r.type] ?? ''}`, result: mine[i] };
+            return { icon: catIcon(c), name: c.name, sub: `${t('Round {n}', { n: i + 1 })} · ${TYPE_LABEL[r.type] ?? ''}`, result: mine[i] };
           })}
           total={myTotal}
           opponent={{ name: rightName ?? t('Opponent'), total: visibleTheirs, finished: st.finished }}
@@ -729,7 +730,7 @@ function Scoreboard({ g }: { g: GameRow }) {
           return (
             <div key={i} className={`round-row ${i === nextRound ? 'next' : ''}`}>
               <div className="round-cat">
-                <span className="cat-emoji">{c.emoji}</span>
+                <span className="cat-emoji"><CatIcon c={c} /></span>
                 <div>
                   <strong>{c.name}</strong>
                   <small>
@@ -877,7 +878,7 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
       </div>
       {both ? (
         <div className="card center">
-          <div className="intro-emoji">🎲</div>
+          <div className="intro-emoji"><Icon name="mixed" size={72} /></div>
           <h3>{t('Building your arcade game…')}</h3>
           <p className="muted small">
             {t('Your veto: {veto}.', { veto: label(mine) })}{' '}

@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
@@ -293,6 +294,6 @@ function TimelineItem({ p, flash, open, onToggle }: { p: Placed; flash?: boolean
 
 export function EvImage({ ev }: { ev: ChronoEvent }) {
   const [broken, setBroken] = useState(false);
-  if (!ev.img || broken) return <div className="ev-img ev-img-none">📜</div>;
+  if (!ev.img || broken) return <div className="ev-img ev-img-none"><Icon name="history" size={40} /></div>;
   return <img className="ev-img" src={ev.img} alt="" draggable={false} onError={() => setBroken(true)} />;
 }

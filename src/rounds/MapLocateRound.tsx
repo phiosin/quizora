@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { useMemo, useRef, useState } from 'react';
 import { shownItems } from '../lib/generate';
 import { nameOf, t, tn } from '../lib/i18n';
@@ -107,7 +108,7 @@ export default function MapLocateRound({ spec, map, onEnd, onContinue }: Props) 
   return (
     <div className="round">
       <div className="round-bar">
-        <span className={`timer ${left < 10 && !result ? 'low' : ''}`}>⏱ {fmtTime(left)}</span>
+        <span className={`timer ${left < 10 && !result ? 'low' : ''}`}><Icon name="clock" size={16} /> {fmtTime(left)}</span>
         <span className="pill">
           {Math.min(idx + 1, targets.length)}/{targets.length}
         </span>

@@ -1,4 +1,5 @@
-import { LEVEL_ICONS, LEVEL_NAMES, LEVELS } from '../lib/categories';
+import { BossFace, BOSS_FACE, Icon, levelIcon } from './Icon';
+import { LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { t } from '../lib/i18n';
 import { allBeaten, bossReady, chapterOf, currentLevel, STAR_GOAL, type JourneyState } from '../lib/journey';
 import { go } from '../lib/router';
@@ -27,7 +28,7 @@ export default function JourneyPath({ j }: { j: JourneyState }) {
             <div key={l} className={`jp-step ${state}`}>
               {i > 0 && <span className="jp-line" />}
               <span className="jp-dot" title={LEVEL_NAMES[l]}>
-                {state === 'locked' ? '🔒' : LEVEL_ICONS[l]}
+                <Icon name={state === 'locked' ? 'lock' : levelIcon(l)} size={24} />
               </span>
               {state === 'beaten' && <span className="jp-check">✓</span>}
             </div>
@@ -40,7 +41,7 @@ export default function JourneyPath({ j }: { j: JourneyState }) {
         <div className="journey-now">
           <div className="journey-stars">
             <div className="muted small">
-              {LEVEL_ICONS[cur]} {LEVEL_NAMES[cur]} ·{' '}
+              {LEVEL_NAMES[cur]} ·{' '}
               {ready ? t('The boss is waiting!') : t('⭐ {n}/{goal} to summon the boss', { n: stars, goal: STAR_GOAL })}
             </div>
             <div className="star-bar">
@@ -48,7 +49,7 @@ export default function JourneyPath({ j }: { j: JourneyState }) {
             </div>
           </div>
           <button className={`journey-boss ${ready ? 'ready' : ''}`} disabled={!ready} onClick={() => go('/boss')} title={boss.name}>
-            <span className="jb-emoji">{boss.emoji}</span>
+            <BossFace name={BOSS_FACE[cur]} size={46} className="jb-emoji" />
             <span className="jb-label">{ready ? t('⚔️ Challenge') : boss.name}</span>
           </button>
         </div>
@@ -62,7 +63,7 @@ export function BossCard({ level, onChallenge }: { level: Parameters<typeof chap
   const boss = chapterOf(level).boss;
   return (
     <div className="boss-card">
-      <div className="boss-avatar">{boss.emoji}</div>
+      <BossFace name={BOSS_FACE[level]} size={64} className="boss-avatar" />
       <div className="boss-text">
         <small>{t('A boss appears!')}</small>
         <strong>{boss.name}</strong>

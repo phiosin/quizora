@@ -50,7 +50,21 @@ const DICTS: Record<Lang, Record<string, string>> = {
  * Translates an English UI text. `{name}` placeholders are filled from vars.
  * Missing translations fall back to English.
  */
+/** Emoji (incl. flags, variation selectors and joiners) with the spaces around them. */
+const EMOJI = /\s*(?:[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}][\u{FE0F}\u{200D}\u{1F3FB}-\u{1F3FF}\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]*)+\s*/gu;
+/** Removes emoji from UI text: the app draws its own icons instead. */
+export function noEmoji(s: string): string {
+  if (!EMOJI.test(s)) return s;
+  EMOJI.lastIndex = 0;
+  return s.replace(EMOJI, (m, off: number, all: string) => (off === 0 || off + m.length === all.length ? '' : /\s/.test(m) ? ' ' : ''));
+}
+
+/** Translated UI text, without emoji. */
 export function t(en: string, vars?: Record<string, string | number>): string {
+  return noEmoji(tRaw(en, vars));
+}
+/** Translated text that keeps its emoji (share messages for WhatsApp and co.). */
+export function tRaw(en: string, vars?: Record<string, string | number>): string {
   let s = DICTS[current][en] ?? en;
   if (vars) for (const k in vars) s = s.split(`{${k}}`).join(String(vars[k]));
   return s;

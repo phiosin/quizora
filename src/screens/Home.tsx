@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { buildTag } from '../lib/update';
 import { isMuted, setMuted } from '../lib/sound';
 import { useEffect, useRef, useState } from 'react';
@@ -127,14 +128,14 @@ export default function Home() {
       </div>
       <div className="menu">
         <button className="menu-btn teal" onClick={() => go('/solo')}>
-          <span className="menu-emoji">🎮</span>
+          <span className="menu-emoji"><Icon name="user" size={34} /></span>
           <span>
             <strong>{t('Solo')}</strong>
             <small>{t('Arcade or practice on your own')}</small>
           </span>
         </button>
         <button className="menu-btn pink" onClick={() => go('/new')}>
-          <span className="menu-emoji">🌐</span>
+          <span className="menu-emoji"><Icon name="users" size={34} /></span>
           <span>
             <strong>{t('Online')}</strong>
             <small>{t('Open a game: Arcade or Custom')}</small>
@@ -244,7 +245,7 @@ function Leaderboard({ myId }: { myId: string }) {
 
   if (!rows || rows.length === 0) return null;
   const me = rows.find((r) => r.id === myId);
-  const medal = (i: number, r: Stats) => (r.wins > 0 && i < 3 ? ['🥇', '🥈', '🥉'][i] : String(i + 1));
+  const medal = (i: number, r: Stats) => (r.wins > 0 && i < 3 ? <Icon name="medal" size={20} className={`medal-${i}`} /> : String(i + 1));
   return (
     <>
       {me && (
@@ -353,7 +354,7 @@ function OpenGames({ myId }: { myId: string }) {
               <div>
                 <strong>{mine ? t('Your game') : g.host_name}</strong>
                 <small>
-                  {g.settings.mode === 'arcade' ? '🕹️ Arcade · ' : `🎛️ ${t('Custom')} · `}
+                  {g.settings.mode === 'arcade' ? 'Arcade · ' : `${t('Custom')} · `}
                   {describeDifficulty(g.settings.difficulty)} · {t('{n} rounds', { n: roundsFor(g.settings.presets ?? 1, g.settings.picks ?? 1) })}
                 </small>
               </div>
@@ -378,7 +379,7 @@ export function Logo() {
   return (
     <div className="logo-row">
       <div className="logo" onClick={() => go('/')}>
-        <span className="logo-q">🧭</span> Quiz<span>ora</span>
+        <Icon name="path" size={30} className="logo-q" /> Quiz<span>ora</span>
       </div>
       <button
         className="mute"
@@ -388,7 +389,7 @@ export function Logo() {
           setM(!muted);
         }}
       >
-        {muted ? '🔇' : '🔊'}
+        <Icon name={muted ? 'sound-off' : 'sound-on'} size={22} />
       </button>
       <button className="mute lang-flag-btn" aria-label={t('Language')} onClick={() => go('/lang')}>
         <Flag lang={lang()} size={24} />

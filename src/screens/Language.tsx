@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { hasLang, lang, LANGS, setLang } from '../lib/i18n';
 import { go } from '../lib/router';
 import Flag from '../components/Flag';
@@ -8,7 +9,7 @@ export default function Language() {
   return (
     <div className="screen lang-screen">
       <div className="logo center-logo">
-        <span className="logo-q">🧭</span> Quiz<span>ora</span>
+        <Icon name="path" size={34} className="logo-q" /> Quiz<span>ora</span>
       </div>
       {!first && (
         <button className="back" onClick={() => go('/')}>

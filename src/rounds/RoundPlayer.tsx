@@ -1,5 +1,6 @@
+import { CatIcon, Icon, levelIcon } from '../components/Icon';
 import { useEffect, useState } from 'react';
-import { catById, LEVEL_ICONS, LEVEL_NAMES } from '../lib/categories';
+import { catById, LEVEL_NAMES } from '../lib/categories';
 import { loadChrono, loadMap, localizeChoice } from '../lib/generate';
 import { markSeen } from '../lib/seen';
 import type { ChronoEvent, MapData, RoundResult, RoundSpec } from '../lib/types';
@@ -97,12 +98,12 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
         </button>
         <div className="card center intro">
           {title && <div className="muted">{title}</div>}
-          <div className="intro-emoji">{cat.emoji}</div>
+          <div className="intro-emoji"><CatIcon c={cat} size={72} /></div>
           <h2>{cat.name}</h2>
           <div className={`level-badge l${spec.level}`}>
-            {LEVEL_ICONS[spec.level]} {LEVEL_NAMES[spec.level]}
+            <Icon name={levelIcon(spec.level)} size={18} /> {LEVEL_NAMES[spec.level]}
           </div>
-          {'region' in spec && spec.region && <div className="intro-region">📍 {t(spec.region)}</div>}
+          {'region' in spec && spec.region && <div className="intro-region"><Icon name="map" size={16} /> {t(spec.region)}</div>}
           <p className="how">
             <strong>{headline(spec, map)}</strong>
             <br />

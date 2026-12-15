@@ -1,6 +1,7 @@
+import { BossFace, BOSS_FACE, CatIcon, GAME_ICON, gameIconOf, Icon, levelIcon } from '../components/Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import BoatRace from '../components/BoatRace';
-import { catById, LEVEL_ICONS, LEVEL_NAMES } from '../lib/categories';
+import { catById, LEVEL_NAMES } from '../lib/categories';
 import { t } from '../lib/i18n';
 import {
   allBeaten,
@@ -116,7 +117,7 @@ export default function BossScreen() {
       <RoundPlayer
         key={`${fight.startedAt}-${i}`}
         spec={fight.rounds[i]}
-        title={t('{boss} · round {n} of {total}', { boss: `${boss.emoji} ${boss.name}`, n: i + 1, total: fight.rounds.length })}
+        title={t('{boss} · round {n} of {total}', { boss: boss.name, n: i + 1, total: fight.rounds.length })}
         onStart={() =>
           setFight((f) => f && { ...f, mine: f.mine.map((r, k) => (k === i ? { status: 'started', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0 } : r)) })
         }
@@ -142,8 +143,8 @@ export default function BossScreen() {
         key={i}
         title={t('After round {n} of {total}', { n: i + 1, total: fight.rounds.length })}
         me={{ name: t('You'), before: mineBefore, after: mineAfter, color: 'var(--teal)' }}
-        them={{ name: `${boss.emoji} ${boss.name}`, before: bossBefore, after: bossAfter, color: 'var(--pink)' }}
-        note={`${boss.emoji} “${quips[(i + fight.startedAt) % quips.length]}”`}
+        them={{ name: boss.name, before: bossBefore, after: bossAfter, color: 'var(--pink)' }}
+        note={`“${quips[(i + fight.startedAt) % quips.length]}”`}
         onClose={() => {
           setRace(null);
           if (i + 1 < fight.rounds.length) setPlaying(i + 1);
@@ -164,7 +165,7 @@ export default function BossScreen() {
           {t('← Back')}
         </button>
         <div className="card center boss-intro">
-          <div className="boss-avatar big">{boss.emoji}</div>
+          <BossFace name={BOSS_FACE[level]} size={140} className="boss-avatar big" />
           <h2>{boss.name}</h2>
           <p className="muted">{t('The fight is on: round {n} of {total}.', { n: next + 1, total: fight.rounds.length })}</p>
           <button className="btn primary wide big" onClick={() => setPlaying(next)}>
@@ -202,16 +203,16 @@ export default function BossScreen() {
       </button>
       <div className="card center boss-intro">
         <div className={`level-badge l${level}`}>
-          {LEVEL_ICONS[level]} {LEVEL_NAMES[level]} · {t('Boss')}
+          <Icon name={levelIcon(level)} size={18} /> {LEVEL_NAMES[level]} · {t('Boss')}
         </div>
-        <div className="boss-avatar big">{boss.emoji}</div>
+        <BossFace name={BOSS_FACE[level]} size={140} className="boss-avatar big" />
         <h2>{boss.name}</h2>
         <p className="boss-taunt">“{boss.taunt}”</p>
         <div className="boss-games">
           {games
             ? games.map((g) => (
                 <span key={g.name} className="pill">
-                  {g.emoji} {g.name}
+                  <Icon name={gameIconOf(g)} size={18} /> {g.name}
                 </span>
               ))
             : (
@@ -271,7 +272,7 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
       )}
       <Logo />
       <div className="card center boss-intro">
-        <div className={`boss-avatar big ${won ? 'beaten' : ''}`}>{boss.emoji}</div>
+        <BossFace name={BOSS_FACE[fight.level]} size={140} className={`boss-avatar big ${won ? 'beaten' : ''}`} />
         <h2 className={won ? 'boss-won' : 'boss-lost'}>{won ? t('🏆 You beat {boss}!', { boss: boss.name }) : t('{boss} wins this time', { boss: boss.name })}</h2>
         <div className="boss-score">
           <span>
@@ -279,7 +280,7 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
           </span>
           <span>:</span>
           <span>
-            <strong>{bossTotal}</strong> {boss.emoji}
+            <strong>{bossTotal}</strong> {boss.name.split(' ').pop()}
           </span>
         </div>
         <div className="boss-rounds">
@@ -289,7 +290,7 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
             return (
               <div key={i} className={`path-sum-row ${a >= fight.boss[i] ? 'ok' : 'bad'}`}>
                 <span>
-                  {c.emoji} {c.name}
+                  <CatIcon c={c} size={18} /> {c.name}
                 </span>
                 <strong>
                   {a} : {fight.boss[i]}
@@ -300,7 +301,7 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
         </div>
         {won ? (
           next ? (
-            <div className="unlock-head">{t('{icon} {level} unlocked!', { icon: LEVEL_ICONS[next.level], level: LEVEL_NAMES[next.level] })}</div>
+            <div className="unlock-head">{t('{icon} {level} unlocked!', { icon: '', level: LEVEL_NAMES[next.level] })}</div>
           ) : (
             <div className="unlock-head">{t('👑 Journey complete! You beat the Grandmaster.')}</div>
           )
@@ -327,7 +328,7 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
             const info = GAMES[g];
             return (
               <div key={g} className="unlock-card" style={{ animationDelay: `${0.3 + k * 0.25}s` }}>
-                <span className="unlock-emoji">{info.emoji}</span>
+                <span className="unlock-emoji"><Icon name={GAME_ICON[g]} size={36} /></span>
                 <div className="unlock-text">
                   <strong>{info.name}</strong>
                   <small>{info.how}</small>

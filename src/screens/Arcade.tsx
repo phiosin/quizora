@@ -1,6 +1,7 @@
+import { CatIcon, catIcon, Icon, levelIcon } from '../components/Icon';
 import { useEffect, useRef, useState } from 'react';
 import { ARCADE_ROUNDS, bestScores, loadRun, recordScore, saveRun, TRIVIA_CATS, type SoloRun } from '../lib/arcade';
-import { catById, LEVEL_ICONS, LEVEL_NAMES, LEVELS } from '../lib/categories';
+import { catById, LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { t } from '../lib/i18n';
 import { go } from '../lib/router';
 import { sfx } from '../lib/sound';
@@ -46,7 +47,7 @@ export function LevelPicker({
             className={`level-tile l${l} ${l === value ? 'on' : ''} ${lock ? 'locked' : ''}`}
             onClick={() => onChange(l)}
           >
-            <span className="level-icon">{lock ? '🔒' : LEVEL_ICONS[l]}</span>
+            <span className="level-icon"><Icon name={lock ? 'lock' : levelIcon(l)} size={30} /></span>
             <strong>{LEVEL_NAMES[l]}</strong>
             <small>{lock ?? LEVEL_BLURB[l]}</small>
             {!lock && best?.[l] !== undefined && <span className="level-best">{t('Best {n}', { n: best[l]! })}</span>}
@@ -70,7 +71,7 @@ export function VetoPicker({ value, onChange, disabled }: { value: string | null
           className={`theme-tile ${value === c.id ? 'vetoed' : value ? 'dim' : ''}`}
           onClick={() => onChange(value === c.id ? null : c.id)}
         >
-          <span className="theme-emoji">{c.emoji}</span>
+          <span className="theme-emoji"><CatIcon c={c} size={30} /></span>
           <span className="theme-name">{c.name}</span>
           {value === c.id && <span className="veto-stamp">{t('VETO')}</span>}
         </button>
@@ -84,7 +85,7 @@ export function ThemePicker({ value, onChange }: { value: string | null; onChang
   return (
     <div className="tile-grid">
       <button type="button" className={`theme-tile mixed ${value === null ? 'on' : ''}`} onClick={() => onChange(null)}>
-        <span className="theme-emoji">🎲</span>
+        <span className="theme-emoji"><Icon name="mixed" size={30} /></span>
         <span className="theme-name">{t('Mixed')}</span>
       </button>
       {TRIVIA_CATS.map((c) => (
@@ -95,7 +96,7 @@ export function ThemePicker({ value, onChange }: { value: string | null; onChang
           className={`theme-tile ${value === c.trivia ? 'on' : ''}`}
           onClick={() => onChange(c.trivia!)}
         >
-          <span className="theme-emoji">{c.emoji}</span>
+          <span className="theme-emoji"><CatIcon c={c} size={30} /></span>
           <span className="theme-name">{c.name}</span>
         </button>
       ))}
@@ -115,7 +116,7 @@ function RoundList({ rounds, results, next, onPlay }: { rounds: RoundSpec[]; res
         return (
           <div key={i} className={`round-row ${i === next ? 'next' : ''}`} onClick={() => i === next && onPlay(i)}>
             <div className="round-cat">
-              <span className="cat-emoji">{c.emoji}</span>
+              <span className="cat-emoji"><CatIcon c={c} /></span>
               <div>
                 <strong>{c.name}</strong>
                 <small>
@@ -240,11 +241,11 @@ export default function Arcade() {
     if (done && finish)
       return (
         <FinishScreen
-          title={`${t('Arcade')} · ${LEVEL_ICONS[run.level]} ${LEVEL_NAMES[run.level]}`}
+          title={`${t('Arcade')} · ${LEVEL_NAMES[run.level]}`}
           rows={run.rounds.map((r, i) => {
             const c = catById(r.category);
             const where = 'region' in r && r.region ? ` · ${t(r.region)}` : '';
-            return { emoji: c.emoji, name: c.name, sub: t('Round {n}', { n: i + 1 }) + where, result: run.results[i], stars: run.stars?.[i] };
+            return { icon: catIcon(c), name: c.name, sub: t('Round {n}', { n: i + 1 }) + where, result: run.results[i], stars: run.stars?.[i] };
           })}
           total={total}
           rankLevel={run.level}
@@ -267,8 +268,8 @@ export default function Arcade() {
         </button>
         <div className="card center">
           <div className="muted">
-            {t('Arcade')} · {LEVEL_ICONS[run.level]} {LEVEL_NAMES[run.level]}
-            {themeCat(run.theme) && ` · ${themeCat(run.theme)!.emoji} ${themeCat(run.theme)!.name}`}
+            {t('Arcade')} · {LEVEL_NAMES[run.level]}
+            {themeCat(run.theme) && ` · ${themeCat(run.theme)!.name}`}
           </div>
           <div className="big-score">{total}</div>
           <div className="muted small">
@@ -333,7 +334,7 @@ export default function Arcade() {
           {t('← Back')}
         </button>
         <div className="card center sound-ask">
-          <div className="sound-ask-emoji">🎧</div>
+          <div className="sound-ask-emoji"><Icon name="music" size={56} /></div>
           <h2>{t('Can you play sound right now?')}</h2>
           <p className="muted">{t('Some rounds play a few seconds of music. On a train without headphones? Say no and you get no music rounds.')}</p>
           <button className="btn primary wide big" onClick={() => answer(true)}>
@@ -367,7 +368,7 @@ export default function Arcade() {
           {busy
             ? t('Building your game…')
             : theme
-              ? t('▶ Start: {theme}', { theme: `${themeCat(theme)!.emoji} ${themeCat(theme)!.name}` })
+              ? t('▶ Start: {theme}', { theme: themeCat(theme)!.name })
               : t('Next →')}
         </button>
       </div>

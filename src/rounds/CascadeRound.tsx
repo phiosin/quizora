@@ -1,3 +1,4 @@
+import { CatIcon, Icon } from '../components/Icon';
 import { useMemo, useRef, useState } from 'react';
 import { answerName, type CascadeSet } from '../lib/cascade';
 import { CATEGORIES } from '../lib/categories';
@@ -159,7 +160,7 @@ export default function CascadeRound({ spec, sets, onEnd, onContinue }: Props) {
   return (
     <div className="round cascade">
       <div className="round-bar">
-        <span className={`timer ${left < 6 ? 'low' : ''}`}>⏱ {Math.ceil(left)}s</span>
+        <span className={`timer ${left < 6 ? 'low' : ''}`}><Icon name="clock" size={16} /> {Math.ceil(left)}s</span>
         <span className="pill">{t('Step {n}/{total}', { n: si + 1, total: spec.steps.length })}</span>
         <span className="pill">{t('{n} pts', { n: total })}</span>
         {!over && (
@@ -189,7 +190,7 @@ export default function CascadeRound({ spec, sets, onEnd, onContinue }: Props) {
         <div className="cascade-main" key={si}>
           {mixed && theme && (
             <span className="pill theme-pill" style={{ '--tc': theme.color } as React.CSSProperties}>
-              {theme.emoji} {theme.name}
+              <CatIcon c={theme} size={18} /> {theme.name}
             </span>
           )}
           <div className="cascade-ask">

@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { useMemo, useState } from 'react';
 import { t } from '../lib/i18n';
 import { sfx } from '../lib/sound';
@@ -83,7 +84,7 @@ export default function YearRound({ spec, events, onEnd, onContinue }: Props) {
                 <div key={id} className={`path-sum-row ${log[k].off <= spec.tol[k] ? 'ok' : 'bad'}`}>
                   <span>{e.title}</span>
                   <strong>
-                    {fmtYear(e)} · {log[k].off === 0 ? '🎯' : `±${log[k].off}`}
+                    {fmtYear(e)} · {log[k].off === 0 ? '✓' : `±${log[k].off}`}
                   </strong>
                 </div>
               );
@@ -104,7 +105,7 @@ export default function YearRound({ spec, events, onEnd, onContinue }: Props) {
   return (
     <div className="round year">
       <div className="round-bar">
-        <span className={`timer ${left < 6 ? 'low' : ''}`}>⏱ {Math.ceil(left)}s</span>
+        <span className={`timer ${left < 6 ? 'low' : ''}`}><Icon name="clock" size={16} /> {Math.ceil(left)}s</span>
         <span className="pill">{t('Event {n}/{total}', { n: i + 1, total: spec.events.length })}</span>
         <span className="pill">{t('{n} pts', { n: total })}</span>
       </div>
