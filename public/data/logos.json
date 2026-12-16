@@ -490,5 +490,257 @@
    "FIFA",
    "UEFA"
   ]
+ },
+ {
+  "id": "gucci",
+  "th": "pop",
+  "diff": 2,
+  "name": "Gucci",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/1960s_Gucci_Logo.svg/250px-1960s_Gucci_Logo.svg.png",
+  "wrong": [
+   "Chanel",
+   "Versace",
+   "Prada"
+  ]
+ },
+ {
+  "id": "louisvuitton",
+  "th": "pop",
+  "diff": 2,
+  "name": "Louis Vuitton",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/LV_Monogram.svg/250px-LV_Monogram.svg.png",
+  "wrong": [
+   "Gucci",
+   "Hermès",
+   "Dior"
+  ]
+ },
+ {
+  "id": "lululemon",
+  "th": "pop",
+  "diff": 3,
+  "name": "Lululemon",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lululemon_Athletica_logo.svg/250px-Lululemon_Athletica_logo.svg.png",
+  "wrong": [
+   "Nike",
+   "Under Armour",
+   "Puma"
+  ]
+ },
+ {
+  "id": "lacoste",
+  "th": "pop",
+  "diff": 2,
+  "name": "Lacoste",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lacoste_Logo_2.jpg/250px-Lacoste_Logo_2.jpg",
+  "wrong": [
+   "Ralph Lauren",
+   "Fred Perry",
+   "Tommy Hilfiger"
+  ]
+ },
+ {
+  "id": "shell",
+  "th": "mint",
+  "diff": 1,
+  "name": "Shell",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Shell.svg/250px-Shell.svg.png",
+  "wrong": [
+   "BP",
+   "Total",
+   "Esso"
+  ]
+ },
+ {
+  "id": "batman",
+  "th": "mint",
+  "diff": 1,
+  "name": "Batman",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Batman_symbol.svg/250px-Batman_symbol.svg.png",
+  "wrong": [
+   "Superman",
+   "Spider-Man",
+   "Iron Man"
+  ]
+ },
+ {
+  "id": "chevrolet",
+  "th": "mint",
+  "diff": 2,
+  "name": "Chevrolet",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Chevrolet_bowtie_2023.svg/250px-Chevrolet_bowtie_2023.svg.png",
+  "wrong": [
+   "Ford",
+   "Dodge",
+   "Buick"
+  ]
+ },
+ {
+  "id": "pinterest",
+  "th": "mint",
+  "diff": 1,
+  "name": "Pinterest",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Pinterest.svg/250px-Pinterest.svg.png",
+  "wrong": [
+   "Instagram",
+   "Tumblr",
+   "Reddit"
+  ]
+ },
+ {
+  "id": "snapchat",
+  "th": "mint",
+  "diff": 1,
+  "name": "Snapchat",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Snapchat-logo-svgrepo-com.svg/250px-Snapchat-logo-svgrepo-com.svg.png",
+  "wrong": [
+   "Instagram",
+   "WhatsApp",
+   "Telegram"
+  ]
+ },
+ {
+  "id": "subaru",
+  "th": "mint",
+  "diff": 2,
+  "name": "Subaru",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Subaru_Logo_Abstraktion.svg/250px-Subaru_Logo_Abstraktion.svg.png",
+  "wrong": [
+   "Mitsubishi",
+   "Mazda",
+   "Toyota"
+  ]
+ },
+ {
+  "id": "googlemaps",
+  "th": "mint",
+  "diff": 1,
+  "name": "Google Maps",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Google_Maps_icon_%282020%29.svg/250px-Google_Maps_icon_%282020%29.svg.png",
+  "wrong": [
+   "Apple Maps",
+   "Waze",
+   "Uber"
+  ]
+ },
+ {
+  "id": "ubuntu",
+  "th": "mint",
+  "diff": 2,
+  "name": "Ubuntu",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Logo-ubuntu_cof-orange-hex.svg/250px-Logo-ubuntu_cof-orange-hex.svg.png",
+  "wrong": [
+   "Debian",
+   "Fedora",
+   "Linux Mint"
+  ]
+ },
+ {
+  "id": "pokeball",
+  "th": "mint",
+  "diff": 1,
+  "name": "Pokéball",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pokebola-pokeball-png-0.png/250px-Pokebola-pokeball-png-0.png",
+  "wrong": [
+   "Digivice",
+   "Beyblade",
+   "Tamagotchi"
+  ]
+ },
+ {
+  "id": "signal",
+  "th": "mint",
+  "diff": 2,
+  "name": "Signal",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Signal-Logo.svg/250px-Signal-Logo.svg.png",
+  "wrong": [
+   "WhatsApp",
+   "Telegram",
+   "Messenger"
+  ]
+ },
+ {
+  "id": "threads",
+  "th": "mint",
+  "diff": 2,
+  "name": "Threads",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Threads_%28app%29_logo.svg/250px-Threads_%28app%29_logo.svg.png",
+  "wrong": [
+   "Twitter",
+   "Mastodon",
+   "Bluesky"
+  ]
+ },
+ {
+  "id": "youtube",
+  "th": "mint",
+  "diff": 1,
+  "name": "YouTube",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/250px-YouTube_full-color_icon_%282017%29.svg.png",
+  "wrong": [
+   "Twitch",
+   "Vimeo",
+   "Netflix"
+  ]
+ },
+ {
+  "id": "dropbox",
+  "th": "mint",
+  "diff": 2,
+  "name": "Dropbox",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Dropbox_Icon.svg/250px-Dropbox_Icon.svg.png",
+  "wrong": [
+   "Google Drive",
+   "OneDrive",
+   "Box"
+  ]
+ },
+ {
+  "id": "slack",
+  "th": "mint",
+  "diff": 2,
+  "name": "Slack",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Slack_icon_2019.svg/250px-Slack_icon_2019.svg.png",
+  "wrong": [
+   "Teams",
+   "Zoom",
+   "Discord"
+  ]
+ },
+ {
+  "id": "bluesky",
+  "th": "mint",
+  "diff": 2,
+  "name": "Bluesky",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bluesky_Logo.svg/250px-Bluesky_Logo.svg.png",
+  "wrong": [
+   "Twitter",
+   "Mastodon",
+   "Threads"
+  ]
+ },
+ {
+  "id": "windows",
+  "th": "mint",
+  "diff": 1,
+  "name": "Windows",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Windows_logo_-_2012.svg/250px-Windows_logo_-_2012.svg.png",
+  "wrong": [
+   "macOS",
+   "Linux",
+   "Android"
+  ]
+ },
+ {
+  "id": "mitsubishi",
+  "th": "mint",
+  "diff": 2,
+  "name": "Mitsubishi",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mitsubishi_logo.svg/250px-Mitsubishi_logo.svg.png",
+  "wrong": [
+   "Subaru",
+   "Toyota",
+   "Suzuki"
+  ]
  }
 ]
