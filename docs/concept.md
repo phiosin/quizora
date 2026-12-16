@@ -209,3 +209,29 @@ Rules:
 
 Next lairs to design in the same way: Clocktower (gears, pendulum, clock face), Opera (orchestra pit, balcony,
 chandelier), Sunken Lab (shipwreck, kelp, cave mouth), Pirate Ship (cannons, rigging, crow's nest), Volcano.
+
+## 9. Meeting the boss (round 3)
+
+Reaching the boss is an event, in three beats (~4 s, skippable):
+1. **Spotted.** The screen goes dark, a "!" pops over your avatar, the boss's eyes light up far away, blink, and
+   come closer while it calls (Grimhoot hoots, Renard yips, the Maestro strikes an organ chord, Octavia bubbles,
+   Atlas growls, the dragon roars).
+2. **The wipe.** Bars in the boss's colour slash across the screen.
+3. **Versus.** The boss slides in from the top in its colour with a name plate and its **level medal**, you slide
+   in from below, "VS" slams down with a shake, and the boss trash-talks you. Then **Fight!**
+   Coming back after a loss, it greets you differently ("Back again, little one? This time you stay down.").
+
+**Level medals:** every boss wears its level's medal on the chest (Bronze I, Silver II, Gold III, Platinum IV,
+Diamond gem, Final: black with a red star), also on the versus name plate.
+
+**Avatars:** 16 climbers with attitude for everyone, no cute pets: Ash (hooded wolf), Corvo (raven), Shade
+(panther, bandana), Tusk (boar, helmet), Fin (shark, shades), Snap (croc, cap), Rocco (gorilla), Tank (rhino,
+goggles), Vega (eagle, flying goggles), Bruno (bulldog, spiked collar), Rizzo (rat, eye patch), Blaze (tiger,
+scar), Rex (raptor), Bolt (robot), Kage (ninja), Vale (knight).
+
+**Barn stops come alive:** landing on the hay bales makes the scarecrow's head turn; on the coop roof the hens burst
+up with feathers and clucks; on the apple branch it bends and an apple drops; on the barn roof the weathervane
+spins and creaks.
+
+**High score = your best run.** The landing page shows your best roguelike run (level reached, bosses beaten,
+stars), plus how the current run is going. Duel records are folded away underneath.

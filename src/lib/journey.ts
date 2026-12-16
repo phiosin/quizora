@@ -184,6 +184,29 @@ export interface JourneyState {
   best: Level;
   /** How the previous run ended. */
   lastRun?: { run: number; reached: Level };
+  /** The best run so far (the high score): most bosses beaten, then most stars. */
+  bestRun?: RunRecord;
+}
+export interface RunRecord {
+  run: number;
+  /** Level reached (the boss you were working on). */
+  reached: Level;
+  bosses: number;
+  stars: number;
+}
+/** How far this run has got. */
+export const runRecord = (j: JourneyState): RunRecord => ({
+  run: j.run,
+  reached: currentLevel(j),
+  bosses: j.beaten.length,
+  stars: Object.values(j.stars).reduce((s: number, x) => s + (x ?? 0), 0),
+});
+const better = (a: RunRecord, b?: RunRecord) => !b || a.bosses > b.bosses || (a.bosses === b.bosses && a.stars > b.stars);
+/** The high score: the best run so far, including the one you're on. */
+export function bestRun(j: JourneyState): RunRecord {
+  const now = runRecord(j);
+  const old = j.bestRun ?? (j.lastRun ? { run: j.lastRun.run, reached: j.lastRun.reached, bosses: j.lastRun.reached - 1, stars: 0 } : undefined);
+  return better(now, old) || !old ? now : old;
 }
 /** Hearts per run. */
 export const HEARTS = 3;
@@ -203,6 +226,7 @@ export function loadJourney(): JourneyState {
   return { beaten: [], stars: {}, losses: {}, played: {}, hearts: HEARTS, run: 1, best: 1 };
 }
 export function saveJourney(j: JourneyState) {
+  j.bestRun = bestRun(j);
   try {
     localStorage.setItem(KEY, JSON.stringify(j));
   } catch {
@@ -482,6 +506,7 @@ export function recordBoss(level: Level, won: boolean): { runOver: boolean; hear
     j.hearts -= 1;
     if (j.hearts <= 0) {
       runOver = true;
+      j.bestRun = bestRun(j);
       Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, log: {}, last: undefined, hearts: HEARTS, run: j.run + 1 });
     }
   }

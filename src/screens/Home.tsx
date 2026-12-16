@@ -11,8 +11,10 @@ import { sfx } from '../lib/sound';
 import { go } from '../lib/router';
 import type { GameRow } from '../lib/types';
 import { matchStatus } from './matchStatus';
-import { lang, t } from '../lib/i18n';
+import { lang, t, tn } from '../lib/i18n';
 import Flag from '../components/Flag';
+import { bestRun, HEARTS, levelName, loadJourney, runRecord } from '../lib/journey';
+import { levelIcon } from '../components/Icon';
 
 export function NameCard({ onDone }: { onDone: () => void }) {
   const [name, setN] = useState(getProfile().name);
@@ -143,6 +145,8 @@ export default function Home() {
         </button>
       </div>
 
+      <BestRun />
+
       <OpenGames myId={profile.id} />
 
       {games.some((g) => g.guest_id && !hidden.has(g.id)) && (
@@ -248,27 +252,11 @@ function Leaderboard({ myId }: { myId: string }) {
   const medal = (i: number, r: Stats) => (r.wins > 0 && i < 3 ? <Icon name="medal" size={20} className={`medal-${i}`} /> : String(i + 1));
   return (
     <>
-      {me && (
-        <div className="card me-card">
-          <div className="me-stat">
-            <strong>{me.played}</strong>
-            <small>{t('played')}</small>
-          </div>
-          <div className="me-stat win">
-            <strong>{me.wins}</strong>
-            <small>{t('won')}</small>
-          </div>
-          <div className="me-stat lose">
-            <strong>{me.losses}</strong>
-            <small>{t('lost')}</small>
-          </div>
-          <div className="me-stat">
-            <strong>{me.best}</strong>
-            <small>{t('best score')}</small>
-          </div>
-        </div>
-      )}
-      <h3 className="section-title">{t('Leaderboard')}</h3>
+      <details className="duel-records">
+        <summary className="section-title">
+          {t('Duel records')}
+          {me ? <span className="muted small"> · {t('{w}W {l}L', { w: me.wins, l: me.losses })}</span> : null}
+        </summary>
       <div className="card board">
         {rows.slice(0, 20).map((r, i) => (
           <div key={r.id} className={'board-row ' + (r.id === myId ? 'me' : '')}>
@@ -281,7 +269,38 @@ function Leaderboard({ myId }: { myId: string }) {
           </div>
         ))}
       </div>
+      </details>
     </>
+  );
+}
+
+/** The high score: your best roguelike run, and how the current one is going. */
+function BestRun() {
+  const j = loadJourney();
+  const best = bestRun(j);
+  const now = runRecord(j);
+  if (best.stars === 0 && best.bosses === 0 && j.run === 1) return null;
+  const same = best.run === now.run;
+  return (
+    <button className="card best-run" onClick={() => go('/arcade')}>
+      <div className="best-run-label">{t('Your best run')}</div>
+      <div className="best-run-main">
+        <Icon name={levelIcon(best.reached)} size={40} />
+        <div>
+          <strong>{t('Reached {level}', { level: levelName(best.reached) })}</strong>
+          <small>
+            {tn(best.bosses, '1 boss beaten', '{n} bosses beaten')} · {t('{n} stars', { n: best.stars })}
+          </small>
+        </div>
+      </div>
+      {!same && (
+        <div className="best-run-now">
+          {t('This run: {level}', { level: levelName(now.reached) })} · {'♥'.repeat(j.hearts)}
+          <span className="gone">{'♥'.repeat(Math.max(0, HEARTS - j.hearts))}</span> · {t('{n} stars', { n: now.stars })}
+        </div>
+      )}
+      {same && <div className="best-run-now">{t('You are on your best run right now!')}</div>}
+    </button>
   );
 }
 

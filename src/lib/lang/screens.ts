@@ -1,5 +1,13 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Duel records": "Duell-Bilanz",
+  "Your best run": "Dein bester Lauf",
+  "Reached {level}": "Bis {level} gekommen",
+  "1 boss beaten": "1 Boss besiegt",
+  "{n} bosses beaten": "{n} Bosse besiegt",
+  "{n} stars": "{n} Sterne",
+  "This run: {level}": "Dieser Lauf: {level}",
+  "You are on your best run right now!": "Das ist gerade dein bester Lauf!",
   "Perfect route! +{n}": "Perfekte Route! +{n}",
   "Connected! +{n}": "Verbunden! +{n}",
   "Fastest: {route}": "Schnellster Weg: {route}",
@@ -259,6 +267,14 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Duel records": "Historial de duelos",
+  "Your best run": "Tu mejor partida",
+  "Reached {level}": "Llegaste a {level}",
+  "1 boss beaten": "1 jefe vencido",
+  "{n} bosses beaten": "{n} jefes vencidos",
+  "{n} stars": "{n} estrellas",
+  "This run: {level}": "Esta partida: {level}",
+  "You are on your best run right now!": "¡Esta es tu mejor partida!",
   "Perfect route! +{n}": "¡Ruta perfecta! +{n}",
   "Connected! +{n}": "¡Conectado! +{n}",
   "Fastest: {route}": "La más rápida: {route}",

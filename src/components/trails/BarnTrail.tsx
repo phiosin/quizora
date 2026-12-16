@@ -53,6 +53,7 @@ export default function BarnTrail({
 
   useEffect(() => {
     const target = reached;
+    const up0 = target > at.current;
     busy.current = busy.current.then(async () => {
       while (at.current !== target && who.current) {
         const up = target > at.current;
@@ -68,15 +69,43 @@ export default function BarnTrail({
         squash.current?.animate([{ transform: 'scale(1.3,0.7)' }, { transform: 'scale(0.95,1.08)' }, { transform: 'scale(1,1)' }], { duration: 260, easing: EASE.back });
         at.current += up ? 1 : -1;
       }
-      if (at.current === target) onArrive?.(target);
+      if (at.current === target) {
+        if (up0) stopEvent(target);
+        onArrive?.(target);
+      }
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [reached]);
 
+  const svg = useRef<SVGSVGElement>(null);
+  /** Something happens at every stop: the scarecrow turns, the hens burst out, an apple drops, the vane spins. */
+  const stopEvent = (i: number) => {
+    const q = (c: string) => svg.current?.querySelector<SVGElement>(c);
+    const o = { duration: 900, easing: EASE.out };
+    if (i === 1) {
+      sfx.rustle();
+      q('.ev-scarecrow-head')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(-28deg) translateX(-3px)', offset: 0.3 }, { transform: 'rotate(-28deg) translateX(-3px)', offset: 0.75 }, { transform: 'rotate(0)' }], { duration: 1800, easing: EASE.inOut });
+    } else if (i === 2) {
+      sfx.cluck();
+      q('.ev-hens')?.animate([{ transform: 'scale(1)' }, { transform: 'scale(2.2)' }, { transform: 'scale(1)' }], o);
+      q('.ev-feathers')?.animate(
+        [{ opacity: 1, transform: 'translate(0,0) rotate(0)' }, { opacity: 0, transform: 'translate(10px,-40px) rotate(120deg)' }],
+        { duration: 1200, easing: EASE.out },
+      );
+    } else if (i === 3) {
+      sfx.rustle();
+      q('.ev-branch')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(5deg)' }, { transform: 'rotate(-2deg)' }, { transform: 'rotate(0)' }], { duration: 900, easing: EASE.out });
+      q('.ev-apple')?.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(0)', offset: 0.2 }, { transform: 'translateY(182px)', easing: 'cubic-bezier(0.5,0,1,0.6)', offset: 0.75 }, { transform: 'translateY(176px)', offset: 0.87 }, { transform: 'translateY(182px)' }], { duration: 1400, fill: 'forwards' });
+    } else if (i === 4) {
+      sfx.creak();
+      q('.ev-vane')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(380deg)' }, { transform: 'rotate(340deg)' }, { transform: 'rotate(360deg)' }], { duration: 1600, easing: EASE.out });
+    }
+  };
+
   const A = AVATARS.find((a) => a.id === avatar)!.Draw;
 
   return (
-    <svg viewBox="0 0 360 570" className="trail-svg" aria-label="The Old Barn">
+    <svg ref={svg} viewBox="0 0 360 570" className="trail-svg" aria-label="The Old Barn">
       <defs>
         <radialGradient id="barn-moon" cx="0.5" cy="0.5" r="0.5">
           <stop offset="0" stopColor="#f5e7c4" stopOpacity="0.35" />
@@ -136,12 +165,14 @@ export default function BarnTrail({
       {/* weathervane */}
       <path d="M254 158 L254 120" stroke={INK} strokeWidth="2.5" />
       <path d="M240 132 L268 132 M254 120 L254 144" stroke={INK} strokeWidth="1.5" />
-      <path className="trail-vane" d="M246 118 q4 -10 12 -8 l2 -4 l2 5 q6 2 4 7 l-6 0 l-2 4 l-2 -4z" fill={INK} />
+ <path className="trail-vane ev-vane" d="M246 118 q4 -10 12 -8 l2 -4 l2 5 q6 2 4 7 l-6 0 l-2 4 l-2 -4z" fill={INK} />
 
       {/* apple tree */}
       <path d="M126 470 C130 420 122 380 132 330 L140 330 C134 380 142 420 140 470Z" fill="#3a2618" stroke={INK} strokeWidth="2.5" />
-      <path d="M136 342 C150 326 164 312 186 300" fill="none" stroke={INK} strokeWidth="8" strokeLinecap="round" />
-      <path d="M136 342 C150 326 164 312 186 300" fill="none" stroke="#3a2618" strokeWidth="5" strokeLinecap="round" />
+      <g className="ev-branch" style={{ transformBox: 'fill-box', transformOrigin: '0% 100%' }}>
+        <path d="M136 342 C150 326 164 312 186 300" fill="none" stroke={INK} strokeWidth="8" strokeLinecap="round" />
+        <path d="M136 342 C150 326 164 312 186 300" fill="none" stroke="#3a2618" strokeWidth="5" strokeLinecap="round" />
+      </g>
       <g fill="#1d3a2a" stroke={INK} strokeWidth="2.5">
         <circle cx="98" cy="282" r="36" />
         <circle cx="140" cy="262" r="40" />
@@ -150,7 +181,7 @@ export default function BarnTrail({
       <g fill="#b8323a">
         <circle cx="94" cy="270" r="4" />
         <circle cx="146" cy="244" r="4" />
-        <circle cx="122" cy="286" r="4" />
+        <circle className="ev-apple" cx="122" cy="286" r="4" />
         <circle cx="112" cy="222" r="3.5" />
       </g>
 
@@ -159,7 +190,12 @@ export default function BarnTrail({
       <path d="M24 424 L104 424 M24 438 L104 438 M24 452 L104 452" stroke="#4e3e26" strokeWidth="1.5" />
       <path d="M12 414 L64 372 L116 414Z" fill="#3a2c3e" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
       <path d="M52 466 L52 440 Q64 428 76 440 L76 466Z" fill="#0c0810" stroke={INK} strokeWidth="2" />
-      <g fill="#ffe9a8">
+      <g className="ev-feathers" fill="#f4efe6" stroke={INK} strokeWidth="0.8" opacity="0">
+        <ellipse cx="56" cy="444" rx="4" ry="2" />
+        <ellipse cx="66" cy="440" rx="4" ry="2" />
+        <ellipse cx="74" cy="446" rx="4" ry="2" />
+      </g>
+      <g className="ev-hens" fill="#ffe9a8" style={{ transformBox: 'fill-box', transformOrigin: '50% 50%' }}>
         <circle cx="59" cy="450" r="1.5" />
         <circle cx="64" cy="450" r="1.5" />
         <circle cx="68" cy="456" r="1.3" />
@@ -177,9 +213,11 @@ export default function BarnTrail({
       <g className="trail-scarecrow">
         <path d="M220 520 L220 462 M200 478 L240 478" stroke="#5a3a22" strokeWidth="4" />
         <path d="M206 476 L234 476 L230 500 L210 500Z" fill="#6a3a5a" stroke={INK} strokeWidth="2" />
-        <circle cx="220" cy="458" r="10" fill="#d9c28a" stroke={INK} strokeWidth="2" />
-        <path d="M206 452 L234 452 L226 438 L214 438Z" fill="#2a1a22" stroke={INK} strokeWidth="2" />
-        <path d="M215 457 l3 2 M225 457 l-3 2 M215 463 q5 3 10 0" stroke={INK} strokeWidth="1.5" fill="none" />
+        <g className="ev-scarecrow-head" style={{ transformBox: 'fill-box', transformOrigin: '50% 100%' }}>
+          <circle cx="220" cy="458" r="10" fill="#d9c28a" stroke={INK} strokeWidth="2" />
+          <path d="M206 452 L234 452 L226 438 L214 438Z" fill="#2a1a22" stroke={INK} strokeWidth="2" />
+          <path d="M215 457 l3 2 M225 457 l-3 2 M215 463 q5 3 10 0" stroke={INK} strokeWidth="1.5" fill="none" />
+        </g>
       </g>
 
       {/* fence + gate */}

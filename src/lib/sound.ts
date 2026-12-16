@@ -247,6 +247,34 @@ export const sfx = {
   newBest: () => byId('newbest'),
   unlock: () => byId('unlock'),
   heart: () => byId('heart'),
+  /** Barn stops: hens, a creaking weathervane, leaves. */
+  cluck: () => [0, 0.11, 0.2].forEach((at, i) => { note(i === 2 ? 'E5' : 'C5', { at, wave: 'triangle', dur: 0.07, to: 'G4', vol: 0.4, lp: 2200, wet: 0.05 }); noise({ at, dur: 0.04, from: 1800, vol: 0.2, wet: 0 }); }),
+  creak: () => note(180, { wave: 'sawtooth', dur: 0.7, to: 240, vol: 0.18, lp: 900, attack: 0.1, wet: 0.3 }),
+  rustle: () => noise({ dur: 0.5, from: 4000, to: 2000, vol: 0.3, q: 0.5, wet: 0.2 }),
+  /** A boss's signature call when it spots you. */
+  bossCall: (id: string) => {
+    if (id === 'owl') {
+      note('F4', { wave: 'sine', dur: 0.45, to: 'D4', vol: 0.9, lp: 1400, attack: 0.06, wet: 0.7 });
+      note('F4', { at: 0.55, wave: 'sine', dur: 0.9, to: 'C4', vol: 0.9, lp: 1400, attack: 0.06, wet: 0.8 });
+    } else if (id === 'fox') {
+      note('A5', { wave: 'sawtooth', dur: 0.16, to: 'E6', vol: 0.4, lp: 3000 });
+      note('C6', { at: 0.22, wave: 'sawtooth', dur: 0.35, to: 'F5', vol: 0.4, lp: 3000, wet: 0.6 });
+    } else if (id === 'maestro') {
+      chord(['D3', 'F3', 'Ab3', 'B3'], { wave: 'sawtooth', dur: 1.6, vol: 0.5, lp: 1200, attack: 0.05, wet: 0.8 });
+    } else if (id === 'octopus') {
+      [0, 0.1, 0.18, 0.3, 0.38].forEach((at, i) => note(300 + i * 90, { at, wave: 'sine', dur: 0.12, to: 600 + i * 120, vol: 0.4, wet: 0.5 }));
+    } else if (id === 'bear') {
+      note('D2', { wave: 'sawtooth', dur: 0.9, to: 'A1', vol: 0.6, lp: 500, attack: 0.08, wet: 0.4 });
+      noise({ dur: 0.9, from: 300, type: 'lowpass', vol: 0.5, wet: 0.2 });
+    } else {
+      noise({ dur: 1.4, from: 1200, to: 200, type: 'lowpass', vol: 0.9, wet: 0.6 });
+      note('A1', { wave: 'sawtooth', dur: 1.4, to: 'E1', vol: 0.6, lp: 600, attack: 0.1, wet: 0.6 });
+    }
+  },
+  /** The screen wipe into a boss fight. */
+  wipe: () => { noise({ dur: 0.5, from: 600, to: 5000, vol: 0.5, q: 0.8, wet: 0.2 }); drum(0.5, 90, 1); },
+  /** VS slams down. */
+  slam: () => { drum(0, 70, 1); noise({ dur: 0.25, from: 2000, to: 300, type: 'lowpass', vol: 0.7 }); chord(['D4', 'A4', 'D5'], { at: 0.02, wave: 'brass', dur: 0.6, vol: 0.5, lp: 2400, wet: 0.4 }); },
   step: () => byId('step'),
   bossHit: () => byId('bosshit'),
   bossLaugh: () => byId('bosslaugh'),

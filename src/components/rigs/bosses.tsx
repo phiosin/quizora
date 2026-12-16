@@ -518,6 +518,10 @@ function Dragon({ glow }: Ids) {
 // ---------------------------------------------------------------- catalogue
 export interface BossDef {
   id: BossId;
+  /** The level it guards (its medal shows it). */
+  level: 1 | 2 | 3 | 4 | 5 | 6;
+  /** Where the level medal is pinned (on the chest). */
+  medalAt: [number, number];
   name: string;
   /** Where it lives: the level's trail leads there. */
   lair: string;
@@ -532,6 +536,8 @@ export interface BossDef {
 export const BOSS_DEFS: BossDef[] = [
   {
     id: 'owl',
+    level: 1,
+    medalAt: [146, 158],
     name: 'Grimhoot',
     lair: 'The Old Barn',
     who: 'A barn owl who hoards every map and date in his hayloft. Bronze.',
@@ -547,6 +553,8 @@ export const BOSS_DEFS: BossDef[] = [
   },
   {
     id: 'fox',
+    level: 2,
+    medalAt: [98, 188],
     name: 'Madame Renard',
     lair: 'The Clocktower',
     who: 'A fox who stole every date in history and hides them in her clocktower. Silver.',
@@ -562,6 +570,8 @@ export const BOSS_DEFS: BossDef[] = [
   },
   {
     id: 'maestro',
+    level: 3,
+    medalAt: [94, 172],
     name: 'The Maestro',
     lair: 'The Haunted Opera',
     who: 'A phantom conductor who traps pictures and songs in his opera house. Gold.',
@@ -577,6 +587,8 @@ export const BOSS_DEFS: BossDef[] = [
   },
   {
     id: 'octopus',
+    level: 4,
+    medalAt: [144, 186],
     name: 'Dr. Octavia',
     lair: 'The Sunken Lab',
     who: 'A mad scientist octopus who experiments on patterns in a lab at the bottom of the sea. Platinum.',
@@ -592,6 +604,8 @@ export const BOSS_DEFS: BossDef[] = [
   },
   {
     id: 'bear',
+    level: 5,
+    medalAt: [80, 168],
     name: 'Captain Atlas',
     lair: 'The Pirate Ship',
     who: 'A pirate bear who claims every coast and capital on his charts. Diamond.',
@@ -607,6 +621,8 @@ export const BOSS_DEFS: BossDef[] = [
   },
   {
     id: 'dragon',
+    level: 6,
+    medalAt: [148, 168],
     name: 'The Grandmaster',
     lair: 'The Volcano',
     who: 'The dragon behind them all, sitting on a hoard of everything there is to know. Final boss.',
@@ -659,6 +675,47 @@ export function BossRig({ id, mood = 'idle', size = 220, replay = 0 }: { id: Bos
       <ellipse data-part="aura" style={pv('50% 50%')} cx="120" cy="120" rx="120" ry="125" fill={`url(#a${uid})`} />
       <ellipse cx="120" cy="250" rx="80" ry="8" fill="#000" opacity="0.35" />
       <def.Draw glow={glow} />
+      {/* The level medal, pinned on the chest: moves with the body (same pivot as the body). */}
+      <g data-part="body" style={{ transformBox: 'view-box', transformOrigin: '120px 246px' }}>
+        <Medal level={def.level} x={def.medalAt[0]} y={def.medalAt[1] + 6} r={16} />
+      </g>
     </svg>
+  );
+}
+
+/** Medal colours per level: [metal light, metal dark, ribbon]. */
+export const MEDAL: Record<number, [string, string, string, string]> = {
+  1: ['#f0b27a', '#9a5a2a', '#7a2a2a', 'BRONZE'],
+  2: ['#f4f7fb', '#8e98a8', '#2a4a8a', 'SILVER'],
+  3: ['#fff0a0', '#c9941a', '#8a1a2a', 'GOLD'],
+  4: ['#e6fffb', '#6fb8b0', '#3a2a6a', 'PLATINUM'],
+  5: ['#e8f8ff', '#5aaee0', '#1a3a6a', 'DIAMOND'],
+  6: ['#ff9a7a', '#7a1010', '#111111', 'FINAL'],
+};
+
+/** A level medal on a ribbon. Diamond gets a cut gem, the final boss a skull-black medal with a red core. */
+export function Medal({ level, x, y, r = 11 }: { level: number; x: number; y: number; r?: number }) {
+  const [hi, lo, ribbon] = MEDAL[level];
+  const id = `medal-${level}`;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <defs>
+        <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor={hi} />
+          <stop offset="1" stopColor={lo} />
+        </linearGradient>
+      </defs>
+      <path d={`M${-r * 0.7} ${-r * 2.1} L${-r * 0.15} ${-r * 0.6} L${r * 0.15} ${-r * 0.6} L${r * 0.7} ${-r * 2.1} L${r * 0.15} ${-r * 2.1} L0 ${-r * 1.2} L${-r * 0.15} ${-r * 2.1}Z`} fill={ribbon} stroke={INK} strokeWidth="1.5" strokeLinejoin="round" />
+      <circle r={r} fill={`url(#${id})`} stroke={INK} strokeWidth="2" />
+      <circle r={r * 0.72} fill="none" stroke={lo} strokeWidth="1.2" opacity="0.8" />
+      {level === 5 ? (
+        <path d={`M0 ${-r * 0.55} L${r * 0.5} ${-r * 0.1} L0 ${r * 0.6} L${-r * 0.5} ${-r * 0.1}Z`} fill="#bff0ff" stroke={INK} strokeWidth="1" />
+      ) : (
+        <text y={r * 0.38} textAnchor="middle" fontSize={r * 1.05} fontWeight="900" fill={level === 6 ? '#ff3a2a' : lo} fontFamily="Georgia, serif">
+          {['', 'I', 'II', 'III', 'IV', 'V', '★'][level]}
+        </text>
+      )}
+      <path d={`M${-r * 0.55} ${-r * 0.45} A ${r * 0.72} ${r * 0.72} 0 0 1 ${r * 0.2} ${-r * 0.7}`} stroke="#fff" strokeWidth="1.3" fill="none" opacity="0.7" />
+    </g>
   );
 }

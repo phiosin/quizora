@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import BossSays from '../components/rigs/BossSays';
+import BossEncounter from '../components/rigs/BossEncounter';
 import { AVATARS, AvatarIcon, type AvatarId } from '../components/rigs/avatars';
 import { BOSS_DEFS, BossRig, bossDef, type BossId, type BossMood } from '../components/rigs/bosses';
 import BarnTrail, { BARN_STOPS } from '../components/trails/BarnTrail';
@@ -125,7 +126,7 @@ function BronzeDemo() {
   const LAST = BARN_STOPS.length - 1;
   const owl = bossDef('owl');
   const fox = bossDef('fox');
-  const [avatar, setAvatar] = useState<AvatarId>('mouse');
+  const [avatar, setAvatar] = useState<AvatarId>('wolf');
   const [phase, setPhase] = useState<Phase>('pick');
   const [reached, setReached] = useState(0);
   const [hearts, setHearts] = useState(3);
@@ -136,6 +137,9 @@ function BronzeDemo() {
   const [line, setLine] = useState<{ text: string; n: number } | null>(null);
   const [run, setRun] = useState(0);
   const busy = useRef(false);
+  /** Counts encounters with the boss (0 = none showing). The second time he greets you differently. */
+  const [encounter, setEncounter] = useState(0);
+  const [showEnc, setShowEnc] = useState(false);
   /** Set while you're knocked back down: arriving then keeps the loss message. */
   const fell = useRef(false);
 
@@ -153,13 +157,8 @@ function BronzeDemo() {
     }
     setCaption(BARN_STOPS[stop].line);
     if (stop === LAST) {
-      setPhase('fight');
-      boss('appear');
-      sfx.bossAppear();
-      window.setTimeout(() => {
-        boss('talk');
-        say(owl.lines.intro);
-      }, 1500);
+      setEncounter((n) => n + 1);
+      setShowEnc(true);
     }
   };
 
@@ -207,6 +206,7 @@ function BronzeDemo() {
 
   const restart = () => {
     setRun((n) => n + 1);
+    setEncounter(0);
     setReached(0);
     setHearts(3);
     setBroken(-1);
@@ -223,7 +223,7 @@ function BronzeDemo() {
         <div className="lab-avatars">
           {AVATARS.map((a) => (
             <button key={a.id} className={`lab-avatar ${avatar === a.id ? 'on' : ''}`} onClick={() => setAvatar(a.id)}>
-              <AvatarIcon id={a.id} size={64} />
+              <AvatarIcon id={a.id} size={52} />
               <span>{a.name}</span>
             </button>
           ))}
@@ -259,6 +259,19 @@ function BronzeDemo() {
         {caption}
       </div>
 
+      {showEnc && (
+        <BossEncounter
+          boss="owl"
+          avatar={avatar}
+          line={encounter > 1 ? 'Back again, little one? Hoo. This time you stay down.' : undefined}
+          onFight={() => {
+            setShowEnc(false);
+            setLine(null);
+            setPhase('fight');
+            boss('taunt');
+          }}
+        />
+      )}
       {(phase === 'fight' || phase === 'won') && (
         <div className="lab-boss-stage fight" style={{ '--boss': owl.glow } as React.CSSProperties}>
           <BossRig id="owl" mood={mood} replay={replay} size={200} />
