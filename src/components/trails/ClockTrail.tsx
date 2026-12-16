@@ -48,6 +48,19 @@ const HOUSES = [
   { x: 330, w: 34, h: 86, roof: 'peak' },
 ];
 
+/** The start: you walk into the empty square, the great clock strikes midnight, you hop onto the fountain. */
+const CLOCK_INTRO = {
+  walk: 'M-40 600 L10 590 L34 586',
+  hop: 'M34 586 Q48 552 70 556',
+  act: async (q: (sel: string) => SVGElement | null | undefined) => {
+    for (let i = 0; i < 3; i++) {
+      sfx.bell();
+      q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(12deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(0)' }], { duration: 700, easing: EASE.out });
+      await new Promise((r) => setTimeout(r, 750));
+    }
+  },
+};
+
 export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
   return (
     <Trail
@@ -56,6 +69,7 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
       avatar={avatar}
       label="The Clocktower"
       onEvent={clockEvent}
+      intro={CLOCK_INTRO}
       onArrive={onArrive}
       scene={
         <>

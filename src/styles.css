@@ -3848,3 +3848,4 @@ h2 {
 .ct-water { animation: ct-water 1.2s ease-in-out infinite; }
 @keyframes ct-water { 50% { opacity: 0.5; } }
 @media (prefers-reduced-motion: reduce) { .ct-second, .ct-window, .ct-smoke, .ct-water { animation: none; } }
+.trail-where { display: block; font-style: normal; font-weight: 800; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #e8b64c; margin-bottom: 2px; }

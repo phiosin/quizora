@@ -36,6 +36,7 @@ export default function Trail({
   viewBox = '0 0 360 592',
   scene,
   onEvent,
+  intro,
   onArrive,
 }: {
   stops: Stop[];
@@ -45,8 +46,13 @@ export default function Trail({
   viewBox?: string;
   scene: React.ReactNode;
   onEvent?: (i: number, q: (sel: string) => SVGElement | null | undefined) => void;
+  /** Played once when the climb starts at stop 0: walk in along `walk` (ends at a waiting spot), let the lair do
+   *  its thing (`act`: the gate creaks open, the clock strikes), then hop along `hop` onto stop 0. */
+  intro?: { walk: string; hop: string; act: (q: (sel: string) => SVGElement | null | undefined) => Promise<void> };
   onArrive?: (stop: number) => void;
 }) {
+  const walkP = useRef<SVGPathElement>(null);
+  const hopP = useRef<SVGPathElement>(null);
   const segs = useRef<(SVGPathElement | null)[]>([]);
   const who = useRef<SVGGElement>(null);
   const depth = useRef<SVGGElement>(null);
@@ -59,6 +65,26 @@ export default function Trail({
     const s = stops[reached];
     who.current?.setAttribute('transform', `translate(${s.x} ${s.y})`);
     depth.current?.setAttribute('transform', `scale(${s.s})`);
+    if (intro && reached === 0 && walkP.current && hopP.current) {
+      const q = (sel: string) => svg.current?.querySelector<SVGElement>(sel);
+      const p0 = walkP.current.getPointAtLength(0);
+      who.current?.setAttribute('transform', `translate(${p0.x} ${p0.y})`);
+      busy.current = (async () => {
+        await new Promise((r) => setTimeout(r, 350));
+        // walk in, bobbing
+        const bob = squash.current?.animate([{ transform: 'translateY(0) rotate(-3deg)' }, { transform: 'translateY(-4px) rotate(0)' }, { transform: 'translateY(0) rotate(3deg)' }], { duration: 300, iterations: Infinity, direction: 'alternate' });
+        const steps = window.setInterval(() => sfx.step(), 600);
+        await alongPath(who.current!, walkP.current!, 0, 1, 1700);
+        window.clearInterval(steps);
+        bob?.cancel();
+        await intro.act(q);
+        squash.current?.animate([{ transform: 'scale(1,1)' }, { transform: 'scale(1.25,0.75)' }, { transform: 'scale(0.85,1.2)' }], { duration: 180, easing: EASE.out });
+        sfx.step();
+        await alongPath(who.current!, hopP.current!, 0, 1, 550);
+        squash.current?.animate([{ transform: 'scale(1.3,0.7)' }, { transform: 'scale(0.95,1.08)' }, { transform: 'scale(1,1)' }], { duration: 260, easing: EASE.back });
+        onArrive?.(0);
+      })();
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -94,6 +120,12 @@ export default function Trail({
   return (
     <svg ref={svg} viewBox={viewBox} className="trail-svg" aria-label={label}>
       {scene}
+      {intro && (
+        <g fill="none" stroke="none">
+          <path ref={walkP} d={intro.walk} />
+          <path ref={hopP} d={intro.hop} />
+        </g>
+      )}
       {stops.slice(1).map((b, i) => (
         <path
           key={i}
@@ -115,10 +147,6 @@ export default function Trail({
         return (
           <g key={i} className={`trail-stop ${state} ${last ? 'boss' : ''}`}>
             <ellipse cx={s.x} cy={s.y + 1} rx={12 * s.s} ry={4 * s.s} fill={state === 'done' ? '#e8b64c' : last ? '#ffb02055' : '#ffffff30'} stroke={INK} strokeWidth="1.2" />
-            <text x={s.lx} y={s.ly} textAnchor="middle" className="trail-label">
-              {i > 0 && !last ? `${i}. ` : ''}
-              {s.name}
-            </text>
           </g>
         );
       })}

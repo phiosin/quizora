@@ -14,6 +14,7 @@ interface Lair {
   blurb: string;
   boss: BossId;
   stops: Stop[];
+  start: string;
   Trail: (p: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) => React.ReactElement;
   won: string;
   lost: string;
@@ -26,6 +27,7 @@ const LAIRS: Record<LairId, Lair> = {
     blurb: "Each game is one move on the way up to Grimhoot's hayloft. Win a game, make the next move.",
     boss: 'owl',
     stops: BARN_STOPS,
+    start: 'You sneak up to the old farm gate. It is locked with nothing but rust…',
     Trail: BarnTrail,
     won: 'Grimhoot is beaten. Bronze is yours!',
     lost: 'You lost the fight and a heart. Grimhoot knocks you back onto the barn roof: win one more game to climb back up.',
@@ -42,6 +44,7 @@ const LAIRS: Record<LairId, Lair> = {
     blurb: "Each game is one move up the old town's clocktower, to Madame Renard's den under the spire.",
     boss: 'fox',
     stops: CLOCK_STOPS,
+    start: 'Midnight in the old town. Not a soul in the square…',
     Trail: ClockTrail,
     won: 'Madame Renard is beaten. Silver is yours!',
     lost: 'You lost the fight and a heart. Renard shoves you back down onto the great bell: win one more game to climb back up.',
@@ -199,12 +202,12 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
   const [reached, setReached] = useState(0);
   const [hearts, setHearts] = useState(3);
   const [broken, setBroken] = useState(-1);
-  const [caption, setCaption] = useState(L.stops[0].line);
+  const [caption, setCaption] = useState<{ where?: string; text: string }>({ text: L.start });
   const [mood, setMood] = useState<BossMood>('appear');
   const [replay, setReplay] = useState(0);
   const [line, setLine] = useState<{ text: string; n: number } | null>(null);
   const [run, setRun] = useState(0);
-  const busy = useRef(false);
+  const busy = useRef(true); // the intro plays first
   /** Counts encounters with the boss (0 = none showing). The second time he greets you differently. */
   const [encounter, setEncounter] = useState(0);
   const [showEnc, setShowEnc] = useState(false);
@@ -223,7 +226,7 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
       fell.current = false;
       return;
     }
-    setCaption(L.stops[stop].line);
+    setCaption({ where: L.stops[stop].name, text: L.stops[stop].line });
     if (stop === LAST) {
       setEncounter((n) => n + 1);
       setShowEnc(true);
@@ -240,7 +243,7 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
       say(owl.lines.defeated);
       sfx.victory();
       setPhase('won');
-      setCaption(L.won);
+      setCaption({ text: L.won });
       busy.current = false;
     }, 800);
   };
@@ -262,11 +265,11 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
         if (left <= 0) {
           setPhase('over');
           setReached(0);
-          setCaption('No hearts left: the run is over. You tumble all the way back to the farm gate.');
+          setCaption({ text: 'No hearts left: the run is over. You tumble all the way back to the farm gate.' });
         } else {
           setPhase('climb');
           setReached(LAST - 1);
-          setCaption(L.lost);
+          setCaption({ text: L.lost });
         }
       }, 900);
     }, 1500);
@@ -280,7 +283,8 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
     setBroken(-1);
     setLine(null);
     setPhase('climb');
-    setCaption(L.stops[0].line);
+    busy.current = true;
+    setCaption({ text: L.start });
   };
 
   if (phase === 'pick')
@@ -328,8 +332,9 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
       <div className="trail-wrap">
         <L.Trail key={run} reached={reached} avatar={avatar} bossHere={phase === 'fight'} onArrive={arrive} />
       </div>
-      <div className="trail-caption" key={caption}>
-        {caption}
+      <div className="trail-caption" key={caption.text}>
+        {caption.where && <span className="trail-where">{caption.where}</span>}
+        {caption.text}
       </div>
 
       {showEnc && (

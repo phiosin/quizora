@@ -250,6 +250,8 @@ export const sfx = {
   heart: () => byId('heart'),
   /** Barn stops: hens, a creaking weathervane, leaves. */
   cluck: () => [0, 0.11, 0.2].forEach((at, i) => { note(i === 2 ? 'E5' : 'C5', { at, wave: 'triangle', dur: 0.07, to: 'G4', vol: 0.4, lp: 2200, wet: 0.05 }); noise({ at, dur: 0.04, from: 1800, vol: 0.2, wet: 0 }); }),
+  /** Sleepy hens, murmuring under you: soft, low, a little irregular. */
+  hens: () => [0, 0.16, 0.42, 0.55, 0.9].forEach((at, i) => { note(['A4', 'G4', 'B4', 'G4', 'A4'][i], { at, wave: 'triangle', dur: 0.06, to: 'E4', vol: 0.14, lp: 1400, wet: 0.15 }); noise({ at, dur: 0.03, from: 1400, vol: 0.06, wet: 0 }); }),
   creak: () => note(180, { wave: 'sawtooth', dur: 0.7, to: 240, vol: 0.18, lp: 900, attack: 0.1, wet: 0.3 }),
   rustle: () => noise({ dur: 0.5, from: 4000, to: 2000, vol: 0.3, q: 0.5, wet: 0.2 }),
   /** Clocktower stops: a springy awning, a puff of chimney smoke, the great bell. */

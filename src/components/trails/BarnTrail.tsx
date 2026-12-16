@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { EASE } from '../../lib/anim';
 import { sfx } from '../../lib/sound';
 import type { AvatarId } from '../rigs/avatars';
@@ -53,7 +54,7 @@ function barnEvent(i: number, q: (sel: string) => SVGElement | null | undefined)
         { duration: 1800, easing: EASE.inOut },
       );
     } else if (i === 2) {
-      sfx.cluck();
+      sfx.hens();
       q('.ev-hens')?.animate([{ transform: 'scale(1)' }, { transform: 'scale(2.2)' }, { transform: 'scale(1)' }], { duration: 900, easing: EASE.out });
       q('.ev-feathers')?.animate([{ opacity: 1, transform: 'translate(0,0) rotate(0)' }, { opacity: 0, transform: 'translate(10px,-40px) rotate(120deg)' }], { duration: 1200, easing: EASE.out });
     } else if (i === 3) {
@@ -75,8 +76,27 @@ function barnEvent(i: number, q: (sel: string) => SVGElement | null | undefined)
     }
   }
 
+const OPEN = 'skewY(-38deg) scaleX(0.39)';
+/** The start: you walk up to the closed farm gate, it creaks open, you hop through. */
+const BARN_INTRO = {
+  walk: 'M400 600 L340 590 L300 588',
+  hop: 'M300 588 Q304 566 310 560',
+  act: async (q: (sel: string) => SVGElement | null | undefined) => {
+    const g = q('.ev-gate');
+    if (!g) return;
+    g.style.transform = 'none';
+    await new Promise((r) => setTimeout(r, 250));
+    sfx.creak();
+    window.setTimeout(sfx.creak, 450);
+    await g.animate([{ transform: 'none' }, { transform: 'skewY(-10deg) scaleX(0.85)', offset: 0.25 }, { transform: 'skewY(-30deg) scaleX(0.5)', offset: 0.75 }, { transform: OPEN }], { duration: 1300, easing: 'cubic-bezier(0.4,0,0.3,1)' }).finished;
+    g.style.transform = OPEN;
+    await new Promise((r) => setTimeout(r, 200));
+  },
+};
+
 export default function BarnTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
-  const gateOpen = true;
+  // the gate starts closed when you start at it (the intro opens it)
+  const [closed0] = useState(reached === 0);
   return (
     <Trail
       stops={BARN_STOPS}
@@ -84,6 +104,7 @@ export default function BarnTrail({ reached, avatar, bossHere, onArrive }: { rea
       avatar={avatar}
       label="The Old Barn"
       onEvent={barnEvent}
+      intro={BARN_INTRO}
       onArrive={onArrive}
       scene={
         <>
@@ -257,11 +278,12 @@ export default function BarnTrail({ reached, avatar, bossHere, onArrive }: { rea
         <rect x="349" y="538" width="11" height="6" />
         <rect x="349" y="554" width="11" height="6" />
       </g>
-      {/* the gate, swung open towards you */}
-      <g className={gateOpen ? 'trail-gate open' : 'trail-gate'}>
-        <path d="M341 530 L318 548 L318 590 L341 568Z" fill="none" stroke="#8a6c48" strokeWidth="5" strokeLinejoin="round" />
-        <path d="M341 530 L318 548 L318 590 L341 568Z" fill="none" stroke={INK} strokeWidth="1.2" strokeLinejoin="round" />
-        <path d="M341 549 L318 569 M341 568 L318 548" stroke="#8a6c48" strokeWidth="4" />
+      {/* the gate: closed until you open it (it swings towards you on its hinge post) */}
+      <g className="trail-gate ev-gate" style={{ transformBox: 'view-box', transformOrigin: '340px 548px', transform: closed0 ? 'none' : OPEN }}>
+        <path d="M340 530 L281 530 L281 568 L340 568Z" fill="none" stroke="#8a6c48" strokeWidth="5" strokeLinejoin="round" />
+        <path d="M340 530 L281 530 L281 568 L340 568Z" fill="none" stroke={INK} strokeWidth="1.2" strokeLinejoin="round" />
+        <path d="M281 549 L340 549 M281 568 L340 530" stroke="#8a6c48" strokeWidth="4" />
+        <path d="M281 549 L340 549 M281 568 L340 530" stroke={INK} strokeWidth="0.8" opacity="0.6" />
       </g>
       <path d="M0 574 Q180 566 360 576 L360 592 L0 592Z" fill="#132219" />
 
