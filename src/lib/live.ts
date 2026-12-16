@@ -31,8 +31,11 @@ export function useLive(code: string, role: 'host' | 'guest' | 'none', name: str
     ch.current = c;
     c.on('presence', { event: 'sync' }, () => {
       const st = c.presenceState<LiveState>();
-      const other = st[role === 'host' ? 'guest' : 'host'];
-      const last = other?.[other.length - 1];
+      const other = st[role === 'host' ? 'guest' : 'host'] ?? [];
+      // Updates can arrive as join-before-leave, and a player may have two tabs open: take the newest
+      // state, preferring one in our round
+      const score = (m: LiveState) => (m.round === mine.current.round ? 1e9 : 0) + m.n;
+      const last = other.length ? other.reduce((a, m) => (score(m) > score(a) ? m : a)) : undefined;
       setThem(last ? ({ ...last } as LiveState) : null);
     }).subscribe((status) => {
       if (status === 'SUBSCRIBED') {
