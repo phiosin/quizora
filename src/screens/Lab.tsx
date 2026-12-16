@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import BossSays from '../components/rigs/BossSays';
 import BossEncounter from '../components/rigs/BossEncounter';
 import { AVATARS, AvatarIcon, type AvatarId } from '../components/rigs/avatars';
@@ -128,6 +129,7 @@ function BronzeDemo() {
   const fox = bossDef('fox');
   const [avatar, setAvatar] = useState<AvatarId>('wolf');
   const [phase, setPhase] = useState<Phase>('pick');
+  const [picking, setPicking] = useState<AvatarId | null>(null);
   const [reached, setReached] = useState(0);
   const [hearts, setHearts] = useState(3);
   const [broken, setBroken] = useState(-1);
@@ -218,21 +220,26 @@ function BronzeDemo() {
   if (phase === 'pick')
     return (
       <section className="card lab-sec">
-        <h2>Bronze: the Old Barn</h2>
-        <p className="muted">First, who's climbing? (Chosen once, at the very start of the game.)</p>
+        <h2>Choose your avatar</h2>
         <div className="lab-avatars">
           {AVATARS.map((a) => (
-            <button key={a.id} className={`lab-avatar ${avatar === a.id ? 'on' : ''}`} onClick={() => setAvatar(a.id)}>
-              <AvatarIcon id={a.id} size={52} />
-              <span>{a.name}</span>
+            <button key={a.id} className="lab-avatar" data-sfx="off" onClick={() => { sfx.toggle(); setPicking(a.id); }}>
+              <AvatarIcon id={a.id} size={58} />
             </button>
           ))}
         </div>
-        <div className="lab-row">
-          <button className="btn primary" onClick={() => setPhase('climb')}>
-            Start climbing
-          </button>
-        </div>
+        {picking && (
+          <AvatarConfirm
+            id={picking}
+            onYes={() => {
+              setAvatar(picking);
+              setPicking(null);
+              setPhase('climb');
+              sfx.start();
+            }}
+            onNo={() => setPicking(null)}
+          />
+        )}
       </section>
     );
 
@@ -321,6 +328,30 @@ function BronzeDemo() {
         </div>
       )}
     </section>
+  );
+}
+
+/** The avatar you tapped jumps to the middle of the screen: keep it, or pick another. */
+function AvatarConfirm({ id, onYes, onNo }: { id: AvatarId; onYes: () => void; onNo: () => void }) {
+  return createPortal(
+    <div className="av-confirm" onClick={onNo}>
+      <div className="av-confirm-card" onClick={(e) => e.stopPropagation()}>
+        <div className="av-confirm-rays" />
+        <div className="av-confirm-hero">
+          <AvatarIcon id={id} size={150} />
+        </div>
+        <div className="av-confirm-q">This one?</div>
+        <div className="lab-row">
+          <button className="btn primary" onClick={onYes}>
+            Let's go!
+          </button>
+          <button className="btn" onClick={onNo}>
+            Pick another
+          </button>
+        </div>
+      </div>
+    </div>,
+    document.body,
   );
 }
 

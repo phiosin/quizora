@@ -1,5 +1,5 @@
 /**
- * Player avatars: 16 climbers with attitude (gear, scars, a determined look), drawn with feet at (0, 0),
+ * Player avatars: 16 climbers, a mix of tough, mean, cute and pink ones, drawn with feet at (0, 0),
  * about 44 units tall. Same build for all: a body in their outfit colour and a head with its own character.
  */
 export type AvatarId =
@@ -8,23 +8,23 @@ export type AvatarId =
   | 'panther'
   | 'boar'
   | 'shark'
-  | 'croc'
-  | 'gorilla'
-  | 'rhino'
-  | 'eagle'
-  | 'bulldog'
   | 'rat'
   | 'tiger'
-  | 'raptor'
   | 'robot'
   | 'ninja'
-  | 'knight';
+  | 'knight'
+  | 'unicorn'
+  | 'flamingo'
+  | 'panda'
+  | 'bunny'
+  | 'cat'
+  | 'mira';
 
 const INK = '#120d1f';
 const L = { stroke: INK, strokeWidth: 2, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
 
 /** Determined eyes: almond whites, pupils, brows slanting down to the middle. */
-function Eyes({ y = -27, gap = 4.5, iris = INK, brow = INK, w = 4.5 }: { y?: number; gap?: number; iris?: string; brow?: string; w?: number }) {
+function Eyes({ y = -27, gap = 4.5, iris = INK, brow = INK, w = 4.5, lashes }: { y?: number; gap?: number; iris?: string; brow?: string; w?: number; lashes?: boolean }) {
   return (
     <>
       {[-1, 1].map((s) => (
@@ -32,6 +32,22 @@ function Eyes({ y = -27, gap = 4.5, iris = INK, brow = INK, w = 4.5 }: { y?: num
           <path d={`M${s * (gap + w)} ${y} Q${s * (gap + w / 2)} ${y - 2.6} ${s * gap} ${y + 0.6} Q${s * (gap + w / 2)} ${y + 2} ${s * (gap + w)} ${y}Z`} fill="#fff" stroke={INK} strokeWidth="1" />
           <circle cx={s * (gap + w * 0.45)} cy={y + 0.2} r="1.4" fill={iris} />
           <path d={`M${s * (gap + w + 1)} ${y - 3.6} L${s * (gap - 0.5)} ${y - 1.6}`} stroke={brow} strokeWidth="2" strokeLinecap="round" />
+          {lashes && <path d={`M${s * (gap + w)} ${y} l${s * 2.2} -1.6 M${s * (gap + w - 0.6)} ${y - 1} l${s * 1.6} -2.2`} stroke={INK} strokeWidth="1.1" strokeLinecap="round" />}
+        </g>
+      ))}
+    </>
+  );
+}
+
+/** Big round sparkly eyes for the cute ones. */
+function Cute({ y = -27, gap = 4, r = 2.6, iris = INK, lashes }: { y?: number; gap?: number; r?: number; iris?: string; lashes?: boolean }) {
+  return (
+    <>
+      {[-1, 1].map((s) => (
+        <g key={s}>
+          <circle cx={s * gap} cy={y} r={r} fill={iris} />
+          <circle cx={s * gap + 0.9} cy={y - 0.9} r={r * 0.38} fill="#fff" />
+          {lashes && <path d={`M${s * (gap + r * 0.7)} ${y - r * 0.7} l${s * 1.8} -1.4 M${s * (gap + r)} ${y} l${s * 2} -0.4`} stroke={INK} strokeWidth="1.1" strokeLinecap="round" />}
         </g>
       ))}
     </>
@@ -90,7 +106,7 @@ const A: Record<AvatarId, { name: string; draw: React.ReactElement }> = {
         <ellipse cx="0" cy="-27" rx="10.5" ry="9.5" fill="#24202e" {...L} />
         <path d="M-11 -32 Q0 -36 11 -32 L11 -29 Q0 -32 -11 -29Z" fill="#c22a3a" stroke={INK} strokeWidth="1" />
         <path d="M11 -31 L16 -34 L15 -29Z" fill="#c22a3a" />
-        <Eyes y={-26} gap={2} iris="#8dff5a" brow="#000" />
+        <Eyes y={-26} gap={2} iris="#8dff5a" brow="#000" lashes />
         <path d="M-2 -21 L2 -21 L0 -19Z" fill="#000" />
         <path d="M-3 -18 Q0 -17 3 -18" stroke="#666" strokeWidth="1" fill="none" />
       </>
@@ -127,81 +143,6 @@ const A: Record<AvatarId, { name: string; draw: React.ReactElement }> = {
       </>
     ),
   },
-  croc: {
-    name: 'Snap',
-    draw: (
-      <>
-        <Body outfit="#a33a2a" />
-        <path d="M-10 -24 Q-10 -36 0 -36 Q10 -36 10 -24 L14 -20 L-14 -20Z" fill="#4a7a3a" {...L} />
-        <path d="M-12 -20 l2 -2 l2 2 l2 -2 l2 2 l2 -2 l2 2 l2 -2 l2 2 l2 -2 l2 2" stroke="#fff" strokeWidth="1.2" fill="none" />
-        <path d="M-10 -32 Q0 -40 10 -32 L10 -30 L-10 -30Z" fill="#1f5a8a" {...L} />
-        <path d="M-10 -31 L-17 -29 L-10 -29Z" fill="#1f5a8a" {...L} strokeWidth="1.5" />
-        <Eyes y={-27} gap={2} iris="#e6c23a" />
-      </>
-    ),
-  },
-  gorilla: {
-    name: 'Rocco',
-    draw: (
-      <>
-        <Body outfit="#3a3a3a" trim="#e8b64c" />
-        <ellipse cx="0" cy="-27" rx="11.5" ry="11" fill="#2b2830" {...L} />
-        <ellipse cx="0" cy="-23" rx="7" ry="5.5" fill="#6e6476" {...L} strokeWidth="1.5" />
-        <path d="M-2 -25 L-1 -24 M2 -25 L1 -24" stroke={INK} strokeWidth="1.2" />
-        <path d="M-3 -20 Q0 -19 3 -20" stroke={INK} strokeWidth="1" fill="none" />
-        <path d="M-11.5 -33 Q0 -36 11.5 -33 L11.5 -30 Q0 -33 -11.5 -30Z" fill="#e8b64c" stroke={INK} strokeWidth="1" />
-        <Eyes y={-28.5} gap={2} iris="#7a3a1a" brow="#000" w={4} />
-      </>
-    ),
-  },
-  rhino: {
-    name: 'Tank',
-    draw: (
-      <>
-        <Body outfit="#4e5a2e" />
-        <ellipse cx="0" cy="-27" rx="11" ry="10" fill="#8a8e96" {...L} />
-        <path d="M-2 -24 L1 -36 L4 -24Z" fill="#e8e2d0" {...L} strokeWidth="1.5" />
-        <path d="M-9 -37 L-6 -33 M9 -37 L6 -33" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-        <path d="M-12 -33 L12 -33" stroke="#3a2a1a" strokeWidth="2.5" />
-        <circle cx="-5" cy="-34" r="3" fill="#7fd4ff" stroke={INK} strokeWidth="1.5" />
-        <circle cx="5" cy="-34" r="3" fill="#7fd4ff" stroke={INK} strokeWidth="1.5" />
-        <Eyes y={-28} gap={5} w={3.5} />
-        <path d="M-4 -20 Q0 -18 4 -20" stroke={INK} strokeWidth="1.2" fill="none" />
-      </>
-    ),
-  },
-  eagle: {
-    name: 'Vega',
-    draw: (
-      <>
-        <Body outfit="#6a4a2a" trim="#d9b25a" />
-        <ellipse cx="0" cy="-27" rx="10" ry="10" fill="#f2ead8" {...L} />
-        <path d="M-3 -26 Q6 -27 7 -21 Q3 -22 -1 -22Z" fill="#e3b341" {...L} strokeWidth="1.5" />
-        <path d="M-10 -33 Q0 -38 10 -33" stroke="#5a3a1a" strokeWidth="3" fill="none" />
-        <circle cx="-4.5" cy="-35" r="3.2" fill="#c9a24a" stroke={INK} strokeWidth="1.3" />
-        <circle cx="4.5" cy="-35" r="3.2" fill="#c9a24a" stroke={INK} strokeWidth="1.3" />
-        <circle cx="-4.5" cy="-35" r="1.8" fill="#9fe3ff" />
-        <circle cx="4.5" cy="-35" r="1.8" fill="#9fe3ff" />
-        <Eyes y={-28} gap={2} iris="#e3b341" />
-      </>
-    ),
-  },
-  bulldog: {
-    name: 'Bruno',
-    draw: (
-      <>
-        <Body outfit="#2a2a46" />
-        <path d="M-11 -20 L11 -20" stroke={INK} strokeWidth="4" />
-        <path d="M-9 -20 l1.5 -3 l1.5 3 M-3 -20 l1.5 -3 l1.5 3 M3 -20 l1.5 -3 l1.5 3 M7 -20 l1.5 -3 l1.5 3" fill="#ccd" stroke="#ccd" strokeWidth="0.8" />
-        <path d="M-12 -33 L-15 -26 L-9 -30Z M12 -33 L15 -26 L9 -30Z" fill="#8a6a4a" {...L} />
-        <path d="M-11 -30 Q-12 -38 0 -38 Q12 -38 11 -30 Q12 -20 0 -21 Q-12 -20 -11 -30Z" fill="#c9a27a" {...L} />
-        <path d="M-6 -22 Q0 -26 6 -22 L5 -20 L-5 -20Z" fill="#8a6a4a" />
-        <path d="M-4 -21 l1 -2 M4 -21 l-1 -2" stroke="#fff" strokeWidth="1.5" />
-        <ellipse cx="0" cy="-25" rx="2.5" ry="1.6" fill={INK} />
-        <Eyes y={-30} gap={2.5} w={3.5} />
-      </>
-    ),
-  },
   rat: {
     name: 'Rizzo',
     draw: (
@@ -232,20 +173,6 @@ const A: Record<AvatarId, { name: string; draw: React.ReactElement }> = {
         <path d="M-2 -23 L2 -23 L0 -21Z" fill={INK} />
         <Eyes y={-28} gap={2.2} iris="#3fae4a" />
         <path d="M-8 -33 L-4 -24" stroke="#f2b0a0" strokeWidth="1.2" />
-      </>
-    ),
-  },
-  raptor: {
-    name: 'Rex',
-    draw: (
-      <>
-        <Body outfit="#5a3a1e" />
-        <path d="M-6 -36 L-4 -40 L-2 -36 L0 -41 L2 -36 L4 -40 L6 -36" fill="#a33a2a" stroke={INK} strokeWidth="1.2" />
-        <path d="M-9 -32 Q-10 -37 0 -37 Q10 -37 9 -32 L14 -26 Q13 -20 2 -20 L-9 -21Z" fill="#5a8a3a" {...L} />
-        <path d="M-2 -23 L13 -24" stroke={INK} strokeWidth="1.3" />
-        <path d="M2 -23 l1 2 l1 -2 l1 2 l1 -2 l1 2 l1 -2 l1 2" stroke="#fff" strokeWidth="0.9" fill="none" />
-        <Eyes y={-30} gap={1.5} iris="#e3b341" w={4} />
-        <circle cx="12" cy="-28" r="0.8" fill={INK} />
       </>
     ),
   },
@@ -293,9 +220,118 @@ const A: Record<AvatarId, { name: string; draw: React.ReactElement }> = {
       </>
     ),
   },
+  unicorn: {
+    name: 'Luna',
+    draw: (
+      <>
+        <Body outfit="#9b6ad6" trim="#ffd1ec" />
+        <path d="M2 -38 L6 -50 L7 -37Z" fill="#ffd34d" {...L} strokeWidth="1.5" />
+        <path d="M3 -41 L6.5 -42 M3.8 -44 L6.3 -45" stroke="#c9941a" strokeWidth="1" />
+        <path d="M-8 -36 L-10 -43 L-4 -37Z" fill="#f4eefc" {...L} strokeWidth="1.5" />
+        <ellipse cx="0" cy="-27" rx="10.5" ry="10" fill="#f4eefc" {...L} />
+        <path d="M-11 -30 Q-14 -42 0 -40 Q-6 -36 -8 -30 Q-12 -24 -12 -16 Q-17 -24 -11 -30Z" fill="#ff6fb5" {...L} strokeWidth="1.5" />
+        <path d="M-6 -39 Q4 -44 9 -34 Q2 -38 -6 -36Z" fill="#7fd4ff" stroke={INK} strokeWidth="1.2" />
+        <Cute y={-26} gap={4} r={2.4} iris="#5a2a8a" lashes />
+        <circle cx="-6.5" cy="-22" r="1.8" fill="#ffb3d6" />
+        <circle cx="6.5" cy="-22" r="1.8" fill="#ffb3d6" />
+        <path d="M-2 -20.5 Q0 -19 2 -20.5" stroke={INK} strokeWidth="1" fill="none" />
+      </>
+    ),
+  },
+  flamingo: {
+    name: 'Rosa',
+    draw: (
+      <>
+        <Body outfit="#2aa89a" trim="#ffd34d" />
+        <circle cx="0" cy="-28" r="10" fill="#ff8fb8" {...L} />
+        <path d="M-1 -40 Q3 -44 5 -39 Q2 -41 -1 -38Z" fill="#ff6fa0" stroke={INK} strokeWidth="1" />
+        <path d="M2 -25 Q10 -26 12 -20 Q11 -16 8 -18 Q8 -22 2 -22Z" fill="#fff3e0" {...L} strokeWidth="1.5" />
+        <path d="M10 -20 Q11 -16 8 -18 L9 -21Z" fill={INK} />
+        <path d="M-9 -31 Q-6 -34 -2.5 -31 Q-2 -27 -5.5 -26.5 Q-9 -27 -9 -31Z M2.5 -31 Q6 -34 9 -31 Q9 -27 5.5 -26.5 Q2 -27 2.5 -31Z" fill="#ff3d7f" stroke={INK} strokeWidth="1.2" />
+        <path d="M-2.5 -30 L2.5 -30" stroke={INK} strokeWidth="1.2" />
+        <path d="M-7 -30.5 L-5 -30.5" stroke="#fff" strokeWidth="1" />
+      </>
+    ),
+  },
+  panda: {
+    name: 'Mochi',
+    draw: (
+      <>
+        <Body outfit="#4f9a5a" trim="#d9f0a0" />
+        <circle cx="-8.5" cy="-35" r="3.8" fill="#1c1a26" {...L} />
+        <circle cx="8.5" cy="-35" r="3.8" fill="#1c1a26" {...L} />
+        <ellipse cx="0" cy="-27" rx="11" ry="10" fill="#fbf7ef" {...L} />
+        <ellipse cx="-4.5" cy="-27" rx="3.4" ry="4" fill="#1c1a26" transform="rotate(20 -4.5 -27)" />
+        <ellipse cx="4.5" cy="-27" rx="3.4" ry="4" fill="#1c1a26" transform="rotate(-20 4.5 -27)" />
+        <circle cx="-4.2" cy="-27" r="1.4" fill="#fff" />
+        <circle cx="4.2" cy="-27" r="1.4" fill="#fff" />
+        <ellipse cx="0" cy="-22.5" rx="1.8" ry="1.2" fill={INK} />
+        <path d="M-2 -20.5 Q0 -19 2 -20.5" stroke={INK} strokeWidth="1" fill="none" />
+        <circle cx="-7.5" cy="-22" r="1.5" fill="#ffc2d6" />
+        <circle cx="7.5" cy="-22" r="1.5" fill="#ffc2d6" />
+        <path d="M13 -10 L17 -28" stroke="#7ab648" strokeWidth="3" strokeLinecap="round" />
+        <path d="M15 -19 l3 -1" stroke="#4f7a2a" strokeWidth="1" />
+      </>
+    ),
+  },
+  bunny: {
+    name: 'Bun',
+    draw: (
+      <>
+        <Body outfit="#ff8fc2" trim="#fff" />
+        <path d="M-12 -22 Q-14 -38 0 -38 Q14 -38 12 -22" fill="#ff8fc2" {...L} />
+        <path d="M-6 -34 Q-10 -50 -4 -50 Q0 -48 -2 -34Z" fill="#f6f1f7" {...L} strokeWidth="1.5" />
+        <path d="M6 -34 Q12 -48 8 -50 Q2 -50 2 -34Z" fill="#f6f1f7" {...L} strokeWidth="1.5" />
+        <path d="M-5 -36 Q-7 -46 -4.5 -47 Q-3 -44 -3.5 -36Z M5 -36 Q8 -45 7.5 -47 Q4.5 -46 3.5 -36Z" fill="#ffb3d6" />
+        <ellipse cx="0" cy="-27" rx="9" ry="8.5" fill="#f6f1f7" {...L} />
+        <path d="M5 -45 l-4 -3 l0 6Z M5 -45 l4 -3 l0 6Z" fill="#e0306a" stroke={INK} strokeWidth="1" />
+        <Cute y={-27} gap={3.5} r={2.3} lashes />
+        <path d="M-1.2 -23.5 L1.2 -23.5 L0 -22Z" fill="#ff6fa0" />
+        <path d="M0 -22 L0 -21 M-2 -20.5 Q0 -19.5 0 -21 Q0 -19.5 2 -20.5" stroke={INK} strokeWidth="0.9" fill="none" />
+      </>
+    ),
+  },
+  cat: {
+    name: 'Kiki',
+    draw: (
+      <>
+        <path d="M10 -6 C20 -8 22 -18 16 -24" fill="none" stroke={INK} strokeWidth="5" strokeLinecap="round" />
+        <path d="M10 -6 C20 -8 22 -18 16 -24" fill="none" stroke="#f2d6b3" strokeWidth="3" strokeLinecap="round" />
+        <Body outfit="#7a5ad6" trim="#ffd34d" />
+        <path d="M-10 -31 L-9 -40 L-3 -35Z M10 -31 L9 -40 L3 -35Z" fill="#f2d6b3" {...L} />
+        <path d="M-8.5 -34 L-8 -38 L-5 -35.5Z M8.5 -34 L8 -38 L5 -35.5Z" fill="#ffb3d6" />
+        <ellipse cx="0" cy="-27" rx="10.5" ry="9.5" fill="#f2d6b3" {...L} />
+        <path d="M-9 -36 l-4 -3 l1 6Z M-9 -36 l3 -4 l2 5Z" fill="#ff4f9a" stroke={INK} strokeWidth="1" />
+        <Eyes y={-27} gap={2.4} w={4} iris="#3fae4a" lashes />
+        <path d="M-1.2 -23 L1.2 -23 L0 -21.6Z" fill="#ff6fa0" />
+        <path d="M-2.5 -20.5 Q0 -19 2.5 -20.5" stroke={INK} strokeWidth="1" fill="none" />
+        <path d="M-5 -22 L-11 -23 M-5 -21 L-11 -20 M5 -22 L11 -23 M5 -21 L11 -20" stroke={INK} strokeWidth="0.7" />
+      </>
+    ),
+  },
+  mira: {
+    name: 'Mira',
+    draw: (
+      <>
+        <Body outfit="#2f5a8a" trim="#ff5fa2" />
+        <circle cx="-10" cy="-36" r="5" fill="#ff5fa2" {...L} />
+        <circle cx="10" cy="-36" r="5" fill="#ff5fa2" {...L} />
+        <ellipse cx="0" cy="-27" rx="9.5" ry="10" fill="#f1c7a0" {...L} />
+        <path d="M-10 -28 Q-11 -38 0 -38 Q11 -38 10 -28 Q6 -33 2 -31 Q-2 -34 -6 -31 Q-8 -31 -10 -28Z" fill="#ff5fa2" {...L} strokeWidth="1.5" />
+        <path d="M-10 -33 L10 -33" stroke="#3a2a1a" strokeWidth="2" />
+        <circle cx="-4" cy="-34" r="2.6" fill="#ffd34d" stroke={INK} strokeWidth="1" />
+        <circle cx="4" cy="-34" r="2.6" fill="#ffd34d" stroke={INK} strokeWidth="1" />
+        <Eyes y={-26} gap={2} w={3.8} iris="#5a3a1a" brow="#c2306a" lashes />
+        <path d="M-2.5 -20.5 Q1 -19 3 -21.5" stroke={INK} strokeWidth="1.1" fill="none" />
+        <circle cx="-6" cy="-22.5" r="1.3" fill="#ffaabb" />
+        <circle cx="6" cy="-22.5" r="1.3" fill="#ffaabb" />
+      </>
+    ),
+  },
 };
 
-export const AVATARS: { id: AvatarId; name: string; Draw: () => React.ReactElement }[] = (Object.keys(A) as AvatarId[]).map((id) => ({
+const ORDER: AvatarId[] = ['wolf', 'bunny', 'shark', 'unicorn', 'panther', 'ninja', 'cat', 'boar', 'mira', 'raven', 'panda', 'tiger', 'flamingo', 'rat', 'knight', 'robot'];
+export const AVATARS: { id: AvatarId; name: string; Draw: () => React.ReactElement }[] = ORDER.map((id) => ({
   id,
   name: A[id].name,
   Draw: () => A[id].draw,

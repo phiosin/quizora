@@ -3803,3 +3803,24 @@ h2 {
 @keyframes enc-pulse { 50% { transform: scale(1.06); } }
 .enc-skip { position: absolute; right: 14px; bottom: 14px; z-index: 5; background: none; border: none; color: #fff8; font: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .enc * { animation-duration: 1ms !important; } }
+
+.lab-climbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.lab-climber { position: relative; display: flex; flex-direction: column; align-items: center; padding: 8px 2px; border-radius: 14px; background: #ffffff08; border: 1px solid #ffffff14; }
+.lab-climber strong { font-size: 13px; }
+.lab-climber-n { position: absolute; left: 6px; top: 4px; font-size: 11px; color: var(--muted); font-weight: 800; }
+
+/* Avatar pick: the chosen one jumps to the middle */
+.av-confirm { position: fixed; inset: 0; z-index: 95; display: grid; place-items: center; background: #05030af0; backdrop-filter: blur(4px); animation: enc-dark 0.25s ease-out both; }
+.av-confirm-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 20px; }
+.av-confirm-rays {
+  position: absolute; left: 50%; top: 40%; width: 360px; height: 360px; margin: -180px 0 0 -180px; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, #2de2c133 0deg 8deg, transparent 8deg 22deg);
+  mask: radial-gradient(circle, #000 25%, transparent 68%); animation: av-rays 8s linear infinite, enc-dark 0.4s ease-out both;
+}
+@keyframes av-rays { to { transform: rotate(360deg); } }
+.av-confirm-hero { position: relative; animation: av-pop 0.6s cubic-bezier(0.2, 1.5, 0.4, 1) both, av-bob 1.6s ease-in-out 0.6s infinite; filter: drop-shadow(0 10px 18px #000a); }
+@keyframes av-pop { 0% { transform: scale(0.3) translateY(120px) rotate(-20deg); opacity: 0; } 60% { transform: scale(1.12) rotate(6deg); opacity: 1; } 100% { transform: scale(1) rotate(0); } }
+@keyframes av-bob { 50% { transform: translateY(-8px); } }
+.av-confirm-q { position: relative; font-family: var(--display); font-size: 30px; animation: says-in 0.4s 0.35s ease-out both; }
+.av-confirm .lab-row { position: relative; animation: says-in 0.4s 0.5s ease-out both; }
+.lab-avatar:active { transform: scale(0.94); }

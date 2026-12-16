@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { sfx } from '../../lib/sound';
-import { AvatarIcon, AVATARS, type AvatarId } from './avatars';
+import { AvatarIcon, type AvatarId } from './avatars';
 import BossSays from './BossSays';
 import { BossRig, bossDef, Medal, MEDAL, type BossId, type BossMood } from './bosses';
 
@@ -38,7 +38,6 @@ export default function BossEncounter({ boss, avatar, line, onFight }: { boss: B
     return () => ids.forEach(clearTimeout);
   }, [boss]);
 
-  const name = AVATARS.find((a) => a.id === avatar)?.name ?? '';
   // Rendered at the top of the page: a fixed overlay inside an animated card would be stuck in the card
   return createPortal(
     <div className={`enc phase-${phase}`} style={{ '--boss': color } as React.CSSProperties}>
@@ -94,7 +93,6 @@ export default function BossEncounter({ boss, avatar, line, onFight }: { boss: B
           <div className="enc-slash">VS</div>
           <div className="enc-me-side">
             <AvatarIcon id={avatar} size={86} />
-            <strong>{name}</strong>
           </div>
           <div className="enc-talk">
             {talk && (

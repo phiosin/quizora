@@ -242,6 +242,7 @@ export const sfx = {
   finish: () => byId('finish'),
   star: () => byId('star'),
   swoosh: () => byId('swoosh'),
+  toggle: () => byId('toggle'),
   drop: () => byId('drop'),
   timeUp: () => byId('timeup'),
   newBest: () => byId('newbest'),
