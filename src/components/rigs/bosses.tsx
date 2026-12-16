@@ -693,6 +693,68 @@ export const MEDAL: Record<number, [string, string, string, string]> = {
   6: ['#ff9a7a', '#7a1010', '#111111', 'FINAL'],
 };
 
+/** The lair in the middle of each medal, drawn in a unit circle (radius ≈ 0.6): the level and its place are one thing. */
+export function Emblem({ level }: { level: number }) {
+  const k = { stroke: INK, strokeWidth: 0.06, strokeLinejoin: 'round' as const };
+  switch (level) {
+    case 1: // the red barn
+      return (
+        <g>
+          <path d="M-0.44 0.4 L-0.44 -0.04 L-0.34 -0.26 L0 -0.46 L0.34 -0.26 L0.44 -0.04 L0.44 0.4Z" fill="#b8323a" {...k} />
+          <path d="M-0.16 0.4 L-0.16 0.08 L0.16 0.08 L0.16 0.4 M-0.16 0.08 L0.16 0.4 M0.16 0.08 L-0.16 0.4" fill="none" stroke="#f4e9d8" strokeWidth="0.06" />
+          <rect x="-0.08" y="-0.24" width="0.16" height="0.16" fill="#ffb020" stroke={INK} strokeWidth="0.04" />
+        </g>
+      );
+    case 2: // the clock face
+      return (
+        <g>
+          <circle r="0.5" fill="#efe6cc" {...k} />
+          {Array.from({ length: 12 }, (_, i) => {
+            const a = (i * Math.PI) / 6;
+            return <path key={i} d={`M${Math.sin(a) * 0.36} ${-Math.cos(a) * 0.36} L${Math.sin(a) * 0.44} ${-Math.cos(a) * 0.44}`} stroke={INK} strokeWidth={i % 3 ? 0.04 : 0.08} />;
+          })}
+          <path d="M0 0 L0 -0.3 M0 0 L0.22 0.06" stroke={INK} strokeWidth="0.08" strokeLinecap="round" />
+          <circle r="0.06" fill="#c9a24a" />
+        </g>
+      );
+    case 3: // the opera: a stage between red curtains
+      return (
+        <g>
+          <path d="M-0.48 0.42 L-0.48 -0.2 Q0 -0.6 0.48 -0.2 L0.48 0.42Z" fill="#ffe9a8" {...k} />
+          <path d="M-0.48 0.42 L-0.48 -0.2 Q-0.3 -0.42 -0.1 -0.46 Q-0.2 0 -0.14 0.42Z M0.48 0.42 L0.48 -0.2 Q0.3 -0.42 0.1 -0.46 Q0.2 0 0.14 0.42Z" fill="#b0123c" {...k} />
+          <path d="M-0.08 0.1 Q0 -0.06 0.08 0.1 Q0.06 0.24 0 0.26 Q-0.06 0.24 -0.08 0.1Z" fill="#f4efe6" stroke={INK} strokeWidth="0.03" />
+        </g>
+      );
+    case 4: // the sunken lab: a bubbling flask
+      return (
+        <g>
+          <path d="M-0.1 -0.46 L0.1 -0.46 L0.1 -0.12 L0.38 0.36 Q0.4 0.44 0.32 0.44 L-0.32 0.44 Q-0.4 0.44 -0.38 0.36 L-0.1 -0.12Z" fill="#e6fffb" {...k} />
+          <path d="M-0.27 0.18 L0.27 0.18 L0.36 0.38 Q0.36 0.42 0.3 0.42 L-0.3 0.42 Q-0.36 0.42 -0.36 0.38Z" fill="#3dffe0" />
+          <circle cx="-0.05" cy="0.02" r="0.05" fill="#3dffe0" />
+          <circle cx="0.06" cy="-0.16" r="0.04" fill="#3dffe0" />
+        </g>
+      );
+    case 5: // the pirate ship
+      return (
+        <g>
+          <path d="M0 -0.46 L0 0.18" stroke={INK} strokeWidth="0.06" />
+          <path d="M0.04 -0.42 Q0.34 -0.2 0.04 0.12Z M-0.04 -0.3 Q-0.28 -0.12 -0.04 0.1Z" fill="#f4efe6" {...k} />
+          <path d="M-0.46 0.16 L0.46 0.16 L0.32 0.4 L-0.32 0.4Z" fill="#7a4a2a" {...k} />
+          <path d="M0 -0.46 L0.18 -0.42 L0 -0.38" fill="#111" />
+        </g>
+      );
+    default: // the volcano
+      return (
+        <g>
+          <path d="M-0.5 0.42 L-0.14 -0.24 L0.14 -0.24 L0.5 0.42Z" fill="#3a1a1a" {...k} />
+          <path d="M-0.14 -0.24 L0.14 -0.24 L0.06 -0.02 L0.12 0.16 L-0.02 0.04 L-0.08 0.22 L-0.1 -0.06Z" fill="#ff5a1a" />
+          <circle cx="-0.08" cy="-0.38" r="0.07" fill="#ff9a3a" />
+          <circle cx="0.1" cy="-0.46" r="0.05" fill="#ffcf3a" />
+        </g>
+      );
+  }
+}
+
 /** A level medal on a ribbon. Diamond gets a cut gem, the final boss a skull-black medal with a red core. */
 export function Medal({ level, x, y, r = 11 }: { level: number; x: number; y: number; r?: number }) {
   const [hi, lo, ribbon] = MEDAL[level];
@@ -708,13 +770,10 @@ export function Medal({ level, x, y, r = 11 }: { level: number; x: number; y: nu
       <path d={`M${-r * 0.7} ${-r * 2.1} L${-r * 0.15} ${-r * 0.6} L${r * 0.15} ${-r * 0.6} L${r * 0.7} ${-r * 2.1} L${r * 0.15} ${-r * 2.1} L0 ${-r * 1.2} L${-r * 0.15} ${-r * 2.1}Z`} fill={ribbon} stroke={INK} strokeWidth="1.5" strokeLinejoin="round" />
       <circle r={r} fill={`url(#${id})`} stroke={INK} strokeWidth="2" />
       <circle r={r * 0.72} fill="none" stroke={lo} strokeWidth="1.2" opacity="0.8" />
-      {level === 5 ? (
-        <path d={`M0 ${-r * 0.55} L${r * 0.5} ${-r * 0.1} L0 ${r * 0.6} L${-r * 0.5} ${-r * 0.1}Z`} fill="#bff0ff" stroke={INK} strokeWidth="1" />
-      ) : (
-        <text y={r * 0.38} textAnchor="middle" fontSize={r * 1.05} fontWeight="900" fill={level === 6 ? '#ff3a2a' : lo} fontFamily="Georgia, serif">
-          {['', 'I', 'II', 'III', 'IV', 'V', '★'][level]}
-        </text>
-      )}
+      <circle r={r * 0.66} fill={level === 6 ? '#2a0a0a' : '#1d1630'} stroke={lo} strokeWidth="0.8" />
+      <g transform={`scale(${r})`}>
+        <Emblem level={level} />
+      </g>
       <path d={`M${-r * 0.55} ${-r * 0.45} A ${r * 0.72} ${r * 0.72} 0 0 1 ${r * 0.2} ${-r * 0.7}`} stroke="#fff" strokeWidth="1.3" fill="none" opacity="0.7" />
     </g>
   );

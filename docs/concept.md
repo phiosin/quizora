@@ -210,6 +210,18 @@ Rules:
 Next lairs to design in the same way: Clocktower (gears, pendulum, clock face), Opera (orchestra pit, balcony,
 chandelier), Sunken Lab (shipwreck, kelp, cave mouth), Pirate Ship (cannons, rigging, crow's nest), Volcano.
 
+### Rules for every lair
+- **The level is the place.** No "Bronze: the Old Barn": the lair is called the Old Barn, and its medal is bronze with a red barn in the middle. Silver carries a clock face, Gold an opera stage, Platinum a bubbling flask, Diamond a pirate ship, the final medal a volcano. The medal spins in when you open the lair.
+- **Every climb starts with a small scene.** You come in from the bottom along a dotted path (the way you came), then something happens: the farm gate creaks open, you jump into the fountain with a splash.
+- **No stop names in the picture.** The caption under the picture says where you are and what happens ("CHICKEN COOP · Quiet. Don't wake the hens.").
+- **Moves get wilder with every level, then plateau.**
+
+| Level | Lair | How you move |
+|---|---|---|
+| Bronze | Old Barn | Plain jumps; small things happen at each stop (scarecrow turns, hens murmur, an apple drops, the vane spins) |
+| Silver | Clocktower | The fountain shoots you up onto the market stall, you trampoline off the awning (boing, boing, BOING) onto the minute hand, ride it up to midnight while the bell strikes, climb onto the bell |
+| Gold → Final | Opera, Lab, Ship, Volcano | More of the same per level (ropes, currents, cannons, lava), but never so much that a move takes longer than about 3 seconds |
+
 ## 9. Meeting the boss (round 3)
 
 Reaching the boss is an event, in three beats (~4 s, skippable):

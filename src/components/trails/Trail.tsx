@@ -12,12 +12,29 @@ export interface Stop {
   line: string;
   lx: number;
   ly: number;
+  /** The route into this stop from the one before, if it isn't a plain jump (a geyser, trampoline bounces…). */
+  path?: string;
+}
+
+type Q = (sel: string) => SVGElement | null | undefined;
+/** What a lair's special move gets to work with. */
+export interface MoveKit {
+  q: Q;
+  /** The segment's route path. */
+  route: SVGPathElement;
+  /** Move along a path (d string or element), from → to (0..1), in ms. */
+  along: (p: string | SVGPathElement, ms: number, from?: number, to?: number) => Promise<void>;
+  crouch: () => void;
+  land: () => void;
+  /** Rotate the climber (e.g. riding a clock hand). */
+  squash: SVGGElement | null;
 }
 
 const INK = '#120d1f';
 export const fb = (origin: string): React.CSSProperties => ({ transformBox: 'fill-box', transformOrigin: origin });
 
 const arc = (a: Stop, b: Stop) => {
+  if (b.path) return b.path;
   const cx = (a.x + b.x) / 2;
   const cy = Math.min(a.y, b.y) - 46;
   return `M${a.x} ${a.y} Q${cx} ${cy} ${b.x} ${b.y}`;
@@ -37,6 +54,7 @@ export default function Trail({
   scene,
   onEvent,
   intro,
+  moves,
   onArrive,
 }: {
   stops: Stop[];
@@ -48,7 +66,9 @@ export default function Trail({
   onEvent?: (i: number, q: (sel: string) => SVGElement | null | undefined) => void;
   /** Played once when the climb starts at stop 0: walk in along `walk` (ends at a waiting spot), let the lair do
    *  its thing (`act`: the gate creaks open, the clock strikes), then hop along `hop` onto stop 0. */
-  intro?: { walk: string; hop: string; act: (q: (sel: string) => SVGElement | null | undefined) => Promise<void> };
+  intro?: { walk: string; hop: string; act?: (q: Q) => Promise<void>; land?: (q: Q) => void };
+  /** Special moves, by the stop they lead to (only going up; falling back is always a plain fall). */
+  moves?: Record<number, (k: MoveKit) => Promise<void>>;
   onArrive?: (stop: number) => void;
 }) {
   const walkP = useRef<SVGPathElement>(null);
@@ -59,6 +79,15 @@ export default function Trail({
   const squash = useRef<SVGGElement>(null);
   const svg = useRef<SVGSVGElement>(null);
   const at = useRef(reached);
+  const crouch = () => squash.current?.animate([{ transform: 'scale(1,1)' }, { transform: 'scale(1.25,0.75)' }, { transform: 'scale(0.85,1.2)' }], { duration: 180, easing: EASE.out });
+  const land = () => squash.current?.animate([{ transform: 'scale(1.3,0.7)' }, { transform: 'scale(0.95,1.08)' }, { transform: 'scale(1,1)' }], { duration: 260, easing: EASE.back });
+  const pathOf = (d: string) => {
+    const el = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    el.setAttribute('d', d);
+    el.setAttribute('fill', 'none');
+    svg.current?.appendChild(el);
+    return el;
+  };
   const busy = useRef(Promise.resolve());
 
   useEffect(() => {
@@ -77,11 +106,12 @@ export default function Trail({
         await alongPath(who.current!, walkP.current!, 0, 1, 1700);
         window.clearInterval(steps);
         bob?.cancel();
-        await intro.act(q);
-        squash.current?.animate([{ transform: 'scale(1,1)' }, { transform: 'scale(1.25,0.75)' }, { transform: 'scale(0.85,1.2)' }], { duration: 180, easing: EASE.out });
+        await intro.act?.(q);
+        crouch();
         sfx.step();
         await alongPath(who.current!, hopP.current!, 0, 1, 550);
-        squash.current?.animate([{ transform: 'scale(1.3,0.7)' }, { transform: 'scale(0.95,1.08)' }, { transform: 'scale(1,1)' }], { duration: 260, easing: EASE.back });
+        land();
+        intro.land?.(q);
         onArrive?.(0);
       })();
     }
@@ -100,12 +130,31 @@ export default function Trail({
         const falling = !up;
         const next = stops[at.current + (up ? 1 : -1)];
         const ms = falling ? 650 : 800;
-        squash.current?.animate([{ transform: 'scale(1,1)' }, { transform: 'scale(1.25,0.75)' }, { transform: 'scale(0.85,1.2)' }], { duration: 180, easing: EASE.out });
-        depth.current?.animate([{ transform: `scale(${stops[at.current].s})` }, { transform: `scale(${next.s})` }], { duration: ms, easing: EASE.inOut, fill: 'forwards' });
-        if (falling) sfx.wrong();
-        else sfx.step();
-        await alongPath(who.current, path, up ? 0 : 1, up ? 1 : 0, ms);
-        squash.current?.animate([{ transform: 'scale(1.3,0.7)' }, { transform: 'scale(0.95,1.08)' }, { transform: 'scale(1,1)' }], { duration: 260, easing: EASE.back });
+        const special = up ? moves?.[at.current + 1] : undefined;
+        if (special) {
+          const el = who.current;
+          const s0 = stops[at.current].s;
+          await special({
+            q: (sel) => svg.current?.querySelector<SVGElement>(sel),
+            route: path,
+            squash: squash.current,
+            crouch,
+            land,
+            along: async (p, t, from = 0, to = 1) => {
+              const pe = typeof p === 'string' ? pathOf(p) : p;
+              depth.current?.animate([{ transform: `scale(${s0})` }, { transform: `scale(${next.s})` }], { duration: t, easing: EASE.inOut, fill: 'forwards' });
+              await alongPath(el, pe, from, to, t);
+              if (typeof p === 'string') pe.remove();
+            },
+          });
+        } else {
+          crouch();
+          depth.current?.animate([{ transform: `scale(${stops[at.current].s})` }, { transform: `scale(${next.s})` }], { duration: ms, easing: EASE.inOut, fill: 'forwards' });
+          if (falling) sfx.wrong();
+          else sfx.step();
+          await alongPath(who.current, path, up ? 0 : 1, up ? 1 : 0, ms);
+          land();
+        }
         at.current += up ? 1 : -1;
       }
       if (at.current === target) {
@@ -121,7 +170,7 @@ export default function Trail({
     <svg ref={svg} viewBox={viewBox} className="trail-svg" aria-label={label}>
       {scene}
       {intro && (
-        <g fill="none" stroke="none">
+        <g fill="none" stroke="#e8b64c" strokeWidth="2.5" strokeDasharray="1 7" strokeLinecap="round" className="trail-route">
           <path ref={walkP} d={intro.walk} />
           <path ref={hopP} d={intro.hop} />
         </g>

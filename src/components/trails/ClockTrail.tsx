@@ -1,7 +1,7 @@
 import { EASE } from '../../lib/anim';
 import { sfx } from '../../lib/sound';
 import type { AvatarId } from '../rigs/avatars';
-import Trail, { Cloud, fb, Stars, type Stop } from './Trail';
+import Trail, { Cloud, fb, Stars, type MoveKit, type Stop } from './Trail';
 
 /**
  * Silver: the Clocktower. Madame Renard hides every stolen date at the top of the old town's clocktower.
@@ -9,32 +9,87 @@ import Trail, { Cloud, fb, Stars, type Stop } from './Trail';
  * leap onto the clock's minute hand, up onto the great bell, and in through the round window under the spire.
  */
 export const CLOCK_STOPS: Stop[] = [
-  { x: 70, y: 556, s: 1, name: 'Town square', line: 'The town square. Above you, the great clock strikes midnight.', lx: 70, ly: 584 },
-  { x: 84, y: 446, s: 0.92, name: 'Market stall', line: 'Onto the market stall. The awning sags… and bounces.', lx: 40, ly: 432 },
-  { x: 168, y: 306, s: 0.84, name: 'Bakery roof', line: 'Up the bakery roof. The chimney is still warm.', lx: 120, ly: 296 },
-  { x: 214, y: 212, s: 0.74, name: 'Minute hand', line: 'Onto the minute hand. Tick. It moves under your feet.', lx: 160, ly: 196 },
-  { x: 232, y: 128, s: 0.66, name: 'The bell', line: 'Up onto the great bell. Don’t make a sound…', lx: 288, ly: 136 },
-  { x: 232, y: 104, s: 0.62, name: 'Renard’s den', line: 'A round window under the spire. Green eyes, and the ticking of a thousand stolen clocks.', lx: 288, ly: 92 },
+  { x: 70, y: 554, s: 1, name: 'The fountain', line: 'Splash! Into the old fountain. High above, the clock ticks towards midnight.', lx: 0, ly: 0 },
+  { x: 84, y: 450, s: 0.92, name: 'Market stall', line: 'Whoosh! The fountain shoots you up onto the market stall.', lx: 0, ly: 0, path: 'M70 554 L70 392 Q80 380 84 450' },
+  { x: 210, y: 210, s: 0.8, name: 'Minute hand', line: 'Boing, boing, BOING! Off the awning and onto the clock’s minute hand.', lx: 0, ly: 0, path: 'M84 450 Q84 420 84 450 Q84 392 84 450 Q84 356 84 450 Q118 150 210 210' },
+  { x: 232, y: 188, s: 0.74, name: 'Midnight', line: 'Hold on tight! The hands sweep up to midnight, and the bell strikes twelve.', lx: 0, ly: 0, path: 'M210 210 A22 22 0 0 1 232 188' },
+  { x: 232, y: 132, s: 0.66, name: 'The bell', line: 'Up into the belfry, onto the great bell. Don’t make a sound…', lx: 0, ly: 0 },
+  { x: 232, y: 104, s: 0.62, name: 'Renard’s den', line: 'A round window under the spire. Green eyes, and the ticking of a thousand stolen clocks.', lx: 0, ly: 0 },
 ];
 
 const INK = '#120d1f';
 const STONE = '#3e3a56';
 
-/** Something happens at every stop: the awning bounces, the chimney puffs, the hand dips, the bell swings. */
-function clockEvent(i: number, q: (sel: string) => SVGElement | null | undefined) {
-  if (i === 1) {
-    sfx.boing();
-    q('.ev-awning')?.animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(0.7)' }, { transform: 'scaleY(1.12)' }, { transform: 'scaleY(0.95)' }, { transform: 'scaleY(1)' }], { duration: 700, easing: EASE.out });
-  } else if (i === 2) {
-    sfx.puff();
-    q('.ev-smoke')?.animate([{ opacity: 0.9, transform: 'translate(0,0) scale(0.6)' }, { opacity: 0, transform: 'translate(10px,-50px) scale(1.8)' }], { duration: 1600, easing: EASE.out });
-  } else if (i === 3) {
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+type Q = (sel: string) => SVGElement | null | undefined;
+
+/** Water drops flying out of the fountain. */
+function splash(q: Q, big = false) {
+  sfx.splash();
+  q('.ev-splash')
+    ?.querySelectorAll<SVGElement>('circle')
+    .forEach((d, i) => {
+      const dx = (i - 2.5) * (big ? 14 : 9);
+      d.animate([{ opacity: 1, transform: 'translate(0,0)' }, { opacity: 1, transform: `translate(${dx * 0.6}px,${big ? -36 : -22}px)`, offset: 0.4 }, { opacity: 0, transform: `translate(${dx}px,6px)` }], { duration: 700, easing: 'ease-out' });
+    });
+}
+
+/** The special moves: the geyser, the trampoline awning, the ride on the minute hand. */
+const CLOCK_MOVES: Record<number, (k: MoveKit) => Promise<void>> = {
+  1: async (k) => {
+    const g = k.q('.ev-geyser');
+    sfx.geyser();
+    g?.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)', offset: 0.3 }, { transform: 'scaleY(1.05)', offset: 0.7 }, { transform: 'scaleY(0)' }], { duration: 1500, easing: 'ease-in-out' });
+    k.crouch();
+    await wait(250);
+    splash(k.q, true);
+    await k.along(k.route, 950);
+    k.land();
+    sfx.step();
+  },
+  2: async (k) => {
+    const aw = k.q('.ev-awning');
+    const bounce = (n: number) => {
+      sfx.boing(n);
+      aw?.animate([{ transform: 'scaleY(1)' }, { transform: `scaleY(${0.75 - n * 0.08})` }, { transform: 'scaleY(1.1)' }, { transform: 'scaleY(1)' }], { duration: 420, easing: EASE.out });
+      k.land();
+    };
+    const hops = ['M84 450 Q84 420 84 450', 'M84 450 Q84 392 84 450', 'M84 450 Q84 356 84 450'];
+    for (let i = 0; i < 3; i++) {
+      k.crouch();
+      await k.along(hops[i], 300 + i * 90, 0, 1);
+      bounce(i);
+    }
+    k.crouch();
+    await k.along('M84 450 Q118 150 210 210', 950);
+    k.land();
     sfx.tick();
-    window.setTimeout(sfx.tick, 450);
-    q('.ev-minute')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(-6deg)' }, { transform: 'rotate(-4deg)' }, { transform: 'rotate(-6deg)' }], { duration: 900, easing: EASE.back, fill: 'forwards' });
+  },
+  3: async (k) => {
+    k.q('.ev-minute')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(90deg)' }], { duration: 1600, easing: 'steps(15, end)', fill: 'forwards' });
+    k.q('.ev-hour')?.animate([{ transform: 'rotate(-30deg)' }, { transform: 'rotate(0)' }], { duration: 1600, easing: 'steps(15, end)', fill: 'forwards' });
+    const t = window.setInterval(sfx.tick, 107);
+    await k.along(k.route, 1600);
+    window.clearInterval(t);
+    k.land();
+  },
+};
+
+/** Something happens at every stop. */
+function clockEvent(i: number, q: Q) {
+  if (i === 3) {
+    // midnight
+    (async () => {
+      for (let n = 0; n < 3; n++) {
+        sfx.bell();
+        q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(14deg)' }, { transform: 'rotate(-10deg)' }, { transform: 'rotate(0)' }], { duration: 800, easing: EASE.out });
+        q('.ev-rings')?.animate([{ opacity: 0.9, transform: 'scale(0.6)' }, { opacity: 0, transform: 'scale(1.8)' }], { duration: 900, easing: 'ease-out' });
+        await wait(850);
+      }
+    })();
   } else if (i === 4) {
-    sfx.bell();
-    q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(14deg)' }, { transform: 'rotate(-10deg)' }, { transform: 'rotate(6deg)' }, { transform: 'rotate(-3deg)' }, { transform: 'rotate(0)' }], { duration: 1800, easing: EASE.out });
+    sfx.creak();
+    q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(5deg)' }, { transform: 'rotate(-3deg)' }, { transform: 'rotate(0)' }], { duration: 1400, easing: EASE.out });
   }
 }
 
@@ -48,17 +103,11 @@ const HOUSES = [
   { x: 330, w: 34, h: 86, roof: 'peak' },
 ];
 
-/** The start: you walk into the empty square, the great clock strikes midnight, you hop onto the fountain. */
+/** The start: you come up from the bottom of the square and jump into the fountain. Splash. */
 const CLOCK_INTRO = {
-  walk: 'M-40 600 L10 590 L34 586',
-  hop: 'M34 586 Q48 552 70 556',
-  act: async (q: (sel: string) => SVGElement | null | undefined) => {
-    for (let i = 0; i < 3; i++) {
-      sfx.bell();
-      q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(12deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(0)' }], { duration: 700, easing: EASE.out });
-      await new Promise((r) => setTimeout(r, 750));
-    }
-  },
+  walk: 'M130 640 L118 600 L108 590',
+  hop: 'M108 590 Q92 536 70 554',
+  land: (q: Q) => splash(q),
 };
 
 export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
@@ -70,6 +119,7 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
       label="The Clocktower"
       onEvent={clockEvent}
       intro={CLOCK_INTRO}
+      moves={CLOCK_MOVES}
       onArrive={onArrive}
       scene={
         <>
@@ -140,6 +190,10 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
           <path d="M204 162 L204 120 L260 120 L260 162Z" fill="url(#ct-tower)" stroke={INK} strokeWidth="2.5" />
           <path d="M210 160 L210 134 Q218 124 226 134 L226 160Z M238 160 L238 134 Q246 124 254 134 L254 160Z" fill="#0c0810" />
           <path d="M200 120 L264 120" stroke={INK} strokeWidth="4" strokeLinecap="round" />
+          <g className="ev-rings" opacity="0" style={fb('50% 50%')} fill="none" stroke="#f2d27a" strokeWidth="1.5">
+            <circle cx="232" cy="146" r="24" />
+            <circle cx="232" cy="146" r="34" opacity="0.6" />
+          </g>
           <g className="ev-bell" style={fb('50% 0%')}>
             <path d="M232 126 L232 132" stroke={INK} strokeWidth="2" />
             <path d="M222 156 Q222 134 232 132 Q242 134 242 156 L245 159 L219 159Z" fill="#c9a24a" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
@@ -163,7 +217,9 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
               return <path key={i} d={`M${232 + Math.sin(a) * 21} ${212 - Math.cos(a) * 21} L${232 + Math.sin(a) * 24} ${212 - Math.cos(a) * 24}`} />;
             })}
           </g>
-          <path d="M232 212 L232 196" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
+          <g className="ev-hour" style={{ transformBox: 'view-box', transformOrigin: '232px 212px', transform: 'rotate(-30deg)' }}>
+            <path d="M232 212 L232 196" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
+          </g>
           <g className="ev-minute" style={{ transformBox: 'view-box', transformOrigin: '232px 212px' }}>
             <path d="M232 212 L206 212" stroke={INK} strokeWidth="4" strokeLinecap="round" />
             <path d="M210 209 L204 212 L210 215Z" fill={INK} />
@@ -227,6 +283,12 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
           <ellipse cx="70" cy="556" rx="36" ry="8" fill="#3a6a8a" stroke={INK} strokeWidth="2" />
           <path d="M70 552 L70 532" stroke="#4a4666" strokeWidth="5" />
           <path d="M70 532 Q60 526 58 540 M70 532 Q80 526 82 540" stroke="#8fd3ff" strokeWidth="1.5" fill="none" className="ct-water" />
+          <path className="ev-geyser" d="M60 552 Q66 470 62 388 Q70 376 78 388 Q74 470 80 552Z" fill="#8fd3ff" opacity="0.85" stroke="#d8f2ff" strokeWidth="1.5" style={{ ...fb('50% 100%'), transform: 'scaleY(0)' }} />
+          <g className="ev-splash" fill="#bfe8ff">
+            {[0, 1, 2, 3, 4, 5].map((i) => (
+              <circle key={i} cx={70} cy={550} r={2.2} opacity="0" />
+            ))}
+          </g>
         </>
       }
     />

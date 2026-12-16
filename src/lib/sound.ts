@@ -255,7 +255,9 @@ export const sfx = {
   creak: () => note(180, { wave: 'sawtooth', dur: 0.7, to: 240, vol: 0.18, lp: 900, attack: 0.1, wet: 0.3 }),
   rustle: () => noise({ dur: 0.5, from: 4000, to: 2000, vol: 0.3, q: 0.5, wet: 0.2 }),
   /** Clocktower stops: a springy awning, a puff of chimney smoke, the great bell. */
-  boing: () => note('D4', { wave: 'triangle', dur: 0.4, to: 'A4', vol: 0.5, lp: 1800, wet: 0.2 }),
+  boing: (n = 0) => note(['D4', 'F#4', 'A4', 'D5'][Math.min(n, 3)], { wave: 'triangle', dur: 0.35, to: ['A4', 'C#5', 'E5', 'A5'][Math.min(n, 3)], vol: 0.45, lp: 2000, wet: 0.2 }),
+  splash: () => { noise({ dur: 0.35, from: 3000, to: 900, type: 'bandpass', vol: 0.5, wet: 0.25 }); noise({ at: 0.08, dur: 0.2, from: 5000, to: 2000, type: 'highpass', vol: 0.25, wet: 0.2 }); },
+  geyser: () => { noise({ dur: 0.9, from: 300, to: 3200, type: 'bandpass', vol: 0.55, wet: 0.3 }); noise({ at: 0.15, dur: 0.6, from: 4000, to: 1500, type: 'highpass', vol: 0.25, wet: 0.3 }); },
   puff: () => noise({ dur: 0.45, from: 700, to: 250, type: 'lowpass', vol: 0.5, wet: 0.3 }),
   bell: () => { note('G2', { wave: 'bell', dur: 2.6, vol: 0.8, lp: 3000, wet: 0.8 }); note('G3', { wave: 'bell', dur: 2, vol: 0.3, lp: 3000, wet: 0.8 }); },
   /** A boss's signature call when it spots you. */

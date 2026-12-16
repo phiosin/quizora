@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom';
 import BossSays from '../components/rigs/BossSays';
 import BossEncounter from '../components/rigs/BossEncounter';
 import { AVATARS, AvatarIcon, type AvatarId } from '../components/rigs/avatars';
-import { BOSS_DEFS, BossRig, bossDef, type BossId, type BossMood } from '../components/rigs/bosses';
+import { BOSS_DEFS, BossRig, bossDef, Medal, type BossId, type BossMood } from '../components/rigs/bosses';
 import BarnTrail, { BARN_STOPS } from '../components/trails/BarnTrail';
 import ClockTrail, { CLOCK_STOPS } from '../components/trails/ClockTrail';
 import type { Stop } from '../components/trails/Trail';
@@ -11,6 +11,7 @@ import type { Stop } from '../components/trails/Trail';
 type LairId = 'barn' | 'clock';
 interface Lair {
   title: string;
+  level: number;
   blurb: string;
   boss: BossId;
   stops: Stop[];
@@ -23,7 +24,8 @@ interface Lair {
 }
 const LAIRS: Record<LairId, Lair> = {
   barn: {
-    title: 'Bronze: the Old Barn',
+    title: 'The Old Barn',
+    level: 1,
     blurb: "Each game is one move on the way up to Grimhoot's hayloft. Win a game, make the next move.",
     boss: 'owl',
     stops: BARN_STOPS,
@@ -40,11 +42,12 @@ const LAIRS: Record<LairId, Lair> = {
     },
   },
   clock: {
-    title: 'Silver: the Clocktower',
+    title: 'The Clocktower',
+    level: 2,
     blurb: "Each game is one move up the old town's clocktower, to Madame Renard's den under the spire.",
     boss: 'fox',
     stops: CLOCK_STOPS,
-    start: 'Midnight in the old town. Not a soul in the square…',
+    start: 'Almost midnight in the old town. Not a soul in the square… except you.',
     Trail: ClockTrail,
     won: 'Madame Renard is beaten. Silver is yours!',
     lost: 'You lost the fight and a heart. Renard shoves you back down onto the great bell: win one more game to climb back up.',
@@ -172,6 +175,15 @@ function Bosses() {
   );
 }
 
+/** A lair's medal on its own: the metal says the level, the picture in the middle says the place. */
+function MedalBadge({ level, size, spin }: { level: number; size: number; spin?: boolean }) {
+  return (
+    <svg viewBox="-24 -46 48 72" width={size * 0.67} height={size} className={spin ? 'medal-badge spin' : 'medal-badge'}>
+      <Medal level={level} x={0} y={0} r={21} />
+    </svg>
+  );
+}
+
 // ---------------------------------------------------------------- the lairs, played through
 function Lairs() {
   const [lair, setLair] = useState<LairId>('barn');
@@ -180,8 +192,8 @@ function Lairs() {
     <>
       <div className="lab-tabs">
         {(Object.keys(LAIRS) as LairId[]).map((k) => (
-          <button key={k} className={`btn small ${lair === k ? 'primary' : ''}`} onClick={() => setLair(k)}>
-            {LAIRS[k].title.split(':')[0]}
+          <button key={k} className={`lab-tab ${lair === k ? 'on' : ''}`} onClick={() => setLair(k)} aria-label={LAIRS[k].title}>
+            <MedalBadge level={LAIRS[k].level} size={40} />
           </button>
         ))}
       </div>
@@ -315,7 +327,10 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
 
   return (
     <section className="card lab-sec">
-      <h2>{L.title}</h2>
+      <div className="lair-title">
+        <MedalBadge level={L.level} size={64} spin />
+        <h2>{L.title}</h2>
+      </div>
       <p className="muted">{L.blurb}</p>
       <div className="trail-head">
         <div className="trail-hearts">
@@ -325,9 +340,6 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
             </span>
           ))}
         </div>
-        <span className="muted">
-          {reached < LAST ? `Move ${reached} of ${LAST - 1}` : 'Boss fight'}
-        </span>
       </div>
       <div className="trail-wrap">
         <L.Trail key={run} reached={reached} avatar={avatar} bossHere={phase === 'fight'} onArrive={arrive} />
