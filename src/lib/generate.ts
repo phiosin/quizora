@@ -529,7 +529,7 @@ export async function firstRound(level: Level, set?: string): Promise<RoundSpec>
 // ---------------- Sudden death & Blitz (trivia from every theme) ----------------
 const SUDDEN_TARGET = [0, 8, 10, 12, 14, 16, 18];
 const BLITZ_TARGET = [0, 8, 9, 10, 11, 12, 13];
-const BLITZ_TIME = 60;
+const BLITZ_TIME = 45;
 
 /** Lots of questions from every theme (blocks of one theme are not needed here). */
 async function manyQuestions(level: Level, n: number): Promise<ChoiceQuestion[]> {

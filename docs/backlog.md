@@ -2,7 +2,25 @@
 
 Sorted from the owner's notes (16 Dec 2026). "Now" is being worked on; "Next" and "Later" wait.
 
-## Now (owner's play-test notes, 16 Dec 2026, worked through in this order)
+## Now (owner's notes, round 2, 16 Dec 2026), in this order
+1. **Menu**: Home → **Single player** or **Two players**. Then the same three modes for both:
+   - **Adventure** (the lairs and bosses; was "Journey"). Solo, or **co-op** (two players against the boss).
+   - **Arcade**: a set of 4 random games from the whole pool. Solo, co-op or PvP.
+   - **Practice**. Solo, co-op or PvP.
+   - Co-op scoring: if one of you is right, you get the points; both right = a small bonus; nobody = nothing.
+2. **Unlocking B**: every game type is open from the start. Each boss has its **special game** in the fight
+   (Blitz cut to 45 s, Cascade, Zoom, True or False, Higher or Lower, …). Special games still turn up elsewhere,
+   just less often.
+3. **New game types** (all 8 proposals): Higher or Lower, Close Call, Who am I?, Pairs, Flags, Zoom, True or False,
+   Finish the Quote; plus **Logos** (companies) and **Rank it** (like Timeline but by value, e.g. which food has the
+   most protein / calories / vitamin C / iron; 5 items). Families: maps, Border Hop, capitals and flags = geography.
+4. **Review mode** (for the owner): pick a category or game type, play the questions, after each one
+   keep / remove + an optional note (e.g. "image doesn't fit"). Feedback collected for refining the question banks.
+5. **Duels in sync** (multiplayer): same question at the same time, wait for the other player, a sound when they've
+   answered. If you're done first, **watch the other player** like a screen share, then both press Continue.
+   Co-op (1) uses the same sync.
+
+## Done (owner's play-test notes, 16 Dec 2026, worked through in this order)
 1. **One round = one stop.** Each round moves you exactly one stop (never two). After 4 rounds you're at the boss's door.
    - If the 4 rounds were too weak (under 4 stars on this trail), a **bonus round is mandatory** before the boss.
    - Otherwise one optional bonus round: 80 % or more of its best score earns **one power-up** you pick for the boss.

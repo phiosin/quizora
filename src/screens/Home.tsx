@@ -132,15 +132,15 @@ export default function Home() {
         <button className="menu-btn teal" onClick={() => go('/solo')}>
           <span className="menu-emoji"><Icon name="user" size={34} /></span>
           <span>
-            <strong>{t('Solo')}</strong>
-            <small>{t('Arcade or practice on your own')}</small>
+            <strong>{t('Single player')}</strong>
+            <small>{t('Adventure, Arcade or Practice')}</small>
           </span>
         </button>
-        <button className="menu-btn pink" onClick={() => go('/new')}>
+        <button className="menu-btn pink" onClick={() => go('/duo')}>
           <span className="menu-emoji"><Icon name="users" size={34} /></span>
           <span>
-            <strong>{t('Online')}</strong>
-            <small>{t('Open a game: Arcade or Custom')}</small>
+            <strong>{t('Two players')}</strong>
+            <small>{t('Together or against each other')}</small>
           </span>
         </button>
       </div>
@@ -282,7 +282,7 @@ function BestRun() {
   if (best.stars === 0 && best.bosses === 0 && j.run === 1) return null;
   const same = best.run === now.run;
   return (
-    <button className="card best-run" onClick={() => go('/arcade')}>
+    <button className="card best-run" onClick={() => go('/adventure')}>
       <div className="best-run-label">{t('Your best run')}</div>
       <div className="best-run-main">
         <Icon name={levelIcon(best.reached)} size={40} />

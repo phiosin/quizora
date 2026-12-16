@@ -4020,3 +4020,6 @@ h2 {
 .br-talk { display: flex; flex-direction: column; align-items: center; gap: 10px; animation: says-in 0.35s ease-out both; }
 .br-bubble { max-width: 320px; text-align: center; font-style: italic; font-size: 16px; padding: 10px 14px; border-radius: 14px;
   background: #0b0816; border: 1.5px solid var(--boss); box-shadow: 0 0 16px color-mix(in srgb, var(--boss) 35%, transparent); }
+.duo-mode { cursor: default; }
+.duo-picks { display: flex; gap: 6px; margin-top: 6px; }
+.btn.small { padding: 5px 12px; font-size: 13px; min-height: 0; }

@@ -85,18 +85,21 @@ export interface SoloRun {
 const RUN_KEY = 'quizora:arcade-run';
 const BEST_KEY = 'quizora:arcade-best';
 
-export function loadRun(): SoloRun | null {
+/** Free Arcade games are kept apart from the Adventure's. */
+export const FREE_RUN_KEY = 'quizora:free-run';
+
+export function loadRun(k = RUN_KEY): SoloRun | null {
   try {
-    const r = JSON.parse(localStorage.getItem(RUN_KEY) || 'null');
+    const r = JSON.parse(localStorage.getItem(k) || 'null');
     return r && Array.isArray(r.rounds) ? r : null;
   } catch {
     return null;
   }
 }
-export function saveRun(run: SoloRun | null) {
+export function saveRun(run: SoloRun | null, k = RUN_KEY) {
   try {
-    if (run) localStorage.setItem(RUN_KEY, JSON.stringify(run));
-    else localStorage.removeItem(RUN_KEY);
+    if (run) localStorage.setItem(k, JSON.stringify(run));
+    else localStorage.removeItem(k);
   } catch {
     /* ignore */
   }

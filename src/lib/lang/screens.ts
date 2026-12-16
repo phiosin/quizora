@@ -1,5 +1,17 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Single player": "Einzelspieler",
+  "Two players": "Zwei Spieler",
+  "Adventure": "Abenteuer",
+  "Adventure, Arcade or Practice": "Abenteuer, Arcade oder Training",
+  "Together or against each other": "Zusammen oder gegeneinander",
+  "Climb through the lairs and beat the six bosses": "Kletter durch die Verstecke und besieg die sechs Bosse",
+  "4 random games. Beat your best score!": "4 zufällige Spiele. Knack deinen Rekord!",
+  "Together against the bosses": "Zusammen gegen die Bosse",
+  "Co-op · soon": "Koop · bald",
+  "4 random games": "4 zufällige Spiele",
+  "You pick the categories": "Ihr wählt die Kategorien",
+  "{n} random games from the whole pool. Just play and beat your best score!": "{n} zufällige Spiele aus allen Spielarten. Einfach spielen und den Rekord knacken!",
   "Hrrk! A lucky guess…": "Hrrk! Glück gehabt…",
   "Hmph. Beginner’s luck, chéri.": "Hmpf. Anfängerglück, chéri.",
   "A wrong note… in MY opera?": "Ein falscher Ton… in MEINER Oper?",
@@ -410,6 +422,18 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Single player": "Un jugador",
+  "Two players": "Dos jugadores",
+  "Adventure": "Aventura",
+  "Adventure, Arcade or Practice": "Aventura, Arcade o Práctica",
+  "Together or against each other": "Juntos o uno contra otro",
+  "Climb through the lairs and beat the six bosses": "Escala las guaridas y vence a los seis jefes",
+  "4 random games. Beat your best score!": "4 juegos al azar. ¡Supera tu récord!",
+  "Together against the bosses": "Juntos contra los jefes",
+  "Co-op · soon": "Coop · pronto",
+  "4 random games": "4 juegos al azar",
+  "You pick the categories": "Vosotros elegís las categorías",
+  "{n} random games from the whole pool. Just play and beat your best score!": "{n} juegos al azar de todos los tipos. ¡Juega y supera tu récord!",
   "Hrrk! A lucky guess…": "¡Hrrk! Pura suerte…",
   "Hmph. Beginner’s luck, chéri.": "Hmpf. Suerte de principiante, chéri.",
   "A wrong note… in MY opera?": "¿Una nota falsa… en MI ópera?",

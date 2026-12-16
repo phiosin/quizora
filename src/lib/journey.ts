@@ -48,7 +48,7 @@ export const GAMES: Record<GameKey, GameInfo> = {
   cascade: { emoji: '🪜', name: t('Cascade'), how: t('Name 1, then 2, … up to 6 answers.'), practice: 'cas-mix' },
   sudden: { emoji: '💀', name: t('Sudden Death'), how: t('One wrong answer and it’s over.'), practice: 'sudden' },
   capitals: { emoji: '🏛️', name: t('Capitals'), how: t('Capitals of the world.'), practice: 'cap-world' },
-  blitz: { emoji: '⚡', name: t('Blitz'), how: t('60 seconds, as many right answers as you can.'), practice: 'blitz' },
+  blitz: { emoji: '⚡', name: t('Blitz'), how: t('45 seconds, as many right answers as you can.'), practice: 'blitz' },
   specials: { emoji: '🌊', name: t('Rivers & US states'), how: t('The specialist maps: European rivers and US states.'), practice: 'map-rivers' },
 };
 
@@ -254,8 +254,11 @@ export const bossReady = (j: JourneyState) => !allBeaten(j) && stepsAt(j, curren
 /** Level at which a game opens. */
 export const unlockLevel = (g: GameKey): Level => CHAPTERS.find((c) => c.games.includes(g))!.level;
 /** Games stay unlocked across runs: everything up to the best level you ever reached. */
-export const unlockedGames = (j: JourneyState): GameKey[] =>
-  CHAPTERS.filter((c) => c.level <= Math.max(j.best ?? 1, currentLevel(j))).flatMap((c) => c.games);
+/** Every game is open from the start (bosses bring their special game to the fight instead of unlocking it). */
+export const unlockedGames = (_j?: JourneyState): GameKey[] => (Object.keys(GAMES) as GameKey[]).filter((g) => available(g));
+
+/** The bosses' special games: they turn up outside boss fights too, just less often. */
+export const SPECIAL_GAMES: GameKey[] = ['blitz', 'cascade', 'sudden'];
 
 /** Image quiz only once its category exists (the data is still being built). */
 const imageCat = (): Category | undefined => CATEGORIES.find((c) => (c.kind as string) === 'image');
@@ -407,22 +410,16 @@ function weightedOrder<T>(items: T[], weight: (x: T) => number): T[] {
  */
 export async function buildJourneyArcade(level: Level, vetoed: string[], theme: string | undefined, sound: boolean): Promise<RoundSpec[]> {
   const j = loadJourney();
-  const cur = currentLevel(j);
-  const fresh = (j.played[cur] ?? 0) < 4;
   const pool = unlockedGames(j);
+  // The whole pool, at random: special (boss) games less often, last game's games less often
   const order = weightedOrder(pool, (g) => {
     let w = 1;
-    const at = unlockLevel(g);
-    if (at === cur && cur > 1) w *= fresh ? 4 : 2;
-    else if (at === cur - 1) w *= 1.5;
+    if (SPECIAL_GAMES.includes(g)) w *= 0.35;
     if (j.last?.includes(g)) w *= 0.3;
     return w;
   });
-  // A good mix: one map game and one history game at most. If the unlocked games can't fill 4 rounds that way
-  // (Bronze has only a few), a game from the next levels drops by as a guest.
-  // guests come from the next two levels, so an early level still mixes kinds of games
-  const next = CHAPTERS.filter((c) => c.level > cur && c.level <= cur + 2).flatMap((c) => c.games);
-  const keys = mixed([...order, ...shuffle(next.filter((g) => !pool.includes(g)))], sound, 4);
+  // A good mix: one map game and one history game at most
+  const keys = mixed(order, sound, 4);
   j.last = keys;
   saveJourney(j);
   const rounds = await Promise.all(keys.map((g) => buildGame(g, { level, vetoed, theme, sound })));

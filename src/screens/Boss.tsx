@@ -202,7 +202,7 @@ export default function BossScreen() {
     return (
       <div className="screen">
         <Logo />
-        <button className="back" onClick={() => go('/arcade')}>
+        <button className="back" onClick={() => go('/adventure')}>
           {t('← Back')}
         </button>
         <div className="card center boss-intro" style={{ '--boss': rig.glow } as React.CSSProperties}>
@@ -222,12 +222,12 @@ export default function BossScreen() {
     return (
       <div className="screen">
         <Logo />
-        <button className="back" onClick={() => go('/arcade')}>
+        <button className="back" onClick={() => go('/adventure')}>
           {t('← Back')}
         </button>
         <div className="card center">
           <p>{allBeaten(j) ? t('👑 Journey complete! You beat the Grandmaster.') : t('Collect more stars in the Arcade to summon the boss.')}</p>
-          <button className="btn primary" onClick={() => go('/arcade')}>
+          <button className="btn primary" onClick={() => go('/adventure')}>
             {t('🕹️ Arcade')}
           </button>
         </div>
@@ -241,7 +241,7 @@ export default function BossScreen() {
   return (
     <div className="screen">
       <Logo />
-      <button className="back" onClick={() => go('/arcade')}>
+      <button className="back" onClick={() => go('/adventure')}>
         {t('← Back')}
       </button>
       {!met && (
@@ -418,11 +418,11 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
 
       <div className="row-gap">
         {won ? (
-          <button className="btn primary wide big" onClick={() => leave(() => go('/arcade'))}>
+          <button className="btn primary wide big" onClick={() => leave(() => go('/adventure'))}>
             {next ? t('▶ On to {level}', { level: LEVEL_NAMES[next.level] }) : t('🕹️ Arcade')}
           </button>
         ) : fight.runOver ? (
-          <button className="btn primary wide big" onClick={() => leave(() => go('/arcade'))}>
+          <button className="btn primary wide big" onClick={() => leave(() => go('/adventure'))}>
             {t('▶ Start a new run')}
           </button>
         ) : (
@@ -430,7 +430,7 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
             {t('⚔️ Rematch')}
           </button>
         )}
-        <button className="link center" onClick={() => leave(() => go('/arcade'))}>
+        <button className="link center" onClick={() => leave(() => go('/adventure'))}>
           {t('Back to the Arcade')}
         </button>
       </div>

@@ -1,6 +1,6 @@
 import { CatIcon, catIcon, Icon, levelIcon } from '../components/Icon';
 import { useEffect, useRef, useState } from 'react';
-import { ARCADE_ROUNDS, bestScores, loadRun, recordScore, saveRun, TRIVIA_CATS, type SoloRun } from '../lib/arcade';
+import { ARCADE_ROUNDS, bestScores, FREE_RUN_KEY, loadRun, recordScore, saveRun, TRIVIA_CATS, type SoloRun } from '../lib/arcade';
 import { catById, LEVEL_NAMES, LEVELS } from '../lib/categories';
 import { t } from '../lib/i18n';
 import { go } from '../lib/router';
@@ -181,14 +181,21 @@ function ScoreShare({ score, best }: { score: number; best?: number }) {
   );
 }
 
-/** Lair levels play one round at a time on their trail; the others keep the classic 4-round game. */
-export default function Arcade() {
+/** The Adventure: lair levels play one round at a time on their trail; the others keep the classic 4-round game. */
+export function Adventure() {
   const [j] = useState(loadJourney);
   return LAIRS[currentLevel(j)] && !allBeaten(j) ? <LairArcade /> : <ClassicArcade />;
 }
 
-function ClassicArcade() {
-  const [run, setRun] = useState<SoloRun | null>(() => loadRun());
+/** The Arcade: just play. 4 random games from the whole pool, at a level you pick; no stars, no bosses. */
+export default function Arcade() {
+  return <ClassicArcade free />;
+}
+
+function ClassicArcade({ free = false }: { free?: boolean }) {
+  const runKey = free ? FREE_RUN_KEY : undefined;
+  const [run, setRun] = useState<SoloRun | null>(() => loadRun(runKey));
+  const [freeLevel, setFreeLevel] = useState<Level>(() => loadJourney().best ?? 1);
   const [journey, setJourney] = useState(loadJourney);
   const [step, setStep] = useState<'setup' | 'sound' | 'theme' | 'veto' | 'hub'>(() => (run ? 'hub' : 'setup'));
   const [veto, setVeto] = useState<string | null>(null);
@@ -201,7 +208,7 @@ function ClassicArcade() {
   const [newBest, setNewBest] = useState(false);
   const [finish, setFinish] = useState(false);
 
-  useEffect(() => saveRun(run), [run]);
+  useEffect(() => saveRun(run, runKey), [run, runKey]);
 
   /** Builds a game. `same`: the settings of the game just played (the "Next game" button). */
   const start = async (same?: { theme: string | null; veto: string | null; sound: boolean }) => {
@@ -213,7 +220,7 @@ function ClassicArcade() {
     try {
       const v = theme_ ? null : veto_;
       // One way to progress: the Arcade is always played at your Journey level
-      const lv = currentLevel(journey);
+      const lv = free ? freeLevel : currentLevel(journey);
       const rounds = await buildJourneyArcade(lv, v ? [v] : [], theme_ ?? undefined, sound_);
       sfx.start();
       setRun({ level: lv, vetoed: v, theme: theme_ ?? undefined, sound: sound_, rounds, results: rounds.map(() => null), startedAt: Date.now() });
@@ -242,7 +249,7 @@ function ClassicArcade() {
     const best_ = recordScore(run.level, total);
     setNewBest(best_);
     addSoloScore(run.level, total);
-    const stars = addGameStars(run.level, run.results);
+    const stars = free ? undefined : addGameStars(run.level, run.results);
     setJourney(loadJourney());
     setFinish(true);
     setBest(bestScores());
@@ -258,7 +265,7 @@ function ClassicArcade() {
         onStart={() => setResult(playing, { status: 'started', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0 })}
         onEnd={(r) => {
           setResult(playing, r);
-          if (r.status === 'done') addRoundResult(run.level, r);
+          if (r.status === 'done' && !free) addRoundResult(run.level, r);
         }}
         onContinue={() => setPlaying(null)}
         onBack={() => setPlaying(null)}
@@ -301,7 +308,7 @@ function ClassicArcade() {
           onAgain={nextGame}
           onClose={() => setFinish(false)}
         >
-          <JourneyGain run={run} ready={bossReady(journey) && run.level === currentLevel(journey)} />
+          {!free && <JourneyGain run={run} ready={bossReady(journey) && run.level === currentLevel(journey)} />}
         </FinishScreen>
       );
     return (
@@ -439,6 +446,22 @@ function ClassicArcade() {
     );
   }
 
+  if (free)
+    return (
+      <div className="screen">
+        <Logo />
+        <button className="back" onClick={() => go('/solo')}>
+          {t('← Back')}
+        </button>
+        <h2>{t('🕹️ Arcade')}</h2>
+        <p className="muted">{t('{n} random games from the whole pool. Just play and beat your best score!', { n: ARCADE_ROUNDS })}</p>
+        <LevelPicker value={freeLevel} onChange={setFreeLevel} best={best} />
+        <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
+          {t('Next →')}
+        </button>
+      </div>
+    );
+
   const level = currentLevel(journey);
   return (
     <div className="screen">
@@ -446,7 +469,7 @@ function ClassicArcade() {
       <button className="back" onClick={() => go('/solo')}>
         {t('← Back')}
       </button>
-      <h2>{t('🕹️ Arcade')}</h2>
+      <h2>{t('Adventure')}</h2>
       <p className="muted">
         {t('{n} rounds from the games you’ve unlocked. Good rounds earn stars: collect {goal} to summon the boss.', { n: ARCADE_ROUNDS, goal: STAR_GOAL })}
       </p>

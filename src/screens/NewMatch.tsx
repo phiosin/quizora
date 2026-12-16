@@ -32,8 +32,8 @@ export function CategoryChip({ id, vetoed, onClick, note, locked }: { id: string
   );
 }
 
-export default function NewMatch() {
-  const [mode, setMode] = useState<'arcade' | 'custom'>('arcade');
+export default function NewMatch({ mode: mode0 = 'arcade' }: { mode?: 'arcade' | 'custom' }) {
+  const [mode, setMode] = useState<'arcade' | 'custom'>(mode0);
   const [level, setLevel] = useState<Level>(1);
   const [diff, setDiff] = useState(0);
   const [format, setFormat] = useState(FORMATS[0]);
