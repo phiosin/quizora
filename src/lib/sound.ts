@@ -238,6 +238,8 @@ export const sfx = {
   /** Opponent's veto turn starts */
   theirTurn: () => byId('theirturn'),
   tick: () => byId('tick'),
+  /** The other player in a live duel has answered: two soft rising notes. */
+  theyAnswered: () => { note('E5', { wave: 'triangle', dur: 0.09, vol: 0.3, lp: 3000, wet: 0.15 }); note('A5', { at: 0.08, wave: 'triangle', dur: 0.14, vol: 0.3, lp: 3000, wet: 0.2 }); },
   veto: () => byId('veto'),
   finish: () => byId('finish'),
   star: () => byId('star'),

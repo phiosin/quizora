@@ -34,6 +34,8 @@ interface Props {
   resumeKey?: string;
   /** The round was started before: continue it instead of showing the intro. */
   resume?: boolean;
+  /** Skip the intro and start as soon as everything has loaded (live duels start together). */
+  autoStart?: boolean;
 }
 
 const HOW: Record<RoundSpec['type'], string> = {
@@ -87,7 +89,7 @@ function headline(spec: RoundSpec, map: MapData | null) {
   }
 }
 
-export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, onBack, resumeKey, resume }: Props) {
+export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, onBack, resumeKey, resume, autoStart }: Props) {
   const cat = catById(spec.category);
   const [map, setMap] = useState<MapData | null>(null);
   const [events, setEvents] = useState<ChronoEvent[] | null>(null);
@@ -109,6 +111,26 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
   }, [spec]);
 
   const ready = spec.type === 'number' || spec.type === 'rank' || spec.type === 'pairs' ? true : spec.type === 'choice' ? !!choice : spec.type === 'chrono' || spec.type === 'year' || spec.type === 'first' ? !!events : spec.type === 'cascade' ? !!sets : spec.type === 'music' ? !!clips : !!map;
+
+  function begin() {
+    sfx.start();
+    onStart?.();
+    if (spec.type === 'choice') markSeen('trivia', spec.questions.flatMap((q) => (q.t ? [q.t] : [])));
+    if (spec.type === 'choice') markSeen('bank', bankSeenIds(spec.questions));
+    if (spec.type === 'chrono' || spec.type === 'year') markSeen('chrono', spec.events);
+    if (spec.type === 'first') markSeen('chrono', spec.pairs.flat());
+    if (spec.type === 'music') markSeen('music', spec.questions.map((q) => q.clip));
+    if (spec.type === 'cascade') markSeen('cascade', spec.steps.map((s) => s.set));
+    if (spec.type === 'number') markSeen('bank', spec.items.map((x) => `close:${x.set}`));
+    if (spec.type === 'rank') markSeen('bank', spec.sets.map((x) => `rank:${x.set}`));
+    if (spec.type === 'pairs') markSeen('bank', spec.sets.map((x) => `pairs:${x.id}`));
+    if (resumeKey) setStore(makeResumeStore(resumeKey, false));
+    setStarted(true);
+  }
+  useEffect(() => {
+    if (autoStart && ready && !started) begin();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoStart, ready]);
 
   if (!started) {
     return (
@@ -150,21 +172,7 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
             className="btn primary wide big"
             disabled={!ready}
             data-sfx="off"
-            onClick={() => {
-              sfx.start();
-              onStart?.();
-              if (spec.type === 'choice') markSeen('trivia', spec.questions.flatMap((q) => (q.t ? [q.t] : [])));
-              if (spec.type === 'choice') markSeen('bank', bankSeenIds(spec.questions));
-              if (spec.type === 'chrono' || spec.type === 'year') markSeen('chrono', spec.events);
-              if (spec.type === 'first') markSeen('chrono', spec.pairs.flat());
-              if (spec.type === 'music') markSeen('music', spec.questions.map((q) => q.clip));
-              if (spec.type === 'cascade') markSeen('cascade', spec.steps.map((s) => s.set));
-              if (spec.type === 'number') markSeen('bank', spec.items.map((x) => `close:${x.set}`));
-              if (spec.type === 'rank') markSeen('bank', spec.sets.map((x) => `rank:${x.set}`));
-              if (spec.type === 'pairs') markSeen('bank', spec.sets.map((x) => `pairs:${x.id}`));
-              if (resumeKey) setStore(makeResumeStore(resumeKey, false));
-              setStarted(true);
-            }}
+            onClick={begin}
           >
             {ready ? t('Start!') : t('Loading…')}
           </button>

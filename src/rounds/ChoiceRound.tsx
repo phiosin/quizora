@@ -1,3 +1,4 @@
+import { theyAre, useLiveRound } from '../lib/live';
 import ReviewBar from '../components/ReviewBar';
 import { choiceItem, useReview } from '../lib/review';
 import type { ImgOpt } from '../lib/images';
@@ -84,6 +85,24 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   const [timeUsed, setTimeUsed] = useKept('timeUsed', 0);
   const [i, setI] = useState(answers.length);
   const [picked, setPicked] = useState<number | null>(null);
+  // Live duel: report each answer, and move on together once the other player has answered too
+  const liveCtx = useLiveRound();
+  const live = liveCtx && !spec.mode ? liveCtx : null;
+  const livePicks = useRef<number[]>([]);
+  const [waitGo, setWaitGo] = useState<(() => void) | null>(null);
+  const theirs = live?.them && live.them.round === live.round && live.them.phase === 'playing' ? live.them.answered : -1;
+  const lastTheirs = useRef(theirs);
+  useEffect(() => {
+    if (theirs > lastTheirs.current && theirs > 0) sfx.theyAnswered();
+    lastTheirs.current = theirs;
+  }, [theirs]);
+  useEffect(() => {
+    if (waitGo && (!live || theyAre(live.them, live.round, i))) {
+      const go = waitGo;
+      setWaitGo(null);
+      go();
+    }
+  }, [waitGo, live, i]);
   const [result, setResult] = useState<RoundResult | null>(null);
   const q = qs[Math.min(i, qs.length - 1)];
   // Mixed trivia comes in theme blocks, each introduced with a little card
@@ -139,7 +158,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
     setScore(newScore);
     setAnswers(newAnswers);
     setTimeUsed(used);
-    const go = () => {
+    const go0 = () => {
       setProceed(null);
       if (i + 1 >= qs.length || (mode === 'sudden' && !ok) || (mode === 'blitz' && blitzOver.current)) {
         finish(newScore, newAnswers, used);
@@ -156,6 +175,9 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         setStruck([]);
       }
     };
+    livePicks.current = [...livePicks.current.slice(0, i), choice];
+    live?.report(i + 1, livePicks.current, newScore);
+    const go = live ? () => setWaitGo(() => go0) : go0;
     if (review || (q.why && !mode)) setProceed(() => go);
     else setTimeout(go, mode === 'blitz' ? (ok ? 300 : 800) : mode === 'sudden' && !ok ? 1800 : ok ? 700 : 1400);
   };
@@ -258,6 +280,11 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
           <span className="pill">{t('Question {n}/{total}', { n: i + 1, total: qs.length })}</span>
         )}
         <span className="pill">{t('{n} pts', { n: score })}</span>
+        {live?.them && theirs >= 0 && (
+          <span className={`pill live-pill ${theirs > i ? 'done' : ''}`}>
+            {live.them.name}: {theirs > i ? t('answered') : t('thinking…')}
+          </span>
+        )}
       </div>
       <div className="qbar">
         <div
@@ -305,6 +332,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         })}
       </div>
       {picked === -1 && <div className="feedback bad center">{t("⏰ Time's up!")}</div>}
+      {waitGo && live?.them && <div className="live-wait center">{t('Waiting for {name}…', { name: live.them.name })}</div>}
       {picked !== null && review && (
         <>
           {q.why && <div className={`why ${picked === q.answer ? 'ok' : 'bad'}`}><Icon name="hint" size={18} /> {q.why}</div>}

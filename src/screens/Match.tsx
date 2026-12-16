@@ -1,3 +1,4 @@
+import { useLive } from '../lib/live';
 import { CatIcon, catIcon, Icon } from '../components/Icon';
 import { useEffect, useRef, useState } from 'react';
 import { backend } from '../lib/backend';
@@ -638,6 +639,13 @@ function Scoreboard({ g }: { g: GameRow }) {
   const mine = spectator ? g.host_results : st.mine;
   const theirs = spectator ? g.guest_results : st.theirs;
   const nextRound = rounds.findIndex((_, i) => !mine[i]);
+  // Live: tell the other player we're on the board, and show when they're online
+  const live = useLive(g.id, st.role, st.role === 'host' ? g.host_name : g.guest_name ?? '');
+  useEffect(() => {
+    live.update({ round: -1, phase: 'match' });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const online = !!live.them && live.them.phase !== 'left';
 
   const myTotal = total(mine);
   // Only reveal opponent scores for rounds you've already played
@@ -667,6 +675,11 @@ function Scoreboard({ g }: { g: GameRow }) {
 
   return (
     <Shell>
+      {online && !spectator && (
+        <div className="live-online">
+          <span className="live-dot" /> {live.them!.phase === 'playing' ? t('{name} is playing round {n}', { name: rightName ?? '', n: live.them!.round + 1 }) : live.them!.phase === 'lobby' ? t('{name} is waiting in round {n}: join them!', { name: rightName ?? '', n: live.them!.round + 1 }) : t('{name} is online', { name: rightName ?? '' })}
+        </div>
+      )}
       {raceRound !== null && (
         <BoatRace
           title={t('After round {n} of {total}', { n: raceRound + 1, total: rounds.length })}

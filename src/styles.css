@@ -4064,3 +4064,25 @@ h2 {
 .fb-row { padding: 8px 10px; border-radius: 10px; background: #ffffff0a; border-left: 3px solid #3ad1c4; display: flex; flex-direction: column; gap: 2px; font-size: 14px; }
 .fb-row.bad { border-left-color: #ff6b6b; }
 .fb-note { font-size: 13px; }
+
+/* ---------- live duels ---------- */
+.live-online { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; padding: 6px 12px; margin: 0 auto 8px; border-radius: 99px; background: #3ad1c41a; border: 1px solid #3ad1c455; width: fit-content; }
+.live-dot { width: 9px; height: 9px; border-radius: 50%; background: #3ad1c4; box-shadow: 0 0 8px #3ad1c4; animation: live-pulse 1.4s ease-in-out infinite; }
+@keyframes live-pulse { 50% { opacity: 0.35; } }
+.live-pill { background: #ffffff10; transition: background 0.3s; }
+.live-pill.done { background: #3ad1c433; color: #bff5ef; }
+.live-wait { margin: 10px 0; font-weight: 700; opacity: 0.85; animation: live-pulse 1.6s ease-in-out infinite; }
+.live-gate h2 { margin: 6px 0 10px; }
+.live-dots { display: flex; justify-content: center; gap: 10px; margin-bottom: 10px; }
+.live-dots span { padding: 6px 12px; border-radius: 99px; border: 1.5px solid #ffffff33; font-weight: 700; }
+.live-dots span.on { border-color: #3ad1c4; background: #3ad1c41f; }
+.live-dots span.pulse { animation: live-pulse 1.4s ease-in-out infinite; }
+.live-scores { display: flex; justify-content: center; gap: 18px; margin: 6px 0 10px; }
+.live-scores.big span { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.live-scores.big strong { font-size: 34px; }
+.live-trail { display: flex; justify-content: center; gap: 5px; margin: 4px 0 10px; }
+.live-trail span { width: 12px; height: 12px; border-radius: 50%; background: #ffffff1f; }
+.live-trail span.ok { background: #3ad1c4; }
+.live-trail span.bad { background: #ff6b6b; }
+.live-trail span.now { background: #ffd76a; animation: live-pulse 1.2s infinite; }
+.options.watch .option { pointer-events: none; }
