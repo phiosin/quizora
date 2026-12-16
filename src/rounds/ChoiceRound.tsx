@@ -98,14 +98,14 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
   useEffect(() => {
     if (!segue) return;
     if (!segue.flipped) {
-      const a = setTimeout(() => setSegue((s) => s && { ...s, flipped: true }), 1300);
+      const a = setTimeout(() => setSegue((s) => s && { ...s, flipped: true }), 1000);
       return () => clearTimeout(a);
     }
     if (segue.leaving) {
       const c = setTimeout(() => setSegue(null), SEGUE_OUT_MS);
       return () => clearTimeout(c);
     }
-    const b = setTimeout(() => setSegue((s) => s && { ...s, leaving: true }), segue.prev ? 1300 : 1500);
+    const b = setTimeout(() => setSegue((s) => s && { ...s, leaving: true }), segue.prev ? 1000 : 1200);
     return () => clearTimeout(b);
   }, [segue]);
   const theme = blocks ? themeOf(q.th) : undefined;

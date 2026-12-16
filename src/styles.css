@@ -3708,14 +3708,14 @@ h2 {
   margin-top: 8px; padding: 8px 12px; border-left: 3px solid #e8b64c; background: #ffffff08; border-radius: 0 10px 10px 0;
   font-style: italic; font-size: 14px; animation: says-in 0.35s ease-out;
 }
-.segue {
+.lair-segue {
   position: relative; margin-top: 12px; padding: 12px; border-radius: 16px; text-align: center;
   background: radial-gradient(ellipse at 50% 40%, color-mix(in srgb, var(--boss) 16%, #0b0816), #07050e);
   border: 1px solid color-mix(in srgb, var(--boss) 40%, transparent);
   display: flex; flex-direction: column; align-items: center; gap: 6px;
   animation: says-in 0.6s 1.6s ease-out both;
 }
-.segue .boss-says { position: static; font-size: 13px; }
+.lair-segue .boss-says { position: static; font-size: 13px; }
 .segue-note { font-style: italic; font-size: 13px; color: var(--muted); }
 .segue-next { font-family: var(--display); font-size: 18px; color: var(--boss); }
 @media (prefers-reduced-motion: reduce) {

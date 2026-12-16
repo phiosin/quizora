@@ -594,7 +594,7 @@ function LairDemo({
         />
       )}
       {phase === 'won' && medal === 'done' && (
-        <div className="segue" style={{ '--boss': fox.glow } as React.CSSProperties}>
+        <div className="lair-segue" style={{ '--boss': fox.glow } as React.CSSProperties}>
           <div className="segue-note">{L.next.note}</div>
           <BossRig id={L.next.boss} mood="appear" size={120} />
           <BossSays text={L.next.text} voice={fox.voice} color={fox.glow} />

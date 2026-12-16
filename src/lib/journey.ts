@@ -39,7 +39,7 @@ export const GAMES: Record<GameKey, GameInfo> = {
   timeline: { emoji: '⏳', name: t('Timeline'), how: t('Drag events into the right order.'), practice: 'chr-world' },
   hop: { emoji: '🧭', name: t('Border Hop'), how: t('Connect two countries over land.'), practice: 'path' },
   map: { emoji: '🗺️', name: t('Map quiz'), how: t('Name or find countries on the map.'), practice: 'map' },
-  quiz: { emoji: '❓', name: t('Quiz mix'), how: t('Classic questions from every theme.'), practice: 'tr-mix' },
+  quiz: { emoji: '❓', name: t('Old School'), how: t('Classic quiz questions from every theme, like in the good old days.'), practice: 'tr-mix' },
   year: { emoji: '📅', name: t('Year guess'), how: t('Slide to the year an event happened.'), practice: 'year' },
   first: { emoji: '⏮️', name: t('Which came first?'), how: t('Two events: tap the earlier one.'), practice: 'first' },
   image: { emoji: '🖼️', name: t('Image quiz'), how: t('Four pictures: tap the right one.'), practice: 'img-mix' },

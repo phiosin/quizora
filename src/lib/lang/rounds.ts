@@ -142,7 +142,7 @@ export const de: Record<string, string> = {
   "Next →": "Weiter →",
   "🚫 Veto": "🚫 Veto",
   "One round is a trivia mix. Tap the topic you are worst at: no questions will come from it.":
-    "Eine Runde ist ein Quiz-Mix. Tippe auf das Thema, das dir am wenigsten liegt: Daraus kommen keine Fragen.",
+    "Eine Runde ist ein Old-School-Quiz. Tippe auf das Thema, das dir am wenigsten liegt: Daraus kommen keine Fragen.",
   "Veto {topic} & start": "Veto gegen {topic} & los",
   "Start without a veto": "Ohne Veto starten",
   "🕹️ Arcade": "🕹️ Arcade",

@@ -65,7 +65,7 @@ export const CATEGORIES: Category[] = [
   { id: 'tr-pop', name: t('Pop culture'), emoji: '🎤', kind: 'trivia', trivia: 'pop', color: '#ff5fa2' },
   { id: 'tr-sport', name: t('Sports'), emoji: '🏅', kind: 'trivia', trivia: 'sport', color: '#f08a24' },
   { id: 'tr-arts', name: t('Art & Literature'), emoji: '🎨', kind: 'trivia', trivia: 'arts', color: '#d4a017' },
-  { id: 'tr-mix', name: t('Trivia Mix'), emoji: '🎲', kind: 'trivia', hidden: true },
+  { id: 'tr-mix', name: t('Old School'), emoji: '🎲', kind: 'trivia', hidden: true },
   // older categories, kept so old games still show; new rounds use the bank
   { id: 'tr-general', name: t('General Knowledge'), emoji: '💡', kind: 'trivia', hidden: true },
   { id: 'tr-science', name: t('Science'), emoji: '🔬', kind: 'trivia', trivia: 'mint', hidden: true },
