@@ -378,12 +378,16 @@ function distinct(keys: GameKey[], sound: boolean, n: number): GameKey[] {
 
 /** The map games: only one of them per game, so a game never turns into a geography session. */
 const GEO_GAMES: GameKey[] = ['hop', 'map', 'capitals', 'specials'];
-/** Like distinct, but with at most one map game. */
+/** The history games share one pool of events: one of them per game too, or it feels like the same game twice. */
+const HISTORY_GAMES: GameKey[] = ['timeline', 'year', 'first'];
+const FAMILIES = [GEO_GAMES, HISTORY_GAMES];
+const clashes = (x: GameKey, out: GameKey[]) => FAMILIES.some((f) => f.includes(x) && out.some((o) => f.includes(o)));
+/** Like distinct, but with at most one map game and one history game. */
 function mixed(keys: GameKey[], sound: boolean, n: number): GameKey[] {
   const out: GameKey[] = [];
   for (const k of keys) {
     if (out.length >= n) break;
-    const g = resolve(k, sound).find((x) => !out.includes(x) && !(GEO_GAMES.includes(x) && out.some((o) => GEO_GAMES.includes(o))));
+    const g = resolve(k, sound).find((x) => !out.includes(x) && !clashes(x, out));
     if (g) out.push(g);
   }
   return out.length >= n ? out : distinct(keys, sound, n);
@@ -411,12 +415,13 @@ export async function buildJourneyArcade(level: Level, vetoed: string[], theme: 
     const at = unlockLevel(g);
     if (at === cur && cur > 1) w *= fresh ? 4 : 2;
     else if (at === cur - 1) w *= 1.5;
-    if (j.last?.includes(g)) w *= 0.5;
+    if (j.last?.includes(g)) w *= 0.3;
     return w;
   });
-  // A good mix: one map game at most. If the unlocked games can't fill 4 rounds that way
-  // (Bronze has only a few), a game from the next level drops by as a guest.
-  const next = CHAPTERS.find((c) => c.level === Math.min(6, cur + 1))!.games;
+  // A good mix: one map game and one history game at most. If the unlocked games can't fill 4 rounds that way
+  // (Bronze has only a few), a game from the next levels drops by as a guest.
+  // guests come from the next two levels, so an early level still mixes kinds of games
+  const next = CHAPTERS.filter((c) => c.level > cur && c.level <= cur + 2).flatMap((c) => c.games);
   const keys = mixed([...order, ...shuffle(next.filter((g) => !pool.includes(g)))], sound, 4);
   j.last = keys;
   saveJourney(j);

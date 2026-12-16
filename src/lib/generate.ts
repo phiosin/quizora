@@ -508,7 +508,9 @@ export async function yearRound(level: Level, set?: string): Promise<RoundSpec> 
 }
 
 export async function firstRound(level: Level, set?: string): Promise<RoundSpec> {
-  const pool = shuffle(await eventPool(level, set));
+  // Fresh events first, so pairs rarely repeat what you've seen lately
+  const all = await eventPool(level, set);
+  const pool = pickFresh(all, all.length, (e) => e.id, 'chrono');
   const used = new Set<string>();
   const pairs: [string, string][] = [];
   for (const a of pool) {
