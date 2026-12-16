@@ -132,7 +132,7 @@ envelopes, instruments made of partials (marimba, bell, brass), filtered noise, 
 - **Streaks climb:** each right answer in a row is one step higher on a pentatonic scale. You *hear* a streak.
 - **One sound per moment.** No stacked sounds; the bigger event wins.
 
-### 4.2 The soundboard (31 sounds)
+### 4.2 The soundboard (30 sounds)
 
 | Group | Sounds |
 |---|---|
@@ -156,7 +156,7 @@ result list, new-best bells, Perfect fanfare in Border Hop, victory and heart-lo
 |---|---|
 | Animation engine + Professor Hoot rig (5 moods) | Draw the other 4 bosses with the same rig |
 | Mountain with camps, climber, ink trail | Put the mountain on Home and in the between-game summary |
-| Sound engine + 31 sounds + Studio page | Boss moods during the fight (hit/gloat per round) |
+| Sound engine + 30 sounds + Studio page | Boss moods during the fight (hit/gloat per round) |
 | Border Hop: neutral guesses, route reveal, Perfect! | 3-2-1-Go before rounds and duels; rule book (?) |
 | % of best score per round on the end screen | Live opponent progress, co-op (see backlog) |
 
