@@ -24,12 +24,13 @@ export default function BossEncounter({ boss, avatar, line, onFight }: { boss: B
   useEffect(() => {
     const ids = [
       window.setTimeout(() => sfx.bossCall(boss), 350),
+      window.setTimeout(() => sfx.battle(), 1250),
       window.setTimeout(() => {
         setPhase('wipe');
         sfx.wipe();
-      }, 2300),
-      window.setTimeout(() => setPhase('vs'), 3000),
-      window.setTimeout(() => sfx.slam(), 3450),
+      }, 2450),
+      window.setTimeout(() => setPhase('vs'), 3100),
+      window.setTimeout(() => sfx.slam(), 3550),
       window.setTimeout(() => {
         setMood('talk');
         setTalk(true);
@@ -41,7 +42,7 @@ export default function BossEncounter({ boss, avatar, line, onFight }: { boss: B
   // Rendered at the top of the page: a fixed overlay inside an animated card would be stuck in the card
   return createPortal(
     <div className={`enc phase-${phase}`} style={{ '--boss': color } as React.CSSProperties}>
-      {phase === 'spot' && (
+      {phase !== 'vs' && (
         <div className="enc-spot">
           <svg className="enc-eyes" viewBox="0 0 100 40" aria-hidden>
             <defs>

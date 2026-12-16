@@ -11,10 +11,10 @@ import Trail, { Cloud, fb, Stars, type MoveKit, type Stop } from './Trail';
 export const CLOCK_STOPS: Stop[] = [
   { x: 70, y: 554, s: 1, name: 'The fountain', line: 'Splash! Into the old fountain. High above, the clock ticks towards midnight.', lx: 0, ly: 0 },
   { x: 84, y: 450, s: 0.92, name: 'Market stall', line: 'Whoosh! The fountain shoots you up onto the market stall.', lx: 0, ly: 0, path: 'M70 554 L70 392 Q80 380 84 450' },
-  { x: 210, y: 210, s: 0.8, name: 'Minute hand', line: 'Boing, boing, BOING! Off the awning and onto the clock’s minute hand.', lx: 0, ly: 0, path: 'M84 450 Q84 420 84 450 Q84 392 84 450 Q84 356 84 450 Q118 150 210 210' },
-  { x: 232, y: 188, s: 0.74, name: 'Midnight', line: 'Hold on tight! The hands sweep up to midnight, and the bell strikes twelve.', lx: 0, ly: 0, path: 'M210 210 A22 22 0 0 1 232 188' },
-  { x: 232, y: 132, s: 0.66, name: 'The bell', line: 'Up into the belfry, onto the great bell. Don’t make a sound…', lx: 0, ly: 0 },
-  { x: 232, y: 104, s: 0.62, name: 'Renard’s den', line: 'A round window under the spire. Green eyes, and the ticking of a thousand stolen clocks.', lx: 0, ly: 0 },
+  { x: 160, y: 310, s: 0.84, name: 'Bakery roof', line: 'Boing, boing, BOING! Off the awning and onto the bakery roof. It smells of warm bread.', lx: 0, ly: 0 },
+  { x: 210, y: 262, s: 0.8, name: 'The chimney', line: 'Up onto the chimney. It rumbles and grumbles under your feet…', lx: 0, ly: 0 },
+  { x: 266, y: 210, s: 0.74, name: 'Minute hand', line: 'WHOOMPH! A puff of hot smoke blows you up onto the clock’s minute hand.', lx: 0, ly: 0, path: 'M210 262 Q206 160 266 210' },
+  { x: 288, y: 104, s: 0.62, name: 'Renard’s den', line: 'Tick… tock… midnight! The hand lifts you to a round window. Green eyes, and a thousand stolen clocks.', lx: 0, ly: 0, path: 'M266 210 A22 22 0 0 1 288 188 Q292 136 288 104' },
 ];
 
 const INK = '#120d1f';
@@ -36,10 +36,10 @@ function splash(q: Q, big = false) {
 
 /** The special moves: the geyser, the trampoline awning, the ride on the minute hand. */
 const CLOCK_MOVES: Record<number, (k: MoveKit) => Promise<void>> = {
+  // the fountain shoots you up
   1: async (k) => {
-    const g = k.q('.ev-geyser');
     sfx.geyser();
-    g?.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)', offset: 0.3 }, { transform: 'scaleY(1.05)', offset: 0.7 }, { transform: 'scaleY(0)' }], { duration: 1500, easing: 'ease-in-out' });
+    k.q('.ev-geyser')?.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)', offset: 0.3 }, { transform: 'scaleY(1.05)', offset: 0.7 }, { transform: 'scaleY(0)' }], { duration: 1500, easing: 'ease-in-out' });
     k.crouch();
     await wait(250);
     splash(k.q, true);
@@ -47,49 +47,58 @@ const CLOCK_MOVES: Record<number, (k: MoveKit) => Promise<void>> = {
     k.land();
     sfx.step();
   },
+  // trampoline: a third of the way up, two thirds, then the whole jump onto the bakery roof
   2: async (k) => {
     const aw = k.q('.ev-awning');
-    const bounce = (n: number) => {
-      sfx.boing(n);
-      aw?.animate([{ transform: 'scaleY(1)' }, { transform: `scaleY(${0.75 - n * 0.08})` }, { transform: 'scaleY(1.1)' }, { transform: 'scaleY(1)' }], { duration: 420, easing: EASE.out });
-      k.land();
-    };
-    const hops = ['M84 450 Q84 420 84 450', 'M84 450 Q84 392 84 450', 'M84 450 Q84 356 84 450'];
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 2; i++) {
       k.crouch();
-      await k.along(hops[i], 300 + i * 90, 0, 1);
-      bounce(i);
+      await k.along(['M84 450 Q84 344 84 450', 'M84 450 Q84 236 84 450'][i], [420, 560][i], 0, 1);
+      sfx.boing(i);
+      aw?.animate([{ transform: 'scaleY(1)' }, { transform: `scaleY(${0.7 - i * 0.12})` }, { transform: 'scaleY(1.1)' }, { transform: 'scaleY(1)' }], { duration: 420, easing: EASE.out });
+      k.land();
     }
+    sfx.boing(3);
     k.crouch();
-    await k.along('M84 450 Q118 150 210 210', 950);
+    await k.along(k.route, 800);
+    k.land();
+    sfx.step();
+  },
+  // the chimney blows you up onto the minute hand
+  4: async (k) => {
+    sfx.puff();
+    k.q('.ev-rumble')?.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-1.5px)' }, { transform: 'translateX(1.5px)' }, { transform: 'translateX(0)' }], { duration: 120, iterations: 4 });
+    k.crouch();
+    await wait(450);
+    sfx.geyser();
+    k.q('.ev-smoke')?.animate([{ opacity: 1, transform: 'translate(0,0) scale(0.8)' }, { opacity: 0.9, transform: 'translate(10px,-40px) scale(2.6)', offset: 0.5 }, { opacity: 0, transform: 'translate(30px,-80px) scale(3.4)' }], { duration: 1400, easing: EASE.out });
+    await k.along(k.route, 900);
     k.land();
     sfx.tick();
   },
-  3: async (k) => {
-    k.q('.ev-minute')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(90deg)' }], { duration: 1600, easing: 'steps(15, end)', fill: 'forwards' });
-    k.q('.ev-hour')?.animate([{ transform: 'rotate(-30deg)' }, { transform: 'rotate(0)' }], { duration: 1600, easing: 'steps(15, end)', fill: 'forwards' });
-    const t = window.setInterval(sfx.tick, 107);
-    await k.along(k.route, 1600);
+  // the hand sweeps up to midnight, the bell strikes, you jump into the window
+  5: async (k) => {
+    k.q('.ev-minute')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(90deg)' }], { duration: 1500, easing: 'steps(15, end)', fill: 'forwards' });
+    k.q('.ev-hour')?.animate([{ transform: 'rotate(-30deg)' }, { transform: 'rotate(0)' }], { duration: 1500, easing: 'steps(15, end)', fill: 'forwards' });
+    const t = window.setInterval(sfx.tick, 100);
+    await k.along('M266 210 A22 22 0 0 1 288 188', 1500);
     window.clearInterval(t);
+    sfx.bell();
+    k.q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(14deg)' }, { transform: 'rotate(-10deg)' }, { transform: 'rotate(0)' }], { duration: 800, easing: EASE.out });
+    k.q('.ev-rings')?.animate([{ opacity: 0.9, transform: 'scale(0.6)' }, { opacity: 0, transform: 'scale(1.8)' }], { duration: 900, easing: 'ease-out' });
+    k.crouch();
+    await wait(350);
+    await k.along('M288 188 Q292 136 288 104', 600);
     k.land();
   },
 };
 
 /** Something happens at every stop. */
 function clockEvent(i: number, q: Q) {
-  if (i === 3) {
-    // midnight
-    (async () => {
-      for (let n = 0; n < 3; n++) {
-        sfx.bell();
-        q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(14deg)' }, { transform: 'rotate(-10deg)' }, { transform: 'rotate(0)' }], { duration: 800, easing: EASE.out });
-        q('.ev-rings')?.animate([{ opacity: 0.9, transform: 'scale(0.6)' }, { opacity: 0, transform: 'scale(1.8)' }], { duration: 900, easing: 'ease-out' });
-        await wait(850);
-      }
-    })();
-  } else if (i === 4) {
-    sfx.creak();
-    q('.ev-bell')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(5deg)' }, { transform: 'rotate(-3deg)' }, { transform: 'rotate(0)' }], { duration: 1400, easing: EASE.out });
+  if (i === 2) {
+    sfx.puff();
+    q('.ev-smoke')?.animate([{ opacity: 0.8, transform: 'translate(0,0) scale(0.6)' }, { opacity: 0, transform: 'translate(8px,-40px) scale(1.6)' }], { duration: 1500, easing: EASE.out });
+  } else if (i === 5) {
+    window.setTimeout(sfx.bell, 300);
   }
 }
 
@@ -153,11 +162,11 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
 
           {/* ---------- sky: a huge moon behind the tower ---------- */}
           <Stars pts={[[30, 40], [90, 24], [140, 70], [320, 30], [340, 140], [20, 160], [110, 130], [300, 190], [60, 220], [330, 250]]} />
-          <circle cx="250" cy="150" r="100" fill="url(#ct-moon)" />
-          <circle cx="250" cy="150" r="58" fill="#e6efcf" />
-          <circle cx="232" cy="132" r="8" fill="#cfdab4" />
-          <circle cx="272" cy="170" r="6" fill="#cfdab4" />
-          <circle cx="262" cy="124" r="4" fill="#cfdab4" />
+          <circle cx="280" cy="150" r="100" fill="url(#ct-moon)" />
+          <circle cx="280" cy="150" r="58" fill="#e6efcf" />
+          <circle cx="252" cy="128" r="8" fill="#cfdab4" />
+          <circle cx="314" cy="178" r="6" fill="#cfdab4" />
+          <circle cx="318" cy="118" r="4" fill="#cfdab4" />
           <Cloud x={50} y={110} s={1.2} cls="trail-cloud c1" />
           <Cloud x={300} y={210} s={1} o={0.8} cls="trail-cloud c2" />
           <Cloud x={150} y={190} s={0.8} o={0.6} cls="trail-cloud c3" />
@@ -176,6 +185,7 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
           </g>
 
           {/* ---------- the clocktower ---------- */}
+          <g transform="translate(56 0)">
           {/* spire */}
           <path d="M210 120 L232 36 L254 120Z" fill="#2a2440" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
           <path d="M232 36 L232 120" stroke="#3a3356" strokeWidth="1.5" />
@@ -217,34 +227,39 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
               return <path key={i} d={`M${232 + Math.sin(a) * 21} ${212 - Math.cos(a) * 21} L${232 + Math.sin(a) * 24} ${212 - Math.cos(a) * 24}`} />;
             })}
           </g>
-          <g className="ev-hour" style={{ transformBox: 'view-box', transformOrigin: '232px 212px', transform: 'rotate(-30deg)' }}>
+          <g className="ev-hour" style={{ ...fb('50% 100%'), transform: 'rotate(-30deg)' }}>
             <path d="M232 212 L232 196" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
           </g>
-          <g className="ev-minute" style={{ transformBox: 'view-box', transformOrigin: '232px 212px' }}>
+          <g className="ev-minute" style={fb('100% 50%')}>
             <path d="M232 212 L206 212" stroke={INK} strokeWidth="4" strokeLinecap="round" />
             <path d="M210 209 L204 212 L210 215Z" fill={INK} />
           </g>
-          <g className="ct-second" style={{ transformBox: 'view-box', transformOrigin: '232px 212px' }}>
+          <g className="ct-second" style={fb('50% 84.6%')}>
             <path d="M232 216 L232 190" stroke="#b0123c" strokeWidth="1.2" />
           </g>
           <circle cx="232" cy="212" r="3" fill="#c9a24a" stroke={INK} strokeWidth="1" />
           {/* door + lit windows */}
           <path d="M220 470 L220 438 Q232 424 244 438 L244 470Z" fill="#1a1428" stroke={INK} strokeWidth="2" />
           <path d="M226 300 L226 284 Q232 276 238 284 L238 300Z M226 370 L226 354 Q232 346 238 354 L238 370Z" fill="#ffcf6a" stroke={INK} strokeWidth="1.5" className="ct-window" />
+          </g>
           <rect x="0" y="320" width="360" height="60" fill="url(#ct-mist)" className="trail-mist" />
 
           {/* ---------- the bakery ---------- */}
+          <g transform="translate(28 0)">
           <path d="M112 470 L112 330 L192 330 L192 470Z" fill="#6a4a3a" stroke={INK} strokeWidth="2.5" />
           <path d="M104 334 L152 290 L200 334Z" fill="#4a2a3a" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
           <path d="M118 328 L152 298 M186 328 L152 298" stroke="#36202c" strokeWidth="1.5" />
-          <path d="M176 314 L176 290 L188 290 L188 324Z" fill="#5a3a30" stroke={INK} strokeWidth="2" />
+          <g className="ev-rumble">
+            <path d="M176 314 L176 268 L188 268 L188 324Z" fill="#5a3a30" stroke={INK} strokeWidth="2" />
+            <path d="M173 268 L191 268 L191 274 L173 274Z" fill="#4a2a24" stroke={INK} strokeWidth="1.5" />
+          </g>
           <g className="ev-smoke" fill="#8a86a0" opacity="0" style={fb('50% 100%')}>
-            <circle cx="182" cy="282" r="6" />
-            <circle cx="188" cy="272" r="5" />
-            <circle cx="184" cy="262" r="4" />
+            <circle cx="182" cy="262" r="6" />
+            <circle cx="188" cy="252" r="5" />
+            <circle cx="184" cy="242" r="4" />
           </g>
           <g className="ct-smoke" fill="#6a6680" opacity="0.5">
-            <circle cx="182" cy="282" r="4" />
+            <circle cx="182" cy="262" r="4" />
           </g>
           <rect x="124" y="352" width="22" height="22" fill="#ffcf6a" stroke={INK} strokeWidth="2" className="ct-window" />
           <rect x="158" y="352" width="22" height="22" fill="#ffcf6a" stroke={INK} strokeWidth="2" />
@@ -252,6 +267,8 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
           <path d="M126 420 L126 470 L150 470 L150 420Z" fill="#2a1a22" stroke={INK} strokeWidth="2" />
           <path d="M118 400 L186 400 L180 412 L124 412Z" fill="#8a2a3a" stroke={INK} strokeWidth="1.5" />
           <text x="152" y="409" textAnchor="middle" fontSize="7" fontWeight="900" fill="#f2e6cc">BAKERY</text>
+
+          </g>
 
           {/* ---------- the market stall ---------- */}
           <path d="M40 500 L40 452 M128 500 L128 452" stroke="#5a3a22" strokeWidth="4" />
@@ -276,9 +293,9 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
               <path key={x} d={`M${x + (i % 2) * 12} 532 l-2 10 M${x + 6} 552 l-2 10 M${x + (i % 2) * 10} 571 l-2 10`} />
             ))}
           </g>
-          <path d="M318 560 L318 470" stroke={INK} strokeWidth="4" />
-          <path d="M310 470 L326 470 L322 456 L314 456Z" fill="#ffcf6a" stroke={INK} strokeWidth="2" className="ct-window" />
-          <circle cx="318" cy="464" r="18" fill="#ffcf6a" opacity="0.12" />
+          <path d="M340 560 L340 470" stroke={INK} strokeWidth="4" />
+          <path d="M332 470 L348 470 L344 456 L336 456Z" fill="#ffcf6a" stroke={INK} strokeWidth="2" className="ct-window" />
+          <circle cx="340" cy="464" r="18" fill="#ffcf6a" opacity="0.12" />
           <path d="M34 556 Q34 576 70 576 Q106 576 106 556Z" fill="#4a4666" stroke={INK} strokeWidth="2" />
           <ellipse cx="70" cy="556" rx="36" ry="8" fill="#3a6a8a" stroke={INK} strokeWidth="2" />
           <path d="M70 552 L70 532" stroke="#4a4666" strokeWidth="5" />

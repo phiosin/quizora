@@ -50,7 +50,7 @@ const LAIRS: Record<LairId, Lair> = {
     start: 'Almost midnight in the old town. Not a soul in the square… except you.',
     Trail: ClockTrail,
     won: 'Madame Renard is beaten. Silver is yours!',
-    lost: 'You lost the fight and a heart. Renard shoves you back down onto the great bell: win one more game to climb back up.',
+    lost: 'You lost the fight and a heart. Renard shoves you back down onto the minute hand: win one more game to climb back up.',
     back: 'Back so soon, chéri? Time is not on your side.',
     next: {
       boss: 'maestro',

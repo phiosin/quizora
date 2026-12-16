@@ -281,6 +281,17 @@ export const sfx = {
     }
   },
   /** The screen wipe into a boss fight. */
+  /** A fight is on: a spiralling-down deedle-doodle run, then a rising sweep into the slash. */
+  battle: () => {
+    const top = 88; // E6 in midi
+    for (let i = 0; i < 20; i++) {
+      const base = top - Math.floor(i / 2) * 2;
+      const m = i % 2 ? base - 3 : base;
+      note(440 * 2 ** ((m - 69) / 12), { at: i * 0.055, wave: 'square', dur: 0.06, vol: 0.18, lp: 3200, wet: 0.1 });
+      note(440 * 2 ** ((m - 81) / 12), { at: i * 0.055, wave: 'triangle', dur: 0.06, vol: 0.2, lp: 2000, wet: 0.05 });
+    }
+    note(110, { at: 1.1, wave: 'sawtooth', dur: 0.45, to: 880, vol: 0.22, lp: 2600, wet: 0.2 });
+  },
   wipe: () => { noise({ dur: 0.5, from: 600, to: 5000, vol: 0.5, q: 0.8, wet: 0.2 }); drum(0.5, 90, 1); },
   /** VS slams down. */
   slam: () => { drum(0, 70, 1); noise({ dur: 0.25, from: 2000, to: 300, type: 'lowpass', vol: 0.7 }); chord(['D4', 'A4', 'D5'], { at: 0.02, wave: 'brass', dur: 0.6, vol: 0.5, lp: 2400, wet: 0.4 }); },
