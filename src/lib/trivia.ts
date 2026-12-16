@@ -1,6 +1,7 @@
 import { lang } from './i18n';
 import { pickFresh } from './seen';
 import type { ChoiceQuestion, Level } from './types';
+import { REGIONAL, REGIONAL_FROM } from './regional';
 
 /** Our own trivia bank: [id, theme, difficulty 1–3]. Texts per language live in separate files. */
 type Meta = [string, string, 1 | 2 | 3];
@@ -54,7 +55,12 @@ export async function pickTrivia(themes: string[], level: Level, count: number):
   let pool = meta.filter((m) => themes.includes(m[1]) && (m[2] === main || m[2] === side));
   if (pool.length < count) pool = meta.filter((m) => themes.includes(m[1]));
   // Fresh and right difficulty first; then cap each theme so a mix stays mixed
-  const ranked = pickFresh(pool, pool.length, (m) => m[0], 'trivia', (m) => (m[2] === main ? 0 : 0.9));
+  // Local knowledge (one country's league, parliament, TV…): not before Platinum, then one per round at most
+  if (level < REGIONAL_FROM) pool = pool.filter((m) => !REGIONAL.has(m[0]));
+  let regional = 0;
+  const ranked = pickFresh(pool, pool.length, (m) => m[0], 'trivia', (m) => (m[2] === main ? 0 : 0.9)).filter(
+    (m) => !REGIONAL.has(m[0]) || regional++ < 1,
+  );
   let out: Meta[] = [];
   if (themes.length > 1) {
     // Blocks: themes in the order their freshest question comes up, each with its best questions

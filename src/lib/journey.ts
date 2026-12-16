@@ -339,6 +339,19 @@ function distinct(keys: GameKey[], sound: boolean, n: number): GameKey[] {
   return out;
 }
 
+/** The map games: only one of them per game, so a game never turns into a geography session. */
+const GEO_GAMES: GameKey[] = ['hop', 'map', 'capitals', 'specials'];
+/** Like distinct, but with at most one map game. */
+function mixed(keys: GameKey[], sound: boolean, n: number): GameKey[] {
+  const out: GameKey[] = [];
+  for (const k of keys) {
+    if (out.length >= n) break;
+    const g = resolve(k, sound).find((x) => !out.includes(x) && !(GEO_GAMES.includes(x) && out.some((o) => GEO_GAMES.includes(o))));
+    if (g) out.push(g);
+  }
+  return out.length >= n ? out : distinct(keys, sound, n);
+}
+
 /** Weighted shuffle: items with a bigger weight tend to come first. */
 function weightedOrder<T>(items: T[], weight: (x: T) => number): T[] {
   return items
@@ -364,7 +377,10 @@ export async function buildJourneyArcade(level: Level, vetoed: string[], theme: 
     if (j.last?.includes(g)) w *= 0.5;
     return w;
   });
-  const keys = distinct(order, sound, 4);
+  // A good mix: one map game at most. If the unlocked games can't fill 4 rounds that way
+  // (Bronze has only a few), a game from the next level drops by as a guest.
+  const next = CHAPTERS.find((c) => c.level === Math.min(6, cur + 1))!.games;
+  const keys = mixed([...order, ...shuffle(next.filter((g) => !pool.includes(g)))], sound, 4);
   j.last = keys;
   saveJourney(j);
   const rounds = await Promise.all(keys.map((g) => buildGame(g, { level, vetoed, theme, sound })));

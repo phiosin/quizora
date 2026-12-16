@@ -1,4 +1,5 @@
 import { localizeOdd, pickOdd } from './odd';
+import { NATIONAL_SETS, REGIONAL_EVENTS, REGIONAL_FROM } from './regional';
 import { localizeImages, pickImages } from './images';
 import { MUSIC_SNIPPET, MUSIC_TIME, pickMusic } from './music';
 import { CASCADE_BASE, CASCADE_PER, pickCascade } from './cascade';
@@ -71,7 +72,7 @@ const CHRONO_BUNCH = [0, 0, 0, 0, 2, 1.4, 1.1];
 
 /** Low levels: famous events far apart. High levels: lesser-known ones, bunched closer together in time. */
 async function chronoEvents(set: string, level: Level): Promise<string[]> {
-  const all = (await loadChrono()).filter((e) => e.set === set);
+  const all = (await loadChrono()).filter((e) => e.set === set && (level >= REGIONAL_FROM || !REGIONAL_EVENTS.has(e.id)));
   const need = CHRONO_COUNT[level] + 1;
   let pool = all.filter((e) => e.tier <= CHRONO_TIER[level]);
   if (pool.length < need * 1.4) pool = all.filter((e) => e.tier <= Math.min(3, CHRONO_TIER[level] + 1));
@@ -94,18 +95,19 @@ async function chronoEvents(set: string, level: Level): Promise<string[]> {
 }
 
 // ---------------- Border Hop ----------------
-const PATH_PUZZLES = 3;
+/** Routes per Border Hop round: two, so a game never turns into a long map session. */
+const PATH_PUZZLES = 2;
 /** Most a route may repeat of earlier routes in the same round (share of its in-between countries). */
 const MAX_OVERLAP = 0.3;
 /** Countries in between, per level (short hops are only a fallback). */
 const PATH_LEN: [number, number][] = [[0, 0], [2, 3], [2, 4], [3, 4], [3, 5], [4, 6], [5, 7]];
 /** Guesses allowed on top of the shortest route. */
 const PATH_SPARE = [0, 4, 3, 3, 2, 2, 1];
-const PATH_TIME = [0, 160, 170, 190, 210, 230, 250];
+const PATH_TIME = [0, 110, 115, 130, 140, 155, 170];
 /** Chance per route of a closed country, per level. */
 const PATH_AVOID = [0, 0, 0.25, 0.3, 0.35, 0.35, 0.5];
-/** Routes (of 3) on a blind map (no outlines), per level: 1 on Gold, 2 on Platinum, all from Diamond. */
-const PATH_BLIND = [0, 0, 0, 1, 2, 3, 3];
+/** Routes (of 2) on a blind map (no outlines), per level: 1 from Gold, both from Diamond. */
+const PATH_BLIND = [0, 0, 0, 1, 1, 2, 2];
 
 /**
  * A country on the shortest route to close, so the player has to find a way around it.
@@ -185,7 +187,7 @@ async function pathRound(level: Level, theme?: string): Promise<PathPuzzle[]> {
   const usedMaps = new Set<string>();
   const usedCountries = new Set<string>();
   const usedEnds = new Set<string>();
-  const blindSlots = new Set(shuffle([0, 1, 2]).slice(0, PATH_BLIND[level]));
+  const blindSlots = new Set(shuffle([0, 1]).slice(0, PATH_BLIND[level]));
   const rec = recency('path');
   /** Share of a route's in-between countries already used by earlier routes. */
   const overlap = (c: Candidate) => {
@@ -476,7 +478,14 @@ const FIRST_GAP = [0, 80, 40, 20, 10, 4, 1];
 
 /** Timeline events for a level: well-known ones first, any set (or one theme's set). */
 async function eventPool(level: Level, set?: string): Promise<ChronoEvent[]> {
-  const all = (await loadChrono()).filter((e) => !set || e.set === set);
+  // Mixed: world and theme timelines. One country's events only from Platinum, and only the famous ones.
+  const all = (await loadChrono()).filter((e) =>
+    set
+      ? e.set === set
+      : NATIONAL_SETS.has(e.set)
+        ? level >= REGIONAL_FROM && e.tier === 1
+        : level >= REGIONAL_FROM || !REGIONAL_EVENTS.has(e.id),
+  );
   const tier = CHRONO_TIER[level];
   const pool = all.filter((e) => e.tier <= tier);
   return pool.length >= 30 ? pool : all;
