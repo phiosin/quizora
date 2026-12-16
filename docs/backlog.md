@@ -25,6 +25,16 @@ Sorted from the owner's notes (16 Dec 2026). "Now" is being worked on; "Next" an
     (e.g. Bolivia). Learning for later levels.
   - A perfect route gets a "Perfect!" pop-up with a victory sound.
 
+## Next: lairs into the real game
+- The trails (Old Barn, Clocktower, Haunted Opera, then Sunken Lab, Pirate Ship, Volcano) replace the mountain in Arcade.
+- **Stars move you**: camp = stars ÷ 2, 8 stars = at the boss's door (today the boss unlocks after the game that
+  reaches 8 stars, so this is mostly how it is shown).
+- **Power-ups**: every 2 stars beyond 8 earn one (max 2), picked at the door. Second chance, Swap, 50:50 have to
+  work inside the boss rounds (50:50 only on multiple choice). Saved in the journey, used up in the fight.
+- The encounter (spotted, slash, versus), the medal close-up and the **trophy case** after a win, with the case
+  also on the home screen.
+- Boss names in the game move to the new ones (Grimhoot, Madame Renard…), the old faces to the new rigs.
+
 ## Next: multiplayer
 - **Live progress of the other player** in duels: which round and which question they're on,
   so you know whether to wait or go on (today: "hasn't played round X yet" even when they're on its last question).

@@ -216,6 +216,9 @@ chandelier), Sunken Lab (shipwreck, kelp, cave mouth), Pirate Ship (cannons, rig
 - **No stop names in the picture.** The caption under the picture says where you are and what happens ("CHICKEN COOP · Quiet. Don't wake the hens.").
 - **Moves get wilder with every level, then plateau.**
 
+- **Stars move you, not games.** A game is 4 rounds, each worth 0–3 stars. Every 2 stars is one camp, so 8 stars puts you at the boss's door: a great game jumps several camps at once, a weak one barely moves you. There are no mandatory games.
+- **At the door: face the boss now, or play on for power-ups.** Every 2 stars beyond 8 earn one power-up, at most 2, chosen before the fight. Power-ups are fair, never double points: **Second chance** (one wrong answer doesn't count), **Swap** (replace a question you don't like), **50:50** (two wrong answers vanish, only on multiple-choice questions). Power-ups are used up in the fight. Lose, and you're back at the door with your stars (and a heart less): face it again, or play on for new power-ups.
+
 | Level | Lair | How you move |
 |---|---|---|
 | Bronze | Old Barn | Plain jumps; small things happen at each stop (scarecrow turns, hens murmur, an apple drops, the vane spins) |

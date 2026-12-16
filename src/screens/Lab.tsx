@@ -195,6 +195,16 @@ function Bosses() {
   );
 }
 
+/** Boss fights: 8 stars reach the boss; extra stars become power-ups (fair ones, never double points). */
+const STARS_TO_BOSS = 8;
+type PowerUp = 'second' | 'swap' | 'fifty';
+const POWERUPS: { id: PowerUp; icon: string; name: string; what: string }[] = [
+  { id: 'second', icon: '♥', name: 'Second chance', what: 'One wrong answer doesn’t count' },
+  { id: 'swap', icon: '⇄', name: 'Swap', what: 'Replace a question you don’t like' },
+  { id: 'fifty', icon: '½', name: '50:50', what: 'Two wrong answers vanish' },
+];
+const powerUps = (stars: number) => Math.min(2, Math.floor(Math.max(0, stars - STARS_TO_BOSS) / 2));
+
 /** A lair's medal on its own: the metal says the level, the picture in the middle says the place. */
 function MedalBadge({ level, size, spin }: { level: number; size: number; spin?: boolean }) {
   return (
@@ -248,6 +258,10 @@ function LairDemo({
   const [phase, setPhase] = useState<Phase>(chosen ? 'climb' : 'pick');
   const [picking, setPicking] = useState<AvatarId | null>(null);
   const [reached, setReached] = useState(0);
+  /** Stars from games at this level: every 2 stars is one camp; 8 stars puts you at the boss's door. */
+  const [stars, setStars] = useState(0);
+  /** Power-ups taken into the fight (earned with stars beyond 8: every 2 extra = 1, at most 2). */
+  const [picked, setPicked] = useState<PowerUp[]>([]);
   const [hearts, setHearts] = useState(3);
   const [broken, setBroken] = useState(-1);
   const [caption, setCaption] = useState<{ where?: string; text: string }>({ text: L.start });
@@ -314,10 +328,13 @@ function LairDemo({
         if (left <= 0) {
           setPhase('over');
           setReached(0);
+          setStars(0);
+          setPicked([]);
           setCaption({ text: 'No hearts left: the run is over. You tumble all the way back to the farm gate.' });
         } else {
           setPhase('climb');
           setReached(LAST - 1);
+          setPicked([]);
           setCaption({ text: L.lost });
         }
       }, 900);
@@ -326,6 +343,8 @@ function LairDemo({
 
   const restart = () => {
     setRun((n) => n + 1);
+    setStars(0);
+    setPicked([]);
     setEncounter(0);
     setReached(0);
     setHearts(3);
@@ -377,10 +396,60 @@ function LairDemo({
             </span>
           ))}
         </div>
+        <div className="trail-stars" title="Stars: every 2 move you one camp, 8 reach the boss">
+          {Array.from({ length: STARS_TO_BOSS }, (_, i) => (
+            <span key={i} className={i < stars ? 'on' : ''}>
+              ★
+            </span>
+          ))}
+          {stars > STARS_TO_BOSS && <em>+{stars - STARS_TO_BOSS}</em>}
+        </div>
       </div>
       <div className="trail-wrap">
         <L.Trail key={run} reached={reached} avatar={avatar} bossHere={phase === 'fight'} onArrive={arrive} />
       </div>
+      {phase === 'climb' && reached === LAST - 1 && stars >= STARS_TO_BOSS && (
+        <div className="boss-door" style={{ '--boss': owl.glow } as React.CSSProperties}>
+          <strong>{owl.name} is waiting.</strong>
+          <span className="muted">Face the boss now, or play on: every 2 extra stars earn a power-up (up to 2).</span>
+          <div className="powerups">
+            {POWERUPS.map((p) => {
+              const on = picked.includes(p.id);
+              const full = picked.length >= powerUps(stars) && !on;
+              return (
+                <button
+                  key={p.id}
+                  className={`powerup ${on ? 'on' : ''}`}
+                  disabled={full}
+                  data-sfx="off"
+                  onClick={() => {
+                    sfx.toggle();
+                    setPicked((x) => (on ? x.filter((y) => y !== p.id) : [...x, p.id]));
+                  }}
+                >
+                  <span className="pu-icon">{p.icon}</span>
+                  <b>{p.name}</b>
+                  <small>{p.what}</small>
+                </button>
+              );
+            })}
+          </div>
+          <div className="muted pu-count">
+            {powerUps(stars) === 0 ? 'No power-ups yet: 2 extra stars earn one.' : `${powerUps(stars)} power-up${powerUps(stars) > 1 ? 's' : ''} earned: pick ${powerUps(stars) > 1 ? 'them' : 'one'}.`}
+          </div>
+          <button
+            className="btn primary"
+            data-sfx="off"
+            onClick={() => {
+              if (busy.current) return;
+              busy.current = true;
+              setReached(LAST);
+            }}
+          >
+            Face {owl.name} now
+          </button>
+        </div>
+      )}
       <div className="trail-caption" key={caption.text}>
         {caption.where && <span className="trail-where">{caption.where}</span>}
         {caption.text}
@@ -408,17 +477,48 @@ function LairDemo({
 
       <div className="lab-row">
         {phase === 'climb' && reached < LAST && (
-          <button
-            className="btn primary"
-            data-sfx="off"
-            onClick={() => {
-              if (busy.current) return;
-              busy.current = true;
-              setReached((r) => r + 1);
-            }}
-          >
-            Win a game: make the next move
-          </button>
+          <div className="lab-games">
+            {[
+              { n: 1, label: 'Weak game' },
+              { n: 3, label: 'Good game' },
+              { n: 6, label: 'Great game' },
+            ].map((g) => (
+              <button
+                key={g.n}
+                className="btn small"
+                data-sfx="off"
+                onClick={() => {
+                  if (busy.current) return;
+                  const total = stars + g.n;
+                  setStars(total);
+                  sfx.star();
+                  const camp = Math.min(LAST - 1, Math.floor(total / 2));
+                  if (camp > reached) {
+                    busy.current = true;
+                    setReached(camp);
+                  } else if (reached === LAST - 1) {
+                    setCaption({ text: total - STARS_TO_BOSS >= 4 ? 'Power-ups full. Time to face the boss!' : `+${g.n} ★. ${powerUps(total) > powerUps(stars) ? 'A power-up earned!' : 'Two extra stars make a power-up.'}` });
+                  } else {
+                    setCaption({ text: `+${g.n} ★. Not enough for a jump: every camp costs 2 stars.` });
+                  }
+                }}
+              >
+                {g.label} <span className="muted">+{g.n} ★</span>
+              </button>
+            ))}
+          </div>
+        )}
+        {phase === 'fight' && picked.length > 0 && (
+          <div className="pu-taken">
+            {picked.map((id) => {
+              const p = POWERUPS.find((x) => x.id === id)!;
+              return (
+                <span key={id} className="powerup on small">
+                  <span className="pu-icon">{p.icon}</span> {p.name}
+                </span>
+              );
+            })}
+          </div>
         )}
         {phase === 'fight' && (
           <>
