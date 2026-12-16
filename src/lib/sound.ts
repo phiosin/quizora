@@ -281,6 +281,15 @@ export const sfx = {
     }
   },
   /** The screen wipe into a boss fight. */
+  /** Opera: a ghostly organ chord, a timpani boom, crystal tinkles, organ pipes that play as you hop up them. */
+  organ: () => {
+    chord(['D3', 'F3', 'A3', 'D4'], { wave: 'square', dur: 2.2, vol: 0.32, lp: 1300, attack: 0.08, wet: 0.8 });
+    chord(['D2', 'A2'], { wave: 'sawtooth', dur: 2.2, vol: 0.2, lp: 500, attack: 0.08, wet: 0.7 });
+  },
+  timpani: () => { drum(0, 65, 1); drum(0.02, 98, 0.6); noise({ dur: 0.4, from: 400, to: 120, type: 'lowpass', vol: 0.5, wet: 0.4 }); },
+  tinkle: () => ['E6', 'B6', 'G#6', 'E7', 'C#7'].forEach((n, i) => note(n, { at: i * 0.07 + Math.random() * 0.03, wave: 'bell', dur: 0.6, vol: 0.18, lp: 7000, wet: 0.6 })),
+  pipe: (n = 0) => note(['D4', 'F#4', 'A4', 'D5', 'F#5'][Math.min(n, 4)], { wave: 'square', dur: 0.4, vol: 0.28, lp: 1600, attack: 0.03, wet: 0.6 }),
+  thud: () => { drum(0, 55, 1); noise({ dur: 0.2, from: 600, to: 150, type: 'lowpass', vol: 0.6 }); },
   /** A fight is on: a spiralling-down deedle-doodle run, then a rising sweep into the slash. */
   battle: () => {
     const top = 88; // E6 in midi

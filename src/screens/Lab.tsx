@@ -7,9 +7,10 @@ import { AVATARS, AvatarIcon, type AvatarId } from '../components/rigs/avatars';
 import { BOSS_DEFS, BossRig, bossDef, Medal, type BossId, type BossMood } from '../components/rigs/bosses';
 import BarnTrail, { BARN_STOPS } from '../components/trails/BarnTrail';
 import ClockTrail, { CLOCK_STOPS } from '../components/trails/ClockTrail';
+import OperaTrail, { OPERA_STOPS } from '../components/trails/OperaTrail';
 import type { Stop } from '../components/trails/Trail';
 
-type LairId = 'barn' | 'clock';
+type LairId = 'barn' | 'clock' | 'opera';
 interface Lair {
   title: string;
   level: number;
@@ -58,6 +59,24 @@ const LAIRS: Record<LairId, Lair> = {
       note: 'A black envelope slides out of the clock, smelling of old velvet…',
       text: '"Bravo, little climber. Now come to my opera. Your final act awaits." — The Maestro',
       label: 'Next: Gold · The Haunted Opera',
+    },
+  },
+  opera: {
+    title: 'The Haunted Opera',
+    level: 3,
+    blurb: 'Each game is one move through the haunted opera house, up to the Maestro’s organ loft.',
+    boss: 'maestro',
+    stops: OPERA_STOPS,
+    start: 'The doors of the old opera house swing open. Empty seats. Dust. Someone is playing the organ…',
+    Trail: OperaTrail,
+    won: 'The Maestro is beaten. Gold is yours!',
+    lost: 'You lost the fight and a heart. The Maestro sweeps you off the loft and back into the opera box: win one more game to climb back up.',
+    back: 'An encore? How delightful. Take your bow, little one.',
+    next: {
+      boss: 'octopus',
+      note: 'A soggy envelope slides under the organ, smelling of the sea…',
+      text: '"Impressive. For a land creature. Come down to my lab, specimen. I have tests for you." — Dr. Octavia',
+      label: 'Next: Platinum · The Sunken Lab',
     },
   },
 };
