@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { sfx } from '../../lib/sound';
+import { t } from '../../lib/i18n';
 import { AvatarIcon, type AvatarId } from './avatars';
 import BossSays from './BossSays';
 import { BossRig, bossDef, Medal, MEDAL, type BossId, type BossMood } from './bosses';
@@ -83,7 +84,7 @@ export default function BossEncounter({ boss, avatar, line, onFight }: { boss: B
                 <Medal level={level} x={0} y={0} r={13} />
               </svg>
               <div>
-                <small>{MEDAL[level][3]} BOSS</small>
+                <small>{t('{metal} BOSS', { metal: t(MEDAL[level][3]) })}</small>
                 <strong>{def.name}</strong>
               </div>
             </div>
@@ -109,13 +110,13 @@ export default function BossEncounter({ boss, avatar, line, onFight }: { boss: B
             )}
           </div>
           <button className={`btn primary enc-fight ${ready ? 'on' : ''}`} onClick={onFight}>
-            Fight!
+            {t('Fight!')}
           </button>
         </div>
       )}
       {phase !== 'vs' && (
         <button className="enc-skip" onClick={() => setPhase('vs')}>
-          Skip ›
+          {t('Skip ›')}
         </button>
       )}
     </div>,

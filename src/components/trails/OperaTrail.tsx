@@ -1,7 +1,7 @@
 import { EASE } from '../../lib/anim';
 import { sfx } from '../../lib/sound';
 import type { AvatarId } from '../rigs/avatars';
-import Trail, { fb, type MoveKit, type Stop } from './Trail';
+import Trail, { type TrailProps, fb, type MoveKit, type Stop } from './Trail';
 
 /**
  * Gold: the Haunted Opera. The Maestro conducts from his organ loft high above the stage. The plan: up the aisle
@@ -117,8 +117,8 @@ const OPERA_INTRO = {
   },
 };
 
-export default function OperaTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
-  const start = reached === 0;
+export default function OperaTrail({ reached, avatar, bossHere, onArrive, skipIntro }: TrailProps) {
+  const start = reached === 0 && !skipIntro;
   return (
     <Trail
       stops={OPERA_STOPS}
@@ -126,7 +126,7 @@ export default function OperaTrail({ reached, avatar, bossHere, onArrive }: { re
       avatar={avatar}
       label="The Haunted Opera"
       onEvent={operaEvent}
-      intro={OPERA_INTRO}
+      intro={skipIntro ? undefined : OPERA_INTRO}
       moves={OPERA_MOVES}
       onArrive={onArrive}
       scene={

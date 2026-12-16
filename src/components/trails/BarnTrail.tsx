@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { EASE } from '../../lib/anim';
 import { sfx } from '../../lib/sound';
 import type { AvatarId } from '../rigs/avatars';
-import Trail, { Cloud, fb, Stars, type Stop } from './Trail';
+import Trail, { type TrailProps, Cloud, fb, Stars, type Stop } from './Trail';
 
 /**
  * Bronze: the Old Barn. Every game is one real move in a plan to reach Grimhoot's hayloft, and every move takes
@@ -94,9 +94,9 @@ const BARN_INTRO = {
   },
 };
 
-export default function BarnTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
+export default function BarnTrail({ reached, avatar, bossHere, onArrive, skipIntro }: TrailProps) {
   // the gate starts closed when you start at it (the intro opens it)
-  const [closed0] = useState(reached === 0);
+  const [closed0] = useState(reached === 0 && !skipIntro);
   return (
     <Trail
       stops={BARN_STOPS}
@@ -104,7 +104,7 @@ export default function BarnTrail({ reached, avatar, bossHere, onArrive }: { rea
       avatar={avatar}
       label="The Old Barn"
       onEvent={barnEvent}
-      intro={BARN_INTRO}
+      intro={skipIntro ? undefined : BARN_INTRO}
       onArrive={onArrive}
       scene={
         <>

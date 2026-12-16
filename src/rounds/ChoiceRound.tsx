@@ -7,6 +7,8 @@ import { useKept } from '../lib/resume';
 import { CATEGORIES } from '../lib/categories';
 import type { RoundResult, RoundSpec } from '../lib/types';
 import { useCountdown } from '../lib/useCountdown';
+import PowerBar from '../components/PowerBar';
+import { usePowers, type PowerUp } from '../lib/powerups';
 
 interface Props {
   spec: Extract<RoundSpec, { type: 'choice' }>;
@@ -66,7 +68,13 @@ function SegueCard({ s, count, onSkip }: { s: Segue; count: number; onSkip: () =
 
 /** Multiple choice: 50 points per right answer + up to 50 for speed. */
 export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
-  const qs = spec.questions;
+  // Boss fights: power-ups (Swap can replace a question, 50:50 hides two options, Second chance forgives one miss)
+  const { kit, can } = usePowers(spec);
+  const [qs, setQs] = useState(spec.questions);
+  const [hidden, setHidden] = useState<number[]>([]);
+  const [struck, setStruck] = useState<number[]>([]);
+  const [swapN, setSwapN] = useState(0);
+  const [saved, setSaved] = useState(false);
   // Kept on the phone in duels, so a reload picks up at the next question
   const [answers, setAnswers] = useKept<boolean[]>('answers', []);
   const [score, setScore] = useKept('score', 0);
@@ -104,6 +112,14 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
 
   const answer = (choice: number, leftNow: number) => {
     if (picked !== null || result) return;
+    if (choice !== q.answer && choice !== -1 && kit && can.includes('second')) {
+      kit.use('second');
+      sfx.heart();
+      setStruck([...struck, choice]);
+      setSaved(true);
+      return;
+    }
+    setSaved(false);
     setPicked(choice);
     const ok = choice === q.answer;
     // Right answers in a row climb in pitch
@@ -133,6 +149,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         }
         setI(i + 1);
         setPicked(null);
+        setHidden([]);
+        setStruck([]);
       }
     };
     if (q.why && !mode) setProceed(() => go);
@@ -172,7 +190,25 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
     if (answers.length >= qs.length || (mode === 'sudden' && answers.length > 0 && !answers[answers.length - 1])) finish(score, answers, timeUsed);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const left = useCountdown(spec.perQuestion, mode !== 'blitz' && picked === null && !result && !segue, () => answer(-1, 0), i);
+  const left = useCountdown(spec.perQuestion, mode !== 'blitz' && picked === null && !result && !segue, () => answer(-1, 0), i * 10 + swapN);
+
+  const applyPower = (p: PowerUp) => {
+    if (!kit || picked !== null) return;
+    if (p === 'fifty') {
+      const wrong = q.options.map((_, k) => k).filter((k) => k !== q.answer && !struck.includes(k) && !hidden.includes(k));
+      setHidden([...hidden, ...wrong.sort(() => Math.random() - 0.5).slice(0, 2)]);
+    } else if (p === 'swap') {
+      const s = kit.spare;
+      const nq = s?.type === 'choice' ? s.questions.find((x) => !qs.some((y) => y.text === x.text)) : undefined;
+      if (!nq) return;
+      setQs(qs.map((x, k) => (k === i ? { ...nq, th: q.th } : x)));
+      setHidden([]);
+      setStruck([]);
+      setSwapN((n) => n + 1);
+    }
+    kit.use(p);
+    sfx.toggle();
+  };
 
   if (result) {
     return (
@@ -227,6 +263,8 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         />
       </div>
       {mode === 'sudden' && picked !== null && picked !== q.answer && <div className="feedback bad center sudden-out">{t('💀 Out! One wrong answer ends it.')}</div>}
+      {picked === null && <PowerBar can={can} onUse={applyPower} />}
+      {saved && picked === null && <div className="feedback center power-saved"><span className="pu-icon">♥</span> {t('Second chance! That one doesn’t count. Try again.')}</div>}
       <div className="question">{q.text}</div>
       {q.hint && picked === null && mode !== 'blitz' && left <= spec.perQuestion / 2 && (
         <div className="odd-hint">
@@ -240,9 +278,10 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
             if (k === q.answer) cls += ' right';
             else if (k === picked) cls += ' wrong';
             else cls += ' dim';
-          }
+          } else if (struck.includes(k)) cls += ' wrong struck';
+          else if (hidden.includes(k)) cls += ' vanished';
           return (
-            <button key={k} className={cls} data-sfx="off" onClick={() => answer(k, left)} aria-label={o || undefined}>
+            <button key={k} className={cls} data-sfx="off" disabled={picked === null && (struck.includes(k) || hidden.includes(k))} onClick={() => answer(k, left)} aria-label={o || undefined}>
               {q.pics ? <PicOption p={q.pics[k]} /> : o}
             </button>
           );

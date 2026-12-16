@@ -1,7 +1,7 @@
 import { EASE } from '../../lib/anim';
 import { sfx } from '../../lib/sound';
 import type { AvatarId } from '../rigs/avatars';
-import Trail, { fb, type MoveKit, type Stop } from './Trail';
+import Trail, { type TrailProps, fb, type MoveKit, type Stop } from './Trail';
 
 /**
  * Platinum: the Sunken Lab. Dr. Octavia experiments in a glass dome on the sea floor. The plan: a giant clam fires
@@ -139,7 +139,7 @@ const Fish = ({ x, y, s = 1, c = '#5ad8c8' }: { x: number; y: number; s?: number
   <path transform={`translate(${x} ${y}) scale(${s})`} d="M0 0 Q6 -5 12 0 Q6 5 0 0Z M12 0 L17 -4 L17 4Z" fill={c} />
 );
 
-export default function LabTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
+export default function LabTrail({ reached, avatar, bossHere, onArrive, skipIntro }: TrailProps) {
   return (
     <Trail
       stops={LAB_STOPS}
@@ -147,7 +147,7 @@ export default function LabTrail({ reached, avatar, bossHere, onArrive }: { reac
       avatar={avatar}
       label="The Sunken Lab"
       onEvent={labEvent}
-      intro={LAB_INTRO}
+      intro={skipIntro ? undefined : LAB_INTRO}
       moves={LAB_MOVES}
       onArrive={onArrive}
       scene={

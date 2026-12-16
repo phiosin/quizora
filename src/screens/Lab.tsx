@@ -4,7 +4,7 @@ import BossSays from '../components/rigs/BossSays';
 import BossEncounter from '../components/rigs/BossEncounter';
 import MedalWin from '../components/rigs/MedalWin';
 import { AVATARS, AvatarIcon, type AvatarId } from '../components/rigs/avatars';
-import { BOSS_DEFS, BossRig, bossDef, Medal, type BossId, type BossMood } from '../components/rigs/bosses';
+import { BOSS_DEFS, BossRig, bossDef, Medal, MedalBadge, type BossId, type BossMood } from '../components/rigs/bosses';
 import BarnTrail, { BARN_STOPS } from '../components/trails/BarnTrail';
 import ClockTrail, { CLOCK_STOPS } from '../components/trails/ClockTrail';
 import OperaTrail, { OPERA_STOPS } from '../components/trails/OperaTrail';
@@ -224,14 +224,6 @@ const POWERUPS: { id: PowerUp; icon: string; name: string; what: string }[] = [
 ];
 const powerUps = (stars: number) => Math.min(2, Math.floor(Math.max(0, stars - STARS_TO_BOSS) / 2));
 
-/** A lair's medal on its own: the metal says the level, the picture in the middle says the place. */
-function MedalBadge({ level, size, spin }: { level: number; size: number; spin?: boolean }) {
-  return (
-    <svg viewBox="-24 -46 48 72" width={size * 0.67} height={size} className={spin ? 'medal-badge spin' : 'medal-badge'}>
-      <Medal level={level} x={0} y={0} r={21} />
-    </svg>
-  );
-}
 
 // ---------------------------------------------------------------- the lairs, played through
 function Lairs() {

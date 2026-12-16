@@ -1,4 +1,4 @@
-import { BossFace, BOSS_FACE, CatIcon, GAME_ICON, gameIconOf, Icon, levelIcon } from '../components/Icon';
+import { CatIcon, GAME_ICON, gameIconOf, Icon, levelIcon } from '../components/Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import BoatRace from '../components/BoatRace';
 import { catById, LEVEL_NAMES } from '../lib/categories';
@@ -14,11 +14,19 @@ import {
   loadJourney,
   recordBoss,
   HEARTS,
+  takePowerUps,
 } from '../lib/journey';
 import { go } from '../lib/router';
 import { sfx } from '../lib/sound';
 import type { Level, RoundResult, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
+import BossEncounter from '../components/rigs/BossEncounter';
+import MedalWin from '../components/rigs/MedalWin';
+import { BossRig, bossDef } from '../components/rigs/bosses';
+import type { AvatarId } from '../components/rigs/avatars';
+import { BOSS_OF, LAIRS } from '../components/lair/lairs';
+import { powerInfo, PowerCtx, powersFor, type PowerUp } from '../lib/powerups';
+import { localizeChoice } from '../lib/generate';
 import { Logo } from './Home';
 
 interface Fight {
@@ -29,6 +37,9 @@ interface Fight {
   boss: number[];
   startedAt: number;
   recorded?: boolean;
+  /** Power-ups still unused in this fight, and spare rounds to take Swap questions from. */
+  powers?: PowerUp[];
+  spares?: (RoundSpec | null)[];
   /** Hearts left after a lost fight, and whether that ended the run. */
   hearts?: number;
   runOver?: boolean;
@@ -72,10 +83,14 @@ export default function BossScreen() {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
   const [askSound, setAskSound] = useState(false);
+  /** The encounter (spotted, slash, versus) plays once before a new fight. */
+  const [met, setMet] = useState(false);
 
   useEffect(() => saveFight(fight), [fight]);
 
   const level = fight?.level ?? currentLevel(j);
+  const rigId = BOSS_OF[level];
+  const rig = bossDef(rigId);
   const ch = chapterOf(level);
   const boss = ch.boss;
   const losses = j.losses[level] ?? 0;
@@ -85,8 +100,21 @@ export default function BossScreen() {
     setErr('');
     try {
       const rounds = await buildBossRounds(level, sound);
+      // power-ups picked at the door are spent now; Swap needs spare questions of the same kinds
+      const powers = takePowerUps(level);
+      let spares: (RoundSpec | null)[] | undefined;
+      if (powers.includes('swap')) {
+        const more = await buildBossRounds(level, sound).catch(() => [] as RoundSpec[]);
+        spares = await Promise.all(
+          rounds.map(async (r, k) => {
+            const s = more.find((m, i) => m.type === r.type && (i === k || !rounds.some((x) => x === m)));
+            if (!s || !powersFor(r).includes('swap')) return null;
+            return s.type === 'choice' ? { ...s, questions: await localizeChoice(s.questions) } : s;
+          }),
+        );
+      }
       sfx.start();
-      setFight({ level, rounds, mine: rounds.map(() => null), boss: rounds.map((r) => bossScore(r, level, losses)), startedAt: Date.now() });
+      setFight({ level, rounds, mine: rounds.map(() => null), boss: rounds.map((r) => bossScore(r, level, losses)), startedAt: Date.now(), powers, spares });
       setAskSound(false);
       setPlaying(0);
     } catch (e) {
@@ -113,7 +141,13 @@ export default function BossScreen() {
 
   if (fight && playing !== null) {
     const i = playing;
+    const kit = {
+      left: fight.powers ?? [],
+      use: (p: PowerUp) => setFight((f) => f && { ...f, powers: (f.powers ?? []).filter((x) => x !== p) }),
+      spare: fight.spares?.[i] ?? undefined,
+    };
     return (
+      <PowerCtx.Provider value={kit}>
       <RoundPlayer
         key={`${fight.startedAt}-${i}`}
         spec={fight.rounds[i]}
@@ -128,6 +162,7 @@ export default function BossScreen() {
         }}
         onBack={() => setPlaying(null)}
       />
+      </PowerCtx.Provider>
     );
   }
 
@@ -164,9 +199,10 @@ export default function BossScreen() {
         <button className="back" onClick={() => go('/arcade')}>
           {t('← Back')}
         </button>
-        <div className="card center boss-intro">
-          <BossFace name={BOSS_FACE[level]} size={140} className="boss-avatar big" />
+        <div className="card center boss-intro" style={{ '--boss': rig.glow } as React.CSSProperties}>
+          <BossRig id={rigId} mood="idle" size={170} />
           <h2>{boss.name}</h2>
+          <PowersLeft powers={fight.powers} />
           <p className="muted">{t('The fight is on: round {n} of {total}.', { n: next + 1, total: fight.rounds.length })}</p>
           <button className="btn primary wide big" onClick={() => setPlaying(next)}>
             {t('▶ Play round {n}', { n: next + 1 })}
@@ -195,18 +231,31 @@ export default function BossScreen() {
 
   const games = ch.bossGames.length ? ch.bossGames.map((g) => GAMES[g]) : null;
   const needsSound = level === 3 || level === 6;
+  const fightNow = () => (needsSound ? setAskSound(true) : start(false));
   return (
     <div className="screen">
       <Logo />
       <button className="back" onClick={() => go('/arcade')}>
         {t('← Back')}
       </button>
-      <div className="card center boss-intro">
+      {!met && (
+        <BossEncounter
+          boss={rigId}
+          avatar={(j.avatar ?? 'wolf') as AvatarId}
+          line={losses > 0 ? t(rig.lines.gloat) : t(rig.lines.intro)}
+          onFight={() => {
+            setMet(true);
+            fightNow();
+          }}
+        />
+      )}
+      <div className="card center boss-intro" style={{ '--boss': rig.glow } as React.CSSProperties}>
         <div className={`level-badge l${level}`}>
-          <Icon name={levelIcon(level)} size={18} /> {LEVEL_NAMES[level]} · {t('Boss')}
+          <Icon name={levelIcon(level)} size={18} /> {LAIRS[level] ? t(LAIRS[level]!.title) : LEVEL_NAMES[level]} · {t('Boss')}
         </div>
-        <BossFace name={BOSS_FACE[level]} size={140} className="boss-avatar big" />
+        <BossRig id={rigId} mood="taunt" size={170} />
         <h2>{boss.name}</h2>
+        <PowersLeft powers={(j.powerups ?? []).slice(0, 2)} />
         <p className="boss-taunt">“{boss.taunt}”</p>
         <div className="boss-games">
           {games
@@ -234,7 +283,7 @@ export default function BossScreen() {
             </button>
           </div>
         ) : (
-          <button className="btn primary wide big" disabled={busy} onClick={() => (needsSound ? setAskSound(true) : start(false))}>
+          <button className="btn primary wide big" disabled={busy} onClick={fightNow}>
             {busy ? t('The boss is getting ready…') : t('⚔️ Challenge')}
           </button>
         )}
@@ -245,6 +294,10 @@ export default function BossScreen() {
 
 function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; won: boolean; myTotal: number; bossTotal: number; onRematch: () => void }) {
   const boss = chapterOf(fight.level).boss;
+  const rig = bossDef(BOSS_OF[fight.level]);
+  // A win: the boss's medal zooms into a close-up, then into your trophy case
+  const [medal, setMedal] = useState(won);
+  const [have] = useState(() => loadJourney().beaten.filter((l) => l !== fight.level));
   // Leaving the end screen closes the fight
   const leave = (to: () => void) => {
     saveFight(null);
@@ -263,6 +316,14 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
   );
   return (
     <div className="screen boss-end">
+      {medal && (
+        <MedalWin
+          level={fight.level}
+          lair={LAIRS[fight.level] ? t(LAIRS[fight.level]!.title) : LEVEL_NAMES[fight.level]}
+          have={have}
+          onDone={() => setMedal(false)}
+        />
+      )}
       {won && (
         <div className="gameover-confetti" aria-hidden>
           {confetti.map((c, i) => (
@@ -272,7 +333,10 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
       )}
       <Logo />
       <div className="card center boss-intro">
-        <BossFace name={BOSS_FACE[fight.level]} size={140} className={`boss-avatar big ${won ? 'beaten' : ''}`} />
+        <div style={{ '--boss': rig.glow } as React.CSSProperties}>
+          <BossRig id={BOSS_OF[fight.level]} mood={won ? 'defeated' : 'gloat'} size={170} />
+        </div>
+        <p className="boss-taunt">“{t(won ? rig.lines.defeated : rig.lines.gloat)}”</p>
         <h2 className={won ? 'boss-won' : 'boss-lost'}>{won ? t('🏆 You beat {boss}!', { boss: boss.name }) : t('{boss} wins this time', { boss: boss.name })}</h2>
         <div className="boss-score">
           <span>
@@ -369,6 +433,20 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
 }
 
 const catExists = (id: string) => !!catById(id);
+
+/** The power-ups you bring into (or still have in) this fight. */
+function PowersLeft({ powers }: { powers?: PowerUp[] }) {
+  if (!powers?.length) return null;
+  return (
+    <div className="pu-taken">
+      {powers.map((p) => (
+        <span key={p} className="powerup on small" title={powerInfo(p).what}>
+          <span className="pu-icon">{powerInfo(p).icon}</span> {powerInfo(p).name}
+        </span>
+      ))}
+    </div>
+  );
+}
 
 /** Hearts left in the run (the lost one shakes). */
 export function Hearts({ n, lost }: { n: number; lost?: boolean }) {

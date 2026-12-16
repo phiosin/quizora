@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { sfx } from '../../lib/sound';
+import { t } from '../../lib/i18n';
 import { Medal, MEDAL } from './bosses';
 
 /**
@@ -42,15 +43,15 @@ export default function MedalWin({ level, lair, have, from, onDone }: { level: n
             <Medal level={level} x={0} y={4} r={26} />
           </svg>
           <div className="mw-title">
-            <small>{name}</small>
+            <small>{t(name)}</small>
             <strong>{lair}</strong>
-            <span>conquered!</span>
+            <span>{t('conquered!')}</span>
           </div>
         </div>
       )}
       {phase === 'case' && (
         <div className="mw-case-wrap">
-          <div className="mw-case-title">Your trophy case</div>
+          <div className="mw-case-title">{t('Your trophy case')}</div>
           <div className="mw-case-box">
           <svg className="mw-case" viewBox="0 0 300 180">
             <defs>
@@ -107,10 +108,10 @@ export default function MedalWin({ level, lair, have, from, onDone }: { level: n
             );
           })()}
           </div>
-          <div className="mw-count">{have.filter((l) => l !== level).length + 1} of 6 medals this run</div>
+          <div className="mw-count">{t('{n} of 6 medals this run', { n: have.filter((l) => l !== level).length + 1 })}</div>
           {landed && (
             <button className="btn primary" onClick={onDone}>
-              Onwards
+              {t('Onwards')}
             </button>
           )}
         </div>

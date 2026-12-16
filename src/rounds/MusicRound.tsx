@@ -16,8 +16,16 @@ interface Props {
 }
 
 /** Hear a few seconds, pick the song / film / series / game. 50 points + up to 50 for speed. */
+import PowerBar from '../components/PowerBar';
+import { usePowers, type PowerUp } from '../lib/powerups';
+
 export default function MusicRound({ spec, clips, onEnd, onContinue }: Props) {
-  const qs = spec.questions;
+  const { kit, can } = usePowers(spec);
+  const [qs, setQs] = useState(spec.questions);
+  const [hidden, setHidden] = useState<number[]>([]);
+  const [struck, setStruck] = useState<number[]>([]);
+  const [swapN, setSwapN] = useState(0);
+  const [saved, setSaved] = useState(false);
   // Kept on the phone in duels, so a reload picks up where it was
   const [answers, setAnswers] = useKept<boolean[]>('answers', []);
   const [picked, setPicked] = useKept<number | null>('picked', null);
@@ -89,6 +97,14 @@ export default function MusicRound({ spec, clips, onEnd, onContinue }: Props) {
 
   const answer = (choice: number, leftNow: number) => {
     if (picked !== null || result) return;
+    if (choice !== q.answer && choice !== -1 && kit && can.includes('second')) {
+      kit.use('second');
+      sfx.heart();
+      setStruck([...struck, choice]);
+      setSaved(true);
+      return;
+    }
+    setSaved(false);
     setPicked(choice);
     const ok = choice === q.answer;
     if (ok) sfx.correct();
@@ -104,6 +120,8 @@ export default function MusicRound({ spec, clips, onEnd, onContinue }: Props) {
     if (i + 1 < qs.length) {
       setI(i + 1);
       setPicked(null);
+      setHidden([]);
+      setStruck([]);
       return;
     }
     const r: RoundResult = {
@@ -120,7 +138,25 @@ export default function MusicRound({ spec, clips, onEnd, onContinue }: Props) {
   };
 
   // The clock starts once the music does (or right away if the clip can't play)
-  const left = useCountdown(spec.perQuestion, picked === null && !result && (started || failed), () => answer(-1, 0), i);
+  const left = useCountdown(spec.perQuestion, picked === null && !result && (started || failed), () => answer(-1, 0), i * 10 + swapN);
+
+  const applyPower = (p: PowerUp) => {
+    if (!kit || picked !== null) return;
+    if (p === 'fifty') {
+      const wrong = q.opts.map((_, k) => k).filter((k) => k !== q.answer && !struck.includes(k) && !hidden.includes(k));
+      setHidden([...hidden, ...wrong.sort(() => Math.random() - 0.5).slice(0, 2)]);
+    } else if (p === 'swap') {
+      const s = kit.spare;
+      const nq = s?.type === 'music' ? s.questions.find((x) => clips.has(x.clip) && !qs.some((y) => y.clip === x.clip)) : undefined;
+      if (!nq) return;
+      setQs(qs.map((x, k) => (k === i ? nq : x)));
+      setHidden([]);
+      setStruck([]);
+      setSwapN((n) => n + 1);
+    }
+    kit.use(p);
+    sfx.toggle();
+  };
 
   if (result) {
     return (
@@ -183,6 +219,8 @@ export default function MusicRound({ spec, clips, onEnd, onContinue }: Props) {
         </div>
       </div>
 
+      {picked === null && <PowerBar can={can} onUse={applyPower} />}
+      {saved && picked === null && <div className="feedback center power-saved"><span className="pu-icon">♥</span> {t('Second chance! That one doesn’t count. Try again.')}</div>}
       <div className="question">{clipAsk(clip)}</div>
       <div className="options">
         {q.opts.map((id, k) => {
@@ -191,10 +229,11 @@ export default function MusicRound({ spec, clips, onEnd, onContinue }: Props) {
             if (k === q.answer) cls += ' right';
             else if (k === picked) cls += ' wrong';
             else cls += ' dim';
-          }
+          } else if (struck.includes(k)) cls += ' wrong struck';
+          else if (hidden.includes(k)) cls += ' vanished';
           const o = clips.get(id);
           return (
-            <button key={k} className={cls} data-sfx="off" onClick={() => answer(k, left)}>
+            <button key={k} className={cls} data-sfx="off" disabled={picked === null && (struck.includes(k) || hidden.includes(k))} onClick={() => answer(k, left)}>
               {o ? clipLabel(o) : '?'}
             </button>
           );

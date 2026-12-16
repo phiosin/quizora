@@ -1,3 +1,4 @@
+import type { PowerUp } from './powerups';
 import { chronoFor, TRIVIA_CATS } from './arcade';
 import { CATEGORIES, LEVEL_NAMES, shuffle, type Category } from './categories';
 import { blitzRound, cascadeMixRound, firstRound, generateRound, imageMixRound, oddMixRound, suddenRound, triviaMixRound, yearRound } from './generate';
@@ -78,7 +79,7 @@ export const CHAPTERS: Chapter[] = [
     bossGames: ['timeline', 'hop'],
     boss: {
       emoji: '🦉',
-      name: t('Professor Hoot'),
+      name: t('Grimhoot'),
       taunt: t('Dates and borders are my homework. Are they yours?'),
       ahead: [t('Hoo! Beginner’s luck, surely.'), t('Hmm. I may need my reading glasses.'), t('Do not get comfortable, young owl.')],
       behind: [t('Hoo-hoo! Study harder!'), t('A professor is never wrong. Well, rarely.'), t('Shall I lend you my atlas?')],
@@ -186,6 +187,12 @@ export interface JourneyState {
   lastRun?: { run: number; reached: Level };
   /** The best run so far (the high score): most bosses beaten, then most stars. */
   bestRun?: RunRecord;
+  /** Your climber on the lair trails (chosen once). */
+  avatar?: string;
+  /** Power-ups picked at the boss's door for the next fight. */
+  powerups?: PowerUp[];
+  /** The camp last shown on each level's trail (to animate the jump after a game; absent = intro not seen). */
+  camp?: Partial<Record<Level, number>>;
 }
 export interface RunRecord {
   run: number;
@@ -498,6 +505,8 @@ export function bossScore(spec: RoundSpec, level: Level, losses: number): number
 export function recordBoss(level: Level, won: boolean): { runOver: boolean; hearts: number } {
   const j = loadJourney();
   let runOver = false;
+  // power-ups are for one boss only: whatever wasn't used is gone after the fight
+  j.powerups = [];
   if (won) {
     if (!j.beaten.includes(level)) j.beaten.push(level);
     j.best = Math.max(j.best, Math.min(6, level + 1)) as Level;
@@ -507,7 +516,7 @@ export function recordBoss(level: Level, won: boolean): { runOver: boolean; hear
     if (j.hearts <= 0) {
       runOver = true;
       j.bestRun = bestRun(j);
-      Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, log: {}, last: undefined, hearts: HEARTS, run: j.run + 1 });
+      Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, log: {}, last: undefined, hearts: HEARTS, run: j.run + 1, powerups: [], camp: {} });
     }
   }
   saveJourney(j);
@@ -515,3 +524,21 @@ export function recordBoss(level: Level, won: boolean): { runOver: boolean; hear
 }
 
 export const levelName = (l: Level) => LEVEL_NAMES[l];
+
+// ---------- the lair trail ----------
+/** Every 2 stars is a camp; STAR_GOAL stars put you at the boss's door. */
+export const STARS_PER_CAMP = 2;
+export const CAMPS = STAR_GOAL / STARS_PER_CAMP;
+export const campOf = (stars: number) => Math.min(CAMPS, Math.floor(stars / STARS_PER_CAMP));
+
+/** Spend the stars of the power-ups taken into a fight (2 each); they're used up whether you win or lose. */
+export function takePowerUps(level: Level): PowerUp[] {
+  const j = loadJourney();
+  const taken = j.powerups ?? [];
+  if (taken.length) {
+    j.stars[level] = Math.max(STAR_GOAL, (j.stars[level] ?? 0) - 2 * taken.length);
+    j.powerups = [];
+    saveJourney(j);
+  }
+  return taken;
+}

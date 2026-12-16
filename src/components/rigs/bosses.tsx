@@ -778,3 +778,12 @@ export function Medal({ level, x, y, r = 11 }: { level: number; x: number; y: nu
     </g>
   );
 }
+
+/** A lair's medal on its own: the metal says the level, the picture in the middle says the place. */
+export function MedalBadge({ level, size, spin }: { level: number; size: number; spin?: boolean }) {
+  return (
+    <svg viewBox="-24 -46 48 72" width={size * 0.67} height={size} className={spin ? 'medal-badge spin' : 'medal-badge'}>
+      <Medal level={level} x={0} y={0} r={21} />
+    </svg>
+  );
+}

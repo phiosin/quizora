@@ -3953,3 +3953,20 @@ h2 {
 .lab-tentacles { animation: lab-tentacles 2.4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 0; }
 @keyframes lab-tentacles { to { transform: scaleX(1.12) translateY(2px); } }
 @media (prefers-reduced-motion: reduce) { .lab-rays, .lab-school, .lab-jelly, .lab-tendrils, .lab-kelp, .lab-bubble, .lab-blink, .lab-angler, .lab-tentacles { animation: none; } }
+
+/* ---------- lairs in the real game ---------- */
+.lair-panel { display: flex; flex-direction: column; gap: 8px; }
+.lair-head { display: flex; align-items: center; gap: 10px; }
+.lair-name { flex: 1; display: flex; flex-direction: column; line-height: 1.15; }
+.lair-name strong { font-family: var(--display); font-size: 19px; }
+.lair-panel .trail-stars { justify-content: center; font-size: 18px; }
+.avatar-pick h2 { text-align: center; margin: 0 0 10px; }
+.power-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 4px 0; }
+.powerup.passive { cursor: default; opacity: 0.8; }
+.feedback.power-saved { color: #ffd76a; font-weight: 800; animation: says-in 0.3s ease-out both; }
+.option.vanished { opacity: 0; pointer-events: none; transform: scale(0.9); transition: opacity 0.35s, transform 0.35s; }
+.option.struck, .first-card.struck { opacity: 0.45; text-decoration: line-through; }
+.boss-taunt { font-style: italic; opacity: 0.85; margin: 4px 0 8px; }
+.boss-intro .boss-rig, .boss-end .boss-rig { margin: 0 auto; }
+.door-choice { display: flex; flex-direction: column; gap: 8px; width: 100%; }
+.door-choice .btn { width: 100%; }

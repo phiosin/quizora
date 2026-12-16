@@ -9,7 +9,9 @@ import type { Level, RoundResult, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
 import FinishScreen from '../components/FinishScreen';
 import { addSoloScore } from '../lib/finish';
-import JourneyPath, { BossCard, BossProgress } from '../components/JourneyPath';
+import { BossCard, BossProgress } from '../components/JourneyPath';
+import LairPanel from '../components/lair/LairPanel';
+import { LAIRS } from '../components/lair/lairs';
 import { addGameStars, allBeaten, bossReady, maxScore, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
 import { Logo } from './Home';
 
@@ -313,12 +315,16 @@ export default function Arcade() {
           {done && <MaxShare pct={pctOfMax(total, run.rounds)} />}
           {done && <ScoreShare score={total} best={best[run.level]} />}
         </div>
-        {done && run.stars && !allBeaten(journey) && (
-          <div className="card">
-            <BossProgress j={journey} level={run.level} gained={0} />
-          </div>
-        )}
-        {done && bossReady(journey) && run.level === currentLevel(journey) && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
+        {done && run.stars && !allBeaten(journey) && (LAIRS[run.level] && run.level === currentLevel(journey) ? (
+          <LairPanel j={journey} onPlayOn={busy ? undefined : nextGame} />
+        ) : (
+          <>
+            <div className="card">
+              <BossProgress j={journey} level={run.level} gained={0} />
+            </div>
+            {bossReady(journey) && run.level === currentLevel(journey) && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
+          </>
+        ))}
         <RoundList rounds={run.rounds} results={run.results} next={next} onPlay={setPlaying} />
         {done ? (
           <div className="row-gap">
@@ -438,7 +444,7 @@ export default function Arcade() {
       <p className="muted">
         {t('{n} rounds from the games you’ve unlocked. Good rounds earn stars: collect {goal} to summon the boss.', { n: ARCADE_ROUNDS, goal: STAR_GOAL })}
       </p>
-      <JourneyPath j={journey} />
+      <LairPanel j={journey} onPlayOn={() => setStep('sound')} />
       <div className={`card arcade-level l${level}`}>
         <span className="level-icon"><Icon name={levelIcon(level)} size={34} /></span>
         <div>
@@ -450,9 +456,11 @@ export default function Arcade() {
           <small>{t('Beat the boss to move up a level.')}</small>
         </div>
       </div>
-      <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
-        {t('Next →')}
-      </button>
+      {!(LAIRS[level] && bossReady(journey)) && (
+        <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
+          {t('Next →')}
+        </button>
+      )}
     </div>
   );
 }
@@ -465,8 +473,14 @@ function JourneyGain({ run, ready }: { run: SoloRun; ready: boolean }) {
   return (
     <>
       <div className="journey-gain">{gained > 0 ? t('+{n} ⭐ for your Journey', { n: gained }) : t('No stars this time. Next game!')}</div>
-      <BossProgress j={j} level={run.level} gained={gained} />
-      {ready && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
+      {LAIRS[run.level] && run.level === currentLevel(j) ? (
+        <LairPanel j={j} gained={gained} />
+      ) : (
+        <>
+          <BossProgress j={j} level={run.level} gained={gained} />
+          {ready && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
+        </>
+      )}
     </>
   );
 }

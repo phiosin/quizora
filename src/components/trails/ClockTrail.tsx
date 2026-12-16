@@ -1,7 +1,7 @@
 import { EASE } from '../../lib/anim';
 import { sfx } from '../../lib/sound';
 import type { AvatarId } from '../rigs/avatars';
-import Trail, { Cloud, fb, Stars, type MoveKit, type Stop } from './Trail';
+import Trail, { type TrailProps, Cloud, fb, Stars, type MoveKit, type Stop } from './Trail';
 
 /**
  * Silver: the Clocktower. Madame Renard hides every stolen date at the top of the old town's clocktower.
@@ -120,7 +120,7 @@ const CLOCK_INTRO = {
   land: (q: Q) => splash(q),
 };
 
-export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
+export default function ClockTrail({ reached, avatar, bossHere, onArrive, skipIntro }: TrailProps) {
   return (
     <Trail
       stops={CLOCK_STOPS}
@@ -128,7 +128,7 @@ export default function ClockTrail({ reached, avatar, bossHere, onArrive }: { re
       avatar={avatar}
       label="The Clocktower"
       onEvent={clockEvent}
-      intro={CLOCK_INTRO}
+      intro={skipIntro ? undefined : CLOCK_INTRO}
       moves={CLOCK_MOVES}
       onArrive={onArrive}
       scene={

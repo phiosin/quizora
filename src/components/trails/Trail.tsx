@@ -17,6 +17,16 @@ export interface Stop {
 }
 
 type Q = (sel: string) => SVGElement | null | undefined;
+/** What every lair's trail takes. */
+export interface TrailProps {
+  reached: number;
+  avatar: AvatarId;
+  /** The boss is at its window (eyes lit brighter). */
+  bossHere?: boolean;
+  onArrive?: (stop: number) => void;
+  /** Start without the walk-in (seen before). */
+  skipIntro?: boolean;
+}
 /** What a lair's special move gets to work with. */
 export interface MoveKit {
   q: Q;
