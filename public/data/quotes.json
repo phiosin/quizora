@@ -1,0 +1,4442 @@
+[
+ {
+  "id": "terminator-back",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "I'll be…",
+   "de": "Ich komme…",
+   "es": "Yo…"
+  },
+  "end": {
+   "en": "back",
+   "de": "wieder",
+   "es": "volveré"
+  },
+  "wrong": [
+   {
+    "en": "gone",
+    "de": "weg",
+    "es": "me iré"
+   },
+   {
+    "en": "here",
+    "de": "hier",
+    "es": "seguiré"
+   },
+   {
+    "en": "late",
+    "de": "spät",
+    "es": "dormiré"
+   }
+  ],
+  "who": {
+   "en": "Arnold Schwarzenegger, The Terminator (1984)",
+   "de": "Arnold Schwarzenegger, Terminator (1984)",
+   "es": "Arnold Schwarzenegger, Terminator (1984)"
+  }
+ },
+ {
+  "id": "godfather-offer",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "I'm gonna make him an offer…",
+   "de": "Ich mache ihm ein Angebot…",
+   "es": "Le haré una oferta…"
+  },
+  "end": {
+   "en": "he can't refuse",
+   "de": "das er nicht ablehnen kann",
+   "es": "que no podrá rechazar"
+  },
+  "wrong": [
+   {
+    "en": "he won't forget",
+    "de": "das er nicht vergisst",
+    "es": "que no olvidará"
+   },
+   {
+    "en": "he'll regret",
+    "de": "das er bereuen wird",
+    "es": "que lamentará"
+   },
+   {
+    "en": "he can't ignore",
+    "de": "das er nicht ignorieren kann",
+    "es": "que no podrá ignorar"
+   }
+  ],
+  "who": {
+   "en": "Marlon Brando, The Godfather (1972)",
+   "de": "Marlon Brando, Der Pate (1972)",
+   "es": "Marlon Brando, El Padrino (1972)"
+  }
+ },
+ {
+  "id": "star-wars-force",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "May the Force be…",
+   "de": "Möge die Macht mit…",
+   "es": "Que la Fuerza te…"
+  },
+  "end": {
+   "en": "with you",
+   "de": "dir sein",
+   "es": "acompañe"
+  },
+  "wrong": [
+   {
+    "en": "on your side",
+    "de": "auf deiner Seite sein",
+    "es": "ayude"
+   },
+   {
+    "en": "behind you",
+    "de": "hinter dir stehen",
+    "es": "siga"
+   },
+   {
+    "en": "in you",
+    "de": "in dir wohnen",
+    "es": "guíe"
+   }
+  ],
+  "who": {
+   "en": "Star Wars (1977)",
+   "de": "Star Wars (1977)",
+   "es": "La guerra de las galaxias (1977)"
+  }
+ },
+ {
+  "id": "vader-father",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "No, I am your…",
+   "de": "Nein, ich bin dein…",
+   "es": "No, yo soy tu…"
+  },
+  "end": {
+   "en": "father",
+   "de": "Vater",
+   "es": "padre"
+  },
+  "wrong": [
+   {
+    "en": "brother",
+    "de": "Bruder",
+    "es": "hermano"
+   },
+   {
+    "en": "master",
+    "de": "Meister",
+    "es": "maestro"
+   },
+   {
+    "en": "enemy",
+    "de": "Feind",
+    "es": "enemigo"
+   }
+  ],
+  "who": {
+   "en": "Darth Vader, The Empire Strikes Back (1980)",
+   "de": "Darth Vader, Das Imperium schlägt zurück (1980)",
+   "es": "Darth Vader, El Imperio contraataca (1980)"
+  }
+ },
+ {
+  "id": "wizard-oz-home",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "There's no place like…",
+   "de": "Es gibt keinen Ort wie…",
+   "es": "No hay lugar como…"
+  },
+  "end": {
+   "en": "home",
+   "de": "zu Hause",
+   "es": "el hogar"
+  },
+  "wrong": [
+   {
+    "en": "Oz",
+    "de": "Oz",
+    "es": "Oz"
+   },
+   {
+    "en": "Kansas",
+    "de": "Kansas",
+    "es": "Kansas"
+   },
+   {
+    "en": "paradise",
+    "de": "das Paradies",
+    "es": "el paraíso"
+   }
+  ],
+  "who": {
+   "en": "Dorothy, The Wizard of Oz (1939)",
+   "de": "Dorothy, Der Zauberer von Oz (1939)",
+   "es": "Dorothy, El mago de Oz (1939)"
+  }
+ },
+ {
+  "id": "gone-wind-damn",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Frankly, my dear, I don't give a…",
+   "de": "Offen gesagt, meine Liebe, es ist mir…",
+   "es": "Francamente, querida, me importa un…"
+  },
+  "end": {
+   "en": "damn",
+   "de": "völlig egal",
+   "es": "bledo"
+  },
+  "wrong": [
+   {
+    "en": "hoot",
+    "de": "ziemlich gleichgültig",
+    "es": "pimiento"
+   },
+   {
+    "en": "fig",
+    "de": "herzlich gleichgültig",
+    "es": "comino"
+   },
+   {
+    "en": "jot",
+    "de": "ganz unwichtig",
+    "es": "pepino"
+   }
+  ],
+  "who": {
+   "en": "Rhett Butler, Gone with the Wind (1939)",
+   "de": "Rhett Butler, Vom Winde verweht (1939)",
+   "es": "Rhett Butler, Lo que el viento se llevó (1939)"
+  }
+ },
+ {
+  "id": "casablanca-paris",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "We'll always have…",
+   "de": "Uns bleibt immer…",
+   "es": "Siempre nos quedará…"
+  },
+  "end": {
+   "en": "Paris",
+   "de": "Paris",
+   "es": "París"
+  },
+  "wrong": [
+   {
+    "en": "Casablanca",
+    "de": "Casablanca",
+    "es": "Casablanca"
+   },
+   {
+    "en": "Rome",
+    "de": "Rom",
+    "es": "Roma"
+   },
+   {
+    "en": "London",
+    "de": "London",
+    "es": "Londres"
+   }
+  ],
+  "who": {
+   "en": "Rick, Casablanca (1942)",
+   "de": "Rick, Casablanca (1942)",
+   "es": "Rick, Casablanca (1942)"
+  }
+ },
+ {
+  "id": "jaws-boat",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "You're gonna need a bigger…",
+   "de": "Wir brauchen ein größeres…",
+   "es": "Necesitaremos un barco…"
+  },
+  "end": {
+   "en": "boat",
+   "de": "Boot",
+   "es": "más grande"
+  },
+  "wrong": [
+   {
+    "en": "ship",
+    "de": "Schiff",
+    "es": "más rápido"
+   },
+   {
+    "en": "net",
+    "de": "Netz",
+    "es": "más fuerte"
+   },
+   {
+    "en": "crew",
+    "de": "Team",
+    "es": "más seguro"
+   }
+  ],
+  "who": {
+   "en": "Chief Brody, Jaws (1975)",
+   "de": "Chief Brody, Der weiße Hai (1975)",
+   "es": "Jefe Brody, Tiburón (1975)"
+  }
+ },
+ {
+  "id": "forrest-chocolates",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Life is like a box of…",
+   "de": "Das Leben ist wie eine Schachtel…",
+   "es": "La vida es como una caja de…"
+  },
+  "end": {
+   "en": "chocolates",
+   "de": "Pralinen",
+   "es": "bombones"
+  },
+  "wrong": [
+   {
+    "en": "surprises",
+    "de": "Überraschungen",
+    "es": "sorpresas"
+   },
+   {
+    "en": "cookies",
+    "de": "Kekse",
+    "es": "galletas"
+   },
+   {
+    "en": "candy",
+    "de": "Bonbons",
+    "es": "caramelos"
+   }
+  ],
+  "who": {
+   "en": "Forrest Gump (1994)",
+   "de": "Forrest Gump (1994)",
+   "es": "Forrest Gump (1994)"
+  }
+ },
+ {
+  "id": "titanic-king",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "I'm the king of the…",
+   "de": "Ich bin der König der…",
+   "es": "¡Soy el rey del…"
+  },
+  "end": {
+   "en": "world!",
+   "de": "Welt!",
+   "es": "mundo!"
+  },
+  "wrong": [
+   {
+    "en": "sea!",
+    "de": "See!",
+    "es": "mar!"
+   },
+   {
+    "en": "ship!",
+    "de": "Schiff!",
+    "es": "barco!"
+   },
+   {
+    "en": "universe!",
+    "de": "Welt!",
+    "es": "universo!"
+   }
+  ],
+  "who": {
+   "en": "Jack, Titanic (1997)",
+   "de": "Jack, Titanic (1997)",
+   "es": "Jack, Titanic (1997)"
+  }
+ },
+ {
+  "id": "et-phone-home",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "E.T. phone…",
+   "de": "E.T. nach Hause…",
+   "es": "E.T. teléfono…"
+  },
+  "end": {
+   "en": "home",
+   "de": "telefonieren",
+   "es": "mi casa"
+  },
+  "wrong": [
+   {
+    "en": "away",
+    "de": "anrufen",
+    "es": "lejos"
+   },
+   {
+    "en": "here",
+    "de": "schreiben",
+    "es": "aquí"
+   },
+   {
+    "en": "back",
+    "de": "heimfliegen",
+    "es": "ya"
+   }
+  ],
+  "who": {
+   "en": "E.T. the Extra-Terrestrial (1982)",
+   "de": "E.T. – Der Außerirdische (1982)",
+   "es": "E.T., el extraterrestre (1982)"
+  }
+ },
+ {
+  "id": "jerry-maguire-money",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Show me the…",
+   "de": "Zeig mir das…",
+   "es": "Muéstrame el…"
+  },
+  "end": {
+   "en": "money!",
+   "de": "Geld!",
+   "es": "dinero!"
+  },
+  "wrong": [
+   {
+    "en": "proof!",
+    "de": "Beweis!",
+    "es": "resultado!"
+   },
+   {
+    "en": "way!",
+    "de": "Weg!",
+    "es": "camino!"
+   },
+   {
+    "en": "cash!",
+    "de": "Bargeld!",
+    "es": "efectivo!"
+   }
+  ],
+  "who": {
+   "en": "Cuba Gooding Jr., Jerry Maguire (1996)",
+   "de": "Cuba Gooding Jr., Jerry Maguire (1996)",
+   "es": "Cuba Gooding Jr., Jerry Maguire (1996)"
+  }
+ },
+ {
+  "id": "gladiator-eternity",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "What we do in life echoes in…",
+   "de": "Was wir im Leben tun, hallt wider in der…",
+   "es": "Lo que hacemos en la vida tiene eco en la…"
+  },
+  "end": {
+   "en": "eternity",
+   "de": "Ewigkeit",
+   "es": "eternidad"
+  },
+  "wrong": [
+   {
+    "en": "history",
+    "de": "Geschichte",
+    "es": "historia"
+   },
+   {
+    "en": "memory",
+    "de": "Erinnerung",
+    "es": "memoria"
+   },
+   {
+    "en": "heaven",
+    "de": "Himmel",
+    "es": "gloria"
+   }
+  ],
+  "who": {
+   "en": "Maximus, Gladiator (2000)",
+   "de": "Maximus, Gladiator (2000)",
+   "es": "Máximo, Gladiator (2000)"
+  }
+ },
+ {
+  "id": "matrix-spoon",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "There is no…",
+   "de": "Es gibt keinen…",
+   "es": "No hay…"
+  },
+  "end": {
+   "en": "spoon",
+   "de": "Löffel",
+   "es": "cuchara"
+  },
+  "wrong": [
+   {
+    "en": "fork",
+    "de": "Gabel",
+    "es": "tenedor"
+   },
+   {
+    "en": "knife",
+    "de": "Messer",
+    "es": "cuchillo"
+   },
+   {
+    "en": "door",
+    "de": "Ausgang",
+    "es": "puerta"
+   }
+  ],
+  "who": {
+   "en": "The Matrix (1999)",
+   "de": "Matrix (1999)",
+   "es": "Matrix (1999)"
+  }
+ },
+ {
+  "id": "toy-story-infinity",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "To infinity and…",
+   "de": "Bis zur Unendlichkeit und noch…",
+   "es": "Hasta el infinito y…"
+  },
+  "end": {
+   "en": "beyond",
+   "de": "weiter",
+   "es": "más allá"
+  },
+  "wrong": [
+   {
+    "en": "further",
+    "de": "höher",
+    "es": "más lejos"
+   },
+   {
+    "en": "onward",
+    "de": "darüber hinaus",
+    "es": "adelante"
+   },
+   {
+    "en": "above",
+    "de": "tiefer",
+    "es": "más arriba"
+   }
+  ],
+  "who": {
+   "en": "Buzz Lightyear, Toy Story (1995)",
+   "de": "Buzz Lightyear, Toy Story (1995)",
+   "es": "Buzz Lightyear, Toy Story (1995)"
+  }
+ },
+ {
+  "id": "lion-king-kingdom",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Everything the light touches is our…",
+   "de": "Alles, was das Licht berührt, ist unser…",
+   "es": "Todo lo que toca la luz es nuestro…"
+  },
+  "end": {
+   "en": "kingdom",
+   "de": "Königreich",
+   "es": "reino"
+  },
+  "wrong": [
+   {
+    "en": "home",
+    "de": "Zuhause",
+    "es": "hogar"
+   },
+   {
+    "en": "land",
+    "de": "Land",
+    "es": "territorio"
+   },
+   {
+    "en": "world",
+    "de": "Welt",
+    "es": "mundo"
+   }
+  ],
+  "who": {
+   "en": "Mufasa, The Lion King (1994)",
+   "de": "Mufasa, Der König der Löwen (1994)",
+   "es": "Mufasa, El rey león (1994)"
+  }
+ },
+ {
+  "id": "nemo-swimming",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Just keep…",
+   "de": "Schwimm einfach…",
+   "es": "Sigue…"
+  },
+  "end": {
+   "en": "swimming",
+   "de": "weiter",
+   "es": "nadando"
+  },
+  "wrong": [
+   {
+    "en": "going",
+    "de": "geradeaus",
+    "es": "avanzando"
+   },
+   {
+    "en": "moving",
+    "de": "vorwärts",
+    "es": "adelante"
+   },
+   {
+    "en": "floating",
+    "de": "mit",
+    "es": "flotando"
+   }
+  ],
+  "who": {
+   "en": "Dory, Finding Nemo (2003)",
+   "de": "Dorie, Findet Nemo (2003)",
+   "es": "Dory, Buscando a Nemo (2003)"
+  }
+ },
+ {
+  "id": "dirty-dancing-corner",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Nobody puts Baby in a…",
+   "de": "Niemand stellt Baby in die…",
+   "es": "Nadie pone a Baby en un…"
+  },
+  "end": {
+   "en": "corner",
+   "de": "Ecke",
+   "es": "rincón"
+  },
+  "wrong": [
+   {
+    "en": "box",
+    "de": "Kiste",
+    "es": "cajón"
+   },
+   {
+    "en": "cage",
+    "de": "Käfig",
+    "es": "jaula"
+   },
+   {
+    "en": "chair",
+    "de": "Reihe",
+    "es": "asiento"
+   }
+  ],
+  "who": {
+   "en": "Johnny Castle, Dirty Dancing (1987)",
+   "de": "Johnny Castle, Dirty Dancing (1987)",
+   "es": "Johnny Castle, Dirty Dancing (1987)"
+  }
+ },
+ {
+  "id": "bttf-roads",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Where we're going, we don't need…",
+   "de": "Wohin wir fahren, brauchen wir keine…",
+   "es": "A donde vamos no necesitamos…"
+  },
+  "end": {
+   "en": "roads",
+   "de": "Straßen",
+   "es": "caminos"
+  },
+  "wrong": [
+   {
+    "en": "wheels",
+    "de": "Räder",
+    "es": "ruedas"
+   },
+   {
+    "en": "maps",
+    "de": "Karten",
+    "es": "mapas"
+   },
+   {
+    "en": "fuel",
+    "de": "Tankstellen",
+    "es": "gasolina"
+   }
+  ],
+  "who": {
+   "en": "Doc Brown, Back to the Future (1985)",
+   "de": "Doc Brown, Zurück in die Zukunft (1985)",
+   "es": "Doc Brown, Regreso al futuro (1985)"
+  }
+ },
+ {
+  "id": "jurassic-way",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Life finds a…",
+   "de": "Das Leben findet seinen…",
+   "es": "La vida se abre…"
+  },
+  "end": {
+   "en": "way",
+   "de": "Weg",
+   "es": "camino"
+  },
+  "wrong": [
+   {
+    "en": "home",
+    "de": "Platz",
+    "es": "paso"
+   },
+   {
+    "en": "path",
+    "de": "Pfad",
+    "es": "rumbo"
+   },
+   {
+    "en": "chance",
+    "de": "Anfang",
+    "es": "hueco"
+   }
+  ],
+  "who": {
+   "en": "Dr. Ian Malcolm, Jurassic Park (1993)",
+   "de": "Dr. Ian Malcolm, Jurassic Park (1993)",
+   "es": "Dr. Ian Malcolm, Parque Jurásico (1993)"
+  }
+ },
+ {
+  "id": "harry-sally-having",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "I'll have what she's…",
+   "de": "Ich möchte genau das, was sie…",
+   "es": "Quiero lo mismo que…"
+  },
+  "end": {
+   "en": "having",
+   "de": "hatte",
+   "es": "ella"
+  },
+  "wrong": [
+   {
+    "en": "drinking",
+    "de": "trinkt",
+    "es": "toma"
+   },
+   {
+    "en": "ordering",
+    "de": "bestellt",
+    "es": "pidió"
+   },
+   {
+    "en": "eating",
+    "de": "isst",
+    "es": "come"
+   }
+  ],
+  "who": {
+   "en": "A diner in When Harry Met Sally (1989)",
+   "de": "Eine Restaurantbesucherin in Harry und Sally (1989)",
+   "es": "Una clienta en Cuando Harry encontró a Sally (1989)"
+  }
+ },
+ {
+  "id": "apollo13-problem",
+  "th": "history",
+  "diff": 1,
+  "start": {
+   "en": "Houston, we have a…",
+   "de": "Houston, wir haben ein…",
+   "es": "Houston, tenemos un…"
+  },
+  "end": {
+   "en": "problem",
+   "de": "Problem",
+   "es": "problema"
+  },
+  "wrong": [
+   {
+    "en": "situation",
+    "de": "Notfall",
+    "es": "contratiempo"
+   },
+   {
+    "en": "crisis",
+    "de": "Leck",
+    "es": "fallo"
+   },
+   {
+    "en": "emergency",
+    "de": "Chaos",
+    "es": "accidente"
+   }
+  ],
+  "who": {
+   "en": "Apollo 13 (1970), in the film Apollo 13 (1995)",
+   "de": "Apollo 13 (1970), im Film Apollo 13 (1995)",
+   "es": "Apolo 13 (1970), en la película Apolo 13 (1995)"
+  }
+ },
+ {
+  "id": "sherlock-watson",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Elementary, my dear…",
+   "de": "Elementar, mein lieber…",
+   "es": "Elemental, querido…"
+  },
+  "end": {
+   "en": "Watson",
+   "de": "Watson",
+   "es": "Watson"
+  },
+  "wrong": [
+   {
+    "en": "Holmes",
+    "de": "Holmes",
+    "es": "Holmes"
+   },
+   {
+    "en": "friend",
+    "de": "Freund",
+    "es": "amigo"
+   },
+   {
+    "en": "fellow",
+    "de": "Kerl",
+    "es": "colega"
+   }
+  ],
+  "who": {
+   "en": "Sherlock Holmes (popular saying)",
+   "de": "Sherlock Holmes (geflügeltes Wort)",
+   "es": "Sherlock Holmes (frase popular)"
+  }
+ },
+ {
+  "id": "star-trek-prosper",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Live long and…",
+   "de": "Lebe lang und in…",
+   "es": "Larga vida y…"
+  },
+  "end": {
+   "en": "prosper",
+   "de": "Frieden",
+   "es": "prosperidad"
+  },
+  "wrong": [
+   {
+    "en": "be happy",
+    "de": "Freude",
+    "es": "felicidad"
+   },
+   {
+    "en": "stay well",
+    "de": "Ruhe",
+    "es": "salud"
+   },
+   {
+    "en": "grow strong",
+    "de": "Glück",
+    "es": "fortuna"
+   }
+  ],
+  "who": {
+   "en": "Spock, Star Trek",
+   "de": "Spock, Raumschiff Enterprise",
+   "es": "Spock, Star Trek"
+  }
+ },
+ {
+  "id": "spider-man-responsibility",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "With great power comes great…",
+   "de": "Aus großer Kraft folgt große…",
+   "es": "Un gran poder conlleva una gran…"
+  },
+  "end": {
+   "en": "responsibility",
+   "de": "Verantwortung",
+   "es": "responsabilidad"
+  },
+  "wrong": [
+   {
+    "en": "danger",
+    "de": "Gefahr",
+    "es": "peligro"
+   },
+   {
+    "en": "trouble",
+    "de": "Mühe",
+    "es": "dificultad"
+   },
+   {
+    "en": "burden",
+    "de": "Last",
+    "es": "carga"
+   }
+  ],
+  "who": {
+   "en": "Spider-Man (2002)",
+   "de": "Spider-Man (2002)",
+   "es": "Spider-Man (2002)"
+  }
+ },
+ {
+  "id": "hp-mischief",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "I solemnly swear that I am up to no…",
+   "de": "Ich schwöre feierlich, dass ich ein…",
+   "es": "Juro solemnemente que mis intenciones no son…"
+  },
+  "end": {
+   "en": "good",
+   "de": "Tunichtgut bin",
+   "es": "buenas"
+  },
+  "wrong": [
+   {
+    "en": "harm",
+    "de": "Lausbub bin",
+    "es": "inocentes"
+   },
+   {
+    "en": "trouble",
+    "de": "Frechdachs bin",
+    "es": "legales"
+   },
+   {
+    "en": "mischief",
+    "de": "Streber bin",
+    "es": "serias"
+   }
+  ],
+  "who": {
+   "en": "Harry Potter and the Prisoner of Azkaban (2004)",
+   "de": "Harry Potter und der Gefangene von Askaban (2004)",
+   "es": "Harry Potter y el prisionero de Azkaban (2004)"
+  }
+ },
+ {
+  "id": "lotr-shall-not-pass",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "You shall not…",
+   "de": "Du kannst nicht…",
+   "es": "¡No…"
+  },
+  "end": {
+   "en": "pass!",
+   "de": "vorbei!",
+   "es": "pasarás!"
+  },
+  "wrong": [
+   {
+    "en": "enter!",
+    "de": "rein!",
+    "es": "entrarás!"
+   },
+   {
+    "en": "cross!",
+    "de": "durch!",
+    "es": "cruzarás!"
+   },
+   {
+    "en": "leave!",
+    "de": "weg!",
+    "es": "huirás!"
+   }
+  ],
+  "who": {
+   "en": "Gandalf, The Lord of the Rings: The Fellowship of the Ring (2001)",
+   "de": "Gandalf, Der Herr der Ringe: Die Gefährten (2001)",
+   "es": "Gandalf, El Señor de los Anillos: La Comunidad del Anillo (2001)"
+  }
+ },
+ {
+  "id": "lotr-precious",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "My…",
+   "de": "Mein…",
+   "es": "Mi…"
+  },
+  "end": {
+   "en": "precious",
+   "de": "Schatz",
+   "es": "tesoro"
+  },
+  "wrong": [
+   {
+    "en": "treasure",
+    "de": "Juwel",
+    "es": "joya"
+   },
+   {
+    "en": "ring",
+    "de": "Ring",
+    "es": "anillo"
+   },
+   {
+    "en": "friend",
+    "de": "Freund",
+    "es": "amigo"
+   }
+  ],
+  "who": {
+   "en": "Gollum, The Lord of the Rings: The Two Towers (2002)",
+   "de": "Gollum, Der Herr der Ringe: Die zwei Türme (2002)",
+   "es": "Gollum, El Señor de los Anillos: Las dos torres (2002)"
+  }
+ },
+ {
+  "id": "t2-hasta-la-vista",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Hasta la vista…",
+   "de": "Hasta la vista…",
+   "es": "Hasta la vista…"
+  },
+  "end": {
+   "en": "baby",
+   "de": "Baby",
+   "es": "baby"
+  },
+  "wrong": [
+   {
+    "en": "friend",
+    "de": "Freund",
+    "es": "amigo"
+   },
+   {
+    "en": "amigo",
+    "de": "Amigo",
+    "es": "amigo"
+   },
+   {
+    "en": "señor",
+    "de": "Señor",
+    "es": "señor"
+   }
+  ],
+  "who": {
+   "en": "Arnold Schwarzenegger, Terminator 2 (1991)",
+   "de": "Arnold Schwarzenegger, Terminator 2 (1991)",
+   "es": "Arnold Schwarzenegger, Terminator 2 (1991)"
+  }
+ },
+ {
+  "id": "scarface-friend",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Say hello to my little…",
+   "de": "Sag hallo zu meinem kleinen…",
+   "es": "Saluda a mi pequeño…"
+  },
+  "end": {
+   "en": "friend",
+   "de": "Freund",
+   "es": "amigo"
+  },
+  "wrong": [
+   {
+    "en": "gun",
+    "de": "Freundchen",
+    "es": "rifle"
+   },
+   {
+    "en": "buddy",
+    "de": "Begleiter",
+    "es": "compañero"
+   },
+   {
+    "en": "brother",
+    "de": "Bruder",
+    "es": "hermano"
+   }
+  ],
+  "who": {
+   "en": "Tony Montana, Scarface (1983)",
+   "de": "Tony Montana, Scarface (1983)",
+   "es": "Tony Montana, Scarface (1983)"
+  }
+ },
+ {
+  "id": "shining-johnny",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Here's…",
+   "de": "Hier ist…",
+   "es": "¡Aquí está…"
+  },
+  "end": {
+   "en": "Johnny!",
+   "de": "Johnny!",
+   "es": "Johnny!"
+  },
+  "wrong": [
+   {
+    "en": "Jack!",
+    "de": "Jack!",
+    "es": "Jack!"
+   },
+   {
+    "en": "Danny!",
+    "de": "Danny!",
+    "es": "Danny!"
+   },
+   {
+    "en": "Tommy!",
+    "de": "Tommy!",
+    "es": "Tommy!"
+   }
+  ],
+  "who": {
+   "en": "Jack Torrance, The Shining (1980)",
+   "de": "Jack Torrance, Shining (1980)",
+   "es": "Jack Torrance, El resplandor (1980)"
+  }
+ },
+ {
+  "id": "wall-street-greed",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Greed, for lack of a better word, is…",
+   "de": "Gier ist…",
+   "es": "La codicia es…"
+  },
+  "end": {
+   "en": "good",
+   "de": "gut",
+   "es": "buena"
+  },
+  "wrong": [
+   {
+    "en": "right",
+    "de": "richtig",
+    "es": "justa"
+   },
+   {
+    "en": "bad",
+    "de": "schlecht",
+    "es": "mala"
+   },
+   {
+    "en": "blind",
+    "de": "blind",
+    "es": "ciega"
+   }
+  ],
+  "who": {
+   "en": "Gordon Gekko, Wall Street (1987)",
+   "de": "Gordon Gekko, Wall Street (1987)",
+   "es": "Gordon Gekko, Wall Street (1987)"
+  }
+ },
+ {
+  "id": "top-gun-speed",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "I feel the need… the need for…",
+   "de": "Ich spüre das Verlangen… das Verlangen nach…",
+   "es": "Siento la necesidad… la necesidad de…"
+  },
+  "end": {
+   "en": "speed",
+   "de": "Geschwindigkeit",
+   "es": "velocidad"
+  },
+  "wrong": [
+   {
+    "en": "action",
+    "de": "Action",
+    "es": "acción"
+   },
+   {
+    "en": "power",
+    "de": "Macht",
+    "es": "poder"
+   },
+   {
+    "en": "glory",
+    "de": "Ruhm",
+    "es": "gloria"
+   }
+  ],
+  "who": {
+   "en": "Maverick and Goose, Top Gun (1986)",
+   "de": "Maverick und Goose, Top Gun (1986)",
+   "es": "Maverick y Goose, Top Gun (1986)"
+  }
+ },
+ {
+  "id": "bond-james",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Bond…",
+   "de": "Mein Name ist Bond…",
+   "es": "Me llamo Bond…"
+  },
+  "end": {
+   "en": "James Bond",
+   "de": "James Bond",
+   "es": "James Bond"
+  },
+  "wrong": [
+   {
+    "en": "John Bond",
+    "de": "John Bond",
+    "es": "John Bond"
+   },
+   {
+    "en": "Jack Bond",
+    "de": "Jack Bond",
+    "es": "Jack Bond"
+   },
+   {
+    "en": "James Brand",
+    "de": "James Brand",
+    "es": "James Brand"
+   }
+  ],
+  "who": {
+   "en": "James Bond, Dr. No (1962)",
+   "de": "James Bond, James Bond jagt Dr. No (1962)",
+   "es": "James Bond, 007 contra el Dr. No (1962)"
+  }
+ },
+ {
+  "id": "dark-knight-serious",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Why so…",
+   "de": "Warum so…",
+   "es": "¿Por qué tan…"
+  },
+  "end": {
+   "en": "serious?",
+   "de": "ernst?",
+   "es": "serio?"
+  },
+  "wrong": [
+   {
+    "en": "sad?",
+    "de": "traurig?",
+    "es": "triste?"
+   },
+   {
+    "en": "angry?",
+    "de": "wütend?",
+    "es": "enfadado?"
+   },
+   {
+    "en": "quiet?",
+    "de": "still?",
+    "es": "callado?"
+   }
+  ],
+  "who": {
+   "en": "The Joker, The Dark Knight (2008)",
+   "de": "Der Joker, The Dark Knight (2008)",
+   "es": "El Joker, El caballero oscuro (2008)"
+  }
+ },
+ {
+  "id": "sixth-sense-dead",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "I see…",
+   "de": "Ich sehe…",
+   "es": "Veo…"
+  },
+  "end": {
+   "en": "dead people",
+   "de": "tote Menschen",
+   "es": "gente muerta"
+  },
+  "wrong": [
+   {
+    "en": "ghosts",
+    "de": "Geister",
+    "es": "fantasmas"
+   },
+   {
+    "en": "angels",
+    "de": "Engel",
+    "es": "ángeles"
+   },
+   {
+    "en": "strangers",
+    "de": "Fremde",
+    "es": "extraños"
+   }
+  ],
+  "who": {
+   "en": "Cole, The Sixth Sense (1999)",
+   "de": "Cole, The Sixth Sense (1999)",
+   "es": "Cole, El sexto sentido (1999)"
+  }
+ },
+ {
+  "id": "few-good-men-truth",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "You can't handle the…",
+   "de": "Sie können die Wahrheit nicht…",
+   "es": "¡Usted no puede soportar la…"
+  },
+  "end": {
+   "en": "truth!",
+   "de": "ertragen!",
+   "es": "verdad!"
+  },
+  "wrong": [
+   {
+    "en": "pressure!",
+    "de": "aushalten!",
+    "es": "presión!"
+   },
+   {
+    "en": "facts!",
+    "de": "begreifen!",
+    "es": "realidad!"
+   },
+   {
+    "en": "lies!",
+    "de": "verstehen!",
+    "es": "culpa!"
+   }
+  ],
+  "who": {
+   "en": "Colonel Jessup, A Few Good Men (1992)",
+   "de": "Colonel Jessup, Eine Frage der Ehre (1992)",
+   "es": "Coronel Jessup, Algunos hombres buenos (1992)"
+  }
+ },
+ {
+  "id": "forrest-run",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Run, Forrest…",
+   "de": "Lauf, Forrest…",
+   "es": "Corre, Forrest…"
+  },
+  "end": {
+   "en": "run!",
+   "de": "lauf!",
+   "es": "corre!"
+  },
+  "wrong": [
+   {
+    "en": "go!",
+    "de": "renn!",
+    "es": "salta!"
+   },
+   {
+    "en": "hide!",
+    "de": "spring!",
+    "es": "huye!"
+   },
+   {
+    "en": "fly!",
+    "de": "flieh!",
+    "es": "vuela!"
+   }
+  ],
+  "who": {
+   "en": "Jenny, Forrest Gump (1994)",
+   "de": "Jenny, Forrest Gump (1994)",
+   "es": "Jenny, Forrest Gump (1994)"
+  }
+ },
+ {
+  "id": "godfather2-enemies",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Keep your friends close, but your enemies…",
+   "de": "Halte deine Freunde nah, aber deine Feinde noch…",
+   "es": "Mantén cerca a tus amigos, pero a tus enemigos aún…"
+  },
+  "end": {
+   "en": "closer",
+   "de": "näher",
+   "es": "más cerca"
+  },
+  "wrong": [
+   {
+    "en": "away",
+    "de": "weg",
+    "es": "lejos"
+   },
+   {
+    "en": "hidden",
+    "de": "versteckt",
+    "es": "escondidos"
+   },
+   {
+    "en": "quiet",
+    "de": "ruhig",
+    "es": "callados"
+   }
+  ],
+  "who": {
+   "en": "Michael Corleone, The Godfather Part II (1974)",
+   "de": "Michael Corleone, Der Pate – Teil II (1974)",
+   "es": "Michael Corleone, El Padrino II (1974)"
+  }
+ },
+ {
+  "id": "some-like-it-perfect",
+  "th": "pop",
+  "diff": 3,
+  "start": {
+   "en": "Well, nobody's…",
+   "de": "Niemand ist…",
+   "es": "Bueno, nadie es…"
+  },
+  "end": {
+   "en": "perfect!",
+   "de": "vollkommen!",
+   "es": "perfecto!"
+  },
+  "wrong": [
+   {
+    "en": "right!",
+    "de": "fehlerfrei!",
+    "es": "infalible!"
+   },
+   {
+    "en": "sure!",
+    "de": "sicher!",
+    "es": "seguro!"
+   },
+   {
+    "en": "safe!",
+    "de": "unschuldig!",
+    "es": "inocente!"
+   }
+  ],
+  "who": {
+   "en": "Osgood, Some Like It Hot (1959)",
+   "de": "Osgood, Manche mögen's heiß (1959)",
+   "es": "Osgood, Con faldas y a lo loco (1959)"
+  }
+ },
+ {
+  "id": "snow-white-mirror",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Mirror, mirror on the…",
+   "de": "Spieglein, Spieglein an der…",
+   "es": "Espejito, espejito…"
+  },
+  "end": {
+   "en": "wall",
+   "de": "Wand",
+   "es": "mágico"
+  },
+  "wrong": [
+   {
+    "en": "door",
+    "de": "Tür",
+    "es": "dorado"
+   },
+   {
+    "en": "floor",
+    "de": "Decke",
+    "es": "de plata"
+   },
+   {
+    "en": "glass",
+    "de": "Mauer",
+    "es": "real"
+   }
+  ],
+  "who": {
+   "en": "The Evil Queen, Snow White (1937)",
+   "de": "Die böse Königin, Schneewittchen (1937)",
+   "es": "La Reina Malvada, Blancanieves (1937)"
+  }
+ },
+ {
+  "id": "ali-baba-sesame",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Open…",
+   "de": "Sesam, öffne…",
+   "es": "Ábrete…"
+  },
+  "end": {
+   "en": "Sesame!",
+   "de": "dich!",
+   "es": "sésamo!"
+  },
+  "wrong": [
+   {
+    "en": "wide!",
+    "de": "dich auf!",
+    "es": "ya!"
+   },
+   {
+    "en": "up!",
+    "de": "dich jetzt!",
+    "es": "puerta!"
+   },
+   {
+    "en": "says me!",
+    "de": "dich schon!",
+    "es": "sola!"
+   }
+  ],
+  "who": {
+   "en": "Ali Baba and the Forty Thieves, One Thousand and One Nights",
+   "de": "Ali Baba und die vierzig Räuber, Tausendundeine Nacht",
+   "es": "Alí Babá y los cuarenta ladrones, Las mil y una noches"
+  }
+ },
+ {
+  "id": "droids-looking-for",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "These aren't the droids you're…",
+   "de": "Das sind nicht die Droiden, die ihr…",
+   "es": "Estos no son los droides que…"
+  },
+  "end": {
+   "en": "looking for",
+   "de": "sucht",
+   "es": "buscáis"
+  },
+  "wrong": [
+   {
+    "en": "after",
+    "de": "jagt",
+    "es": "perseguís"
+   },
+   {
+    "en": "hunting",
+    "de": "braucht",
+    "es": "necesitáis"
+   },
+   {
+    "en": "needing",
+    "de": "wollt",
+    "es": "esperáis"
+   }
+  ],
+  "who": {
+   "en": "Obi-Wan Kenobi, Star Wars (1977)",
+   "de": "Obi-Wan Kenobi, Star Wars (1977)",
+   "es": "Obi-Wan Kenobi, La guerra de las galaxias (1977)"
+  }
+ },
+ {
+  "id": "yoda-try",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Do or do not. There is no…",
+   "de": "Tu es, oder tu es nicht. Es gibt kein…",
+   "es": "Hazlo o no lo hagas, pero no lo…"
+  },
+  "end": {
+   "en": "try",
+   "de": "Versuchen",
+   "es": "intentes"
+  },
+  "wrong": [
+   {
+    "en": "luck",
+    "de": "Glück",
+    "es": "olvides"
+   },
+   {
+    "en": "time",
+    "de": "Warten",
+    "es": "dejes"
+   },
+   {
+    "en": "fear",
+    "de": "Zögern",
+    "es": "pienses"
+   }
+  ],
+  "who": {
+   "en": "Yoda, The Empire Strikes Back (1980)",
+   "de": "Yoda, Das Imperium schlägt zurück (1980)",
+   "es": "Yoda, El Imperio contraataca (1980)"
+  }
+ },
+ {
+  "id": "eastwood-day",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Go ahead, make my…",
+   "de": "Nur zu, mach mir den…",
+   "es": "Adelante, alégrame el…"
+  },
+  "end": {
+   "en": "day",
+   "de": "Tag",
+   "es": "día"
+  },
+  "wrong": [
+   {
+    "en": "night",
+    "de": "Abend",
+    "es": "rato"
+   },
+   {
+    "en": "week",
+    "de": "Spaß",
+    "es": "mes"
+   },
+   {
+    "en": "bed",
+    "de": "Moment",
+    "es": "plan"
+   }
+  ],
+  "who": {
+   "en": "Harry Callahan, Sudden Impact (1983)",
+   "de": "Harry Callahan, Dirty Harry kommt zurück (1983)",
+   "es": "Harry Callahan, Impacto súbito (1983)"
+  }
+ },
+ {
+  "id": "scarlett-tomorrow",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "After all, tomorrow is another…",
+   "de": "Morgen ist auch noch ein…",
+   "es": "Mañana será otro…"
+  },
+  "end": {
+   "en": "day",
+   "de": "Tag",
+   "es": "día"
+  },
+  "wrong": [
+   {
+    "en": "chance",
+    "de": "Anfang",
+    "es": "comienzo"
+   },
+   {
+    "en": "world",
+    "de": "Leben",
+    "es": "mundo"
+   },
+   {
+    "en": "story",
+    "de": "Versuch",
+    "es": "capítulo"
+   }
+  ],
+  "who": {
+   "en": "Scarlett O'Hara, Gone with the Wind (1939)",
+   "de": "Scarlett O'Hara, Vom Winde verweht (1939)",
+   "es": "Scarlett O'Hara, Lo que el viento se llevó (1939)"
+  }
+ },
+ {
+  "id": "got-winter",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Winter is…",
+   "de": "Der Winter…",
+   "es": "Se acerca el…"
+  },
+  "end": {
+   "en": "coming",
+   "de": "naht",
+   "es": "invierno"
+  },
+  "wrong": [
+   {
+    "en": "here",
+    "de": "ist da",
+    "es": "verano"
+   },
+   {
+    "en": "near",
+    "de": "bleibt",
+    "es": "otoño"
+   },
+   {
+    "en": "white",
+    "de": "schläft",
+    "es": "frío"
+   }
+  ],
+  "who": {
+   "en": "House Stark, Game of Thrones",
+   "de": "Haus Stark, Game of Thrones",
+   "es": "Casa Stark, Juego de tronos"
+  }
+ },
+ {
+  "id": "pirates-rum",
+  "th": "pop",
+  "diff": 2,
+  "start": {
+   "en": "Why is the rum always…",
+   "de": "Warum ist der Rum immer…",
+   "es": "¿Por qué siempre se acaba el…"
+  },
+  "end": {
+   "en": "gone?",
+   "de": "weg?",
+   "es": "ron?"
+  },
+  "wrong": [
+   {
+    "en": "empty?",
+    "de": "alle?",
+    "es": "vino?"
+   },
+   {
+    "en": "missing?",
+    "de": "leer?",
+    "es": "agua?"
+   },
+   {
+    "en": "low?",
+    "de": "knapp?",
+    "es": "pan?"
+   }
+  ],
+  "who": {
+   "en": "Jack Sparrow, Pirates of the Caribbean (2003)",
+   "de": "Jack Sparrow, Fluch der Karibik (2003)",
+   "es": "Jack Sparrow, Piratas del Caribe (2003)"
+  }
+ },
+ {
+  "id": "hitchhiker-panic",
+  "th": "mint",
+  "diff": 2,
+  "start": {
+   "en": "Don't…",
+   "de": "Keine…",
+   "es": "No entres en…"
+  },
+  "end": {
+   "en": "panic",
+   "de": "Panik",
+   "es": "pánico"
+  },
+  "wrong": [
+   {
+    "en": "worry",
+    "de": "Angst",
+    "es": "miedo"
+   },
+   {
+    "en": "run",
+    "de": "Eile",
+    "es": "prisa"
+   },
+   {
+    "en": "stop",
+    "de": "Sorge",
+    "es": "calma"
+   }
+  ],
+  "who": {
+   "en": "The Hitchhiker's Guide to the Galaxy, Douglas Adams",
+   "de": "Per Anhalter durch die Galaxis, Douglas Adams",
+   "es": "Guía del autoestopista galáctico, Douglas Adams"
+  }
+ },
+ {
+  "id": "hitchhiker-42",
+  "th": "mint",
+  "diff": 2,
+  "start": {
+   "en": "The answer to life, the universe and everything is…",
+   "de": "Die Antwort auf die Frage nach dem Leben, dem Universum und allem ist…",
+   "es": "La respuesta a la vida, el universo y todo lo demás es…"
+  },
+  "end": {
+   "en": "42",
+   "de": "42",
+   "es": "42"
+  },
+  "wrong": [
+   {
+    "en": "7",
+    "de": "7",
+    "es": "7"
+   },
+   {
+    "en": "108",
+    "de": "108",
+    "es": "108"
+   },
+   {
+    "en": "24",
+    "de": "24",
+    "es": "24"
+   }
+  ],
+  "who": {
+   "en": "The Hitchhiker's Guide to the Galaxy, Douglas Adams",
+   "de": "Per Anhalter durch die Galaxis, Douglas Adams",
+   "es": "Guía del autoestopista galáctico, Douglas Adams"
+  }
+ },
+ {
+  "id": "portal-cake",
+  "th": "gaming",
+  "diff": 2,
+  "start": {
+   "en": "The cake is a…",
+   "de": "Der Kuchen ist eine…",
+   "es": "El pastel es una…"
+  },
+  "end": {
+   "en": "lie",
+   "de": "Lüge",
+   "es": "mentira"
+  },
+  "wrong": [
+   {
+    "en": "trap",
+    "de": "Falle",
+    "es": "trampa"
+   },
+   {
+    "en": "myth",
+    "de": "Legende",
+    "es": "leyenda"
+   },
+   {
+    "en": "joke",
+    "de": "Witz",
+    "es": "broma"
+   }
+  ],
+  "who": {
+   "en": "Portal (2007)",
+   "de": "Portal (2007)",
+   "es": "Portal (2007)"
+  }
+ },
+ {
+  "id": "zelda-dangerous",
+  "th": "gaming",
+  "diff": 2,
+  "start": {
+   "en": "It's dangerous to go alone! Take…",
+   "de": "Es ist gefährlich, allein zu gehen! Nimm…",
+   "es": "¡Es peligroso ir solo! Toma…"
+  },
+  "end": {
+   "en": "this",
+   "de": "dies",
+   "es": "esto"
+  },
+  "wrong": [
+   {
+    "en": "me",
+    "de": "mich",
+    "es": "mi mano"
+   },
+   {
+    "en": "care",
+    "de": "dich",
+    "es": "cuidado"
+   },
+   {
+    "en": "it",
+    "de": "ihn",
+    "es": "ello"
+   }
+  ],
+  "who": {
+   "en": "The old man, The Legend of Zelda (1986)",
+   "de": "Der alte Mann, The Legend of Zelda (1986)",
+   "es": "El anciano, The Legend of Zelda (1986)"
+  }
+ },
+ {
+  "id": "starfox-barrel",
+  "th": "gaming",
+  "diff": 2,
+  "start": {
+   "en": "Do a barrel…",
+   "de": "Mach eine…",
+   "es": "¡Haz un…"
+  },
+  "end": {
+   "en": "roll!",
+   "de": "Fassrolle!",
+   "es": "tonel!"
+  },
+  "wrong": [
+   {
+    "en": "flip!",
+    "de": "Rolle!",
+    "es": "giro!"
+   },
+   {
+    "en": "spin!",
+    "de": "Drehung!",
+    "es": "loop!"
+   },
+   {
+    "en": "turn!",
+    "de": "Kehre!",
+    "es": "vuelo!"
+   }
+  ],
+  "who": {
+   "en": "Peppy Hare, Star Fox 64 (1997)",
+   "de": "Peppy Hare, Star Fox 64 (1997)",
+   "es": "Peppy Hare, Star Fox 64 (1997)"
+  }
+ },
+ {
+  "id": "fallout-war",
+  "th": "gaming",
+  "diff": 3,
+  "start": {
+   "en": "War…",
+   "de": "Krieg…",
+   "es": "La guerra…"
+  },
+  "end": {
+   "en": "never changes",
+   "de": "ändert sich nie",
+   "es": "nunca cambia"
+  },
+  "wrong": [
+   {
+    "en": "is hell",
+    "de": "ist die Hölle",
+    "es": "es el infierno"
+   },
+   {
+    "en": "is over",
+    "de": "ist vorbei",
+    "es": "ha terminado"
+   },
+   {
+    "en": "never ends",
+    "de": "endet nie",
+    "es": "nunca acaba"
+   }
+  ],
+  "who": {
+   "en": "Fallout (1997)",
+   "de": "Fallout (1997)",
+   "es": "Fallout (1997)"
+  }
+ },
+ {
+  "id": "mario-another-castle",
+  "th": "gaming",
+  "diff": 1,
+  "start": {
+   "en": "Thank you Mario! But our princess is in another…",
+   "de": "Danke, Mario! Aber unsere Prinzessin ist in einer anderen…",
+   "es": "¡Gracias, Mario! Pero nuestra princesa está en otro…"
+  },
+  "end": {
+   "en": "castle!",
+   "de": "Burg!",
+   "es": "castillo!"
+  },
+  "wrong": [
+   {
+    "en": "world!",
+    "de": "Welt!",
+    "es": "mundo!"
+   },
+   {
+    "en": "tower!",
+    "de": "Festung!",
+    "es": "torre!"
+   },
+   {
+    "en": "land!",
+    "de": "Stadt!",
+    "es": "reino!"
+   }
+  ],
+  "who": {
+   "en": "Super Mario Bros. (1985)",
+   "de": "Super Mario Bros. (1985)",
+   "es": "Super Mario Bros. (1985)"
+  }
+ },
+ {
+  "id": "mlk-dream",
+  "th": "politics",
+  "diff": 1,
+  "start": {
+   "en": "I have a…",
+   "de": "Ich habe einen…",
+   "es": "Yo tengo un…"
+  },
+  "end": {
+   "en": "dream",
+   "de": "Traum",
+   "es": "sueño"
+  },
+  "wrong": [
+   {
+    "en": "vision",
+    "de": "Plan",
+    "es": "plan"
+   },
+   {
+    "en": "wish",
+    "de": "Wunsch",
+    "es": "deseo"
+   },
+   {
+    "en": "hope",
+    "de": "Gedanken",
+    "es": "anhelo"
+   }
+  ],
+  "who": {
+   "en": "Martin Luther King Jr., Washington, 1963",
+   "de": "Martin Luther King Jr., Washington, 1963",
+   "es": "Martin Luther King Jr., Washington, 1963"
+  }
+ },
+ {
+  "id": "jfk-ask-not",
+  "th": "politics",
+  "diff": 2,
+  "start": {
+   "en": "Ask not what your country can do for…",
+   "de": "Fragt nicht, was euer Land für…",
+   "es": "No preguntes qué puede hacer tu país por…"
+  },
+  "end": {
+   "en": "you",
+   "de": "euch tun kann",
+   "es": "ti"
+  },
+  "wrong": [
+   {
+    "en": "others",
+    "de": "andere tun kann",
+    "es": "otros"
+   },
+   {
+    "en": "itself",
+    "de": "sich tun kann",
+    "es": "sí mismo"
+   },
+   {
+    "en": "the world",
+    "de": "die Welt tun kann",
+    "es": "el mundo"
+   }
+  ],
+  "who": {
+   "en": "John F. Kennedy, Inaugural Address, 1961",
+   "de": "John F. Kennedy, Antrittsrede, 1961",
+   "es": "John F. Kennedy, discurso de investidura, 1961"
+  }
+ },
+ {
+  "id": "armstrong-leap",
+  "th": "history",
+  "diff": 1,
+  "start": {
+   "en": "One giant leap for…",
+   "de": "Ein Riesensprung für die…",
+   "es": "Un gran salto para la…"
+  },
+  "end": {
+   "en": "mankind",
+   "de": "Menschheit",
+   "es": "humanidad"
+  },
+  "wrong": [
+   {
+    "en": "America",
+    "de": "Wissenschaft",
+    "es": "ciencia"
+   },
+   {
+    "en": "science",
+    "de": "Welt",
+    "es": "nación"
+   },
+   {
+    "en": "the world",
+    "de": "Zukunft",
+    "es": "historia"
+   }
+  ],
+  "who": {
+   "en": "Neil Armstrong, Moon landing, 1969",
+   "de": "Neil Armstrong, Mondlandung, 1969",
+   "es": "Neil Armstrong, alunizaje, 1969"
+  }
+ },
+ {
+  "id": "churchill-beaches",
+  "th": "politics",
+  "diff": 2,
+  "start": {
+   "en": "We shall fight on the…",
+   "de": "Wir werden an den…",
+   "es": "Lucharemos en las…"
+  },
+  "end": {
+   "en": "beaches",
+   "de": "Stränden kämpfen",
+   "es": "playas"
+  },
+  "wrong": [
+   {
+    "en": "docks",
+    "de": "Häfen kämpfen",
+    "es": "montañas"
+   },
+   {
+    "en": "bridges",
+    "de": "Brücken kämpfen",
+    "es": "costas"
+   },
+   {
+    "en": "borders",
+    "de": "Grenzen kämpfen",
+    "es": "fronteras"
+   }
+  ],
+  "who": {
+   "en": "Winston Churchill, 1940",
+   "de": "Winston Churchill, 1940",
+   "es": "Winston Churchill, 1940"
+  }
+ },
+ {
+  "id": "churchill-sweat",
+  "th": "politics",
+  "diff": 2,
+  "start": {
+   "en": "Blood, toil, tears and…",
+   "de": "Blut, Mühsal, Tränen und…",
+   "es": "Sangre, esfuerzo, lágrimas y…"
+  },
+  "end": {
+   "en": "sweat",
+   "de": "Schweiß",
+   "es": "sudor"
+  },
+  "wrong": [
+   {
+    "en": "sorrow",
+    "de": "Leid",
+    "es": "dolor"
+   },
+   {
+    "en": "fire",
+    "de": "Feuer",
+    "es": "fuego"
+   },
+   {
+    "en": "pain",
+    "de": "Schmerz",
+    "es": "miedo"
+   }
+  ],
+  "who": {
+   "en": "Winston Churchill, 1940",
+   "de": "Winston Churchill, 1940",
+   "es": "Winston Churchill, 1940"
+  }
+ },
+ {
+  "id": "jfk-berliner",
+  "th": "politics",
+  "diff": 1,
+  "start": {
+   "en": "Ich bin ein…",
+   "de": "Ich bin ein…",
+   "es": "Soy un…"
+  },
+  "end": {
+   "en": "Berliner",
+   "de": "Berliner",
+   "es": "berlinés"
+  },
+  "wrong": [
+   {
+    "en": "Deutscher",
+    "de": "Deutscher",
+    "es": "alemán"
+   },
+   {
+    "en": "Europäer",
+    "de": "Europäer",
+    "es": "europeo"
+   },
+   {
+    "en": "Hamburger",
+    "de": "Hamburger",
+    "es": "prusiano"
+   }
+  ],
+  "who": {
+   "en": "John F. Kennedy, West Berlin, 1963",
+   "de": "John F. Kennedy, West-Berlin, 1963",
+   "es": "John F. Kennedy, Berlín Occidental, 1963"
+  }
+ },
+ {
+  "id": "reagan-wall",
+  "th": "politics",
+  "diff": 2,
+  "start": {
+   "en": "Mr. Gorbachev, tear down this…",
+   "de": "Herr Gorbatschow, reißen Sie diese…",
+   "es": "Señor Gorbachov, derribe este…"
+  },
+  "end": {
+   "en": "wall!",
+   "de": "Mauer nieder!",
+   "es": "muro!"
+  },
+  "wrong": [
+   {
+    "en": "gate!",
+    "de": "Tore nieder!",
+    "es": "portón!"
+   },
+   {
+    "en": "fence!",
+    "de": "Grenze nieder!",
+    "es": "telón!"
+   },
+   {
+    "en": "curtain!",
+    "de": "Wand nieder!",
+    "es": "alambrada!"
+   }
+  ],
+  "who": {
+   "en": "Ronald Reagan, Berlin, 1987",
+   "de": "Ronald Reagan, Berlin, 1987",
+   "es": "Ronald Reagan, Berlín, 1987"
+  }
+ },
+ {
+  "id": "fdr-fear",
+  "th": "politics",
+  "diff": 3,
+  "start": {
+   "en": "The only thing we have to fear is…",
+   "de": "Das Einzige, was wir fürchten müssen, ist die…",
+   "es": "A lo único que debemos temer es al…"
+  },
+  "end": {
+   "en": "fear itself",
+   "de": "Furcht selbst",
+   "es": "miedo mismo"
+  },
+  "wrong": [
+   {
+    "en": "the unknown",
+    "de": "Dunkelheit",
+    "es": "hambre"
+   },
+   {
+    "en": "war",
+    "de": "Armut",
+    "es": "enemigo"
+   },
+   {
+    "en": "poverty",
+    "de": "Zukunft",
+    "es": "futuro"
+   }
+  ],
+  "who": {
+   "en": "Franklin D. Roosevelt, Inaugural Address, 1933",
+   "de": "Franklin D. Roosevelt, Antrittsrede, 1933",
+   "es": "Franklin D. Roosevelt, discurso de investidura, 1933"
+  }
+ },
+ {
+  "id": "lincoln-people",
+  "th": "politics",
+  "diff": 2,
+  "start": {
+   "en": "Government of the people, by the people, for the…",
+   "de": "Regierung des Volkes, durch das Volk, für das…",
+   "es": "Gobierno del pueblo, por el pueblo y para el…"
+  },
+  "end": {
+   "en": "people",
+   "de": "Volk",
+   "es": "pueblo"
+  },
+  "wrong": [
+   {
+    "en": "nation",
+    "de": "Land",
+    "es": "país"
+   },
+   {
+    "en": "country",
+    "de": "Recht",
+    "es": "futuro"
+   },
+   {
+    "en": "citizens",
+    "de": "Gesetz",
+    "es": "bien"
+   }
+  ],
+  "who": {
+   "en": "Abraham Lincoln, Gettysburg Address, 1863",
+   "de": "Abraham Lincoln, Gettysburg-Rede, 1863",
+   "es": "Abraham Lincoln, discurso de Gettysburg, 1863"
+  }
+ },
+ {
+  "id": "obama-yes-we-can",
+  "th": "politics",
+  "diff": 1,
+  "start": {
+   "en": "Yes we…",
+   "de": "Yes we…",
+   "es": "Sí…"
+  },
+  "end": {
+   "en": "can",
+   "de": "can",
+   "es": "se puede"
+  },
+  "wrong": [
+   {
+    "en": "will",
+    "de": "will",
+    "es": "vamos"
+   },
+   {
+    "en": "must",
+    "de": "must",
+    "es": "debemos"
+   },
+   {
+    "en": "do",
+    "de": "do",
+    "es": "queremos"
+   }
+  ],
+  "who": {
+   "en": "Barack Obama, 2008",
+   "de": "Barack Obama, 2008",
+   "es": "Barack Obama, 2008"
+  }
+ },
+ {
+  "id": "jfk-moon",
+  "th": "history",
+  "diff": 2,
+  "start": {
+   "en": "We choose to go to the…",
+   "de": "Wir haben uns entschieden, zum…",
+   "es": "Elegimos ir a la…"
+  },
+  "end": {
+   "en": "Moon",
+   "de": "Mond zu fliegen",
+   "es": "Luna"
+  },
+  "wrong": [
+   {
+    "en": "stars",
+    "de": "Mars zu fliegen",
+    "es": "estrellas"
+   },
+   {
+    "en": "sky",
+    "de": "Himmel zu streben",
+    "es": "cima"
+   },
+   {
+    "en": "planets",
+    "de": "Sternen zu reisen",
+    "es": "galaxia"
+   }
+  ],
+  "who": {
+   "en": "John F. Kennedy, Rice University, 1962",
+   "de": "John F. Kennedy, Rice University, 1962",
+   "es": "John F. Kennedy, Universidad Rice, 1962"
+  }
+ },
+ {
+  "id": "merkel-wir-schaffen-das",
+  "th": "politics",
+  "diff": 2,
+  "start": {
+   "en": "We can do…",
+   "de": "Wir schaffen…",
+   "es": "Podemos…"
+  },
+  "end": {
+   "en": "this",
+   "de": "das",
+   "es": "lograrlo"
+  },
+  "wrong": [
+   {
+    "en": "it",
+    "de": "alles",
+    "es": "con todo"
+   },
+   {
+    "en": "so",
+    "de": "es",
+    "es": "hacerlo"
+   },
+   {
+    "en": "that",
+    "de": "dies",
+    "es": "salir"
+   }
+  ],
+  "who": {
+   "en": "Angela Merkel, 2015",
+   "de": "Angela Merkel, 2015",
+   "es": "Angela Merkel, 2015"
+  }
+ },
+ {
+  "id": "laozi-step",
+  "th": "history",
+  "diff": 2,
+  "start": {
+   "en": "A journey of a thousand miles begins with a single…",
+   "de": "Eine Reise von tausend Meilen beginnt mit dem ersten…",
+   "es": "Un viaje de mil millas comienza con un solo…"
+  },
+  "end": {
+   "en": "step",
+   "de": "Schritt",
+   "es": "paso"
+  },
+  "wrong": [
+   {
+    "en": "stride",
+    "de": "Gedanken",
+    "es": "pensamiento"
+   },
+   {
+    "en": "mile",
+    "de": "Plan",
+    "es": "plan"
+   },
+   {
+    "en": "footprint",
+    "de": "Wunsch",
+    "es": "sueño"
+   }
+  ],
+  "who": {
+   "en": "Laozi, Tao Te Ching",
+   "de": "Laozi, Tao Te King",
+   "es": "Laozi, Tao Te Ching"
+  }
+ },
+ {
+  "id": "caesar-veni-vidi",
+  "th": "history",
+  "diff": 1,
+  "start": {
+   "en": "I came, I saw, I…",
+   "de": "Ich kam, sah und…",
+   "es": "Vine, vi…"
+  },
+  "end": {
+   "en": "conquered",
+   "de": "siegte",
+   "es": "vencí"
+  },
+  "wrong": [
+   {
+    "en": "won",
+    "de": "zögerte",
+    "es": "dudé"
+   },
+   {
+    "en": "left",
+    "de": "ging",
+    "es": "salí"
+   },
+   {
+    "en": "stayed",
+    "de": "blieb",
+    "es": "volví"
+   }
+  ],
+  "who": {
+   "en": "Julius Caesar, 47 BC",
+   "de": "Julius Caesar, 47 v. Chr.",
+   "es": "Julio César, 47 a. C."
+  }
+ },
+ {
+  "id": "descartes-think",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "I think, therefore I…",
+   "de": "Ich denke, also…",
+   "es": "Pienso, luego…"
+  },
+  "end": {
+   "en": "am",
+   "de": "bin ich",
+   "es": "existo"
+  },
+  "wrong": [
+   {
+    "en": "know",
+    "de": "weiß ich",
+    "es": "soy"
+   },
+   {
+    "en": "live",
+    "de": "lebe ich",
+    "es": "vivo"
+   },
+   {
+    "en": "doubt",
+    "de": "zweifle ich",
+    "es": "sé"
+   }
+  ],
+  "who": {
+   "en": "René Descartes, 1637",
+   "de": "René Descartes, 1637",
+   "es": "René Descartes, 1637"
+  }
+ },
+ {
+  "id": "hamlet-to-be",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "To be, or not to…",
+   "de": "Sein oder…",
+   "es": "Ser o…"
+  },
+  "end": {
+   "en": "be",
+   "de": "Nichtsein",
+   "es": "no ser"
+  },
+  "wrong": [
+   {
+    "en": "go",
+    "de": "Schein",
+    "es": "no estar"
+   },
+   {
+    "en": "live",
+    "de": "Haben",
+    "es": "no tener"
+   },
+   {
+    "en": "fight",
+    "de": "Wollen",
+    "es": "no existir"
+   }
+  ],
+  "who": {
+   "en": "Shakespeare, Hamlet",
+   "de": "Shakespeare, Hamlet",
+   "es": "Shakespeare, Hamlet"
+  }
+ },
+ {
+  "id": "romeo-wherefore",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Romeo, Romeo, wherefore art thou…",
+   "de": "O Romeo, Romeo! Warum bist du…",
+   "es": "Romeo, Romeo, ¿por qué eres…"
+  },
+  "end": {
+   "en": "Romeo?",
+   "de": "Romeo?",
+   "es": "Romeo?"
+  },
+  "wrong": [
+   {
+    "en": "here?",
+    "de": "hier?",
+    "es": "aquí?"
+   },
+   {
+    "en": "gone?",
+    "de": "fort?",
+    "es": "lejos?"
+   },
+   {
+    "en": "mine?",
+    "de": "mein?",
+    "es": "mío?"
+   }
+  ],
+  "who": {
+   "en": "Shakespeare, Romeo and Juliet",
+   "de": "Shakespeare, Romeo und Julia",
+   "es": "Shakespeare, Romeo y Julieta"
+  }
+ },
+ {
+  "id": "et-tu-brute",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "Et tu…",
+   "de": "Auch du…",
+   "es": "¿Tú también…"
+  },
+  "end": {
+   "en": "Brute?",
+   "de": "Brutus?",
+   "es": "Bruto?"
+  },
+  "wrong": [
+   {
+    "en": "Cassius?",
+    "de": "Cassius?",
+    "es": "Casio?"
+   },
+   {
+    "en": "Marcus?",
+    "de": "Marcus?",
+    "es": "Marco?"
+   },
+   {
+    "en": "Casca?",
+    "de": "Casca?",
+    "es": "Casca?"
+   }
+  ],
+  "who": {
+   "en": "Shakespeare, Julius Caesar",
+   "de": "Shakespeare, Julius Caesar",
+   "es": "Shakespeare, Julio César"
+  }
+ },
+ {
+  "id": "hamlet-denmark",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "Something is rotten in the state of…",
+   "de": "Etwas ist faul im Staate…",
+   "es": "Algo huele a podrido en…"
+  },
+  "end": {
+   "en": "Denmark",
+   "de": "Dänemark",
+   "es": "Dinamarca"
+  },
+  "wrong": [
+   {
+    "en": "England",
+    "de": "England",
+    "es": "Inglaterra"
+   },
+   {
+    "en": "Rome",
+    "de": "Rom",
+    "es": "Roma"
+   },
+   {
+    "en": "Venice",
+    "de": "Venedig",
+    "es": "Venecia"
+   }
+  ],
+  "who": {
+   "en": "Shakespeare, Hamlet",
+   "de": "Shakespeare, Hamlet",
+   "es": "Shakespeare, Hamlet"
+  }
+ },
+ {
+  "id": "moby-dick-ishmael",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "Call me…",
+   "de": "Nennt mich…",
+   "es": "Llamadme…"
+  },
+  "end": {
+   "en": "Ishmael",
+   "de": "Ismael",
+   "es": "Ismael"
+  },
+  "wrong": [
+   {
+    "en": "Ahab",
+    "de": "Ahab",
+    "es": "Ahab"
+   },
+   {
+    "en": "Queequeg",
+    "de": "Queequeg",
+    "es": "Queequeg"
+   },
+   {
+    "en": "Starbuck",
+    "de": "Starbuck",
+    "es": "Starbuck"
+   }
+  ],
+  "who": {
+   "en": "Herman Melville, Moby-Dick",
+   "de": "Herman Melville, Moby Dick",
+   "es": "Herman Melville, Moby Dick"
+  }
+ },
+ {
+  "id": "animal-farm-equal",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "All animals are equal, but some are more equal than…",
+   "de": "Alle Tiere sind gleich, aber manche sind gleicher als…",
+   "es": "Todos los animales son iguales, pero algunos son más iguales que…"
+  },
+  "end": {
+   "en": "others",
+   "de": "andere",
+   "es": "otros"
+  },
+  "wrong": [
+   {
+    "en": "most",
+    "de": "alle",
+    "es": "todos"
+   },
+   {
+    "en": "many",
+    "de": "viele",
+    "es": "muchos"
+   },
+   {
+    "en": "all",
+    "de": "einige",
+    "es": "algunos"
+   }
+  ],
+  "who": {
+   "en": "George Orwell, Animal Farm",
+   "de": "George Orwell, Farm der Tiere",
+   "es": "George Orwell, Rebelión en la granja"
+  }
+ },
+ {
+  "id": "1984-big-brother",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Big Brother is…",
+   "de": "Der Große Bruder…",
+   "es": "El Gran Hermano te…"
+  },
+  "end": {
+   "en": "watching you",
+   "de": "sieht dich",
+   "es": "vigila"
+  },
+  "wrong": [
+   {
+    "en": "listening",
+    "de": "hört dich",
+    "es": "escucha"
+   },
+   {
+    "en": "everywhere",
+    "de": "folgt dir",
+    "es": "sigue"
+   },
+   {
+    "en": "coming",
+    "de": "wartet",
+    "es": "espera"
+   }
+  ],
+  "who": {
+   "en": "George Orwell, 1984",
+   "de": "George Orwell, 1984",
+   "es": "George Orwell, 1984"
+  }
+ },
+ {
+  "id": "little-prince-eye",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "What is essential is invisible to the…",
+   "de": "Das Wesentliche ist für die Augen…",
+   "es": "Lo esencial es invisible a los…"
+  },
+  "end": {
+   "en": "eye",
+   "de": "unsichtbar",
+   "es": "ojos"
+  },
+  "wrong": [
+   {
+    "en": "mind",
+    "de": "verborgen",
+    "es": "sentidos"
+   },
+   {
+    "en": "heart",
+    "de": "fremd",
+    "es": "hombres"
+   },
+   {
+    "en": "world",
+    "de": "schwer",
+    "es": "ciegos"
+   }
+  ],
+  "who": {
+   "en": "Antoine de Saint-Exupéry, The Little Prince",
+   "de": "Antoine de Saint-Exupéry, Der kleine Prinz",
+   "es": "Antoine de Saint-Exupéry, El principito"
+  }
+ },
+ {
+  "id": "quijote-mancha",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "In a village of La Mancha, whose name I do not wish to…",
+   "de": "In einem Dorf der Mancha, an dessen Namen ich mich nicht…",
+   "es": "En un lugar de la Mancha, de cuyo nombre no quiero…"
+  },
+  "end": {
+   "en": "recall",
+   "de": "erinnern mag",
+   "es": "acordarme"
+  },
+  "wrong": [
+   {
+    "en": "say",
+    "de": "nennen will",
+    "es": "decirlo"
+   },
+   {
+    "en": "write",
+    "de": "schreiben mag",
+    "es": "escribirlo"
+   },
+   {
+    "en": "remember",
+    "de": "sagen darf",
+    "es": "recordarlo"
+   }
+  ],
+  "who": {
+   "en": "Miguel de Cervantes, Don Quixote",
+   "de": "Miguel de Cervantes, Don Quijote",
+   "es": "Miguel de Cervantes, Don Quijote"
+  }
+ },
+ {
+  "id": "dickens-times",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "It was the best of times, it was the worst of…",
+   "de": "Es war die beste aller Zeiten, es war die schlechteste aller…",
+   "es": "Era el mejor de los tiempos, era el peor de los…"
+  },
+  "end": {
+   "en": "times",
+   "de": "Zeiten",
+   "es": "tiempos"
+  },
+  "wrong": [
+   {
+    "en": "days",
+    "de": "Tage",
+    "es": "días"
+   },
+   {
+    "en": "years",
+    "de": "Jahre",
+    "es": "años"
+   },
+   {
+    "en": "ages",
+    "de": "Epochen",
+    "es": "siglos"
+   }
+  ],
+  "who": {
+   "en": "Charles Dickens, A Tale of Two Cities",
+   "de": "Charles Dickens, Eine Geschichte aus zwei Städten",
+   "es": "Charles Dickens, Historia de dos ciudades"
+  }
+ },
+ {
+  "id": "faust-two-souls",
+  "th": "arts",
+  "diff": 3,
+  "start": {
+   "en": "Two souls, alas, dwell in my…",
+   "de": "Zwei Seelen wohnen, ach! in meiner…",
+   "es": "Dos almas, ¡ay!, habitan en mi…"
+  },
+  "end": {
+   "en": "breast",
+   "de": "Brust",
+   "es": "pecho"
+  },
+  "wrong": [
+   {
+    "en": "heart",
+    "de": "Seele",
+    "es": "corazón"
+   },
+   {
+    "en": "mind",
+    "de": "Stirn",
+    "es": "cabeza"
+   },
+   {
+    "en": "body",
+    "de": "Hand",
+    "es": "cuerpo"
+   }
+  ],
+  "who": {
+   "en": "Goethe, Faust",
+   "de": "Goethe, Faust",
+   "es": "Goethe, Fausto"
+  }
+ },
+ {
+  "id": "hp-live",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "It does not do to dwell on dreams and forget to…",
+   "de": "Es ist nicht gut, in Träumen zu leben und zu vergessen, zu…",
+   "es": "No conviene quedarse en los sueños y olvidarse de…"
+  },
+  "end": {
+   "en": "live",
+   "de": "leben",
+   "es": "vivir"
+  },
+  "wrong": [
+   {
+    "en": "wake",
+    "de": "erwachen",
+    "es": "despertar"
+   },
+   {
+    "en": "work",
+    "de": "arbeiten",
+    "es": "trabajar"
+   },
+   {
+    "en": "love",
+    "de": "lieben",
+    "es": "amar"
+   }
+  ],
+  "who": {
+   "en": "Albus Dumbledore, Harry Potter and the Philosopher's Stone",
+   "de": "Albus Dumbledore, Harry Potter und der Stein der Weisen",
+   "es": "Albus Dumbledore, Harry Potter y la piedra filosofal"
+  }
+ },
+ {
+  "id": "pope-err",
+  "th": "arts",
+  "diff": 3,
+  "start": {
+   "en": "To err is human, to forgive…",
+   "de": "Irren ist menschlich, vergeben…",
+   "es": "Errar es humano, perdonar es…"
+  },
+  "end": {
+   "en": "divine",
+   "de": "göttlich",
+   "es": "divino"
+  },
+  "wrong": [
+   {
+    "en": "noble",
+    "de": "edel",
+    "es": "noble"
+   },
+   {
+    "en": "rare",
+    "de": "selten",
+    "es": "raro"
+   },
+   {
+    "en": "wise",
+    "de": "weise",
+    "es": "sabio"
+   }
+  ],
+  "who": {
+   "en": "Alexander Pope, An Essay on Criticism",
+   "de": "Alexander Pope, Versuch über die Kritik",
+   "es": "Alexander Pope, Ensayo sobre la crítica"
+  }
+ },
+ {
+  "id": "bacon-knowledge",
+  "th": "history",
+  "diff": 2,
+  "start": {
+   "en": "Knowledge is…",
+   "de": "Wissen ist…",
+   "es": "El conocimiento es…"
+  },
+  "end": {
+   "en": "power",
+   "de": "Macht",
+   "es": "poder"
+  },
+  "wrong": [
+   {
+    "en": "freedom",
+    "de": "Freiheit",
+    "es": "libertad"
+   },
+   {
+    "en": "wealth",
+    "de": "Reichtum",
+    "es": "riqueza"
+   },
+   {
+    "en": "light",
+    "de": "Licht",
+    "es": "luz"
+   }
+  ],
+  "who": {
+   "en": "Francis Bacon, 1597",
+   "de": "Francis Bacon, 1597",
+   "es": "Francis Bacon, 1597"
+  }
+ },
+ {
+  "id": "horace-carpe-diem",
+  "th": "history",
+  "diff": 1,
+  "start": {
+   "en": "Carpe…",
+   "de": "Carpe…",
+   "es": "Carpe…"
+  },
+  "end": {
+   "en": "diem",
+   "de": "diem",
+   "es": "diem"
+  },
+  "wrong": [
+   {
+    "en": "noctem",
+    "de": "noctem",
+    "es": "noctem"
+   },
+   {
+    "en": "vitam",
+    "de": "vitam",
+    "es": "vitam"
+   },
+   {
+    "en": "mundum",
+    "de": "mundum",
+    "es": "mundum"
+   }
+  ],
+  "who": {
+   "en": "Horace, Odes",
+   "de": "Horaz, Oden",
+   "es": "Horacio, Odas"
+  }
+ },
+ {
+  "id": "rolling-stone",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "A rolling stone gathers no…",
+   "de": "Ein rollender Stein setzt kein…",
+   "es": "Piedra que rueda no cría…"
+  },
+  "end": {
+   "en": "moss",
+   "de": "Moos an",
+   "es": "musgo"
+  },
+  "wrong": [
+   {
+    "en": "dust",
+    "de": "Gras an",
+    "es": "polvo"
+   },
+   {
+    "en": "mud",
+    "de": "Staub an",
+    "es": "hierba"
+   },
+   {
+    "en": "weeds",
+    "de": "Erde an",
+    "es": "moho"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "actions-louder",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Actions speak louder than…",
+   "de": "Taten sagen mehr als…",
+   "es": "Los hechos hablan más que las…"
+  },
+  "end": {
+   "en": "words",
+   "de": "Worte",
+   "es": "palabras"
+  },
+  "wrong": [
+   {
+    "en": "voices",
+    "de": "Stimmen",
+    "es": "voces"
+   },
+   {
+    "en": "promises",
+    "de": "Zeichen",
+    "es": "promesas"
+   },
+   {
+    "en": "shouts",
+    "de": "Reden",
+    "es": "gritos"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "cloud-silver",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Every cloud has a silver…",
+   "de": "Auf Regen folgt…",
+   "es": "No hay mal que por bien no…"
+  },
+  "end": {
+   "en": "lining",
+   "de": "Sonnenschein",
+   "es": "venga"
+  },
+  "wrong": [
+   {
+    "en": "edge",
+    "de": "Sonne",
+    "es": "llegue"
+   },
+   {
+    "en": "shine",
+    "de": "Glück",
+    "es": "sea"
+   },
+   {
+    "en": "thread",
+    "de": "Licht",
+    "es": "dure"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "early-bird",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "The early bird catches the…",
+   "de": "Der frühe Vogel fängt den…",
+   "es": "A quien madruga, Dios le…"
+  },
+  "end": {
+   "en": "worm",
+   "de": "Wurm",
+   "es": "ayuda"
+  },
+  "wrong": [
+   {
+    "en": "fish",
+    "de": "Fisch",
+    "es": "sonríe"
+   },
+   {
+    "en": "seed",
+    "de": "Samen",
+    "es": "premia"
+   },
+   {
+    "en": "cat",
+    "de": "Käfer",
+    "es": "escucha"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "chickens-hatch",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "Don't count your chickens before they…",
+   "de": "Man soll den Tag nicht vor dem…",
+   "es": "No vendas la piel del oso antes de…"
+  },
+  "end": {
+   "en": "hatch",
+   "de": "Abend loben",
+   "es": "cazarlo"
+  },
+  "wrong": [
+   {
+    "en": "fly",
+    "de": "Morgen loben",
+    "es": "comprarlo"
+   },
+   {
+    "en": "grow",
+    "de": "Mittag loben",
+    "es": "matarlo"
+   },
+   {
+    "en": "crow",
+    "de": "Sonntag loben",
+    "es": "verlo"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "glitters-gold",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "All that glitters is not…",
+   "de": "Es ist nicht alles Gold, was…",
+   "es": "No es oro todo lo que…"
+  },
+  "end": {
+   "en": "gold",
+   "de": "glänzt",
+   "es": "reluce"
+  },
+  "wrong": [
+   {
+    "en": "silver",
+    "de": "funkelt",
+    "es": "brilla"
+   },
+   {
+    "en": "bright",
+    "de": "blinkt",
+    "es": "vale"
+   },
+   {
+    "en": "true",
+    "de": "strahlt",
+    "es": "cuesta"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "when-in-rome",
+  "th": "geography",
+  "diff": 1,
+  "start": {
+   "en": "When in Rome, do as the…",
+   "de": "Andere Länder, andere…",
+   "es": "A donde fueres, haz lo que…"
+  },
+  "end": {
+   "en": "Romans do",
+   "de": "Sitten",
+   "es": "vieres"
+  },
+  "wrong": [
+   {
+    "en": "locals do",
+    "de": "Bräuche",
+    "es": "hicieres"
+   },
+   {
+    "en": "natives do",
+    "de": "Regeln",
+    "es": "dijeres"
+   },
+   {
+    "en": "Latins do",
+    "de": "Gesetze",
+    "es": "quisieres"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "practice-perfect",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Practice makes…",
+   "de": "Übung macht den…",
+   "es": "La práctica hace al…"
+  },
+  "end": {
+   "en": "perfect",
+   "de": "Meister",
+   "es": "maestro"
+  },
+  "wrong": [
+   {
+    "en": "progress",
+    "de": "Sieger",
+    "es": "perfecto"
+   },
+   {
+    "en": "sense",
+    "de": "Könner",
+    "es": "mejor"
+   },
+   {
+    "en": "luck",
+    "de": "Gewinner",
+    "es": "sabio"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "pen-sword",
+  "th": "history",
+  "diff": 1,
+  "start": {
+   "en": "The pen is mightier than the…",
+   "de": "Die Feder ist mächtiger als das…",
+   "es": "La pluma es más poderosa que la…"
+  },
+  "end": {
+   "en": "sword",
+   "de": "Schwert",
+   "es": "espada"
+  },
+  "wrong": [
+   {
+    "en": "gun",
+    "de": "Gewehr",
+    "es": "pistola"
+   },
+   {
+    "en": "army",
+    "de": "Heer",
+    "es": "corona"
+   },
+   {
+    "en": "crown",
+    "de": "Kreuz",
+    "es": "bomba"
+   }
+  ],
+  "who": {
+   "en": "Edward Bulwer-Lytton, 1839",
+   "de": "Edward Bulwer-Lytton, 1839",
+   "es": "Edward Bulwer-Lytton, 1839"
+  }
+ },
+ {
+  "id": "better-late",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Better late than…",
+   "de": "Besser spät als…",
+   "es": "Más vale tarde que…"
+  },
+  "end": {
+   "en": "never",
+   "de": "nie",
+   "es": "nunca"
+  },
+  "wrong": [
+   {
+    "en": "early",
+    "de": "zu spät",
+    "es": "tarde"
+   },
+   {
+    "en": "sorry",
+    "de": "nichts",
+    "es": "nada"
+   },
+   {
+    "en": "wrong",
+    "de": "gar nicht",
+    "es": "mal"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "curiosity-cat",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Curiosity killed the…",
+   "de": "Neugier ist der Katze…",
+   "es": "La curiosidad mató al…"
+  },
+  "end": {
+   "en": "cat",
+   "de": "Tod",
+   "es": "gato"
+  },
+  "wrong": [
+   {
+    "en": "dog",
+    "de": "Verderben",
+    "es": "perro"
+   },
+   {
+    "en": "mouse",
+    "de": "Fluch",
+    "es": "ratón"
+   },
+   {
+    "en": "bird",
+    "de": "Ende",
+    "es": "pájaro"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "two-heads",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Two heads are better than…",
+   "de": "Vier Augen sehen mehr als…",
+   "es": "Dos cabezas piensan mejor que…"
+  },
+  "end": {
+   "en": "one",
+   "de": "zwei",
+   "es": "una"
+  },
+  "wrong": [
+   {
+    "en": "none",
+    "de": "eins",
+    "es": "ninguna"
+   },
+   {
+    "en": "two",
+    "de": "drei",
+    "es": "tres"
+   },
+   {
+    "en": "three",
+    "de": "vier",
+    "es": "cuatro"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "picture-thousand",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "A picture is worth a thousand…",
+   "de": "Ein Bild sagt mehr als tausend…",
+   "es": "Una imagen vale más que mil…"
+  },
+  "end": {
+   "en": "words",
+   "de": "Worte",
+   "es": "palabras"
+  },
+  "wrong": [
+   {
+    "en": "stories",
+    "de": "Stimmen",
+    "es": "historias"
+   },
+   {
+    "en": "books",
+    "de": "Bücher",
+    "es": "libros"
+   },
+   {
+    "en": "tears",
+    "de": "Tränen",
+    "es": "lágrimas"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "rome-built",
+  "th": "geography",
+  "diff": 1,
+  "start": {
+   "en": "Rome wasn't built in a…",
+   "de": "Rom wurde nicht an einem…",
+   "es": "Roma no se construyó en un…"
+  },
+  "end": {
+   "en": "day",
+   "de": "Tag erbaut",
+   "es": "día"
+  },
+  "wrong": [
+   {
+    "en": "year",
+    "de": "Jahr erbaut",
+    "es": "año"
+   },
+   {
+    "en": "week",
+    "de": "Monat erbaut",
+    "es": "mes"
+   },
+   {
+    "en": "night",
+    "de": "Abend erbaut",
+    "es": "siglo"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "grass-greener",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "The grass is always greener on the other…",
+   "de": "Die Kirschen in Nachbars Garten schmecken immer…",
+   "es": "La hierba siempre es más verde al otro…"
+  },
+  "end": {
+   "en": "side",
+   "de": "besser",
+   "es": "lado"
+  },
+  "wrong": [
+   {
+    "en": "hill",
+    "de": "größer",
+    "es": "valle"
+   },
+   {
+    "en": "fence",
+    "de": "reifer",
+    "es": "muro"
+   },
+   {
+    "en": "field",
+    "de": "süßer",
+    "es": "campo"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "book-cover",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "You can't judge a book by its…",
+   "de": "Man soll ein Buch nicht nach seinem…",
+   "es": "No juzgues un libro por su…"
+  },
+  "end": {
+   "en": "cover",
+   "de": "Einband beurteilen",
+   "es": "portada"
+  },
+  "wrong": [
+   {
+    "en": "title",
+    "de": "Titel beurteilen",
+    "es": "título"
+   },
+   {
+    "en": "size",
+    "de": "Umfang beurteilen",
+    "es": "tamaño"
+   },
+   {
+    "en": "length",
+    "de": "Preis beurteilen",
+    "es": "precio"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "will-way",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "Where there's a will, there's a…",
+   "de": "Wo ein Wille ist, ist auch ein…",
+   "es": "Querer es…"
+  },
+  "end": {
+   "en": "way",
+   "de": "Weg",
+   "es": "poder"
+  },
+  "wrong": [
+   {
+    "en": "door",
+    "de": "Ziel",
+    "es": "saber"
+   },
+   {
+    "en": "goal",
+    "de": "Traum",
+    "es": "hacer"
+   },
+   {
+    "en": "answer",
+    "de": "Mittel",
+    "es": "ganar"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "birds-feather",
+  "th": "arts",
+  "diff": 2,
+  "start": {
+   "en": "Birds of a feather flock…",
+   "de": "Gleich und gleich gesellt sich…",
+   "es": "Dios los cría y ellos se…"
+  },
+  "end": {
+   "en": "together",
+   "de": "gern",
+   "es": "juntan"
+  },
+  "wrong": [
+   {
+    "en": "alone",
+    "de": "nie",
+    "es": "buscan"
+   },
+   {
+    "en": "high",
+    "de": "oft",
+    "es": "aman"
+   },
+   {
+    "en": "south",
+    "de": "gut",
+    "es": "ven"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "best-things-free",
+  "th": "arts",
+  "diff": 1,
+  "start": {
+   "en": "The best things in life are…",
+   "de": "Die besten Dinge im Leben sind…",
+   "es": "Las mejores cosas de la vida son…"
+  },
+  "end": {
+   "en": "free",
+   "de": "umsonst",
+   "es": "gratis"
+  },
+  "wrong": [
+   {
+    "en": "simple",
+    "de": "selten",
+    "es": "sencillas"
+   },
+   {
+    "en": "rare",
+    "de": "schlicht",
+    "es": "raras"
+   },
+   {
+    "en": "few",
+    "de": "kurz",
+    "es": "pocas"
+   }
+  ],
+  "who": {
+   "en": "Saying",
+   "de": "Redensart",
+   "es": "Dicho popular"
+  }
+ },
+ {
+  "id": "apple-doctor",
+  "th": "health",
+  "diff": 1,
+  "start": {
+   "en": "An apple a day keeps the doctor…",
+   "de": "Ein Apfel am Tag hält den Doktor…",
+   "es": "Una manzana al día mantiene al médico…"
+  },
+  "end": {
+   "en": "away",
+   "de": "fern",
+   "es": "lejos"
+  },
+  "wrong": [
+   {
+    "en": "happy",
+    "de": "reich",
+    "es": "ocupado"
+   },
+   {
+    "en": "busy",
+    "de": "glücklich",
+    "es": "contento"
+   },
+   {
+    "en": "poor",
+    "de": "müde",
+    "es": "pobre"
+   }
+  ],
+  "who": {
+   "en": "Proverb",
+   "de": "Sprichwort",
+   "es": "Refrán"
+  }
+ },
+ {
+  "id": "loreal-worth",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Because I'm worth…",
+   "de": "Weil ich es mir…",
+   "es": "Porque yo lo…"
+  },
+  "end": {
+   "en": "it",
+   "de": "wert bin",
+   "es": "valgo"
+  },
+  "wrong": [
+   {
+    "en": "more",
+    "de": "wichtig bin",
+    "es": "merezco"
+   },
+   {
+    "en": "this",
+    "de": "schön bin",
+    "es": "quiero"
+   },
+   {
+    "en": "real",
+    "de": "gönne",
+    "es": "pago"
+   }
+  ],
+  "who": {
+   "en": "L'Oréal advertising slogan",
+   "de": "Werbeslogan von L'Oréal",
+   "es": "Eslogan publicitario de L'Oréal"
+  }
+ },
+ {
+  "id": "apple-think-different",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Think…",
+   "de": "Think…",
+   "es": "Think…"
+  },
+  "end": {
+   "en": "different",
+   "de": "different",
+   "es": "different"
+  },
+  "wrong": [
+   {
+    "en": "big",
+    "de": "big",
+    "es": "big"
+   },
+   {
+    "en": "bold",
+    "de": "bold",
+    "es": "bold"
+   },
+   {
+    "en": "new",
+    "de": "new",
+    "es": "new"
+   }
+  ],
+  "who": {
+   "en": "Apple advertising slogan (1997)",
+   "de": "Werbeslogan von Apple (1997)",
+   "es": "Eslogan publicitario de Apple (1997)"
+  }
+ },
+ {
+  "id": "redbull-wings",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Red Bull gives you…",
+   "de": "Red Bull verleiht…",
+   "es": "Red Bull te da…"
+  },
+  "end": {
+   "en": "wings",
+   "de": "Flügel",
+   "es": "alas"
+  },
+  "wrong": [
+   {
+    "en": "energy",
+    "de": "Energie",
+    "es": "energía"
+   },
+   {
+    "en": "power",
+    "de": "Kraft",
+    "es": "fuerza"
+   },
+   {
+    "en": "life",
+    "de": "Leben",
+    "es": "vida"
+   }
+  ],
+  "who": {
+   "en": "Red Bull advertising slogan",
+   "de": "Werbeslogan von Red Bull",
+   "es": "Eslogan publicitario de Red Bull"
+  }
+ },
+ {
+  "id": "kitkat-break",
+  "th": "pop",
+  "diff": 1,
+  "start": {
+   "en": "Have a break, have a…",
+   "de": "Have a break, have a…",
+   "es": "Have a break, have a…"
+  },
+  "end": {
+   "en": "Kit Kat",
+   "de": "Kit Kat",
+   "es": "Kit Kat"
+  },
+  "wrong": [
+   {
+    "en": "Twix",
+    "de": "Twix",
+    "es": "Twix"
+   },
+   {
+    "en": "Mars",
+    "de": "Mars",
+    "es": "Mars"
+   },
+   {
+    "en": "Snickers",
+    "de": "Snickers",
+    "es": "Snickers"
+   }
+  ],
+  "who": {
+   "en": "Kit Kat advertising slogan",
+   "de": "Werbeslogan von Kit Kat",
+   "es": "Eslogan publicitario de Kit Kat"
+  }
+ },
+ {
+  "id": "nike-just-do-it",
+  "th": "sport",
+  "diff": 1,
+  "start": {
+   "en": "Just do…",
+   "de": "Just do…",
+   "es": "Just do…"
+  },
+  "end": {
+   "en": "it",
+   "de": "it",
+   "es": "it"
+  },
+  "wrong": [
+   {
+    "en": "this",
+    "de": "this",
+    "es": "this"
+   },
+   {
+    "en": "more",
+    "de": "more",
+    "es": "more"
+   },
+   {
+    "en": "now",
+    "de": "now",
+    "es": "now"
+   }
+  ],
+  "who": {
+   "en": "Nike advertising slogan (1988)",
+   "de": "Werbeslogan von Nike (1988)",
+   "es": "Eslogan publicitario de Nike (1988)"
+  }
+ },
+ {
+  "id": "ali-butterfly",
+  "th": "sport",
+  "diff": 1,
+  "start": {
+   "en": "Float like a butterfly, sting like a…",
+   "de": "Schwebe wie ein Schmetterling, stich wie eine…",
+   "es": "Flota como una mariposa, pica como una…"
+  },
+  "end": {
+   "en": "bee",
+   "de": "Biene",
+   "es": "abeja"
+  },
+  "wrong": [
+   {
+    "en": "wasp",
+    "de": "Wespe",
+    "es": "avispa"
+   },
+   {
+    "en": "hornet",
+    "de": "Hornisse",
+    "es": "araña"
+   },
+   {
+    "en": "snake",
+    "de": "Schlange",
+    "es": "serpiente"
+   }
+  ],
+  "who": {
+   "en": "Muhammad Ali",
+   "de": "Muhammad Ali",
+   "es": "Muhammad Ali"
+  }
+ },
+ {
+  "id": "ali-greatest",
+  "th": "sport",
+  "diff": 1,
+  "start": {
+   "en": "I am the…",
+   "de": "Ich bin der…",
+   "es": "Yo soy el…"
+  },
+  "end": {
+   "en": "greatest",
+   "de": "Größte",
+   "es": "más grande"
+  },
+  "wrong": [
+   {
+    "en": "best",
+    "de": "Beste",
+    "es": "mejor"
+   },
+   {
+    "en": "champion",
+    "de": "Champion",
+    "es": "campeón"
+   },
+   {
+    "en": "king",
+    "de": "König",
+    "es": "rey"
+   }
+  ],
+  "who": {
+   "en": "Muhammad Ali",
+   "de": "Muhammad Ali",
+   "es": "Muhammad Ali"
+  }
+ },
+ {
+  "id": "olympic-motto",
+  "th": "sport",
+  "diff": 1,
+  "start": {
+   "en": "Faster, higher…",
+   "de": "Schneller, höher…",
+   "es": "Más rápido, más alto…"
+  },
+  "end": {
+   "en": "stronger",
+   "de": "stärker",
+   "es": "más fuerte"
+  },
+  "wrong": [
+   {
+    "en": "braver",
+    "de": "weiter",
+    "es": "más lejos"
+   },
+   {
+    "en": "better",
+    "de": "mutiger",
+    "es": "más valiente"
+   },
+   {
+    "en": "longer",
+    "de": "besser",
+    "es": "más grande"
+   }
+  ],
+  "who": {
+   "en": "Olympic motto",
+   "de": "Olympisches Motto",
+   "es": "Lema olímpico"
+  }
+ },
+ {
+  "id": "coubertin-taking-part",
+  "th": "sport",
+  "diff": 2,
+  "start": {
+   "en": "The important thing is…",
+   "de": "Dabei sein ist…",
+   "es": "Lo importante es…"
+  },
+  "end": {
+   "en": "taking part",
+   "de": "alles",
+   "es": "participar"
+  },
+  "wrong": [
+   {
+    "en": "winning",
+    "de": "Pflicht",
+    "es": "ganar"
+   },
+   {
+    "en": "finishing",
+    "de": "Ehrensache",
+    "es": "llegar"
+   },
+   {
+    "en": "trying",
+    "de": "besser",
+    "es": "terminar"
+   }
+  ],
+  "who": {
+   "en": "Pierre de Coubertin, Olympic ideal",
+   "de": "Pierre de Coubertin, olympischer Gedanke",
+   "es": "Pierre de Coubertin, ideal olímpico"
+  }
+ },
+ {
+  "id": "yogi-berra-over",
+  "th": "sport",
+  "diff": 2,
+  "start": {
+   "en": "It ain't over till it's…",
+   "de": "Es ist erst vorbei, wenn es…",
+   "es": "Esto no se acaba hasta que se…"
+  },
+  "end": {
+   "en": "over",
+   "de": "vorbei ist",
+   "es": "acaba"
+  },
+  "wrong": [
+   {
+    "en": "done",
+    "de": "zu Ende ist",
+    "es": "termina"
+   },
+   {
+    "en": "won",
+    "de": "entschieden ist",
+    "es": "gana"
+   },
+   {
+    "en": "lost",
+    "de": "aus ist",
+    "es": "pierde"
+   }
+  ],
+  "who": {
+   "en": "Yogi Berra",
+   "de": "Yogi Berra",
+   "es": "Yogi Berra"
+  }
+ },
+ {
+  "id": "lombardi-winning",
+  "th": "sport",
+  "diff": 2,
+  "start": {
+   "en": "Winning isn't everything, it's the only…",
+   "de": "Gewinnen ist nicht alles, es ist das…",
+   "es": "Ganar no lo es todo, es lo…"
+  },
+  "end": {
+   "en": "thing",
+   "de": "Einzige",
+   "es": "único"
+  },
+  "wrong": [
+   {
+    "en": "point",
+    "de": "Ziel",
+    "es": "importante"
+   },
+   {
+    "en": "goal",
+    "de": "Ergebnis",
+    "es": "mejor"
+   },
+   {
+    "en": "aim",
+    "de": "Wichtige",
+    "es": "primero"
+   }
+  ],
+  "who": {
+   "en": "Vince Lombardi (popularised)",
+   "de": "Vince Lombardi (bekannt gemacht)",
+   "es": "Vince Lombardi (popularizada)"
+  }
+ },
+ {
+  "id": "gretzky-shots",
+  "th": "sport",
+  "diff": 2,
+  "start": {
+   "en": "You miss 100 percent of the shots you don't…",
+   "de": "Du verfehlst 100 Prozent der Schüsse, die du nicht…",
+   "es": "Fallas el 100 % de los tiros que no…"
+  },
+  "end": {
+   "en": "take",
+   "de": "abgibst",
+   "es": "intentas"
+  },
+  "wrong": [
+   {
+    "en": "make",
+    "de": "triffst",
+    "es": "haces"
+   },
+   {
+    "en": "aim",
+    "de": "planst",
+    "es": "apuntas"
+   },
+   {
+    "en": "try",
+    "de": "wagst",
+    "es": "lanzas"
+   }
+  ],
+  "who": {
+   "en": "Wayne Gretzky",
+   "de": "Wayne Gretzky",
+   "es": "Wayne Gretzky"
+  }
+ },
+ {
+  "id": "herberger-ball-round",
+  "th": "football",
+  "diff": 1,
+  "start": {
+   "en": "The ball is round and a game lasts 90…",
+   "de": "Der Ball ist rund, und ein Spiel dauert 90…",
+   "es": "El balón es redondo y el partido dura 90…"
+  },
+  "end": {
+   "en": "minutes",
+   "de": "Minuten",
+   "es": "minutos"
+  },
+  "wrong": [
+   {
+    "en": "seconds",
+    "de": "Sekunden",
+    "es": "segundos"
+   },
+   {
+    "en": "hours",
+    "de": "Stunden",
+    "es": "horas"
+   },
+   {
+    "en": "halves",
+    "de": "Halbzeiten",
+    "es": "tiempos"
+   }
+  ],
+  "who": {
+   "en": "Sepp Herberger",
+   "de": "Sepp Herberger",
+   "es": "Sepp Herberger"
+  }
+ },
+ {
+  "id": "hand-of-god",
+  "th": "football",
+  "diff": 1,
+  "start": {
+   "en": "It was the Hand of…",
+   "de": "Es war die Hand…",
+   "es": "Fue la mano de…"
+  },
+  "end": {
+   "en": "God",
+   "de": "Gottes",
+   "es": "Dios"
+  },
+  "wrong": [
+   {
+    "en": "Fate",
+    "de": "des Schicksals",
+    "es": "la suerte"
+   },
+   {
+    "en": "Luck",
+    "de": "des Glücks",
+    "es": "Pelé"
+   },
+   {
+    "en": "the Devil",
+    "de": "des Teufels",
+    "es": "Messi"
+   }
+  ],
+  "who": {
+   "en": "Diego Maradona, 1986",
+   "de": "Diego Maradona, 1986",
+   "es": "Diego Maradona, 1986"
+  }
+ },
+ {
+  "id": "diablo-stay",
+  "th": "gaming",
+  "diff": 2,
+  "start": {
+   "en": "Stay a while and…",
+   "de": "Bleib eine Weile und…",
+   "es": "Quédate un rato y…"
+  },
+  "end": {
+   "en": "listen",
+   "de": "hör zu",
+   "es": "escucha"
+  },
+  "wrong": [
+   {
+    "en": "rest",
+    "de": "ruh dich aus",
+    "es": "descansa"
+   },
+   {
+    "en": "watch",
+    "de": "sieh zu",
+    "es": "mira"
+   },
+   {
+    "en": "talk",
+    "de": "sprich",
+    "es": "habla"
+   }
+  ],
+  "who": {
+   "en": "Deckard Cain, Diablo (1996)",
+   "de": "Deckard Cain, Diablo (1996)",
+   "es": "Deckard Cain, Diablo (1996)"
+  }
+ }
+]

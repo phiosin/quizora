@@ -1,8 +1,12 @@
+import NumberRound from './NumberRound';
+import RankRound from './RankRound';
+import PairsRound from './PairsRound';
 import { CatIcon, Icon, levelIcon } from '../components/Icon';
 import { useEffect, useState } from 'react';
 import { catById, LEVEL_NAMES } from '../lib/categories';
 import { loadChrono, loadMap, localizeChoice } from '../lib/generate';
 import { markSeen } from '../lib/seen';
+import { bankSeenIds } from '../lib/banks';
 import type { ChronoEvent, MapData, RoundResult, RoundSpec } from '../lib/types';
 import { sfx } from '../lib/sound';
 import { t, tn } from '../lib/i18n';
@@ -33,6 +37,9 @@ interface Props {
 }
 
 const HOW: Record<RoundSpec['type'], string> = {
+  number: t('How tall, how many, how much? Slide to your guess and lock it in. Within 10 % scores 100, close still scores well.'),
+  rank: t('Five things: tap them from the most to the least. 20 points for each one in its right place.'),
+  pairs: t('Tap something on the left, then its partner on the right. 25 points for every right pair.'),
   year: t('An event appears. Slide to the year you think it happened and lock it in. Spot on scores 100, close still scores well.'),
   first: t('Two events: tap the one that happened first. Faster answers score more.'),
   'map-type': t('Some places are highlighted in red. Type their names in English, German or Spanish: typos are mostly forgiven. Wrong guesses cost points; finishing early earns a time bonus.'),
@@ -55,6 +62,12 @@ function headline(spec: RoundSpec, map: MapData | null) {
       return tn(spec.questions.length, '{n} clip', '{n} clips');
     case 'cascade':
       return t('Name 1, then 2, … up to {n}', { n: spec.steps[spec.steps.length - 1]?.n ?? 6 });
+    case 'number':
+      return tn(spec.items.length, '{n} guess', '{n} guesses');
+    case 'rank':
+      return tn(spec.sets.length, 'Rank {n} set', 'Rank {n} sets');
+    case 'pairs':
+      return tn(spec.sets.length, 'Match {n} set of pairs', 'Match {n} sets of pairs');
     case 'choice':
       if (spec.mode === 'sudden') return t('One wrong answer and it’s over');
       if (spec.mode === 'blitz') return t('{n} seconds, as many as you can', { n: spec.blitzTime ?? 60 });
@@ -91,10 +104,11 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
     else if (spec.type === 'chrono' || spec.type === 'year' || spec.type === 'first') loadChrono().then(setEvents, fail);
     else if (spec.type === 'music') loadMusic().then((all) => setClips(new Map(all.map((c) => [c.id, c]))), fail);
     else if (spec.type === 'cascade') loadCascade().then((all) => setSets(new Map(all.map((s) => [s.id, s]))), fail);
+    else if (spec.type === 'number' || spec.type === 'rank' || spec.type === 'pairs') return;
     else loadMap(spec.map).then(setMap, fail);
   }, [spec]);
 
-  const ready = spec.type === 'choice' ? !!choice : spec.type === 'chrono' || spec.type === 'year' || spec.type === 'first' ? !!events : spec.type === 'cascade' ? !!sets : spec.type === 'music' ? !!clips : !!map;
+  const ready = spec.type === 'number' || spec.type === 'rank' || spec.type === 'pairs' ? true : spec.type === 'choice' ? !!choice : spec.type === 'chrono' || spec.type === 'year' || spec.type === 'first' ? !!events : spec.type === 'cascade' ? !!sets : spec.type === 'music' ? !!clips : !!map;
 
   if (!started) {
     return (
@@ -140,10 +154,14 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
               sfx.start();
               onStart?.();
               if (spec.type === 'choice') markSeen('trivia', spec.questions.flatMap((q) => (q.t ? [q.t] : [])));
+              if (spec.type === 'choice') markSeen('bank', bankSeenIds(spec.questions));
               if (spec.type === 'chrono' || spec.type === 'year') markSeen('chrono', spec.events);
               if (spec.type === 'first') markSeen('chrono', spec.pairs.flat());
               if (spec.type === 'music') markSeen('music', spec.questions.map((q) => q.clip));
               if (spec.type === 'cascade') markSeen('cascade', spec.steps.map((s) => s.set));
+              if (spec.type === 'number') markSeen('bank', spec.items.map((x) => `close:${x.set}`));
+              if (spec.type === 'rank') markSeen('bank', spec.sets.map((x) => `rank:${x.set}`));
+              if (spec.type === 'pairs') markSeen('bank', spec.sets.map((x) => `pairs:${x.id}`));
               if (resumeKey) setStore(makeResumeStore(resumeKey, false));
               setStarted(true);
             }}
@@ -172,6 +190,9 @@ export default function RoundPlayer({ spec, title, onStart, onEnd, onContinue, o
     if (spec.type === 'music') return <MusicRound spec={spec} clips={clips!} onEnd={onEnd} onContinue={onContinue} />;
     if (spec.type === 'cascade') return <CascadeRound spec={spec} sets={sets!} onEnd={onEnd} onContinue={onContinue} />;
     if (spec.type === 'choice') return <ChoiceRound spec={choice!} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'number') return <NumberRound spec={spec} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'rank') return <RankRound spec={spec} onEnd={onEnd} onContinue={onContinue} />;
+    if (spec.type === 'pairs') return <PairsRound spec={spec} onEnd={onEnd} onContinue={onContinue} />;
     if (spec.type === 'chrono') return <ChronoRound spec={spec} events={events!} onEnd={onEnd} onContinue={onContinue} />;
     if (spec.type === 'path') return <PathRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;
     if (spec.type === 'map-type') return <MapTypeRound spec={spec} map={map!} onEnd={onEnd} onContinue={onContinue} />;

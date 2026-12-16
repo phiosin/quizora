@@ -1,0 +1,7352 @@
+[
+ {
+  "id": "marie-curie",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Warsaw in 1867.",
+    "de": "Ich wurde 1867 in Warschau geboren.",
+    "es": "Nací en Varsovia en 1867."
+   },
+   {
+    "en": "I won Nobel Prizes in two different sciences.",
+    "de": "Ich gewann Nobelpreise in zwei verschiedenen Wissenschaften.",
+    "es": "Gané premios Nobel en dos ciencias distintas."
+   },
+   {
+    "en": "I discovered polonium and radium.",
+    "de": "Ich entdeckte Polonium und Radium.",
+    "es": "Descubrí el polonio y el radio."
+   },
+   {
+    "en": "I coined the word radioactivity.",
+    "de": "Ich prägte das Wort Radioaktivität.",
+    "es": "Acuñé la palabra radiactividad."
+   }
+  ],
+  "answer": {
+   "en": "Marie Curie",
+   "de": "Marie Curie",
+   "es": "Marie Curie"
+  },
+  "wrong": [
+   {
+    "en": "Lise Meitner",
+    "de": "Lise Meitner",
+    "es": "Lise Meitner"
+   },
+   {
+    "en": "Rosalind Franklin",
+    "de": "Rosalind Franklin",
+    "es": "Rosalind Franklin"
+   },
+   {
+    "en": "Ada Lovelace",
+    "de": "Ada Lovelace",
+    "es": "Ada Lovelace"
+   }
+  ]
+ },
+ {
+  "id": "einstein",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Ulm in 1879.",
+    "de": "Ich wurde 1879 in Ulm geboren.",
+    "es": "Nací en Ulm en 1879."
+   },
+   {
+    "en": "I received the Nobel Prize in Physics in 1921.",
+    "de": "Ich erhielt 1921 den Nobelpreis für Physik.",
+    "es": "Recibí el Premio Nobel de Física en 1921."
+   },
+   {
+    "en": "I developed the theory of relativity.",
+    "de": "Ich entwickelte die Relativitätstheorie.",
+    "es": "Desarrollé la teoría de la relatividad."
+   },
+   {
+    "en": "My famous equation is E = mc².",
+    "de": "Meine berühmte Formel lautet E = mc².",
+    "es": "Mi famosa ecuación es E = mc²."
+   }
+  ],
+  "answer": {
+   "en": "Albert Einstein",
+   "de": "Albert Einstein",
+   "es": "Albert Einstein"
+  },
+  "wrong": [
+   {
+    "en": "Niels Bohr",
+    "de": "Niels Bohr",
+    "es": "Niels Bohr"
+   },
+   {
+    "en": "Max Planck",
+    "de": "Max Planck",
+    "es": "Max Planck"
+   },
+   {
+    "en": "Werner Heisenberg",
+    "de": "Werner Heisenberg",
+    "es": "Werner Heisenberg"
+   }
+  ]
+ },
+ {
+  "id": "newton",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1642 and later led the Royal Society.",
+    "de": "Ich wurde 1642 geboren und leitete später die Royal Society.",
+    "es": "Nací en 1642 y más tarde presidí la Royal Society."
+   },
+   {
+    "en": "I also served as Master of the Royal Mint.",
+    "de": "Ich war auch Direktor der Königlichen Münze.",
+    "es": "También fui director de la Casa de la Moneda real."
+   },
+   {
+    "en": "I described the laws of motion in the Principia.",
+    "de": "Ich beschrieb die Bewegungsgesetze in den Principia.",
+    "es": "Describí las leyes del movimiento en los Principia."
+   },
+   {
+    "en": "A falling apple is said to have inspired my theory of gravity.",
+    "de": "Ein fallender Apfel soll mich zur Gravitationstheorie inspiriert haben.",
+    "es": "Se dice que una manzana al caer me inspiró la teoría de la gravedad."
+   }
+  ],
+  "answer": {
+   "en": "Isaac Newton",
+   "de": "Isaac Newton",
+   "es": "Isaac Newton"
+  },
+  "wrong": [
+   {
+    "en": "Robert Hooke",
+    "de": "Robert Hooke",
+    "es": "Robert Hooke"
+   },
+   {
+    "en": "Edmund Halley",
+    "de": "Edmund Halley",
+    "es": "Edmund Halley"
+   },
+   {
+    "en": "Johannes Kepler",
+    "de": "Johannes Kepler",
+    "es": "Johannes Kepler"
+   }
+  ]
+ },
+ {
+  "id": "tesla",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1856 in what is now Croatia.",
+    "de": "Ich wurde 1856 im heutigen Kroatien geboren.",
+    "es": "Nací en 1856 en la actual Croacia."
+   },
+   {
+    "en": "I worked for a time for Thomas Edison.",
+    "de": "Ich arbeitete eine Zeit lang für Thomas Edison.",
+    "es": "Trabajé un tiempo para Thomas Edison."
+   },
+   {
+    "en": "I championed alternating current.",
+    "de": "Ich setzte mich für Wechselstrom ein.",
+    "es": "Defendí la corriente alterna."
+   },
+   {
+    "en": "A unit of magnetic flux density and a car brand carry my name.",
+    "de": "Eine Einheit der magnetischen Flussdichte und eine Automarke tragen meinen Namen.",
+    "es": "Una unidad de densidad de flujo magnético y una marca de coches llevan mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Nikola Tesla",
+   "de": "Nikola Tesla",
+   "es": "Nikola Tesla"
+  },
+  "wrong": [
+   {
+    "en": "Thomas Edison",
+    "de": "Thomas Edison",
+    "es": "Thomas Edison"
+   },
+   {
+    "en": "George Westinghouse",
+    "de": "George Westinghouse",
+    "es": "George Westinghouse"
+   },
+   {
+    "en": "Alexander Graham Bell",
+    "de": "Alexander Graham Bell",
+    "es": "Alexander Graham Bell"
+   }
+  ]
+ },
+ {
+  "id": "darwin",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Shrewsbury in 1809, the same day as Abraham Lincoln.",
+    "de": "Ich wurde 1809 in Shrewsbury geboren, am selben Tag wie Abraham Lincoln.",
+    "es": "Nací en Shrewsbury en 1809, el mismo día que Abraham Lincoln."
+   },
+   {
+    "en": "I studied finches and giant tortoises on the Galápagos Islands.",
+    "de": "Ich untersuchte Finken und Riesenschildkröten auf den Galápagos-Inseln.",
+    "es": "Estudié pinzones y tortugas gigantes en las islas Galápagos."
+   },
+   {
+    "en": "I published On the Origin of Species in 1859.",
+    "de": "Ich veröffentlichte 1859 Über die Entstehung der Arten.",
+    "es": "Publiqué El origen de las especies en 1859."
+   },
+   {
+    "en": "I am the father of the theory of evolution by natural selection.",
+    "de": "Ich bin der Vater der Evolutionstheorie durch natürliche Selektion.",
+    "es": "Soy el padre de la teoría de la evolución por selección natural."
+   }
+  ],
+  "answer": {
+   "en": "Charles Darwin",
+   "de": "Charles Darwin",
+   "es": "Charles Darwin"
+  },
+  "wrong": [
+   {
+    "en": "Gregor Mendel",
+    "de": "Gregor Mendel",
+    "es": "Gregor Mendel"
+   },
+   {
+    "en": "Alfred Russel Wallace",
+    "de": "Alfred Russel Wallace",
+    "es": "Alfred Russel Wallace"
+   },
+   {
+    "en": "Jean-Baptiste Lamarck",
+    "de": "Jean-Baptiste Lamarck",
+    "es": "Jean-Baptiste Lamarck"
+   }
+  ]
+ },
+ {
+  "id": "ada-lovelace",
+  "th": "mint",
+  "diff": 3,
+  "clues": [
+   {
+    "en": "I was born in 1815, the daughter of a famous poet.",
+    "de": "Ich wurde 1815 als Tochter eines berühmten Dichters geboren.",
+    "es": "Nací en 1815, hija de un famoso poeta."
+   },
+   {
+    "en": "I worked with Charles Babbage on his Analytical Engine.",
+    "de": "Ich arbeitete mit Charles Babbage an seiner Analytical Engine.",
+    "es": "Trabajé con Charles Babbage en su Máquina Analítica."
+   },
+   {
+    "en": "I wrote what is considered the first computer program.",
+    "de": "Ich schrieb das, was als erstes Computerprogramm gilt.",
+    "es": "Escribí lo que se considera el primer programa informático."
+   },
+   {
+    "en": "A programming language is named after me.",
+    "de": "Eine Programmiersprache ist nach mir benannt.",
+    "es": "Un lenguaje de programación lleva mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Ada Lovelace",
+   "de": "Ada Lovelace",
+   "es": "Ada Lovelace"
+  },
+  "wrong": [
+   {
+    "en": "Grace Hopper",
+    "de": "Grace Hopper",
+    "es": "Grace Hopper"
+   },
+   {
+    "en": "Hedy Lamarr",
+    "de": "Hedy Lamarr",
+    "es": "Hedy Lamarr"
+   },
+   {
+    "en": "Katherine Johnson",
+    "de": "Katherine Johnson",
+    "es": "Katherine Johnson"
+   }
+  ]
+ },
+ {
+  "id": "galileo",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Pisa in 1564.",
+    "de": "Ich wurde 1564 in Pisa geboren.",
+    "es": "Nací en Pisa en 1564."
+   },
+   {
+    "en": "I was tried by the Inquisition in 1633.",
+    "de": "Ich stand 1633 vor der Inquisition.",
+    "es": "Fui juzgado por la Inquisición en 1633."
+   },
+   {
+    "en": "I discovered the four largest moons of Jupiter.",
+    "de": "Ich entdeckte die vier größten Monde des Jupiter.",
+    "es": "Descubrí las cuatro lunas mayores de Júpiter."
+   },
+   {
+    "en": "I am said to have whispered: And yet it moves.",
+    "de": "Ich soll geflüstert haben: Und sie bewegt sich doch.",
+    "es": "Se dice que susurré: Y sin embargo se mueve."
+   }
+  ],
+  "answer": {
+   "en": "Galileo Galilei",
+   "de": "Galileo Galilei",
+   "es": "Galileo Galilei"
+  },
+  "wrong": [
+   {
+    "en": "Johannes Kepler",
+    "de": "Johannes Kepler",
+    "es": "Johannes Kepler"
+   },
+   {
+    "en": "Nicolaus Copernicus",
+    "de": "Nicolaus Copernicus",
+    "es": "Nicolaus Copernicus"
+   },
+   {
+    "en": "Tycho Brahe",
+    "de": "Tycho Brahe",
+    "es": "Tycho Brahe"
+   }
+  ]
+ },
+ {
+  "id": "steve-jobs",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was adopted as a baby.",
+    "de": "Ich wurde als Baby adoptiert.",
+    "es": "Fui adoptado de bebé."
+   },
+   {
+    "en": "I was forced out of the company I founded and returned years later.",
+    "de": "Ich wurde aus meiner eigenen Firma gedrängt und kehrte Jahre später zurück.",
+    "es": "Me echaron de la empresa que fundé y volví años después."
+   },
+   {
+    "en": "I co-founded Apple in a garage.",
+    "de": "Ich gründete Apple mit in einer Garage.",
+    "es": "Cofundé Apple en un garaje."
+   },
+   {
+    "en": "I presented the first iPhone in 2007.",
+    "de": "Ich stellte 2007 das erste iPhone vor.",
+    "es": "Presenté el primer iPhone en 2007."
+   }
+  ],
+  "answer": {
+   "en": "Steve Jobs",
+   "de": "Steve Jobs",
+   "es": "Steve Jobs"
+  },
+  "wrong": [
+   {
+    "en": "Bill Gates",
+    "de": "Bill Gates",
+    "es": "Bill Gates"
+   },
+   {
+    "en": "Steve Wozniak",
+    "de": "Steve Wozniak",
+    "es": "Steve Wozniak"
+   },
+   {
+    "en": "Tim Cook",
+    "de": "Tim Cook",
+    "es": "Tim Cook"
+   }
+  ]
+ },
+ {
+  "id": "alan-turing",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in London in 1912.",
+    "de": "Ich wurde 1912 in London geboren.",
+    "es": "Nací en Londres en 1912."
+   },
+   {
+    "en": "During the Second World War I worked at Bletchley Park.",
+    "de": "Im Zweiten Weltkrieg arbeitete ich in Bletchley Park.",
+    "es": "Durante la Segunda Guerra Mundial trabajé en Bletchley Park."
+   },
+   {
+    "en": "I helped break the German Enigma code.",
+    "de": "Ich half, den deutschen Enigma-Code zu knacken.",
+    "es": "Ayudé a descifrar el código alemán Enigma."
+   },
+   {
+    "en": "A test for machine intelligence carries my name.",
+    "de": "Ein Test für maschinelle Intelligenz trägt meinen Namen.",
+    "es": "Una prueba de inteligencia artificial lleva mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Alan Turing",
+   "de": "Alan Turing",
+   "es": "Alan Turing"
+  },
+  "wrong": [
+   {
+    "en": "Charles Babbage",
+    "de": "Charles Babbage",
+    "es": "Charles Babbage"
+   },
+   {
+    "en": "John von Neumann",
+    "de": "John von Neumann",
+    "es": "John von Neumann"
+   },
+   {
+    "en": "Tommy Flowers",
+    "de": "Tommy Flowers",
+    "es": "Tommy Flowers"
+   }
+  ]
+ },
+ {
+  "id": "stephen-hawking",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Oxford in 1942, exactly 300 years after Galileo died.",
+    "de": "Ich wurde 1942 in Oxford geboren, genau 300 Jahre nach Galileis Tod.",
+    "es": "Nací en Oxford en 1942, exactamente 300 años después de la muerte de Galileo."
+   },
+   {
+    "en": "I held the Lucasian Chair in Cambridge, once held by Newton.",
+    "de": "Ich hatte in Cambridge den Lucasischen Lehrstuhl inne, den einst Newton hatte.",
+    "es": "Ocupé en Cambridge la cátedra Lucasiana, que fue de Newton."
+   },
+   {
+    "en": "I spoke through a speech synthesizer because of motor neurone disease.",
+    "de": "Wegen einer Motoneuron-Erkrankung sprach ich mit einem Sprachcomputer.",
+    "es": "Hablaba con un sintetizador de voz por una enfermedad de las neuronas motoras."
+   },
+   {
+    "en": "I wrote A Brief History of Time.",
+    "de": "Ich schrieb Eine kurze Geschichte der Zeit.",
+    "es": "Escribí Breve historia del tiempo."
+   }
+  ],
+  "answer": {
+   "en": "Stephen Hawking",
+   "de": "Stephen Hawking",
+   "es": "Stephen Hawking"
+  },
+  "wrong": [
+   {
+    "en": "Carl Sagan",
+    "de": "Carl Sagan",
+    "es": "Carl Sagan"
+   },
+   {
+    "en": "Richard Feynman",
+    "de": "Richard Feynman",
+    "es": "Richard Feynman"
+   },
+   {
+    "en": "Brian Cox",
+    "de": "Brian Cox",
+    "es": "Brian Cox"
+   }
+  ]
+ },
+ {
+  "id": "thomas-edison",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Ohio in 1847 and was partly deaf.",
+    "de": "Ich wurde 1847 in Ohio geboren und war teilweise taub.",
+    "es": "Nací en Ohio en 1847 y era parcialmente sordo."
+   },
+   {
+    "en": "I held over 1,000 US patents.",
+    "de": "Ich hielt über 1.000 US-Patente.",
+    "es": "Tuve más de 1.000 patentes en Estados Unidos."
+   },
+   {
+    "en": "I built a famous research lab in Menlo Park.",
+    "de": "Ich baute ein berühmtes Forschungslabor in Menlo Park.",
+    "es": "Construí un famoso laboratorio de investigación en Menlo Park."
+   },
+   {
+    "en": "I made the electric light bulb practical and long-lasting.",
+    "de": "Ich machte die Glühbirne alltagstauglich und langlebig.",
+    "es": "Hice práctica y duradera la bombilla eléctrica."
+   }
+  ],
+  "answer": {
+   "en": "Thomas Edison",
+   "de": "Thomas Edison",
+   "es": "Thomas Edison"
+  },
+  "wrong": [
+   {
+    "en": "Nikola Tesla",
+    "de": "Nikola Tesla",
+    "es": "Nikola Tesla"
+   },
+   {
+    "en": "Alexander Graham Bell",
+    "de": "Alexander Graham Bell",
+    "es": "Alexander Graham Bell"
+   },
+   {
+    "en": "Henry Ford",
+    "de": "Henry Ford",
+    "es": "Henry Ford"
+   }
+  ]
+ },
+ {
+  "id": "neil-armstrong",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Ohio in 1930 and flew as a Navy pilot.",
+    "de": "Ich wurde 1930 in Ohio geboren und war Marinepilot.",
+    "es": "Nací en Ohio en 1930 y fui piloto de la Armada."
+   },
+   {
+    "en": "In 1966 I commanded the Gemini 8 mission.",
+    "de": "1966 kommandierte ich die Mission Gemini 8.",
+    "es": "En 1966 comandé la misión Gemini 8."
+   },
+   {
+    "en": "On 20 July 1969 I stepped onto the Moon.",
+    "de": "Am 20. Juli 1969 betrat ich den Mond.",
+    "es": "El 20 de julio de 1969 pisé la Luna."
+   },
+   {
+    "en": "I spoke of one small step for man.",
+    "de": "Ich sprach von einem kleinen Schritt für einen Menschen.",
+    "es": "Hablé de un pequeño paso para el hombre."
+   }
+  ],
+  "answer": {
+   "en": "Neil Armstrong",
+   "de": "Neil Armstrong",
+   "es": "Neil Armstrong"
+  },
+  "wrong": [
+   {
+    "en": "Buzz Aldrin",
+    "de": "Buzz Aldrin",
+    "es": "Buzz Aldrin"
+   },
+   {
+    "en": "Yuri Gagarin",
+    "de": "Yuri Gagarin",
+    "es": "Yuri Gagarin"
+   },
+   {
+    "en": "John Glenn",
+    "de": "John Glenn",
+    "es": "John Glenn"
+   }
+  ]
+ },
+ {
+  "id": "hubble-telescope",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was launched in 1990 aboard a space shuttle.",
+    "de": "Ich wurde 1990 mit einem Space Shuttle ins All gebracht.",
+    "es": "Fui lanzado en 1990 a bordo de un transbordador espacial."
+   },
+   {
+    "en": "My first mirror had a flaw that astronauts fixed in 1993.",
+    "de": "Mein erster Spiegel hatte einen Fehler, den Astronauten 1993 behoben.",
+    "es": "Mi primer espejo tenía un defecto que los astronautas repararon en 1993."
+   },
+   {
+    "en": "I orbit about 540 km above the Earth.",
+    "de": "Ich umkreise die Erde in etwa 540 km Höhe.",
+    "es": "Giro alrededor de la Tierra a unos 540 km de altura."
+   },
+   {
+    "en": "I am named after the astronomer who showed that the universe expands.",
+    "de": "Ich bin nach dem Astronomen benannt, der die Expansion des Universums zeigte.",
+    "es": "Llevo el nombre del astrónomo que demostró que el universo se expande."
+   }
+  ],
+  "answer": {
+   "en": "Hubble Space Telescope",
+   "de": "Hubble-Weltraumteleskop",
+   "es": "Telescopio espacial Hubble"
+  },
+  "wrong": [
+   {
+    "en": "Spitzer Space Telescope",
+    "de": "Spitzer-Weltraumteleskop",
+    "es": "Telescopio espacial Spitzer"
+   },
+   {
+    "en": "Chandra X-ray Observatory",
+    "de": "Chandra-Röntgenobservatorium",
+    "es": "Observatorio de rayos X Chandra"
+   },
+   {
+    "en": "Kepler Space Telescope",
+    "de": "Kepler-Weltraumteleskop",
+    "es": "Telescopio espacial Kepler"
+   }
+  ]
+ },
+ {
+  "id": "telephone",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was first patented in 1876.",
+    "de": "Ich wurde 1876 erstmals patentiert.",
+    "es": "Fui patentado por primera vez en 1876."
+   },
+   {
+    "en": "My first words were: Mr. Watson, come here.",
+    "de": "Mein erster Satz lautete: Mr. Watson, kommen Sie her.",
+    "es": "Mis primeras palabras fueron: Señor Watson, venga aquí."
+   },
+   {
+    "en": "Alexander Graham Bell is credited with inventing me.",
+    "de": "Alexander Graham Bell gilt als mein Erfinder.",
+    "es": "A Alexander Graham Bell se le atribuye mi invención."
+   },
+   {
+    "en": "I carry voices over long distances and now fit in your pocket.",
+    "de": "Ich trage Stimmen über weite Strecken und passe heute in deine Tasche.",
+    "es": "Llevo voces a larga distancia y hoy cabo en tu bolsillo."
+   }
+  ],
+  "answer": {
+   "en": "Telephone",
+   "de": "Telefon",
+   "es": "Teléfono"
+  },
+  "wrong": [
+   {
+    "en": "Telegraph",
+    "de": "Telegraf",
+    "es": "Telégrafo"
+   },
+   {
+    "en": "Radio",
+    "de": "Radio",
+    "es": "Radio"
+   },
+   {
+    "en": "Television",
+    "de": "Fernseher",
+    "es": "Televisión"
+   }
+  ]
+ },
+ {
+  "id": "penicillin",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was discovered by accident in 1928.",
+    "de": "Ich wurde 1928 zufällig entdeckt.",
+    "es": "Fui descubierta por casualidad en 1928."
+   },
+   {
+    "en": "I come from a mould that grew on a forgotten dish.",
+    "de": "Ich stamme von einem Schimmelpilz auf einer vergessenen Schale.",
+    "es": "Provengo de un moho que creció en una placa olvidada."
+   },
+   {
+    "en": "Alexander Fleming noticed my effect on bacteria.",
+    "de": "Alexander Fleming bemerkte meine Wirkung auf Bakterien.",
+    "es": "Alexander Fleming notó mi efecto sobre las bacterias."
+   },
+   {
+    "en": "I was the first widely used antibiotic.",
+    "de": "Ich war das erste weit verbreitete Antibiotikum.",
+    "es": "Fui el primer antibiótico de uso generalizado."
+   }
+  ],
+  "answer": {
+   "en": "Penicillin",
+   "de": "Penicillin",
+   "es": "Penicilina"
+  },
+  "wrong": [
+   {
+    "en": "Insulin",
+    "de": "Insulin",
+    "es": "Insulina"
+   },
+   {
+    "en": "Aspirin",
+    "de": "Aspirin",
+    "es": "Aspirina"
+   },
+   {
+    "en": "Morphine",
+    "de": "Morphin",
+    "es": "Morfina"
+   }
+  ]
+ },
+ {
+  "id": "leonardo",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1452 in a village near Vinci.",
+    "de": "Ich wurde 1452 in einem Dorf bei Vinci geboren.",
+    "es": "Nací en 1452 en una aldea cerca de Vinci."
+   },
+   {
+    "en": "I filled notebooks with designs for flying machines.",
+    "de": "Ich füllte Notizbücher mit Entwürfen für Flugmaschinen.",
+    "es": "Llené cuadernos con diseños de máquinas voladoras."
+   },
+   {
+    "en": "I painted The Last Supper in Milan.",
+    "de": "Ich malte das Letzte Abendmahl in Mailand.",
+    "es": "Pinté La última cena en Milán."
+   },
+   {
+    "en": "I painted the Mona Lisa.",
+    "de": "Ich malte die Mona Lisa.",
+    "es": "Pinté la Mona Lisa."
+   }
+  ],
+  "answer": {
+   "en": "Leonardo da Vinci",
+   "de": "Leonardo da Vinci",
+   "es": "Leonardo da Vinci"
+  },
+  "wrong": [
+   {
+    "en": "Michelangelo",
+    "de": "Michelangelo",
+    "es": "Michelangelo"
+   },
+   {
+    "en": "Raphael",
+    "de": "Raphael",
+    "es": "Raphael"
+   },
+   {
+    "en": "Sandro Botticelli",
+    "de": "Sandro Botticelli",
+    "es": "Sandro Botticelli"
+   }
+  ]
+ },
+ {
+  "id": "picasso",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Málaga in 1881.",
+    "de": "Ich wurde 1881 in Málaga geboren.",
+    "es": "Nací en Málaga en 1881."
+   },
+   {
+    "en": "I went through a Blue Period and a Rose Period.",
+    "de": "Ich durchlief eine Blaue und eine Rosa Periode.",
+    "es": "Pasé por un período azul y un período rosa."
+   },
+   {
+    "en": "I co-founded Cubism.",
+    "de": "Ich begründete den Kubismus mit.",
+    "es": "Cofundé el cubismo."
+   },
+   {
+    "en": "I painted Guernica.",
+    "de": "Ich malte Guernica.",
+    "es": "Pinté el Guernica."
+   }
+  ],
+  "answer": {
+   "en": "Pablo Picasso",
+   "de": "Pablo Picasso",
+   "es": "Pablo Picasso"
+  },
+  "wrong": [
+   {
+    "en": "Salvador Dalí",
+    "de": "Salvador Dalí",
+    "es": "Salvador Dalí"
+   },
+   {
+    "en": "Joan Miró",
+    "de": "Joan Miró",
+    "es": "Joan Miró"
+   },
+   {
+    "en": "Henri Matisse",
+    "de": "Henri Matisse",
+    "es": "Henri Matisse"
+   }
+  ]
+ },
+ {
+  "id": "van-gogh",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in the Netherlands in 1853.",
+    "de": "Ich wurde 1853 in den Niederlanden geboren.",
+    "es": "Nací en los Países Bajos en 1853."
+   },
+   {
+    "en": "I sold hardly any paintings during my lifetime.",
+    "de": "Zu Lebzeiten verkaufte ich kaum Bilder.",
+    "es": "Apenas vendí cuadros en vida."
+   },
+   {
+    "en": "I lived for a time in Arles and painted sunflowers.",
+    "de": "Ich lebte eine Zeit in Arles und malte Sonnenblumen.",
+    "es": "Viví un tiempo en Arlés y pinté girasoles."
+   },
+   {
+    "en": "I painted The Starry Night.",
+    "de": "Ich malte die Sternennacht.",
+    "es": "Pinté La noche estrellada."
+   }
+  ],
+  "answer": {
+   "en": "Vincent van Gogh",
+   "de": "Vincent van Gogh",
+   "es": "Vincent van Gogh"
+  },
+  "wrong": [
+   {
+    "en": "Claude Monet",
+    "de": "Claude Monet",
+    "es": "Claude Monet"
+   },
+   {
+    "en": "Paul Gauguin",
+    "de": "Paul Gauguin",
+    "es": "Paul Gauguin"
+   },
+   {
+    "en": "Rembrandt",
+    "de": "Rembrandt",
+    "es": "Rembrandt"
+   }
+  ]
+ },
+ {
+  "id": "mozart",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Salzburg in 1756.",
+    "de": "Ich wurde 1756 in Salzburg geboren.",
+    "es": "Nací en Salzburgo en 1756."
+   },
+   {
+    "en": "I toured Europe as a child prodigy.",
+    "de": "Ich bereiste als Wunderkind Europa.",
+    "es": "Recorrí Europa como niño prodigio."
+   },
+   {
+    "en": "I wrote The Magic Flute and Don Giovanni.",
+    "de": "Ich schrieb Die Zauberflöte und Don Giovanni.",
+    "es": "Escribí La flauta mágica y Don Giovanni."
+   },
+   {
+    "en": "I wrote Eine kleine Nachtmusik.",
+    "de": "Ich schrieb Eine kleine Nachtmusik.",
+    "es": "Compuse Una pequeña música nocturna."
+   }
+  ],
+  "answer": {
+   "en": "Wolfgang Amadeus Mozart",
+   "de": "Wolfgang Amadeus Mozart",
+   "es": "Wolfgang Amadeus Mozart"
+  },
+  "wrong": [
+   {
+    "en": "Joseph Haydn",
+    "de": "Joseph Haydn",
+    "es": "Joseph Haydn"
+   },
+   {
+    "en": "Franz Schubert",
+    "de": "Franz Schubert",
+    "es": "Franz Schubert"
+   },
+   {
+    "en": "Johann Strauss",
+    "de": "Johann Strauss",
+    "es": "Johann Strauss"
+   }
+  ]
+ },
+ {
+  "id": "beethoven",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Bonn in 1770.",
+    "de": "Ich wurde 1770 in Bonn geboren.",
+    "es": "Nací en Bonn en 1770."
+   },
+   {
+    "en": "I went deaf yet kept composing.",
+    "de": "Ich wurde taub und komponierte trotzdem weiter.",
+    "es": "Me quedé sordo y seguí componiendo."
+   },
+   {
+    "en": "I wrote nine symphonies.",
+    "de": "Ich schrieb neun Sinfonien.",
+    "es": "Compuse nueve sinfonías."
+   },
+   {
+    "en": "My Ninth Symphony ends with the Ode to Joy.",
+    "de": "Meine Neunte Sinfonie endet mit der Ode an die Freude.",
+    "es": "Mi Novena Sinfonía termina con la Oda a la alegría."
+   }
+  ],
+  "answer": {
+   "en": "Ludwig van Beethoven",
+   "de": "Ludwig van Beethoven",
+   "es": "Ludwig van Beethoven"
+  },
+  "wrong": [
+   {
+    "en": "Johann Sebastian Bach",
+    "de": "Johann Sebastian Bach",
+    "es": "Johann Sebastian Bach"
+   },
+   {
+    "en": "Johannes Brahms",
+    "de": "Johannes Brahms",
+    "es": "Johannes Brahms"
+   },
+   {
+    "en": "Richard Wagner",
+    "de": "Richard Wagner",
+    "es": "Richard Wagner"
+   }
+  ]
+ },
+ {
+  "id": "shakespeare",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Stratford-upon-Avon in 1564.",
+    "de": "Ich wurde 1564 in Stratford-upon-Avon geboren.",
+    "es": "Nací en Stratford-upon-Avon en 1564."
+   },
+   {
+    "en": "My plays were performed at the Globe Theatre.",
+    "de": "Meine Stücke wurden im Globe Theatre aufgeführt.",
+    "es": "Mis obras se representaron en el Teatro del Globo."
+   },
+   {
+    "en": "I wrote Hamlet and Macbeth.",
+    "de": "Ich schrieb Hamlet und Macbeth.",
+    "es": "Escribí Hamlet y Macbeth."
+   },
+   {
+    "en": "I wrote Romeo and Juliet.",
+    "de": "Ich schrieb Romeo und Julia.",
+    "es": "Escribí Romeo y Julieta."
+   }
+  ],
+  "answer": {
+   "en": "William Shakespeare",
+   "de": "William Shakespeare",
+   "es": "William Shakespeare"
+  },
+  "wrong": [
+   {
+    "en": "Christopher Marlowe",
+    "de": "Christopher Marlowe",
+    "es": "Christopher Marlowe"
+   },
+   {
+    "en": "Charles Dickens",
+    "de": "Charles Dickens",
+    "es": "Charles Dickens"
+   },
+   {
+    "en": "Geoffrey Chaucer",
+    "de": "Geoffrey Chaucer",
+    "es": "Geoffrey Chaucer"
+   }
+  ]
+ },
+ {
+  "id": "frida-kahlo",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1907 in Coyoacán, Mexico.",
+    "de": "Ich wurde 1907 in Coyoacán in Mexiko geboren.",
+    "es": "Nací en 1907 en Coyoacán, México."
+   },
+   {
+    "en": "A bus accident in my youth left me in lifelong pain.",
+    "de": "Ein Busunfall in meiner Jugend ließ mich ein Leben lang Schmerzen leiden.",
+    "es": "Un accidente de autobús en mi juventud me dejó dolor de por vida."
+   },
+   {
+    "en": "I was married to the muralist Diego Rivera.",
+    "de": "Ich war mit dem Wandmaler Diego Rivera verheiratet.",
+    "es": "Estuve casada con el muralista Diego Rivera."
+   },
+   {
+    "en": "I am known for my self-portraits and my unibrow.",
+    "de": "Ich bin berühmt für meine Selbstporträts und meine zusammengewachsenen Augenbrauen.",
+    "es": "Soy famosa por mis autorretratos y mis cejas unidas."
+   }
+  ],
+  "answer": {
+   "en": "Frida Kahlo",
+   "de": "Frida Kahlo",
+   "es": "Frida Kahlo"
+  },
+  "wrong": [
+   {
+    "en": "Georgia O'Keeffe",
+    "de": "Georgia O'Keeffe",
+    "es": "Georgia O'Keeffe"
+   },
+   {
+    "en": "Tamara de Lempicka",
+    "de": "Tamara de Lempicka",
+    "es": "Tamara de Lempicka"
+   },
+   {
+    "en": "Diego Rivera",
+    "de": "Diego Rivera",
+    "es": "Diego Rivera"
+   }
+  ]
+ },
+ {
+  "id": "michelangelo",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1475 in Caprese, Tuscany.",
+    "de": "Ich wurde 1475 in Caprese in der Toskana geboren.",
+    "es": "Nací en 1475 en Caprese, Toscana."
+   },
+   {
+    "en": "I carved the Pietà when I was in my early twenties.",
+    "de": "Ich meißelte die Pietà, als ich Anfang zwanzig war.",
+    "es": "Esculpí la Piedad cuando tenía poco más de veinte años."
+   },
+   {
+    "en": "I sculpted the David from a single block of marble.",
+    "de": "Ich schuf den David aus einem einzigen Marmorblock.",
+    "es": "Esculpí el David a partir de un único bloque de mármol."
+   },
+   {
+    "en": "I painted the ceiling of the Sistine Chapel.",
+    "de": "Ich bemalte die Decke der Sixtinischen Kapelle.",
+    "es": "Pinté el techo de la Capilla Sixtina."
+   }
+  ],
+  "answer": {
+   "en": "Michelangelo",
+   "de": "Michelangelo",
+   "es": "Michelangelo"
+  },
+  "wrong": [
+   {
+    "en": "Leonardo da Vinci",
+    "de": "Leonardo da Vinci",
+    "es": "Leonardo da Vinci"
+   },
+   {
+    "en": "Donatello",
+    "de": "Donatello",
+    "es": "Donatello"
+   },
+   {
+    "en": "Raphael",
+    "de": "Raphael",
+    "es": "Raphael"
+   }
+  ]
+ },
+ {
+  "id": "dali",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Figueres, Catalonia, in 1904.",
+    "de": "Ich wurde 1904 in Figueres in Katalonien geboren.",
+    "es": "Nací en Figueres, Cataluña, en 1904."
+   },
+   {
+    "en": "I was known for my upturned moustache.",
+    "de": "Ich war bekannt für meinen hochgezwirbelten Schnurrbart.",
+    "es": "Era conocido por mi bigote hacia arriba."
+   },
+   {
+    "en": "I led the Surrealist movement in painting.",
+    "de": "Ich prägte den Surrealismus in der Malerei.",
+    "es": "Fui figura del surrealismo en la pintura."
+   },
+   {
+    "en": "I painted melting clocks in The Persistence of Memory.",
+    "de": "Ich malte schmelzende Uhren in Die Beständigkeit der Erinnerung.",
+    "es": "Pinté relojes blandos en La persistencia de la memoria."
+   }
+  ],
+  "answer": {
+   "en": "Salvador Dalí",
+   "de": "Salvador Dalí",
+   "es": "Salvador Dalí"
+  },
+  "wrong": [
+   {
+    "en": "René Magritte",
+    "de": "René Magritte",
+    "es": "René Magritte"
+   },
+   {
+    "en": "Joan Miró",
+    "de": "Joan Miró",
+    "es": "Joan Miró"
+   },
+   {
+    "en": "Max Ernst",
+    "de": "Max Ernst",
+    "es": "Max Ernst"
+   }
+  ]
+ },
+ {
+  "id": "monet",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Paris in 1840 and grew up in Le Havre.",
+    "de": "Ich wurde 1840 in Paris geboren und wuchs in Le Havre auf.",
+    "es": "Nací en París en 1840 y crecí en El Havre."
+   },
+   {
+    "en": "One of my paintings gave a whole art movement its name.",
+    "de": "Eines meiner Bilder gab einer ganzen Kunstrichtung den Namen.",
+    "es": "Uno de mis cuadros dio nombre a todo un movimiento artístico."
+   },
+   {
+    "en": "I painted the same haystacks and cathedral again and again in different light.",
+    "de": "Ich malte dieselben Heuhaufen und dieselbe Kathedrale immer wieder in anderem Licht.",
+    "es": "Pinté los mismos almiares y la misma catedral una y otra vez con distinta luz."
+   },
+   {
+    "en": "I painted water lilies in my garden in Giverny.",
+    "de": "Ich malte Seerosen in meinem Garten in Giverny.",
+    "es": "Pinté nenúfares en mi jardín de Giverny."
+   }
+  ],
+  "answer": {
+   "en": "Claude Monet",
+   "de": "Claude Monet",
+   "es": "Claude Monet"
+  },
+  "wrong": [
+   {
+    "en": "Edgar Degas",
+    "de": "Edgar Degas",
+    "es": "Edgar Degas"
+   },
+   {
+    "en": "Pierre-Auguste Renoir",
+    "de": "Pierre-Auguste Renoir",
+    "es": "Pierre-Auguste Renoir"
+   },
+   {
+    "en": "Édouard Manet",
+    "de": "Édouard Manet",
+    "es": "Édouard Manet"
+   }
+  ]
+ },
+ {
+  "id": "gaudi",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Catalonia in 1852.",
+    "de": "Ich wurde 1852 in Katalonien geboren.",
+    "es": "Nací en Cataluña en 1852."
+   },
+   {
+    "en": "I designed Casa Batlló and Park Güell.",
+    "de": "Ich entwarf die Casa Batlló und den Park Güell.",
+    "es": "Diseñé la Casa Batlló y el Park Güell."
+   },
+   {
+    "en": "I was killed by a tram in 1926.",
+    "de": "Ich wurde 1926 von einer Straßenbahn überfahren.",
+    "es": "Me atropelló un tranvía en 1926."
+   },
+   {
+    "en": "My unfinished basilica, the Sagrada Família, dominates Barcelona.",
+    "de": "Meine unvollendete Basilika, die Sagrada Família, prägt Barcelona.",
+    "es": "Mi basílica inacabada, la Sagrada Familia, domina Barcelona."
+   }
+  ],
+  "answer": {
+   "en": "Antoni Gaudí",
+   "de": "Antoni Gaudí",
+   "es": "Antoni Gaudí"
+  },
+  "wrong": [
+   {
+    "en": "Le Corbusier",
+    "de": "Le Corbusier",
+    "es": "Le Corbusier"
+   },
+   {
+    "en": "Frank Lloyd Wright",
+    "de": "Frank Lloyd Wright",
+    "es": "Frank Lloyd Wright"
+   },
+   {
+    "en": "Santiago Calatrava",
+    "de": "Santiago Calatrava",
+    "es": "Santiago Calatrava"
+   }
+  ]
+ },
+ {
+  "id": "cervantes",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born near Madrid in 1547.",
+    "de": "Ich wurde 1547 bei Madrid geboren.",
+    "es": "Nací cerca de Madrid en 1547."
+   },
+   {
+    "en": "I lost the use of my left hand in the Battle of Lepanto.",
+    "de": "In der Seeschlacht von Lepanto verlor ich den Gebrauch meiner linken Hand.",
+    "es": "Perdí el uso de la mano izquierda en la batalla de Lepanto."
+   },
+   {
+    "en": "I wrote about a knight who fought windmills.",
+    "de": "Ich schrieb über einen Ritter, der gegen Windmühlen kämpfte.",
+    "es": "Escribí sobre un caballero que luchaba contra molinos de viento."
+   },
+   {
+    "en": "I created Don Quixote.",
+    "de": "Ich schuf Don Quijote.",
+    "es": "Creé a Don Quijote."
+   }
+  ],
+  "answer": {
+   "en": "Miguel de Cervantes",
+   "de": "Miguel de Cervantes",
+   "es": "Miguel de Cervantes"
+  },
+  "wrong": [
+   {
+    "en": "Lope de Vega",
+    "de": "Lope de Vega",
+    "es": "Lope de Vega"
+   },
+   {
+    "en": "Federico García Lorca",
+    "de": "Federico García Lorca",
+    "es": "Federico García Lorca"
+   },
+   {
+    "en": "Gabriel García Márquez",
+    "de": "Gabriel García Márquez",
+    "es": "Gabriel García Márquez"
+   }
+  ]
+ },
+ {
+  "id": "goethe",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Frankfurt in 1749.",
+    "de": "Ich wurde 1749 in Frankfurt geboren.",
+    "es": "Nací en Fráncfort en 1749."
+   },
+   {
+    "en": "I served as a minister at the court of Weimar.",
+    "de": "Ich war Minister am Hof von Weimar.",
+    "es": "Fui ministro en la corte de Weimar."
+   },
+   {
+    "en": "I wrote The Sorrows of Young Werther.",
+    "de": "Ich schrieb Die Leiden des jungen Werthers.",
+    "es": "Escribí Las desventuras del joven Werther."
+   },
+   {
+    "en": "I wrote Faust.",
+    "de": "Ich schrieb Faust.",
+    "es": "Escribí Fausto."
+   }
+  ],
+  "answer": {
+   "en": "Johann Wolfgang von Goethe",
+   "de": "Johann Wolfgang von Goethe",
+   "es": "Johann Wolfgang von Goethe"
+  },
+  "wrong": [
+   {
+    "en": "Friedrich Schiller",
+    "de": "Friedrich Schiller",
+    "es": "Friedrich Schiller"
+   },
+   {
+    "en": "Thomas Mann",
+    "de": "Thomas Mann",
+    "es": "Thomas Mann"
+   },
+   {
+    "en": "Heinrich Heine",
+    "de": "Heinrich Heine",
+    "es": "Heinrich Heine"
+   }
+  ]
+ },
+ {
+  "id": "tolkien",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Bloemfontein in 1892.",
+    "de": "Ich wurde 1892 in Bloemfontein geboren.",
+    "es": "Nací en Bloemfontein en 1892."
+   },
+   {
+    "en": "I was a professor of Old English at Oxford.",
+    "de": "Ich war Professor für Altenglisch in Oxford.",
+    "es": "Fui profesor de inglés antiguo en Oxford."
+   },
+   {
+    "en": "I invented the Elvish languages.",
+    "de": "Ich erfand die Elbensprachen.",
+    "es": "Inventé las lenguas élficas."
+   },
+   {
+    "en": "I wrote The Hobbit and The Lord of the Rings.",
+    "de": "Ich schrieb Der Hobbit und Der Herr der Ringe.",
+    "es": "Escribí El hobbit y El señor de los anillos."
+   }
+  ],
+  "answer": {
+   "en": "J. R. R. Tolkien",
+   "de": "J. R. R. Tolkien",
+   "es": "J. R. R. Tolkien"
+  },
+  "wrong": [
+   {
+    "en": "C. S. Lewis",
+    "de": "C. S. Lewis",
+    "es": "C. S. Lewis"
+   },
+   {
+    "en": "George R. R. Martin",
+    "de": "George R. R. Martin",
+    "es": "George R. R. Martin"
+   },
+   {
+    "en": "Terry Pratchett",
+    "de": "Terry Pratchett",
+    "es": "Terry Pratchett"
+   }
+  ]
+ },
+ {
+  "id": "mona-lisa",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was painted in Italy in the early 1500s.",
+    "de": "Ich wurde Anfang des 16. Jahrhunderts in Italien gemalt.",
+    "es": "Fui pintada en Italia a principios del siglo XVI."
+   },
+   {
+    "en": "I was stolen from my museum in 1911.",
+    "de": "1911 wurde ich aus meinem Museum gestohlen.",
+    "es": "En 1911 me robaron de mi museo."
+   },
+   {
+    "en": "I hang in the Louvre behind bulletproof glass.",
+    "de": "Ich hänge im Louvre hinter Panzerglas.",
+    "es": "Cuelgo en el Louvre tras un cristal blindado."
+   },
+   {
+    "en": "People argue about my smile.",
+    "de": "Über mein Lächeln wird gestritten.",
+    "es": "La gente discute sobre mi sonrisa."
+   }
+  ],
+  "answer": {
+   "en": "Mona Lisa",
+   "de": "Mona Lisa",
+   "es": "La Gioconda"
+  },
+  "wrong": [
+   {
+    "en": "The Girl with a Pearl Earring",
+    "de": "Das Mädchen mit dem Perlenohrring",
+    "es": "La joven de la perla"
+   },
+   {
+    "en": "The Birth of Venus",
+    "de": "Die Geburt der Venus",
+    "es": "El nacimiento de Venus"
+   },
+   {
+    "en": "The Scream",
+    "de": "Der Schrei",
+    "es": "El grito"
+   }
+  ]
+ },
+ {
+  "id": "pele",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1940 in Três Corações, Brazil.",
+    "de": "Ich wurde 1940 in Três Corações in Brasilien geboren.",
+    "es": "Nací en 1940 en Três Corações, Brasil."
+   },
+   {
+    "en": "I spent most of my club career at Santos.",
+    "de": "Den Großteil meiner Vereinskarriere verbrachte ich beim FC Santos.",
+    "es": "Pasé gran parte de mi carrera en el Santos."
+   },
+   {
+    "en": "I won three World Cups, the first at age 17.",
+    "de": "Ich wurde dreimal Weltmeister, das erste Mal mit 17.",
+    "es": "Gané tres Mundiales, el primero con 17 años."
+   },
+   {
+    "en": "I am called the King of football.",
+    "de": "Man nennt mich den König des Fußballs.",
+    "es": "Me llaman el Rey del fútbol."
+   }
+  ],
+  "answer": {
+   "en": "Pelé",
+   "de": "Pelé",
+   "es": "Pelé"
+  },
+  "wrong": [
+   {
+    "en": "Garrincha",
+    "de": "Garrincha",
+    "es": "Garrincha"
+   },
+   {
+    "en": "Zico",
+    "de": "Zico",
+    "es": "Zico"
+   },
+   {
+    "en": "Romário",
+    "de": "Romário",
+    "es": "Romário"
+   }
+  ]
+ },
+ {
+  "id": "maradona",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1960 near Buenos Aires.",
+    "de": "Ich wurde 1960 bei Buenos Aires geboren.",
+    "es": "Nací en 1960 cerca de Buenos Aires."
+   },
+   {
+    "en": "I led Napoli to their first Serie A titles.",
+    "de": "Ich führte den SSC Neapel zu seinen ersten Meistertiteln.",
+    "es": "Llevé al Nápoles a sus primeros títulos de la Serie A."
+   },
+   {
+    "en": "At the 1986 World Cup I scored with my hand and later the goal of the century.",
+    "de": "Bei der WM 1986 erzielte ich ein Tor mit der Hand und später das Tor des Jahrhunderts.",
+    "es": "En el Mundial de 1986 marqué con la mano y luego el gol del siglo."
+   },
+   {
+    "en": "My nickname for that handball goal is the Hand of God.",
+    "de": "Mein Handtor wurde als Hand Gottes berühmt.",
+    "es": "Mi gol con la mano se hizo famoso como la Mano de Dios."
+   }
+  ],
+  "answer": {
+   "en": "Diego Maradona",
+   "de": "Diego Maradona",
+   "es": "Diego Maradona"
+  },
+  "wrong": [
+   {
+    "en": "Lionel Messi",
+    "de": "Lionel Messi",
+    "es": "Lionel Messi"
+   },
+   {
+    "en": "Mario Kempes",
+    "de": "Mario Kempes",
+    "es": "Mario Kempes"
+   },
+   {
+    "en": "Gabriel Batistuta",
+    "de": "Gabriel Batistuta",
+    "es": "Gabriel Batistuta"
+   }
+  ]
+ },
+ {
+  "id": "messi",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Rosario, Argentina, in 1987.",
+    "de": "Ich wurde 1987 in Rosario in Argentinien geboren.",
+    "es": "Nací en Rosario, Argentina, en 1987."
+   },
+   {
+    "en": "As a boy I joined the Barcelona academy, La Masia.",
+    "de": "Als Junge kam ich in die Barcelona-Akademie La Masia.",
+    "es": "De niño entré en la cantera del Barcelona, La Masia."
+   },
+   {
+    "en": "I have won the Ballon d'Or eight times.",
+    "de": "Ich habe den Ballon d'Or achtmal gewonnen.",
+    "es": "He ganado el Balón de Oro ocho veces."
+   },
+   {
+    "en": "I lifted the World Cup with Argentina in 2022.",
+    "de": "2022 hielt ich mit Argentinien den WM-Pokal in den Händen.",
+    "es": "En 2022 levanté la Copa del Mundo con Argentina."
+   }
+  ],
+  "answer": {
+   "en": "Lionel Messi",
+   "de": "Lionel Messi",
+   "es": "Lionel Messi"
+  },
+  "wrong": [
+   {
+    "en": "Neymar",
+    "de": "Neymar",
+    "es": "Neymar"
+   },
+   {
+    "en": "Ángel Di María",
+    "de": "Ángel Di María",
+    "es": "Ángel Di María"
+   },
+   {
+    "en": "Sergio Agüero",
+    "de": "Sergio Agüero",
+    "es": "Sergio Agüero"
+   }
+  ]
+ },
+ {
+  "id": "cristiano-ronaldo",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born on the island of Madeira in 1985.",
+    "de": "Ich wurde 1985 auf der Insel Madeira geboren.",
+    "es": "Nací en la isla de Madeira en 1985."
+   },
+   {
+    "en": "I played for Sporting, Manchester United, Real Madrid and Juventus.",
+    "de": "Ich spielte für Sporting, Manchester United, Real Madrid und Juventus.",
+    "es": "Jugué en el Sporting, el Manchester United, el Real Madrid y la Juventus."
+   },
+   {
+    "en": "I captained Portugal to the European Championship in 2016.",
+    "de": "2016 führte ich Portugal als Kapitän zum EM-Titel.",
+    "es": "En 2016 capitaneé a Portugal hacia la Eurocopa."
+   },
+   {
+    "en": "I celebrate my goals with a jump and a shout of Siu.",
+    "de": "Meine Tore feiere ich mit einem Sprung und dem Ruf Siu.",
+    "es": "Celebro mis goles con un salto y un grito de Siu."
+   }
+  ],
+  "answer": {
+   "en": "Cristiano Ronaldo",
+   "de": "Cristiano Ronaldo",
+   "es": "Cristiano Ronaldo"
+  },
+  "wrong": [
+   {
+    "en": "Luís Figo",
+    "de": "Luís Figo",
+    "es": "Luís Figo"
+   },
+   {
+    "en": "Eusébio",
+    "de": "Eusébio",
+    "es": "Eusébio"
+   },
+   {
+    "en": "Rui Costa",
+    "de": "Rui Costa",
+    "es": "Rui Costa"
+   }
+  ]
+ },
+ {
+  "id": "zidane",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Marseille in 1972 to Algerian parents.",
+    "de": "Ich wurde 1972 in Marseille als Sohn algerischer Eltern geboren.",
+    "es": "Nací en Marsella en 1972, de padres argelinos."
+   },
+   {
+    "en": "I scored two headers in the 1998 World Cup final.",
+    "de": "Im WM-Finale 1998 erzielte ich zwei Kopfballtore.",
+    "es": "En la final del Mundial de 1998 marqué dos goles de cabeza."
+   },
+   {
+    "en": "I was sent off for a headbutt in the 2006 final.",
+    "de": "Im Finale 2006 sah ich Rot wegen eines Kopfstoßes.",
+    "es": "En la final de 2006 me expulsaron por un cabezazo."
+   },
+   {
+    "en": "I later won three Champions Leagues in a row as Real Madrid coach.",
+    "de": "Später gewann ich als Real-Trainer dreimal in Folge die Champions League.",
+    "es": "Más tarde gané tres Champions seguidas como entrenador del Real Madrid."
+   }
+  ],
+  "answer": {
+   "en": "Zinedine Zidane",
+   "de": "Zinedine Zidane",
+   "es": "Zinedine Zidane"
+  },
+  "wrong": [
+   {
+    "en": "Thierry Henry",
+    "de": "Thierry Henry",
+    "es": "Thierry Henry"
+   },
+   {
+    "en": "Michel Platini",
+    "de": "Michel Platini",
+    "es": "Michel Platini"
+   },
+   {
+    "en": "Patrick Vieira",
+    "de": "Patrick Vieira",
+    "es": "Patrick Vieira"
+   }
+  ]
+ },
+ {
+  "id": "cruyff",
+  "th": "football",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Amsterdam in 1947.",
+    "de": "Ich wurde 1947 in Amsterdam geboren.",
+    "es": "Nací en Ámsterdam en 1947."
+   },
+   {
+    "en": "I wore the number 14 shirt.",
+    "de": "Ich trug die Rückennummer 14.",
+    "es": "Llevaba el dorsal 14."
+   },
+   {
+    "en": "I starred for Ajax and later played and coached at Barcelona.",
+    "de": "Ich glänzte bei Ajax und spielte und trainierte später beim FC Barcelona.",
+    "es": "Brillé en el Ajax y luego jugué y entrené en el Barcelona."
+   },
+   {
+    "en": "A famous dribbling move is named after me.",
+    "de": "Ein berühmter Dribbling-Trick trägt meinen Namen.",
+    "es": "Un famoso regate lleva mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Johan Cruyff",
+   "de": "Johan Cruyff",
+   "es": "Johan Cruyff"
+  },
+  "wrong": [
+   {
+    "en": "Marco van Basten",
+    "de": "Marco van Basten",
+    "es": "Marco van Basten"
+   },
+   {
+    "en": "Ruud Gullit",
+    "de": "Ruud Gullit",
+    "es": "Ruud Gullit"
+   },
+   {
+    "en": "Dennis Bergkamp",
+    "de": "Dennis Bergkamp",
+    "es": "Dennis Bergkamp"
+   }
+  ]
+ },
+ {
+  "id": "beckenbauer",
+  "th": "football",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Munich in 1945.",
+    "de": "Ich wurde 1945 in München geboren.",
+    "es": "Nací en Múnich en 1945."
+   },
+   {
+    "en": "I redefined the position of the sweeper, the libero.",
+    "de": "Ich prägte die Position des Liberos neu.",
+    "es": "Redefiní la posición de líbero."
+   },
+   {
+    "en": "I won the World Cup as a captain in 1974 and as a coach in 1990.",
+    "de": "Ich wurde 1974 als Kapitän und 1990 als Trainer Weltmeister.",
+    "es": "Gané el Mundial como capitán en 1974 y como entrenador en 1990."
+   },
+   {
+    "en": "They call me Der Kaiser.",
+    "de": "Man nennt mich den Kaiser.",
+    "es": "Me llaman El Káiser."
+   }
+  ],
+  "answer": {
+   "en": "Franz Beckenbauer",
+   "de": "Franz Beckenbauer",
+   "es": "Franz Beckenbauer"
+  },
+  "wrong": [
+   {
+    "en": "Gerd Müller",
+    "de": "Gerd Müller",
+    "es": "Gerd Müller"
+   },
+   {
+    "en": "Lothar Matthäus",
+    "de": "Lothar Matthäus",
+    "es": "Lothar Matthäus"
+   },
+   {
+    "en": "Berti Vogts",
+    "de": "Berti Vogts",
+    "es": "Berti Vogts"
+   }
+  ]
+ },
+ {
+  "id": "iniesta",
+  "th": "football",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Fuentealbilla in 1984.",
+    "de": "Ich wurde 1984 in Fuentealbilla geboren.",
+    "es": "Nací en Fuentealbilla en 1984."
+   },
+   {
+    "en": "I grew up in Barcelona's academy and played alongside Xavi.",
+    "de": "Ich wuchs in Barcelonas Akademie auf und spielte an der Seite von Xavi.",
+    "es": "Crecí en la cantera del Barcelona y jugué junto a Xavi."
+   },
+   {
+    "en": "I won the Champions League four times as a midfielder.",
+    "de": "Ich gewann als Mittelfeldspieler viermal die Champions League.",
+    "es": "Gané cuatro Champions como centrocampista."
+   },
+   {
+    "en": "I scored in extra time of the 2010 World Cup final.",
+    "de": "Ich erzielte in der Verlängerung des WM-Finales 2010 das Siegtor.",
+    "es": "Marqué en la prórroga de la final del Mundial 2010."
+   }
+  ],
+  "answer": {
+   "en": "Andrés Iniesta",
+   "de": "Andrés Iniesta",
+   "es": "Andrés Iniesta"
+  },
+  "wrong": [
+   {
+    "en": "Xavi",
+    "de": "Xavi",
+    "es": "Xavi"
+   },
+   {
+    "en": "Sergio Busquets",
+    "de": "Sergio Busquets",
+    "es": "Sergio Busquets"
+   },
+   {
+    "en": "David Villa",
+    "de": "David Villa",
+    "es": "David Villa"
+   }
+  ]
+ },
+ {
+  "id": "ronaldinho",
+  "th": "football",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Porto Alegre in 1980.",
+    "de": "Ich wurde 1980 in Porto Alegre geboren.",
+    "es": "Nací en Porto Alegre en 1980."
+   },
+   {
+    "en": "I won the World Cup with Brazil in 2002.",
+    "de": "Ich wurde 2002 mit Brasilien Weltmeister.",
+    "es": "Gané el Mundial con Brasil en 2002."
+   },
+   {
+    "en": "I won the Ballon d'Or in 2005 while playing for Barcelona.",
+    "de": "2005 gewann ich den Ballon d'Or im Trikot des FC Barcelona.",
+    "es": "Gané el Balón de Oro en 2005 jugando para el Barcelona."
+   },
+   {
+    "en": "I was famous for my toothy smile and my tricks.",
+    "de": "Ich war berühmt für mein breites Lächeln und meine Tricks.",
+    "es": "Era famoso por mi sonrisa y mis regates."
+   }
+  ],
+  "answer": {
+   "en": "Ronaldinho",
+   "de": "Ronaldinho",
+   "es": "Ronaldinho"
+  },
+  "wrong": [
+   {
+    "en": "Rivaldo",
+    "de": "Rivaldo",
+    "es": "Rivaldo"
+   },
+   {
+    "en": "Kaká",
+    "de": "Kaká",
+    "es": "Kaká"
+   },
+   {
+    "en": "Neymar",
+    "de": "Neymar",
+    "es": "Neymar"
+   }
+  ]
+ },
+ {
+  "id": "mbappe",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1998 in a suburb of Paris.",
+    "de": "Ich wurde 1998 in einem Pariser Vorort geboren.",
+    "es": "Nací en 1998 en un suburbio de París."
+   },
+   {
+    "en": "I won the World Cup in 2018 as a teenager.",
+    "de": "Ich wurde 2018 als Teenager Weltmeister.",
+    "es": "Gané el Mundial en 2018 siendo adolescente."
+   },
+   {
+    "en": "I scored a hat-trick in the 2022 final but ended on the losing side.",
+    "de": "Im Finale 2022 erzielte ich einen Hattrick, verlor aber trotzdem.",
+    "es": "En la final de 2022 marqué un triplete, pero perdí."
+   },
+   {
+    "en": "I left Paris Saint-Germain for Real Madrid.",
+    "de": "Ich verließ Paris Saint-Germain und wechselte zu Real Madrid.",
+    "es": "Dejé el Paris Saint-Germain para fichar por el Real Madrid."
+   }
+  ],
+  "answer": {
+   "en": "Kylian Mbappé",
+   "de": "Kylian Mbappé",
+   "es": "Kylian Mbappé"
+  },
+  "wrong": [
+   {
+    "en": "Antoine Griezmann",
+    "de": "Antoine Griezmann",
+    "es": "Antoine Griezmann"
+   },
+   {
+    "en": "Karim Benzema",
+    "de": "Karim Benzema",
+    "es": "Karim Benzema"
+   },
+   {
+    "en": "Ousmane Dembélé",
+    "de": "Ousmane Dembélé",
+    "es": "Ousmane Dembélé"
+   }
+  ]
+ },
+ {
+  "id": "haaland",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Leeds in 2000.",
+    "de": "Ich wurde 2000 in Leeds geboren.",
+    "es": "Nací en Leeds en 2000."
+   },
+   {
+    "en": "My father also played professionally in England.",
+    "de": "Auch mein Vater war Profi in England.",
+    "es": "Mi padre también fue profesional en Inglaterra."
+   },
+   {
+    "en": "I scored for fun at Borussia Dortmund before joining Manchester City.",
+    "de": "Ich traf in Dortmund am Fließband, bevor ich zu Manchester City ging.",
+    "es": "Marqué goles a mansalva en el Borussia Dortmund antes de fichar por el Manchester City."
+   },
+   {
+    "en": "I am a tall Norwegian striker.",
+    "de": "Ich bin ein hochgewachsener norwegischer Stürmer.",
+    "es": "Soy un delantero noruego muy alto."
+   }
+  ],
+  "answer": {
+   "en": "Erling Haaland",
+   "de": "Erling Haaland",
+   "es": "Erling Haaland"
+  },
+  "wrong": [
+   {
+    "en": "Martin Ødegaard",
+    "de": "Martin Ødegaard",
+    "es": "Martin Ødegaard"
+   },
+   {
+    "en": "Viktor Gyökeres",
+    "de": "Viktor Gyökeres",
+    "es": "Viktor Gyökeres"
+   },
+   {
+    "en": "Alexander Isak",
+    "de": "Alexander Isak",
+    "es": "Alexander Isak"
+   }
+  ]
+ },
+ {
+  "id": "klose",
+  "th": "football",
+  "diff": 3,
+  "clues": [
+   {
+    "en": "I was born in Poland in 1978.",
+    "de": "Ich wurde 1978 in Polen geboren.",
+    "es": "Nací en Polonia en 1978."
+   },
+   {
+    "en": "I played for Kaiserslautern, Werder Bremen, Bayern and Lazio.",
+    "de": "Ich spielte für Kaiserslautern, Werder Bremen, Bayern und Lazio.",
+    "es": "Jugué en el Kaiserslautern, el Werder Bremen, el Bayern y la Lazio."
+   },
+   {
+    "en": "I celebrated goals with a backflip.",
+    "de": "Meine Tore feierte ich mit einem Salto.",
+    "es": "Celebraba mis goles con un mortal hacia atrás."
+   },
+   {
+    "en": "I am the all-time top scorer at World Cups with 16 goals.",
+    "de": "Ich bin mit 16 Toren der beste WM-Torschütze aller Zeiten.",
+    "es": "Soy el máximo goleador de la historia de los Mundiales con 16 goles."
+   }
+  ],
+  "answer": {
+   "en": "Miroslav Klose",
+   "de": "Miroslav Klose",
+   "es": "Miroslav Klose"
+  },
+  "wrong": [
+   {
+    "en": "Thomas Müller",
+    "de": "Thomas Müller",
+    "es": "Thomas Müller"
+   },
+   {
+    "en": "Lukas Podolski",
+    "de": "Lukas Podolski",
+    "es": "Lukas Podolski"
+   },
+   {
+    "en": "Mario Gómez",
+    "de": "Mario Gómez",
+    "es": "Mario Gómez"
+   }
+  ]
+ },
+ {
+  "id": "real-madrid",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was founded in 1902.",
+    "de": "Ich wurde 1902 gegründet.",
+    "es": "Fui fundado en 1902."
+   },
+   {
+    "en": "I play my home games at the Santiago Bernabéu.",
+    "de": "Meine Heimspiele trage ich im Santiago Bernabéu aus.",
+    "es": "Juego de local en el Santiago Bernabéu."
+   },
+   {
+    "en": "I have won more European Cups than any other club.",
+    "de": "Ich habe mehr Europapokale der Landesmeister gewonnen als jeder andere Klub.",
+    "es": "He ganado más Copas de Europa que ningún otro club."
+   },
+   {
+    "en": "I play in all white and my rival is Barcelona.",
+    "de": "Ich spiele ganz in Weiß, und mein Rivale ist Barcelona.",
+    "es": "Visto de blanco y mi rival es el Barcelona."
+   }
+  ],
+  "answer": {
+   "en": "Real Madrid",
+   "de": "Real Madrid",
+   "es": "Real Madrid"
+  },
+  "wrong": [
+   {
+    "en": "FC Barcelona",
+    "de": "FC Barcelona",
+    "es": "FC Barcelona"
+   },
+   {
+    "en": "Atlético Madrid",
+    "de": "Atlético Madrid",
+    "es": "Atlético Madrid"
+   },
+   {
+    "en": "AC Milan",
+    "de": "AC Milan",
+    "es": "AC Milan"
+   }
+  ]
+ },
+ {
+  "id": "fc-barcelona",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was founded in 1899 by a Swiss man.",
+    "de": "Ich wurde 1899 von einem Schweizer gegründet.",
+    "es": "Fui fundado en 1899 por un suizo."
+   },
+   {
+    "en": "My motto is Més que un club.",
+    "de": "Mein Motto lautet Més que un club.",
+    "es": "Mi lema es Més que un club."
+   },
+   {
+    "en": "I train young players at La Masia.",
+    "de": "Ich bilde junge Spieler in La Masia aus.",
+    "es": "Formo a jóvenes jugadores en La Masía."
+   },
+   {
+    "en": "I play at Camp Nou in blue and garnet stripes.",
+    "de": "Ich spiele im Camp Nou in blau-granatroten Streifen.",
+    "es": "Juego en el Camp Nou con rayas azulgranas."
+   }
+  ],
+  "answer": {
+   "en": "FC Barcelona",
+   "de": "FC Barcelona",
+   "es": "FC Barcelona"
+  },
+  "wrong": [
+   {
+    "en": "Real Madrid",
+    "de": "Real Madrid",
+    "es": "Real Madrid"
+   },
+   {
+    "en": "Valencia CF",
+    "de": "Valencia CF",
+    "es": "Valencia CF"
+   },
+   {
+    "en": "Sevilla FC",
+    "de": "Sevilla FC",
+    "es": "Sevilla FC"
+   }
+  ]
+ },
+ {
+  "id": "bayern-munich",
+  "th": "football",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was founded in 1900.",
+    "de": "Ich wurde 1900 gegründet.",
+    "es": "Fui fundado en 1900."
+   },
+   {
+    "en": "I play my home games in the Allianz Arena.",
+    "de": "Meine Heimspiele trage ich in der Allianz Arena aus.",
+    "es": "Juego de local en el Allianz Arena."
+   },
+   {
+    "en": "I have won the German league more often than anyone.",
+    "de": "Ich habe die deutsche Meisterschaft öfter gewonnen als jeder andere.",
+    "es": "He ganado la liga alemana más veces que nadie."
+   },
+   {
+    "en": "My nickname is Die Roten and I am based in Bavaria.",
+    "de": "Mein Spitzname ist Die Roten, und ich komme aus Bayern.",
+    "es": "Mi apodo es Die Roten y soy de Baviera."
+   }
+  ],
+  "answer": {
+   "en": "FC Bayern Munich",
+   "de": "FC Bayern München",
+   "es": "Bayern de Múnich"
+  },
+  "wrong": [
+   {
+    "en": "Borussia Dortmund",
+    "de": "Borussia Dortmund",
+    "es": "Borussia Dortmund"
+   },
+   {
+    "en": "Schalke 04",
+    "de": "Schalke 04",
+    "es": "Schalke 04"
+   },
+   {
+    "en": "Hamburger SV",
+    "de": "Hamburger SV",
+    "es": "Hamburger SV"
+   }
+  ]
+ },
+ {
+  "id": "usain-bolt",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Jamaica in 1986.",
+    "de": "Ich wurde 1986 in Jamaika geboren.",
+    "es": "Nací en Jamaica en 1986."
+   },
+   {
+    "en": "I won three Olympic gold medals in a row in the 100 m.",
+    "de": "Ich gewann dreimal in Folge Olympiagold über 100 m.",
+    "es": "Gané tres oros olímpicos seguidos en los 100 m."
+   },
+   {
+    "en": "My world record in the 100 m is 9.58 seconds.",
+    "de": "Mein Weltrekord über 100 m beträgt 9,58 Sekunden.",
+    "es": "Mi récord mundial en los 100 m es de 9,58 segundos."
+   },
+   {
+    "en": "I strike a lightning bolt pose.",
+    "de": "Ich zeige die Blitz-Pose.",
+    "es": "Hago la pose del rayo."
+   }
+  ],
+  "answer": {
+   "en": "Usain Bolt",
+   "de": "Usain Bolt",
+   "es": "Usain Bolt"
+  },
+  "wrong": [
+   {
+    "en": "Carl Lewis",
+    "de": "Carl Lewis",
+    "es": "Carl Lewis"
+   },
+   {
+    "en": "Justin Gatlin",
+    "de": "Justin Gatlin",
+    "es": "Justin Gatlin"
+   },
+   {
+    "en": "Yohan Blake",
+    "de": "Yohan Blake",
+    "es": "Yohan Blake"
+   }
+  ]
+ },
+ {
+  "id": "michael-jordan",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Brooklyn in 1963.",
+    "de": "Ich wurde 1963 in Brooklyn geboren.",
+    "es": "Nací en Brooklyn en 1963."
+   },
+   {
+    "en": "I played for the Chicago Bulls and wore number 23.",
+    "de": "Ich spielte für die Chicago Bulls und trug die Nummer 23.",
+    "es": "Jugué en los Chicago Bulls con el número 23."
+   },
+   {
+    "en": "I won six NBA championships.",
+    "de": "Ich gewann sechs NBA-Meisterschaften.",
+    "es": "Gané seis campeonatos de la NBA."
+   },
+   {
+    "en": "I starred alongside Bugs Bunny in Space Jam.",
+    "de": "Ich spielte an der Seite von Bugs Bunny in Space Jam.",
+    "es": "Actué junto a Bugs Bunny en Space Jam."
+   }
+  ],
+  "answer": {
+   "en": "Michael Jordan",
+   "de": "Michael Jordan",
+   "es": "Michael Jordan"
+  },
+  "wrong": [
+   {
+    "en": "Kobe Bryant",
+    "de": "Kobe Bryant",
+    "es": "Kobe Bryant"
+   },
+   {
+    "en": "Magic Johnson",
+    "de": "Magic Johnson",
+    "es": "Magic Johnson"
+   },
+   {
+    "en": "Larry Bird",
+    "de": "Larry Bird",
+    "es": "Larry Bird"
+   }
+  ]
+ },
+ {
+  "id": "serena-williams",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Michigan in 1981.",
+    "de": "Ich wurde 1981 in Michigan geboren.",
+    "es": "Nací en Míchigan en 1981."
+   },
+   {
+    "en": "My older sister is also a tennis champion.",
+    "de": "Meine ältere Schwester ist ebenfalls Tennismeisterin.",
+    "es": "Mi hermana mayor también es campeona de tenis."
+   },
+   {
+    "en": "I won 23 Grand Slam singles titles.",
+    "de": "Ich gewann 23 Grand-Slam-Einzeltitel.",
+    "es": "Gané 23 títulos individuales de Grand Slam."
+   },
+   {
+    "en": "I retired in 2022 after the US Open.",
+    "de": "Ich beendete 2022 nach den US Open meine Karriere.",
+    "es": "Me retiré en 2022 después del US Open."
+   }
+  ],
+  "answer": {
+   "en": "Serena Williams",
+   "de": "Serena Williams",
+   "es": "Serena Williams"
+  },
+  "wrong": [
+   {
+    "en": "Venus Williams",
+    "de": "Venus Williams",
+    "es": "Venus Williams"
+   },
+   {
+    "en": "Martina Navratilova",
+    "de": "Martina Navratilova",
+    "es": "Martina Navratilova"
+   },
+   {
+    "en": "Steffi Graf",
+    "de": "Steffi Graf",
+    "es": "Steffi Graf"
+   }
+  ]
+ },
+ {
+  "id": "federer",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Basel in 1981.",
+    "de": "Ich wurde 1981 in Basel geboren.",
+    "es": "Nací en Basilea en 1981."
+   },
+   {
+    "en": "I won Wimbledon eight times.",
+    "de": "Ich gewann Wimbledon achtmal.",
+    "es": "Gané Wimbledon ocho veces."
+   },
+   {
+    "en": "I won 20 Grand Slam singles titles.",
+    "de": "Ich gewann 20 Grand-Slam-Einzeltitel.",
+    "es": "Gané 20 títulos individuales de Grand Slam."
+   },
+   {
+    "en": "I am a Swiss tennis star with an elegant one-handed backhand.",
+    "de": "Ich bin ein Schweizer Tennisstar mit elegantem einhändigem Rückhandschlag.",
+    "es": "Soy un tenista suizo con un elegante revés a una mano."
+   }
+  ],
+  "answer": {
+   "en": "Roger Federer",
+   "de": "Roger Federer",
+   "es": "Roger Federer"
+  },
+  "wrong": [
+   {
+    "en": "Rafael Nadal",
+    "de": "Rafael Nadal",
+    "es": "Rafael Nadal"
+   },
+   {
+    "en": "Novak Djokovic",
+    "de": "Novak Djokovic",
+    "es": "Novak Djokovic"
+   },
+   {
+    "en": "Stan Wawrinka",
+    "de": "Stan Wawrinka",
+    "es": "Stan Wawrinka"
+   }
+  ]
+ },
+ {
+  "id": "nadal",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Mallorca in 1986.",
+    "de": "Ich wurde 1986 auf Mallorca geboren.",
+    "es": "Nací en Mallorca en 1986."
+   },
+   {
+    "en": "I am left-handed and play with a heavy topspin.",
+    "de": "Ich bin Linkshänder und spiele mit viel Topspin.",
+    "es": "Soy zurdo y juego con mucho topspin."
+   },
+   {
+    "en": "I won the French Open 14 times.",
+    "de": "Ich gewann die French Open 14-mal.",
+    "es": "Gané Roland Garros 14 veces."
+   },
+   {
+    "en": "I am the King of Clay.",
+    "de": "Ich bin der König des Sandplatzes.",
+    "es": "Soy el Rey de la tierra batida."
+   }
+  ],
+  "answer": {
+   "en": "Rafael Nadal",
+   "de": "Rafael Nadal",
+   "es": "Rafael Nadal"
+  },
+  "wrong": [
+   {
+    "en": "Carlos Alcaraz",
+    "de": "Carlos Alcaraz",
+    "es": "Carlos Alcaraz"
+   },
+   {
+    "en": "David Ferrer",
+    "de": "David Ferrer",
+    "es": "David Ferrer"
+   },
+   {
+    "en": "Juan Martín del Potro",
+    "de": "Juan Martín del Potro",
+    "es": "Juan Martín del Potro"
+   }
+  ]
+ },
+ {
+  "id": "muhammad-ali",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Louisville in 1942 under a different name.",
+    "de": "Ich wurde 1942 in Louisville unter anderem Namen geboren.",
+    "es": "Nací en Louisville en 1942 con otro nombre."
+   },
+   {
+    "en": "I won Olympic gold in 1960 as a light heavyweight.",
+    "de": "1960 gewann ich Olympiagold im Halbschwergewicht.",
+    "es": "En 1960 gané el oro olímpico en peso semipesado."
+   },
+   {
+    "en": "I beat George Foreman in the Rumble in the Jungle.",
+    "de": "Ich besiegte George Foreman im Rumble in the Jungle.",
+    "es": "Vencí a George Foreman en el Rumble in the Jungle."
+   },
+   {
+    "en": "I said I would float like a butterfly and sting like a bee.",
+    "de": "Ich sagte, ich schwebe wie ein Schmetterling und steche wie eine Biene.",
+    "es": "Dije que flotaría como una mariposa y picaría como una abeja."
+   }
+  ],
+  "answer": {
+   "en": "Muhammad Ali",
+   "de": "Muhammad Ali",
+   "es": "Muhammad Ali"
+  },
+  "wrong": [
+   {
+    "en": "Mike Tyson",
+    "de": "Mike Tyson",
+    "es": "Mike Tyson"
+   },
+   {
+    "en": "Joe Frazier",
+    "de": "Joe Frazier",
+    "es": "Joe Frazier"
+   },
+   {
+    "en": "George Foreman",
+    "de": "George Foreman",
+    "es": "George Foreman"
+   }
+  ]
+ },
+ {
+  "id": "michael-phelps",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Baltimore in 1985.",
+    "de": "Ich wurde 1985 in Baltimore geboren.",
+    "es": "Nací en Baltimore en 1985."
+   },
+   {
+    "en": "I won eight gold medals at the Beijing Games in 2008.",
+    "de": "Bei den Spielen in Peking 2008 gewann ich acht Goldmedaillen.",
+    "es": "En los Juegos de Pekín 2008 gané ocho medallas de oro."
+   },
+   {
+    "en": "I have 23 Olympic gold medals.",
+    "de": "Ich habe 23 olympische Goldmedaillen.",
+    "es": "Tengo 23 medallas de oro olímpicas."
+   },
+   {
+    "en": "They call me the Baltimore Bullet and I swim butterfly.",
+    "de": "Man nennt mich die Baltimore-Kugel, und ich schwimme Schmetterling.",
+    "es": "Me llaman la Bala de Baltimore y nado mariposa."
+   }
+  ],
+  "answer": {
+   "en": "Michael Phelps",
+   "de": "Michael Phelps",
+   "es": "Michael Phelps"
+  },
+  "wrong": [
+   {
+    "en": "Ryan Lochte",
+    "de": "Ryan Lochte",
+    "es": "Ryan Lochte"
+   },
+   {
+    "en": "Mark Spitz",
+    "de": "Mark Spitz",
+    "es": "Mark Spitz"
+   },
+   {
+    "en": "Ian Thorpe",
+    "de": "Ian Thorpe",
+    "es": "Ian Thorpe"
+   }
+  ]
+ },
+ {
+  "id": "schumacher",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Hürth, Germany, in 1969.",
+    "de": "Ich wurde 1969 in Hürth in Deutschland geboren.",
+    "es": "Nací en Hürth, Alemania, en 1969."
+   },
+   {
+    "en": "I won two titles with Benetton.",
+    "de": "Ich gewann zwei Titel mit Benetton.",
+    "es": "Gané dos títulos con Benetton."
+   },
+   {
+    "en": "I won five titles in a row with Ferrari.",
+    "de": "Ich gewann fünf Titel in Folge mit Ferrari.",
+    "es": "Gané cinco títulos seguidos con Ferrari."
+   },
+   {
+    "en": "I won seven Formula 1 world championships.",
+    "de": "Ich gewann sieben Formel-1-Weltmeisterschaften.",
+    "es": "Gané siete campeonatos mundiales de Fórmula 1."
+   }
+  ],
+  "answer": {
+   "en": "Michael Schumacher",
+   "de": "Michael Schumacher",
+   "es": "Michael Schumacher"
+  },
+  "wrong": [
+   {
+    "en": "Sebastian Vettel",
+    "de": "Sebastian Vettel",
+    "es": "Sebastian Vettel"
+   },
+   {
+    "en": "Ayrton Senna",
+    "de": "Ayrton Senna",
+    "es": "Ayrton Senna"
+   },
+   {
+    "en": "Mika Häkkinen",
+    "de": "Mika Häkkinen",
+    "es": "Mika Häkkinen"
+   }
+  ]
+ },
+ {
+  "id": "lewis-hamilton",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Stevenage in 1985.",
+    "de": "Ich wurde 1985 in Stevenage geboren.",
+    "es": "Nací en Stevenage en 1985."
+   },
+   {
+    "en": "I won the title in my second season, 2008.",
+    "de": "In meiner zweiten Saison, 2008, wurde ich Weltmeister.",
+    "es": "Gané el título en mi segunda temporada, 2008."
+   },
+   {
+    "en": "I won six titles with Mercedes.",
+    "de": "Ich gewann sechs Titel mit Mercedes.",
+    "es": "Gané seis títulos con Mercedes."
+   },
+   {
+    "en": "I am a British seven-time Formula 1 world champion.",
+    "de": "Ich bin siebenfacher britischer Formel-1-Weltmeister.",
+    "es": "Soy un siete veces campeón del mundo británico de Fórmula 1."
+   }
+  ],
+  "answer": {
+   "en": "Lewis Hamilton",
+   "de": "Lewis Hamilton",
+   "es": "Lewis Hamilton"
+  },
+  "wrong": [
+   {
+    "en": "Fernando Alonso",
+    "de": "Fernando Alonso",
+    "es": "Fernando Alonso"
+   },
+   {
+    "en": "Max Verstappen",
+    "de": "Max Verstappen",
+    "es": "Max Verstappen"
+   },
+   {
+    "en": "Jenson Button",
+    "de": "Jenson Button",
+    "es": "Jenson Button"
+   }
+  ]
+ },
+ {
+  "id": "tiger-woods",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in California in 1975.",
+    "de": "Ich wurde 1975 in Kalifornien geboren.",
+    "es": "Nací en California en 1975."
+   },
+   {
+    "en": "I won the Masters in 1997 at age 21.",
+    "de": "1997 gewann ich mit 21 das Masters.",
+    "es": "En 1997 gané el Masters con 21 años."
+   },
+   {
+    "en": "I have won 15 major golf championships.",
+    "de": "Ich habe 15 Major-Turniere im Golf gewonnen.",
+    "es": "He ganado 15 torneos grandes de golf."
+   },
+   {
+    "en": "I wear a red shirt on Sundays.",
+    "de": "Sonntags trage ich ein rotes Hemd.",
+    "es": "Los domingos visto una camiseta roja."
+   }
+  ],
+  "answer": {
+   "en": "Tiger Woods",
+   "de": "Tiger Woods",
+   "es": "Tiger Woods"
+  },
+  "wrong": [
+   {
+    "en": "Rory McIlroy",
+    "de": "Rory McIlroy",
+    "es": "Rory McIlroy"
+   },
+   {
+    "en": "Phil Mickelson",
+    "de": "Phil Mickelson",
+    "es": "Phil Mickelson"
+   },
+   {
+    "en": "Jack Nicklaus",
+    "de": "Jack Nicklaus",
+    "es": "Jack Nicklaus"
+   }
+  ]
+ },
+ {
+  "id": "lebron-james",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Akron, Ohio, in 1984.",
+    "de": "Ich wurde 1984 in Akron, Ohio, geboren.",
+    "es": "Nací en Akron, Ohio, en 1984."
+   },
+   {
+    "en": "I went straight from high school to the NBA in 2003.",
+    "de": "Ich ging 2003 direkt von der High School in die NBA.",
+    "es": "Pasé directamente del instituto a la NBA en 2003."
+   },
+   {
+    "en": "I have won titles with Miami, Cleveland and the Lakers.",
+    "de": "Ich gewann Titel mit Miami, Cleveland und den Lakers.",
+    "es": "He ganado títulos con Miami, Cleveland y los Lakers."
+   },
+   {
+    "en": "In 2023 I became the NBA's all-time leading scorer.",
+    "de": "2023 wurde ich zum besten Punktesammler der NBA-Geschichte.",
+    "es": "En 2023 me convertí en el máximo anotador de la historia de la NBA."
+   }
+  ],
+  "answer": {
+   "en": "LeBron James",
+   "de": "LeBron James",
+   "es": "LeBron James"
+  },
+  "wrong": [
+   {
+    "en": "Kevin Durant",
+    "de": "Kevin Durant",
+    "es": "Kevin Durant"
+   },
+   {
+    "en": "Stephen Curry",
+    "de": "Stephen Curry",
+    "es": "Stephen Curry"
+   },
+   {
+    "en": "Shaquille O'Neal",
+    "de": "Shaquille O'Neal",
+    "es": "Shaquille O'Neal"
+   }
+  ]
+ },
+ {
+  "id": "simone-biles",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Ohio in 1997 and grew up in Texas.",
+    "de": "Ich wurde 1997 in Ohio geboren und wuchs in Texas auf.",
+    "es": "Nací en Ohio en 1997 y crecí en Texas."
+   },
+   {
+    "en": "I am just 1.42 m tall.",
+    "de": "Ich bin nur 1,42 m groß.",
+    "es": "Mido solo 1,42 m."
+   },
+   {
+    "en": "Several skills in gymnastics are named after me.",
+    "de": "Mehrere Elemente im Turnen sind nach mir benannt.",
+    "es": "Varios elementos de la gimnasia llevan mi nombre."
+   },
+   {
+    "en": "I am the most decorated gymnast in world championship history.",
+    "de": "Ich bin die erfolgreichste Turnerin der WM-Geschichte.",
+    "es": "Soy la gimnasta más laureada de la historia de los Mundiales."
+   }
+  ],
+  "answer": {
+   "en": "Simone Biles",
+   "de": "Simone Biles",
+   "es": "Simone Biles"
+  },
+  "wrong": [
+   {
+    "en": "Gabby Douglas",
+    "de": "Gabby Douglas",
+    "es": "Gabby Douglas"
+   },
+   {
+    "en": "Aly Raisman",
+    "de": "Aly Raisman",
+    "es": "Aly Raisman"
+   },
+   {
+    "en": "Nadia Comăneci",
+    "de": "Nadia Comăneci",
+    "es": "Nadia Comăneci"
+   }
+  ]
+ },
+ {
+  "id": "nadia-comaneci",
+  "th": "sport",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Romania in 1961.",
+    "de": "Ich wurde 1961 in Rumänien geboren.",
+    "es": "Nací en Rumanía en 1961."
+   },
+   {
+    "en": "I competed at the 1976 Olympics in Montreal at the age of 14.",
+    "de": "Ich nahm 1976 mit 14 Jahren an den Olympischen Spielen in Montreal teil.",
+    "es": "Competí en los Juegos de Montreal 1976 con 14 años."
+   },
+   {
+    "en": "The scoreboard could not show my score, so it displayed 1.00.",
+    "de": "Die Anzeigetafel konnte meine Note nicht darstellen, sie zeigte 1,00.",
+    "es": "El marcador no pudo mostrar mi nota y puso 1,00."
+   },
+   {
+    "en": "I scored the first perfect 10 in Olympic gymnastics.",
+    "de": "Ich erzielte die erste perfekte 10 im olympischen Turnen.",
+    "es": "Conseguí el primer 10 perfecto en la gimnasia olímpica."
+   }
+  ],
+  "answer": {
+   "en": "Nadia Comăneci",
+   "de": "Nadia Comăneci",
+   "es": "Nadia Comăneci"
+  },
+  "wrong": [
+   {
+    "en": "Olga Korbut",
+    "de": "Olga Korbut",
+    "es": "Olga Korbut"
+   },
+   {
+    "en": "Simone Biles",
+    "de": "Simone Biles",
+    "es": "Simone Biles"
+   },
+   {
+    "en": "Larisa Latynina",
+    "de": "Larisa Latynina",
+    "es": "Larisa Latynina"
+   }
+  ]
+ },
+ {
+  "id": "jesse-owens",
+  "th": "sport",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Alabama in 1913.",
+    "de": "Ich wurde 1913 in Alabama geboren.",
+    "es": "Nací en Alabama en 1913."
+   },
+   {
+    "en": "I competed at the 1936 Olympics in Berlin.",
+    "de": "1936 nahm ich an den Olympischen Spielen in Berlin teil.",
+    "es": "Competí en los Juegos de Berlín 1936."
+   },
+   {
+    "en": "I won four gold medals in athletics there.",
+    "de": "Dort gewann ich vier Goldmedaillen in der Leichtathletik.",
+    "es": "Allí gané cuatro medallas de oro en atletismo."
+   },
+   {
+    "en": "My success embarrassed Hitler's racist propaganda.",
+    "de": "Mein Erfolg blamierte Hitlers rassistische Propaganda.",
+    "es": "Mi éxito dejó en evidencia la propaganda racista de Hitler."
+   }
+  ],
+  "answer": {
+   "en": "Jesse Owens",
+   "de": "Jesse Owens",
+   "es": "Jesse Owens"
+  },
+  "wrong": [
+   {
+    "en": "Carl Lewis",
+    "de": "Carl Lewis",
+    "es": "Carl Lewis"
+   },
+   {
+    "en": "Eric Liddell",
+    "de": "Eric Liddell",
+    "es": "Eric Liddell"
+   },
+   {
+    "en": "Bob Beamon",
+    "de": "Bob Beamon",
+    "es": "Bob Beamon"
+   }
+  ]
+ },
+ {
+  "id": "wimbledon",
+  "th": "sport",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I am the oldest tennis tournament in the world.",
+    "de": "Ich bin das älteste Tennisturnier der Welt.",
+    "es": "Soy el torneo de tenis más antiguo del mundo."
+   },
+   {
+    "en": "I take place every summer in southwest London.",
+    "de": "Ich finde jeden Sommer im Südwesten Londons statt.",
+    "es": "Me celebro cada verano en el suroeste de Londres."
+   },
+   {
+    "en": "My players must wear almost all white.",
+    "de": "Meine Spieler müssen fast ganz in Weiß spielen.",
+    "es": "Mis jugadores deben vestir casi todo de blanco."
+   },
+   {
+    "en": "I am played on grass and served with strawberries and cream.",
+    "de": "Ich werde auf Rasen gespielt und mit Erdbeeren und Sahne serviert.",
+    "es": "Se juega sobre hierba y se sirve con fresas con nata."
+   }
+  ],
+  "answer": {
+   "en": "Wimbledon",
+   "de": "Wimbledon",
+   "es": "Wimbledon"
+  },
+  "wrong": [
+   {
+    "en": "US Open",
+    "de": "US Open",
+    "es": "US Open"
+   },
+   {
+    "en": "Roland Garros",
+    "de": "French Open",
+    "es": "Roland Garros"
+   },
+   {
+    "en": "Australian Open",
+    "de": "Australian Open",
+    "es": "Abierto de Australia"
+   }
+  ]
+ },
+ {
+  "id": "super-mario",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I first appeared in 1981 in an arcade game with a giant ape.",
+    "de": "Ich trat 1981 erstmals in einem Automatenspiel mit einem Riesenaffen auf.",
+    "es": "Aparecí por primera vez en 1981 en un arcade con un gorila gigante."
+   },
+   {
+    "en": "I was created by Shigeru Miyamoto.",
+    "de": "Ich wurde von Shigeru Miyamoto erfunden.",
+    "es": "Fui creado por Shigeru Miyamoto."
+   },
+   {
+    "en": "I am a plumber with a brother named Luigi.",
+    "de": "Ich bin ein Klempner und habe einen Bruder namens Luigi.",
+    "es": "Soy fontanero y tengo un hermano llamado Luigi."
+   },
+   {
+    "en": "I jump on Goombas and rescue Princess Peach.",
+    "de": "Ich springe auf Goombas und rette Prinzessin Peach.",
+    "es": "Salto sobre Goombas y rescato a la princesa Peach."
+   }
+  ],
+  "answer": {
+   "en": "Mario",
+   "de": "Mario",
+   "es": "Mario"
+  },
+  "wrong": [
+   {
+    "en": "Luigi",
+    "de": "Luigi",
+    "es": "Luigi"
+   },
+   {
+    "en": "Wario",
+    "de": "Wario",
+    "es": "Wario"
+   },
+   {
+    "en": "Sonic",
+    "de": "Sonic",
+    "es": "Sonic"
+   }
+  ]
+ },
+ {
+  "id": "pac-man",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was released in 1980 by Namco in Japan.",
+    "de": "Ich erschien 1980 bei Namco in Japan.",
+    "es": "Salí en 1980 de la mano de Namco en Japón."
+   },
+   {
+    "en": "I live in a maze full of dots.",
+    "de": "Ich lebe in einem Labyrinth voller Punkte.",
+    "es": "Vivo en un laberinto lleno de puntos."
+   },
+   {
+    "en": "Four ghosts named Blinky, Pinky, Inky and Clyde chase me.",
+    "de": "Vier Geister namens Blinky, Pinky, Inky und Clyde jagen mich.",
+    "es": "Cuatro fantasmas llamados Blinky, Pinky, Inky y Clyde me persiguen."
+   },
+   {
+    "en": "I am a yellow circle with a big mouth.",
+    "de": "Ich bin ein gelber Kreis mit einem großen Mund.",
+    "es": "Soy un círculo amarillo con una boca enorme."
+   }
+  ],
+  "answer": {
+   "en": "Pac-Man",
+   "de": "Pac-Man",
+   "es": "Pac-Man"
+  },
+  "wrong": [
+   {
+    "en": "Space Invaders",
+    "de": "Space Invaders",
+    "es": "Space Invaders"
+   },
+   {
+    "en": "Frogger",
+    "de": "Frogger",
+    "es": "Frogger"
+   },
+   {
+    "en": "Donkey Kong",
+    "de": "Donkey Kong",
+    "es": "Donkey Kong"
+   }
+  ]
+ },
+ {
+  "id": "pikachu",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I first appeared in 1996 in Japan.",
+    "de": "Ich erschien 1996 erstmals in Japan.",
+    "es": "Aparecí por primera vez en 1996 en Japón."
+   },
+   {
+    "en": "I am a partner of a boy named Ash.",
+    "de": "Ich bin der Partner eines Jungen namens Ash.",
+    "es": "Soy el compañero de un chico llamado Ash."
+   },
+   {
+    "en": "I am a yellow electric mouse.",
+    "de": "Ich bin eine gelbe Elektro-Maus.",
+    "es": "Soy un ratón eléctrico amarillo."
+   },
+   {
+    "en": "I shout my own name and use Thunderbolt.",
+    "de": "Ich rufe meinen eigenen Namen und setze Donnerblitz ein.",
+    "es": "Grito mi propio nombre y uso Impactrueno."
+   }
+  ],
+  "answer": {
+   "en": "Pikachu",
+   "de": "Pikachu",
+   "es": "Pikachu"
+  },
+  "wrong": [
+   {
+    "en": "Charmander",
+    "de": "Charmander",
+    "es": "Charmander"
+   },
+   {
+    "en": "Jigglypuff",
+    "de": "Jigglypuff",
+    "es": "Jigglypuff"
+   },
+   {
+    "en": "Eevee",
+    "de": "Eevee",
+    "es": "Eevee"
+   }
+  ]
+ },
+ {
+  "id": "sonic",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was created by Sega in 1991 to rival Mario.",
+    "de": "Sega schuf mich 1991 als Rivalen von Mario.",
+    "es": "Sega me creó en 1991 para rivalizar con Mario."
+   },
+   {
+    "en": "My sidekick is a two-tailed fox.",
+    "de": "Mein Kumpel ist ein Fuchs mit zwei Schwänzen.",
+    "es": "Mi compañero es un zorro con dos colas."
+   },
+   {
+    "en": "I collect golden rings.",
+    "de": "Ich sammle goldene Ringe.",
+    "es": "Recojo anillos dorados."
+   },
+   {
+    "en": "I am a very fast blue hedgehog.",
+    "de": "Ich bin ein sehr schneller blauer Igel.",
+    "es": "Soy un erizo azul muy veloz."
+   }
+  ],
+  "answer": {
+   "en": "Sonic the Hedgehog",
+   "de": "Sonic der Igel",
+   "es": "Sonic el erizo"
+  },
+  "wrong": [
+   {
+    "en": "Mario",
+    "de": "Mario",
+    "es": "Mario"
+   },
+   {
+    "en": "Crash Bandicoot",
+    "de": "Crash Bandicoot",
+    "es": "Crash Bandicoot"
+   },
+   {
+    "en": "Rayman",
+    "de": "Rayman",
+    "es": "Rayman"
+   }
+  ]
+ },
+ {
+  "id": "link-zelda",
+  "th": "gaming",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I first appeared in 1986.",
+    "de": "Ich erschien erstmals 1986.",
+    "es": "Aparecí por primera vez en 1986."
+   },
+   {
+    "en": "I rarely say a word.",
+    "de": "Ich sage selten ein Wort.",
+    "es": "Rara vez digo una palabra."
+   },
+   {
+    "en": "I carry the Master Sword and the Hylian Shield.",
+    "de": "Ich trage das Master-Schwert und das Hylia-Schild.",
+    "es": "Llevo la Espada Maestra y el Escudo Hyliano."
+   },
+   {
+    "en": "I wear a green tunic and rescue a princess named Zelda.",
+    "de": "Ich trage eine grüne Tunika und rette eine Prinzessin namens Zelda.",
+    "es": "Visto una túnica verde y rescato a una princesa llamada Zelda."
+   }
+  ],
+  "answer": {
+   "en": "Link",
+   "de": "Link",
+   "es": "Link"
+  },
+  "wrong": [
+   {
+    "en": "Cloud Strife",
+    "de": "Cloud Strife",
+    "es": "Cloud Strife"
+   },
+   {
+    "en": "Samus Aran",
+    "de": "Samus Aran",
+    "es": "Samus Aran"
+   },
+   {
+    "en": "Pit",
+    "de": "Pit",
+    "es": "Pit"
+   }
+  ]
+ },
+ {
+  "id": "lara-croft",
+  "th": "gaming",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in London to an aristocratic family.",
+    "de": "Ich wurde in London in eine Adelsfamilie geboren.",
+    "es": "Nací en Londres en una familia aristocrática."
+   },
+   {
+    "en": "I first appeared in 1996.",
+    "de": "Ich erschien erstmals 1996.",
+    "es": "Aparecí por primera vez en 1996."
+   },
+   {
+    "en": "I carry twin pistols and explore ancient ruins.",
+    "de": "Ich trage zwei Pistolen und erkunde antike Ruinen.",
+    "es": "Llevo dos pistolas y exploro ruinas antiguas."
+   },
+   {
+    "en": "I am a tomb raider.",
+    "de": "Ich bin eine Grabräuberin.",
+    "es": "Soy una saqueadora de tumbas."
+   }
+  ],
+  "answer": {
+   "en": "Lara Croft",
+   "de": "Lara Croft",
+   "es": "Lara Croft"
+  },
+  "wrong": [
+   {
+    "en": "Samus Aran",
+    "de": "Samus Aran",
+    "es": "Samus Aran"
+   },
+   {
+    "en": "Nathan Drake",
+    "de": "Nathan Drake",
+    "es": "Nathan Drake"
+   },
+   {
+    "en": "Jill Valentine",
+    "de": "Jill Valentine",
+    "es": "Jill Valentine"
+   }
+  ]
+ },
+ {
+  "id": "minecraft",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was first released in 2009 and fully in 2011.",
+    "de": "Ich erschien 2009 als Vorabversion und 2011 vollständig.",
+    "es": "Salí en 2009 como versión previa y en 2011 completa."
+   },
+   {
+    "en": "Microsoft bought my studio for 2.5 billion dollars.",
+    "de": "Microsoft kaufte mein Studio für 2,5 Milliarden Dollar.",
+    "es": "Microsoft compró mi estudio por 2.500 millones de dólares."
+   },
+   {
+    "en": "In me you mine and build with cubes.",
+    "de": "In mir baut man mit Würfeln und baut Rohstoffe ab.",
+    "es": "En mí se mina y se construye con cubos."
+   },
+   {
+    "en": "Creepers explode in my world.",
+    "de": "In meiner Welt explodieren Creeper.",
+    "es": "En mi mundo explotan los creepers."
+   }
+  ],
+  "answer": {
+   "en": "Minecraft",
+   "de": "Minecraft",
+   "es": "Minecraft"
+  },
+  "wrong": [
+   {
+    "en": "Roblox",
+    "de": "Roblox",
+    "es": "Roblox"
+   },
+   {
+    "en": "Terraria",
+    "de": "Terraria",
+    "es": "Terraria"
+   },
+   {
+    "en": "Fortnite",
+    "de": "Fortnite",
+    "es": "Fortnite"
+   }
+  ]
+ },
+ {
+  "id": "tetris",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was created in 1984 in the Soviet Union.",
+    "de": "Ich wurde 1984 in der Sowjetunion erfunden.",
+    "es": "Fui creado en 1984 en la Unión Soviética."
+   },
+   {
+    "en": "My inventor was Alexey Pajitnov.",
+    "de": "Mein Erfinder war Alexei Paschitnow.",
+    "es": "Mi inventor fue Alekséi Pázhitnov."
+   },
+   {
+    "en": "I became famous on the Game Boy.",
+    "de": "Auf dem Game Boy wurde ich berühmt.",
+    "es": "Me hice famoso en la Game Boy."
+   },
+   {
+    "en": "I am about falling blocks called tetrominoes.",
+    "de": "Bei mir fallen Blöcke, die Tetrominos heißen.",
+    "es": "Se trata de bloques que caen llamados tetrominós."
+   }
+  ],
+  "answer": {
+   "en": "Tetris",
+   "de": "Tetris",
+   "es": "Tetris"
+  },
+  "wrong": [
+   {
+    "en": "Pong",
+    "de": "Pong",
+    "es": "Pong"
+   },
+   {
+    "en": "Columns",
+    "de": "Columns",
+    "es": "Columns"
+   },
+   {
+    "en": "Bejeweled",
+    "de": "Bejeweled",
+    "es": "Bejeweled"
+   }
+  ]
+ },
+ {
+  "id": "donkey-kong",
+  "th": "gaming",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I first appeared in an arcade game in 1981.",
+    "de": "Ich erschien 1981 erstmals in einem Automatenspiel.",
+    "es": "Aparecí por primera vez en un arcade en 1981."
+   },
+   {
+    "en": "I stole Pauline in my first game.",
+    "de": "In meinem ersten Spiel entführte ich Pauline.",
+    "es": "En mi primer juego secuestré a Pauline."
+   },
+   {
+    "en": "I throw barrels at a jumping hero.",
+    "de": "Ich werfe Fässer auf einen springenden Helden.",
+    "es": "Lanzo barriles a un héroe que salta."
+   },
+   {
+    "en": "I am a big ape with a red tie.",
+    "de": "Ich bin ein großer Affe mit roter Krawatte.",
+    "es": "Soy un gran simio con corbata roja."
+   }
+  ],
+  "answer": {
+   "en": "Donkey Kong",
+   "de": "Donkey Kong",
+   "es": "Donkey Kong"
+  },
+  "wrong": [
+   {
+    "en": "Bowser",
+    "de": "Bowser",
+    "es": "Bowser"
+   },
+   {
+    "en": "Diddy Kong",
+    "de": "Diddy Kong",
+    "es": "Diddy Kong"
+   },
+   {
+    "en": "Crash Bandicoot",
+    "de": "Crash Bandicoot",
+    "es": "Crash Bandicoot"
+   }
+  ]
+ },
+ {
+  "id": "kratos",
+  "th": "gaming",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was once a mortal Spartan captain.",
+    "de": "Ich war einst ein sterblicher spartanischer Hauptmann.",
+    "es": "Fui un capitán espartano mortal."
+   },
+   {
+    "en": "I carry the Blades of Chaos.",
+    "de": "Ich führe die Klingen des Chaos.",
+    "es": "Llevo las Hojas del Caos."
+   },
+   {
+    "en": "I moved from Greek to Norse mythology.",
+    "de": "Ich zog von der griechischen in die nordische Mythologie.",
+    "es": "Pasé de la mitología griega a la nórdica."
+   },
+   {
+    "en": "I travel with my son Atreus and kill gods.",
+    "de": "Ich reise mit meinem Sohn Atreus und töte Götter.",
+    "es": "Viajo con mi hijo Atreus y mato dioses."
+   }
+  ],
+  "answer": {
+   "en": "Kratos",
+   "de": "Kratos",
+   "es": "Kratos"
+  },
+  "wrong": [
+   {
+    "en": "Dante",
+    "de": "Dante",
+    "es": "Dante"
+   },
+   {
+    "en": "Marcus Fenix",
+    "de": "Marcus Fenix",
+    "es": "Marcus Fenix"
+   },
+   {
+    "en": "Master Chief",
+    "de": "Master Chief",
+    "es": "Master Chief"
+   }
+  ]
+ },
+ {
+  "id": "master-chief",
+  "th": "gaming",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I am officially known as Spartan-117.",
+    "de": "Ich werde offiziell als Spartan-117 geführt.",
+    "es": "Oficialmente soy el Spartan-117."
+   },
+   {
+    "en": "An AI named Cortana lives in my armor.",
+    "de": "Eine KI namens Cortana lebt in meiner Rüstung.",
+    "es": "Una IA llamada Cortana vive en mi armadura."
+   },
+   {
+    "en": "I fight the Covenant on a ring world.",
+    "de": "Ich kämpfe gegen den Covenant auf einer Ringwelt.",
+    "es": "Lucho contra el Covenant en un mundo anillo."
+   },
+   {
+    "en": "I am the hero of the Halo series on Xbox.",
+    "de": "Ich bin der Held der Halo-Reihe auf der Xbox.",
+    "es": "Soy el héroe de la saga Halo de Xbox."
+   }
+  ],
+  "answer": {
+   "en": "Master Chief",
+   "de": "Master Chief",
+   "es": "Master Chief"
+  },
+  "wrong": [
+   {
+    "en": "Doomguy",
+    "de": "Doomguy",
+    "es": "Doomguy"
+   },
+   {
+    "en": "Marcus Fenix",
+    "de": "Marcus Fenix",
+    "es": "Marcus Fenix"
+   },
+   {
+    "en": "Samus Aran",
+    "de": "Samus Aran",
+    "es": "Samus Aran"
+   }
+  ]
+ },
+ {
+  "id": "playstation",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I started in Japan in December 1994.",
+    "de": "Ich erschien im Dezember 1994 in Japan.",
+    "es": "Salí en Japón en diciembre de 1994."
+   },
+   {
+    "en": "I was born from a failed partnership with Nintendo.",
+    "de": "Ich entstand aus einer gescheiterten Zusammenarbeit mit Nintendo.",
+    "es": "Nací de una colaboración fallida con Nintendo."
+   },
+   {
+    "en": "My controller has the buttons circle, cross, square and triangle.",
+    "de": "Mein Controller hat die Tasten Kreis, Kreuz, Quadrat und Dreieck.",
+    "es": "Mi mando tiene los botones círculo, cruz, cuadrado y triángulo."
+   },
+   {
+    "en": "I am Sony's game console.",
+    "de": "Ich bin Sonys Spielkonsole.",
+    "es": "Soy la consola de juegos de Sony."
+   }
+  ],
+  "answer": {
+   "en": "PlayStation",
+   "de": "PlayStation",
+   "es": "PlayStation"
+  },
+  "wrong": [
+   {
+    "en": "Xbox",
+    "de": "Xbox",
+    "es": "Xbox"
+   },
+   {
+    "en": "Sega Saturn",
+    "de": "Sega Saturn",
+    "es": "Sega Saturn"
+   },
+   {
+    "en": "Nintendo 64",
+    "de": "Nintendo 64",
+    "es": "Nintendo 64"
+   }
+  ]
+ },
+ {
+  "id": "nintendo-switch",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was released in March 2017.",
+    "de": "Ich erschien im März 2017.",
+    "es": "Salí en marzo de 2017."
+   },
+   {
+    "en": "I replaced the Wii U.",
+    "de": "Ich löste die Wii U ab.",
+    "es": "Sustituí a la Wii U."
+   },
+   {
+    "en": "My controllers are called Joy-Con.",
+    "de": "Meine Controller heißen Joy-Con.",
+    "es": "Mis mandos se llaman Joy-Con."
+   },
+   {
+    "en": "You can play me on a TV or take me anywhere.",
+    "de": "Man kann mich am Fernseher spielen oder überallhin mitnehmen.",
+    "es": "Puedes jugar en mí en la tele o llevarme a todas partes."
+   }
+  ],
+  "answer": {
+   "en": "Nintendo Switch",
+   "de": "Nintendo Switch",
+   "es": "Nintendo Switch"
+  },
+  "wrong": [
+   {
+    "en": "Steam Deck",
+    "de": "Steam Deck",
+    "es": "Steam Deck"
+   },
+   {
+    "en": "PlayStation Vita",
+    "de": "PlayStation Vita",
+    "es": "PlayStation Vita"
+   },
+   {
+    "en": "Wii U",
+    "de": "Wii U",
+    "es": "Wii U"
+   }
+  ]
+ },
+ {
+  "id": "fortnite",
+  "th": "gaming",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was released in 2017 by Epic Games.",
+    "de": "Ich erschien 2017 bei Epic Games.",
+    "es": "Salí en 2017 de Epic Games."
+   },
+   {
+    "en": "I am free to play and run on many platforms.",
+    "de": "Ich bin kostenlos und laufe auf vielen Plattformen.",
+    "es": "Soy gratis y funciono en muchas plataformas."
+   },
+   {
+    "en": "You can build walls and ramps in me.",
+    "de": "In mir baut man Wände und Rampen.",
+    "es": "En mí se construyen paredes y rampas."
+   },
+   {
+    "en": "One hundred players jump from a flying bus.",
+    "de": "Hundert Spieler springen aus einem fliegenden Bus.",
+    "es": "Cien jugadores saltan de un autobús volador."
+   }
+  ],
+  "answer": {
+   "en": "Fortnite",
+   "de": "Fortnite",
+   "es": "Fortnite"
+  },
+  "wrong": [
+   {
+    "en": "PUBG",
+    "de": "PUBG",
+    "es": "PUBG"
+   },
+   {
+    "en": "Apex Legends",
+    "de": "Apex Legends",
+    "es": "Apex Legends"
+   },
+   {
+    "en": "Call of Duty: Warzone",
+    "de": "Call of Duty: Warzone",
+    "es": "Call of Duty: Warzone"
+   }
+  ]
+ },
+ {
+  "id": "gta-v",
+  "th": "gaming",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was released in 2013.",
+    "de": "Ich erschien 2013.",
+    "es": "Salí en 2013."
+   },
+   {
+    "en": "I am one of the best-selling video games of all time.",
+    "de": "Ich gehöre zu den meistverkauften Videospielen aller Zeiten.",
+    "es": "Soy uno de los videojuegos más vendidos de la historia."
+   },
+   {
+    "en": "You switch between Michael, Franklin and Trevor.",
+    "de": "Man wechselt zwischen Michael, Franklin und Trevor.",
+    "es": "Se cambia entre Michael, Franklin y Trevor."
+   },
+   {
+    "en": "I am set in Los Santos.",
+    "de": "Ich spiele in Los Santos.",
+    "es": "Transcurro en Los Santos."
+   }
+  ],
+  "answer": {
+   "en": "Grand Theft Auto V",
+   "de": "Grand Theft Auto V",
+   "es": "Grand Theft Auto V"
+  },
+  "wrong": [
+   {
+    "en": "Red Dead Redemption 2",
+    "de": "Red Dead Redemption 2",
+    "es": "Red Dead Redemption 2"
+   },
+   {
+    "en": "Cyberpunk 2077",
+    "de": "Cyberpunk 2077",
+    "es": "Cyberpunk 2077"
+   },
+   {
+    "en": "Watch Dogs",
+    "de": "Watch Dogs",
+    "es": "Watch Dogs"
+   }
+  ]
+ },
+ {
+  "id": "michael-jackson",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Gary, Indiana, in 1958.",
+    "de": "Ich wurde 1958 in Gary, Indiana, geboren.",
+    "es": "Nací en Gary, Indiana, en 1958."
+   },
+   {
+    "en": "I began my career in a family group called the Jackson 5.",
+    "de": "Ich begann in einer Familienband, den Jackson 5.",
+    "es": "Empecé en un grupo familiar, los Jackson 5."
+   },
+   {
+    "en": "My 1982 album Thriller is the best-selling album ever.",
+    "de": "Mein Album Thriller von 1982 ist das meistverkaufte aller Zeiten.",
+    "es": "Mi álbum Thriller de 1982 es el más vendido de la historia."
+   },
+   {
+    "en": "I am the King of Pop and made the moonwalk famous.",
+    "de": "Ich bin der King of Pop und machte den Moonwalk berühmt.",
+    "es": "Soy el Rey del Pop e hice famoso el moonwalk."
+   }
+  ],
+  "answer": {
+   "en": "Michael Jackson",
+   "de": "Michael Jackson",
+   "es": "Michael Jackson"
+  },
+  "wrong": [
+   {
+    "en": "Prince",
+    "de": "Prince",
+    "es": "Prince"
+   },
+   {
+    "en": "Stevie Wonder",
+    "de": "Stevie Wonder",
+    "es": "Stevie Wonder"
+   },
+   {
+    "en": "Lionel Richie",
+    "de": "Lionel Richie",
+    "es": "Lionel Richie"
+   }
+  ]
+ },
+ {
+  "id": "elvis",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Tupelo, Mississippi, in 1935.",
+    "de": "Ich wurde 1935 in Tupelo, Mississippi, geboren.",
+    "es": "Nací en Tupelo, Misisipi, en 1935."
+   },
+   {
+    "en": "I recorded my first songs at Sun Records in Memphis.",
+    "de": "Meine ersten Songs nahm ich bei Sun Records in Memphis auf.",
+    "es": "Grabé mis primeras canciones en Sun Records, en Memphis."
+   },
+   {
+    "en": "I lived at Graceland.",
+    "de": "Ich wohnte in Graceland.",
+    "es": "Viví en Graceland."
+   },
+   {
+    "en": "I was the King of Rock and Roll.",
+    "de": "Ich war der King of Rock 'n' Roll.",
+    "es": "Fui el Rey del Rock and Roll."
+   }
+  ],
+  "answer": {
+   "en": "Elvis Presley",
+   "de": "Elvis Presley",
+   "es": "Elvis Presley"
+  },
+  "wrong": [
+   {
+    "en": "Johnny Cash",
+    "de": "Johnny Cash",
+    "es": "Johnny Cash"
+   },
+   {
+    "en": "Buddy Holly",
+    "de": "Buddy Holly",
+    "es": "Buddy Holly"
+   },
+   {
+    "en": "Jerry Lee Lewis",
+    "de": "Jerry Lee Lewis",
+    "es": "Jerry Lee Lewis"
+   }
+  ]
+ },
+ {
+  "id": "freddie-mercury",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Zanzibar in 1946.",
+    "de": "Ich wurde 1946 auf Sansibar geboren.",
+    "es": "Nací en Zanzíbar en 1946."
+   },
+   {
+    "en": "I was a lead singer known for my four-octave range.",
+    "de": "Ich war ein Sänger, bekannt für meinen Stimmumfang von vier Oktaven.",
+    "es": "Fui un cantante conocido por mi registro de cuatro octavas."
+   },
+   {
+    "en": "I stole the show at Live Aid in 1985.",
+    "de": "Ich stahl allen die Show beim Live Aid 1985.",
+    "es": "Me robé el espectáculo en el Live Aid de 1985."
+   },
+   {
+    "en": "I wrote Bohemian Rhapsody with my band Queen.",
+    "de": "Ich schrieb Bohemian Rhapsody mit meiner Band Queen.",
+    "es": "Escribí Bohemian Rhapsody con mi banda Queen."
+   }
+  ],
+  "answer": {
+   "en": "Freddie Mercury",
+   "de": "Freddie Mercury",
+   "es": "Freddie Mercury"
+  },
+  "wrong": [
+   {
+    "en": "Elton John",
+    "de": "Elton John",
+    "es": "Elton John"
+   },
+   {
+    "en": "David Bowie",
+    "de": "David Bowie",
+    "es": "David Bowie"
+   },
+   {
+    "en": "Robert Plant",
+    "de": "Robert Plant",
+    "es": "Robert Plant"
+   }
+  ]
+ },
+ {
+  "id": "taylor-swift",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Pennsylvania in 1989.",
+    "de": "Ich wurde 1989 in Pennsylvania geboren.",
+    "es": "Nací en Pensilvania en 1989."
+   },
+   {
+    "en": "I started out in country music in Nashville.",
+    "de": "Ich begann in Nashville mit Country-Musik.",
+    "es": "Empecé con la música country en Nashville."
+   },
+   {
+    "en": "I re-recorded my early albums to own my music.",
+    "de": "Ich nahm meine frühen Alben neu auf, um meine Musik zu besitzen.",
+    "es": "Regrabé mis primeros álbumes para ser dueña de mi música."
+   },
+   {
+    "en": "My Eras Tour became the highest-grossing tour ever.",
+    "de": "Meine Eras Tour wurde die umsatzstärkste Tournee aller Zeiten.",
+    "es": "Mi gira Eras Tour se convirtió en la más taquillera de la historia."
+   }
+  ],
+  "answer": {
+   "en": "Taylor Swift",
+   "de": "Taylor Swift",
+   "es": "Taylor Swift"
+  },
+  "wrong": [
+   {
+    "en": "Katy Perry",
+    "de": "Katy Perry",
+    "es": "Katy Perry"
+   },
+   {
+    "en": "Adele",
+    "de": "Adele",
+    "es": "Adele"
+   },
+   {
+    "en": "Ariana Grande",
+    "de": "Ariana Grande",
+    "es": "Ariana Grande"
+   }
+  ]
+ },
+ {
+  "id": "beyonce",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Houston in 1981.",
+    "de": "Ich wurde 1981 in Houston geboren.",
+    "es": "Nací en Houston en 1981."
+   },
+   {
+    "en": "I began in a trio called Destiny's Child.",
+    "de": "Ich begann in einem Trio namens Destiny's Child.",
+    "es": "Empecé en un trío llamado Destiny's Child."
+   },
+   {
+    "en": "I am married to Jay-Z.",
+    "de": "Ich bin mit Jay-Z verheiratet.",
+    "es": "Estoy casada con Jay-Z."
+   },
+   {
+    "en": "I sang Single Ladies and my fans are called the Beyhive.",
+    "de": "Ich sang Single Ladies, und meine Fans heißen Beyhive.",
+    "es": "Canté Single Ladies y mis fans se llaman Beyhive."
+   }
+  ],
+  "answer": {
+   "en": "Beyoncé",
+   "de": "Beyoncé",
+   "es": "Beyoncé"
+  },
+  "wrong": [
+   {
+    "en": "Rihanna",
+    "de": "Rihanna",
+    "es": "Rihanna"
+   },
+   {
+    "en": "Alicia Keys",
+    "de": "Alicia Keys",
+    "es": "Alicia Keys"
+   },
+   {
+    "en": "Mariah Carey",
+    "de": "Mariah Carey",
+    "es": "Mariah Carey"
+   }
+  ]
+ },
+ {
+  "id": "david-bowie",
+  "th": "pop",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in London in 1947 under a different surname.",
+    "de": "Ich wurde 1947 in London unter einem anderen Nachnamen geboren.",
+    "es": "Nací en Londres en 1947 con otro apellido."
+   },
+   {
+    "en": "I had eyes of different apparent colours.",
+    "de": "Meine Augen wirkten verschieden gefärbt.",
+    "es": "Mis ojos parecían de distinto color."
+   },
+   {
+    "en": "I invented an alien alter ego called Ziggy Stardust.",
+    "de": "Ich erfand ein außerirdisches Alter Ego namens Ziggy Stardust.",
+    "es": "Inventé un alter ego alienígena llamado Ziggy Stardust."
+   },
+   {
+    "en": "I sang Space Oddity and Heroes.",
+    "de": "Ich sang Space Oddity und Heroes.",
+    "es": "Canté Space Oddity y Heroes."
+   }
+  ],
+  "answer": {
+   "en": "David Bowie",
+   "de": "David Bowie",
+   "es": "David Bowie"
+  },
+  "wrong": [
+   {
+    "en": "Mick Jagger",
+    "de": "Mick Jagger",
+    "es": "Mick Jagger"
+   },
+   {
+    "en": "Elton John",
+    "de": "Elton John",
+    "es": "Elton John"
+   },
+   {
+    "en": "Lou Reed",
+    "de": "Lou Reed",
+    "es": "Lou Reed"
+   }
+  ]
+ },
+ {
+  "id": "bob-marley",
+  "th": "pop",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Jamaica in 1945.",
+    "de": "Ich wurde 1945 in Jamaika geboren.",
+    "es": "Nací en Jamaica en 1945."
+   },
+   {
+    "en": "My band was called the Wailers.",
+    "de": "Meine Band hieß The Wailers.",
+    "es": "Mi banda se llamaba The Wailers."
+   },
+   {
+    "en": "I made reggae known across the world.",
+    "de": "Ich machte den Reggae weltweit bekannt.",
+    "es": "Hice famoso el reggae en todo el mundo."
+   },
+   {
+    "en": "I sang One Love and No Woman, No Cry.",
+    "de": "Ich sang One Love und No Woman, No Cry.",
+    "es": "Canté One Love y No Woman, No Cry."
+   }
+  ],
+  "answer": {
+   "en": "Bob Marley",
+   "de": "Bob Marley",
+   "es": "Bob Marley"
+  },
+  "wrong": [
+   {
+    "en": "Peter Tosh",
+    "de": "Peter Tosh",
+    "es": "Peter Tosh"
+   },
+   {
+    "en": "Jimmy Cliff",
+    "de": "Jimmy Cliff",
+    "es": "Jimmy Cliff"
+   },
+   {
+    "en": "Bob Dylan",
+    "de": "Bob Dylan",
+    "es": "Bob Dylan"
+   }
+  ]
+ },
+ {
+  "id": "darth-vader",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was once a boy from the desert planet Tatooine.",
+    "de": "Ich war einst ein Junge vom Wüstenplaneten Tatooine.",
+    "es": "Fui un niño del planeta desértico Tatooine."
+   },
+   {
+    "en": "I lost my limbs in a fight on a lava planet.",
+    "de": "Auf einem Lavaplaneten verlor ich meine Gliedmaßen im Kampf.",
+    "es": "Perdí mis miembros en un duelo en un planeta de lava."
+   },
+   {
+    "en": "I breathe through a black mask and serve the Emperor.",
+    "de": "Ich atme durch eine schwarze Maske und diene dem Imperator.",
+    "es": "Respiro con una máscara negra y sirvo al Emperador."
+   },
+   {
+    "en": "I told Luke: I am your father.",
+    "de": "Ich sagte zu Luke: Ich bin dein Vater.",
+    "es": "Le dije a Luke: Yo soy tu padre."
+   }
+  ],
+  "answer": {
+   "en": "Darth Vader",
+   "de": "Darth Vader",
+   "es": "Darth Vader"
+  },
+  "wrong": [
+   {
+    "en": "Emperor Palpatine",
+    "de": "Imperator Palpatine",
+    "es": "Emperador Palpatine"
+   },
+   {
+    "en": "Kylo Ren",
+    "de": "Kylo Ren",
+    "es": "Kylo Ren"
+   },
+   {
+    "en": "Boba Fett",
+    "de": "Boba Fett",
+    "es": "Boba Fett"
+   }
+  ]
+ },
+ {
+  "id": "yoda",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I am over 800 years old.",
+    "de": "Ich bin über 800 Jahre alt.",
+    "es": "Tengo más de 800 años."
+   },
+   {
+    "en": "I lived in exile on the swamp planet Dagobah.",
+    "de": "Ich lebte im Exil auf dem Sumpfplaneten Dagobah.",
+    "es": "Viví exiliado en el planeta pantanoso Dagobah."
+   },
+   {
+    "en": "I trained Luke Skywalker.",
+    "de": "Ich bildete Luke Skywalker aus.",
+    "es": "Entrené a Luke Skywalker."
+   },
+   {
+    "en": "I am small and green and I speak in a strange order.",
+    "de": "Ich bin klein und grün und spreche in seltsamer Wortfolge.",
+    "es": "Soy pequeño y verde y hablo con un orden extraño."
+   }
+  ],
+  "answer": {
+   "en": "Yoda",
+   "de": "Yoda",
+   "es": "Yoda"
+  },
+  "wrong": [
+   {
+    "en": "Obi-Wan Kenobi",
+    "de": "Obi-Wan Kenobi",
+    "es": "Obi-Wan Kenobi"
+   },
+   {
+    "en": "Chewbacca",
+    "de": "Chewbacca",
+    "es": "Chewbacca"
+   },
+   {
+    "en": "Jar Jar Binks",
+    "de": "Jar Jar Binks",
+    "es": "Jar Jar Binks"
+   }
+  ]
+ },
+ {
+  "id": "harry-potter",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I grew up in a cupboard under the stairs.",
+    "de": "Ich wuchs in einem Schrank unter der Treppe auf.",
+    "es": "Crecí en una alacena bajo la escalera."
+   },
+   {
+    "en": "I have a lightning-shaped scar.",
+    "de": "Ich habe eine blitzförmige Narbe.",
+    "es": "Tengo una cicatriz con forma de rayo."
+   },
+   {
+    "en": "My best friends are Ron and Hermione.",
+    "de": "Meine besten Freunde sind Ron und Hermine.",
+    "es": "Mis mejores amigos son Ron y Hermione."
+   },
+   {
+    "en": "I attend Hogwarts School of Witchcraft and Wizardry.",
+    "de": "Ich besuche die Zauberschule Hogwarts.",
+    "es": "Estudio en el Colegio Hogwarts de Magia y Hechicería."
+   }
+  ],
+  "answer": {
+   "en": "Harry Potter",
+   "de": "Harry Potter",
+   "es": "Harry Potter"
+  },
+  "wrong": [
+   {
+    "en": "Ron Weasley",
+    "de": "Ron Weasley",
+    "es": "Ron Weasley"
+   },
+   {
+    "en": "Draco Malfoy",
+    "de": "Draco Malfoy",
+    "es": "Draco Malfoy"
+   },
+   {
+    "en": "Neville Longbottom",
+    "de": "Neville Longbottom",
+    "es": "Neville Longbottom"
+   }
+  ]
+ },
+ {
+  "id": "sherlock-holmes",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was created by Arthur Conan Doyle.",
+    "de": "Ich wurde von Arthur Conan Doyle erschaffen.",
+    "es": "Fui creado por Arthur Conan Doyle."
+   },
+   {
+    "en": "I play the violin and smoke a pipe.",
+    "de": "Ich spiele Geige und rauche Pfeife.",
+    "es": "Toco el violín y fumo en pipa."
+   },
+   {
+    "en": "I live at 221B Baker Street.",
+    "de": "Ich wohne in der Baker Street 221B.",
+    "es": "Vivo en el 221B de Baker Street."
+   },
+   {
+    "en": "I solve crimes with my friend Dr. Watson.",
+    "de": "Ich löse Verbrechen mit meinem Freund Dr. Watson.",
+    "es": "Resuelvo crímenes con mi amigo el doctor Watson."
+   }
+  ],
+  "answer": {
+   "en": "Sherlock Holmes",
+   "de": "Sherlock Holmes",
+   "es": "Sherlock Holmes"
+  },
+  "wrong": [
+   {
+    "en": "Hercule Poirot",
+    "de": "Hercule Poirot",
+    "es": "Hercule Poirot"
+   },
+   {
+    "en": "Miss Marple",
+    "de": "Miss Marple",
+    "es": "Miss Marple"
+   },
+   {
+    "en": "Inspector Maigret",
+    "de": "Inspector Maigret",
+    "es": "Inspector Maigret"
+   }
+  ]
+ },
+ {
+  "id": "james-bond",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I first appeared in a novel by Ian Fleming in 1953.",
+    "de": "Ich erschien erstmals 1953 in einem Roman von Ian Fleming.",
+    "es": "Aparecí por primera vez en una novela de Ian Fleming en 1953."
+   },
+   {
+    "en": "I work for MI6 and have a licence to kill.",
+    "de": "Ich arbeite für den MI6 und habe eine Lizenz zum Töten.",
+    "es": "Trabajo para el MI6 y tengo licencia para matar."
+   },
+   {
+    "en": "I drive an Aston Martin and like my martini shaken, not stirred.",
+    "de": "Ich fahre einen Aston Martin und mag meinen Martini geschüttelt, nicht gerührt.",
+    "es": "Conduzco un Aston Martin y prefiero mi martini agitado, no revuelto."
+   },
+   {
+    "en": "My number is 007.",
+    "de": "Meine Nummer ist 007.",
+    "es": "Mi número es 007."
+   }
+  ],
+  "answer": {
+   "en": "James Bond",
+   "de": "James Bond",
+   "es": "James Bond"
+  },
+  "wrong": [
+   {
+    "en": "Jason Bourne",
+    "de": "Jason Bourne",
+    "es": "Jason Bourne"
+   },
+   {
+    "en": "Ethan Hunt",
+    "de": "Ethan Hunt",
+    "es": "Ethan Hunt"
+   },
+   {
+    "en": "Jack Ryan",
+    "de": "Jack Ryan",
+    "es": "Jack Ryan"
+   }
+  ]
+ },
+ {
+  "id": "spider-man",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was created in 1962 by Stan Lee and Steve Ditko.",
+    "de": "Ich wurde 1962 von Stan Lee und Steve Ditko erschaffen.",
+    "es": "Fui creado en 1962 por Stan Lee y Steve Ditko."
+   },
+   {
+    "en": "My uncle taught me that great power comes with great responsibility.",
+    "de": "Mein Onkel lehrte mich, dass mit großer Kraft große Verantwortung kommt.",
+    "es": "Mi tío me enseñó que un gran poder conlleva una gran responsabilidad."
+   },
+   {
+    "en": "I was bitten by a radioactive spider.",
+    "de": "Mich biss eine radioaktive Spinne.",
+    "es": "Me picó una araña radiactiva."
+   },
+   {
+    "en": "I swing through New York on webs.",
+    "de": "Ich schwinge an Netzen durch New York.",
+    "es": "Me columpio por Nueva York con telarañas."
+   }
+  ],
+  "answer": {
+   "en": "Spider-Man",
+   "de": "Spider-Man",
+   "es": "Spider-Man"
+  },
+  "wrong": [
+   {
+    "en": "Batman",
+    "de": "Batman",
+    "es": "Batman"
+   },
+   {
+    "en": "Superman",
+    "de": "Superman",
+    "es": "Superman"
+   },
+   {
+    "en": "Daredevil",
+    "de": "Daredevil",
+    "es": "Daredevil"
+   }
+  ]
+ },
+ {
+  "id": "mickey-mouse",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I first appeared in 1928.",
+    "de": "Ich erschien erstmals 1928.",
+    "es": "Aparecí por primera vez en 1928."
+   },
+   {
+    "en": "My first sound cartoon was Steamboat Willie.",
+    "de": "Mein erster Tonfilm hieß Steamboat Willie.",
+    "es": "Mi primer corto sonoro fue Steamboat Willie."
+   },
+   {
+    "en": "My girlfriend is Minnie.",
+    "de": "Meine Freundin ist Minnie.",
+    "es": "Mi novia es Minnie."
+   },
+   {
+    "en": "I am the mascot of Disney, with big round ears.",
+    "de": "Ich bin das Maskottchen von Disney, mit großen runden Ohren.",
+    "es": "Soy la mascota de Disney, con grandes orejas redondas."
+   }
+  ],
+  "answer": {
+   "en": "Mickey Mouse",
+   "de": "Micky Maus",
+   "es": "Mickey Mouse"
+  },
+  "wrong": [
+   {
+    "en": "Donald Duck",
+    "de": "Donald Duck",
+    "es": "Pato Donald"
+   },
+   {
+    "en": "Bugs Bunny",
+    "de": "Bugs Bunny",
+    "es": "Bugs Bunny"
+   },
+   {
+    "en": "Goofy",
+    "de": "Goofy",
+    "es": "Goofy"
+   }
+  ]
+ },
+ {
+  "id": "titanic-film",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was released in 1997 and directed by James Cameron.",
+    "de": "Ich erschien 1997 unter der Regie von James Cameron.",
+    "es": "Salí en 1997, dirigida por James Cameron."
+   },
+   {
+    "en": "I won 11 Oscars.",
+    "de": "Ich gewann 11 Oscars.",
+    "es": "Gané 11 premios Óscar."
+   },
+   {
+    "en": "I star Kate Winslet and Leonardo DiCaprio.",
+    "de": "Ich zeige Kate Winslet und Leonardo DiCaprio.",
+    "es": "Protagonizan Kate Winslet y Leonardo DiCaprio."
+   },
+   {
+    "en": "I tell of a love story on a doomed ocean liner.",
+    "de": "Ich erzähle von einer Liebe auf einem dem Untergang geweihten Ozeandampfer.",
+    "es": "Cuento una historia de amor en un transatlántico condenado."
+   }
+  ],
+  "answer": {
+   "en": "Titanic",
+   "de": "Titanic",
+   "es": "Titanic"
+  },
+  "wrong": [
+   {
+    "en": "Avatar",
+    "de": "Avatar",
+    "es": "Avatar"
+   },
+   {
+    "en": "Pearl Harbor",
+    "de": "Pearl Harbor",
+    "es": "Pearl Harbor"
+   },
+   {
+    "en": "Gladiator",
+    "de": "Gladiator",
+    "es": "Gladiator"
+   }
+  ]
+ },
+ {
+  "id": "coca-cola",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was created in 1886 in Atlanta by a pharmacist.",
+    "de": "Ich wurde 1886 in Atlanta von einem Apotheker erfunden.",
+    "es": "Fui creada en 1886 en Atlanta por un farmacéutico."
+   },
+   {
+    "en": "My logo is written in a flowing script.",
+    "de": "Mein Logo ist in einer geschwungenen Schreibschrift geschrieben.",
+    "es": "Mi logotipo está escrito en una letra cursiva fluida."
+   },
+   {
+    "en": "I am red and white and shaped like a contour bottle.",
+    "de": "Ich bin rot-weiß und komme in einer Konturflasche.",
+    "es": "Soy rojo y blanco y vengo en una botella de contorno."
+   },
+   {
+    "en": "I am a fizzy brown soft drink and my main rival is Pepsi.",
+    "de": "Ich bin eine braune Limonade und mein Hauptrivale ist Pepsi.",
+    "es": "Soy un refresco con gas marrón y mi gran rival es Pepsi."
+   }
+  ],
+  "answer": {
+   "en": "Coca-Cola",
+   "de": "Coca-Cola",
+   "es": "Coca-Cola"
+  },
+  "wrong": [
+   {
+    "en": "Pepsi",
+    "de": "Pepsi",
+    "es": "Pepsi"
+   },
+   {
+    "en": "Dr Pepper",
+    "de": "Dr Pepper",
+    "es": "Dr Pepper"
+   },
+   {
+    "en": "Red Bull",
+    "de": "Red Bull",
+    "es": "Red Bull"
+   }
+  ]
+ },
+ {
+  "id": "lego",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was founded in 1932 in Billund, Denmark.",
+    "de": "Ich wurde 1932 in Billund in Dänemark gegründet.",
+    "es": "Fui fundado en 1932 en Billund, Dinamarca."
+   },
+   {
+    "en": "My name comes from the Danish for play well.",
+    "de": "Mein Name kommt vom dänischen Ausdruck für gut spielen.",
+    "es": "Mi nombre viene del danés y significa jugar bien."
+   },
+   {
+    "en": "I come in small plastic bricks with studs.",
+    "de": "Ich bestehe aus kleinen Plastiksteinen mit Noppen.",
+    "es": "Vengo en pequeñas piezas de plástico con tetones."
+   },
+   {
+    "en": "You step on my pieces and it hurts.",
+    "de": "Wenn man auf meine Teile tritt, tut es weh.",
+    "es": "Si pisas mis piezas, duele."
+   }
+  ],
+  "answer": {
+   "en": "Lego",
+   "de": "Lego",
+   "es": "Lego"
+  },
+  "wrong": [
+   {
+    "en": "Playmobil",
+    "de": "Playmobil",
+    "es": "Playmobil"
+   },
+   {
+    "en": "Meccano",
+    "de": "Meccano",
+    "es": "Meccano"
+   },
+   {
+    "en": "Hot Wheels",
+    "de": "Hot Wheels",
+    "es": "Hot Wheels"
+   }
+  ]
+ },
+ {
+  "id": "shrek",
+  "th": "pop",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was released as a film in 2001.",
+    "de": "Ich erschien 2001 als Film.",
+    "es": "Salí como película en 2001."
+   },
+   {
+    "en": "My best friend is a talking donkey.",
+    "de": "Mein bester Freund ist ein sprechender Esel.",
+    "es": "Mi mejor amigo es un burro parlante."
+   },
+   {
+    "en": "I live in a swamp and rescue Princess Fiona.",
+    "de": "Ich lebe in einem Sumpf und rette Prinzessin Fiona.",
+    "es": "Vivo en un pantano y rescato a la princesa Fiona."
+   },
+   {
+    "en": "I am a green ogre.",
+    "de": "Ich bin ein grüner Oger.",
+    "es": "Soy un ogro verde."
+   }
+  ],
+  "answer": {
+   "en": "Shrek",
+   "de": "Shrek",
+   "es": "Shrek"
+  },
+  "wrong": [
+   {
+    "en": "The Grinch",
+    "de": "Der Grinch",
+    "es": "El Grinch"
+   },
+   {
+    "en": "Gru",
+    "de": "Gru",
+    "es": "Gru"
+   },
+   {
+    "en": "Sulley",
+    "de": "Sulley",
+    "es": "Sulley"
+   }
+  ]
+ },
+ {
+  "id": "eiffel-tower",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was built for the 1889 World's Fair.",
+    "de": "Ich wurde für die Weltausstellung 1889 gebaut.",
+    "es": "Fui construida para la Exposición Universal de 1889."
+   },
+   {
+    "en": "I was meant to be dismantled after twenty years.",
+    "de": "Ich sollte nach zwanzig Jahren abgebaut werden.",
+    "es": "Debía desmontarme a los veinte años."
+   },
+   {
+    "en": "I am about 330 metres tall and made of iron.",
+    "de": "Ich bin etwa 330 Meter hoch und aus Eisen.",
+    "es": "Mido unos 330 metros y soy de hierro."
+   },
+   {
+    "en": "I stand in Paris.",
+    "de": "Ich stehe in Paris.",
+    "es": "Estoy en París."
+   }
+  ],
+  "answer": {
+   "en": "Eiffel Tower",
+   "de": "Eiffelturm",
+   "es": "Torre Eiffel"
+  },
+  "wrong": [
+   {
+    "en": "Big Ben",
+    "de": "Big Ben",
+    "es": "Big Ben"
+   },
+   {
+    "en": "CN Tower",
+    "de": "CN Tower",
+    "es": "CN Tower"
+   },
+   {
+    "en": "Blackpool Tower",
+    "de": "Blackpool Tower",
+    "es": "Blackpool Tower"
+   }
+  ]
+ },
+ {
+  "id": "mount-everest",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I lie on the border between Nepal and Tibet.",
+    "de": "Ich liege an der Grenze zwischen Nepal und Tibet.",
+    "es": "Estoy en la frontera entre Nepal y el Tíbet."
+   },
+   {
+    "en": "I am 8,849 metres high.",
+    "de": "Ich bin 8.849 Meter hoch.",
+    "es": "Mido 8.849 metros."
+   },
+   {
+    "en": "Hillary and Tenzing first reached my top in 1953.",
+    "de": "Hillary und Tenzing erreichten 1953 als Erste meinen Gipfel.",
+    "es": "Hillary y Tenzing alcanzaron mi cima por primera vez en 1953."
+   },
+   {
+    "en": "I am the highest mountain on Earth.",
+    "de": "Ich bin der höchste Berg der Erde.",
+    "es": "Soy la montaña más alta de la Tierra."
+   }
+  ],
+  "answer": {
+   "en": "Mount Everest",
+   "de": "Mount Everest",
+   "es": "Monte Everest"
+  },
+  "wrong": [
+   {
+    "en": "K2",
+    "de": "K2",
+    "es": "K2"
+   },
+   {
+    "en": "Kangchenjunga",
+    "de": "Kangchenjunga",
+    "es": "Kangchenjunga"
+   },
+   {
+    "en": "Mont Blanc",
+    "de": "Mont Blanc",
+    "es": "Mont Blanc"
+   }
+  ]
+ },
+ {
+  "id": "amazon-river",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I start in the Andes and cross South America.",
+    "de": "Ich entspringe in den Anden und durchquere Südamerika.",
+    "es": "Nazco en los Andes y atravieso Sudamérica."
+   },
+   {
+    "en": "I flow through Peru, Colombia and Brazil.",
+    "de": "Ich fließe durch Peru, Kolumbien und Brasilien.",
+    "es": "Fluyo por Perú, Colombia y Brasil."
+   },
+   {
+    "en": "I carry more water than any other river.",
+    "de": "Ich führe mehr Wasser als jeder andere Fluss.",
+    "es": "Llevo más agua que cualquier otro río."
+   },
+   {
+    "en": "I run through the biggest rainforest in the world.",
+    "de": "Ich fließe durch den größten Regenwald der Welt.",
+    "es": "Atravieso la selva tropical más grande del mundo."
+   }
+  ],
+  "answer": {
+   "en": "Amazon River",
+   "de": "Amazonas",
+   "es": "Río Amazonas"
+  },
+  "wrong": [
+   {
+    "en": "Nile",
+    "de": "Nil",
+    "es": "Nilo"
+   },
+   {
+    "en": "Mississippi",
+    "de": "Mississippi",
+    "es": "Mississippi"
+   },
+   {
+    "en": "Yangtze",
+    "de": "Jangtse",
+    "es": "Yangtsé"
+   }
+  ]
+ },
+ {
+  "id": "sahara",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I cover about nine million square kilometres.",
+    "de": "Ich bedecke rund neun Millionen Quadratkilometer.",
+    "es": "Cubro unos nueve millones de kilómetros cuadrados."
+   },
+   {
+    "en": "I stretch across eleven countries in North Africa.",
+    "de": "Ich erstrecke mich über elf Länder in Nordafrika.",
+    "es": "Me extiendo por once países del norte de África."
+   },
+   {
+    "en": "I am about as big as the United States.",
+    "de": "Ich bin etwa so groß wie die USA.",
+    "es": "Soy casi tan grande como Estados Unidos."
+   },
+   {
+    "en": "I am the largest hot desert on Earth.",
+    "de": "Ich bin die größte Heißwüste der Erde.",
+    "es": "Soy el mayor desierto cálido de la Tierra."
+   }
+  ],
+  "answer": {
+   "en": "Sahara",
+   "de": "Sahara",
+   "es": "Sahara"
+  },
+  "wrong": [
+   {
+    "en": "Gobi",
+    "de": "Gobi",
+    "es": "Gobi"
+   },
+   {
+    "en": "Kalahari",
+    "de": "Kalahari",
+    "es": "Kalahari"
+   },
+   {
+    "en": "Atacama",
+    "de": "Atacama",
+    "es": "Atacama"
+   }
+  ]
+ },
+ {
+  "id": "great-wall",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was built over many centuries.",
+    "de": "Ich wurde über viele Jahrhunderte gebaut.",
+    "es": "Me construyeron a lo largo de muchos siglos."
+   },
+   {
+    "en": "I was meant to protect an empire from northern invaders.",
+    "de": "Ich sollte ein Reich vor Eindringlingen aus dem Norden schützen.",
+    "es": "Debía proteger a un imperio de los invasores del norte."
+   },
+   {
+    "en": "I am thousands of kilometres long.",
+    "de": "Ich bin tausende Kilometer lang.",
+    "es": "Mido miles de kilómetros."
+   },
+   {
+    "en": "I wind across China through mountains.",
+    "de": "Ich schlängle mich durch die Berge Chinas.",
+    "es": "Serpenteo por las montañas de China."
+   }
+  ],
+  "answer": {
+   "en": "Great Wall of China",
+   "de": "Chinesische Mauer",
+   "es": "Gran Muralla China"
+  },
+  "wrong": [
+   {
+    "en": "Hadrian's Wall",
+    "de": "Hadrianswall",
+    "es": "Muro de Adriano"
+   },
+   {
+    "en": "Berlin Wall",
+    "de": "Berliner Mauer",
+    "es": "Muro de Berlín"
+   },
+   {
+    "en": "Western Wall",
+    "de": "Klagemauer",
+    "es": "Muro de las Lamentaciones"
+   }
+  ]
+ },
+ {
+  "id": "colosseum",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I opened in the year 80 under Emperor Titus.",
+    "de": "Ich wurde im Jahr 80 unter Kaiser Titus eröffnet.",
+    "es": "Me inauguraron en el año 80 bajo el emperador Tito."
+   },
+   {
+    "en": "I could hold around 50,000 spectators.",
+    "de": "Ich fasste rund 50.000 Zuschauer.",
+    "es": "Tenía capacidad para unos 50.000 espectadores."
+   },
+   {
+    "en": "Gladiators fought here.",
+    "de": "Hier kämpften Gladiatoren.",
+    "es": "Aquí lucharon los gladiadores."
+   },
+   {
+    "en": "I am the large ancient amphitheatre in Rome.",
+    "de": "Ich bin das große antike Amphitheater in Rom.",
+    "es": "Soy el gran anfiteatro antiguo de Roma."
+   }
+  ],
+  "answer": {
+   "en": "Colosseum",
+   "de": "Kolosseum",
+   "es": "Coliseo"
+  },
+  "wrong": [
+   {
+    "en": "Pantheon",
+    "de": "Pantheon",
+    "es": "Panteón"
+   },
+   {
+    "en": "Parthenon",
+    "de": "Parthenon",
+    "es": "Partenón"
+   },
+   {
+    "en": "Roman Forum",
+    "de": "Forum Romanum",
+    "es": "Foro Romano"
+   }
+  ]
+ },
+ {
+  "id": "statue-of-liberty",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was a gift from France to the United States.",
+    "de": "Ich war ein Geschenk Frankreichs an die Vereinigten Staaten.",
+    "es": "Fui un regalo de Francia a Estados Unidos."
+   },
+   {
+    "en": "I was dedicated in 1886.",
+    "de": "Ich wurde 1886 eingeweiht.",
+    "es": "Fui inaugurada en 1886."
+   },
+   {
+    "en": "I stand on an island in New York Harbor.",
+    "de": "Ich stehe auf einer Insel im Hafen von New York.",
+    "es": "Estoy en una isla del puerto de Nueva York."
+   },
+   {
+    "en": "I hold a torch and wear a crown with seven rays.",
+    "de": "Ich halte eine Fackel und trage eine Krone mit sieben Strahlen.",
+    "es": "Sostengo una antorcha y llevo una corona de siete rayos."
+   }
+  ],
+  "answer": {
+   "en": "Statue of Liberty",
+   "de": "Freiheitsstatue",
+   "es": "Estatua de la Libertad"
+  },
+  "wrong": [
+   {
+    "en": "Christ the Redeemer",
+    "de": "Christusstatue",
+    "es": "Cristo Redentor"
+   },
+   {
+    "en": "Mount Rushmore",
+    "de": "Mount Rushmore",
+    "es": "Monte Rushmore"
+   },
+   {
+    "en": "The Little Mermaid statue",
+    "de": "Kleine Meerjungfrau",
+    "es": "La Sirenita de Copenhague"
+   }
+  ]
+ },
+ {
+  "id": "taj-mahal",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was completed in the 1600s.",
+    "de": "Ich wurde im 17. Jahrhundert vollendet.",
+    "es": "Me completaron en el siglo XVII."
+   },
+   {
+    "en": "An emperor built me for his beloved wife.",
+    "de": "Ein Kaiser ließ mich für seine geliebte Frau bauen.",
+    "es": "Un emperador me hizo construir para su amada esposa."
+   },
+   {
+    "en": "I am made of white marble and stand beside a river.",
+    "de": "Ich bestehe aus weißem Marmor und stehe an einem Fluss.",
+    "es": "Soy de mármol blanco y estoy junto a un río."
+   },
+   {
+    "en": "I am in Agra, India.",
+    "de": "Ich stehe in Agra in Indien.",
+    "es": "Estoy en Agra, India."
+   }
+  ],
+  "answer": {
+   "en": "Taj Mahal",
+   "de": "Taj Mahal",
+   "es": "Taj Mahal"
+  },
+  "wrong": [
+   {
+    "en": "Red Fort",
+    "de": "Rotes Fort",
+    "es": "Fuerte Rojo"
+   },
+   {
+    "en": "Alhambra",
+    "de": "Alhambra",
+    "es": "Alhambra"
+   },
+   {
+    "en": "Hawa Mahal",
+    "de": "Hawa Mahal",
+    "es": "Hawa Mahal"
+   }
+  ]
+ },
+ {
+  "id": "machu-picchu",
+  "th": "geography",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I sit high in the Andes at about 2,400 metres.",
+    "de": "Ich liege hoch in den Anden auf etwa 2.400 Metern.",
+    "es": "Estoy en lo alto de los Andes, a unos 2.400 metros."
+   },
+   {
+    "en": "I was built in the 15th century.",
+    "de": "Ich wurde im 15. Jahrhundert erbaut.",
+    "es": "Me construyeron en el siglo XV."
+   },
+   {
+    "en": "Hiram Bingham made me famous in 1911.",
+    "de": "Hiram Bingham machte mich 1911 berühmt.",
+    "es": "Hiram Bingham me hizo famosa en 1911."
+   },
+   {
+    "en": "I am an Inca citadel in Peru.",
+    "de": "Ich bin eine Inka-Stadt in Peru.",
+    "es": "Soy una ciudadela inca en Perú."
+   }
+  ],
+  "answer": {
+   "en": "Machu Picchu",
+   "de": "Machu Picchu",
+   "es": "Machu Picchu"
+  },
+  "wrong": [
+   {
+    "en": "Chichén Itzá",
+    "de": "Chichén Itzá",
+    "es": "Chichén Itzá"
+   },
+   {
+    "en": "Tikal",
+    "de": "Tikal",
+    "es": "Tikal"
+   },
+   {
+    "en": "Petra",
+    "de": "Petra",
+    "es": "Petra"
+   }
+  ]
+ },
+ {
+  "id": "niagara-falls",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I lie on a river between two Great Lakes.",
+    "de": "Ich liege an einem Fluss zwischen zwei der Großen Seen.",
+    "es": "Estoy en un río entre dos de los Grandes Lagos."
+   },
+   {
+    "en": "I sit on the border of Canada and the United States.",
+    "de": "Ich liege an der Grenze von Kanada und den USA.",
+    "es": "Estoy en la frontera entre Canadá y Estados Unidos."
+   },
+   {
+    "en": "My largest section is called Horseshoe Falls.",
+    "de": "Mein größter Teil heißt Horseshoe Falls.",
+    "es": "Mi parte más grande se llama Cataratas de la Herradura."
+   },
+   {
+    "en": "Boats called Maid of the Mist take tourists to my foot.",
+    "de": "Boote namens Maid of the Mist bringen Touristen an meinen Fuß.",
+    "es": "Barcos llamados Maid of the Mist llevan turistas a mis pies."
+   }
+  ],
+  "answer": {
+   "en": "Niagara Falls",
+   "de": "Niagarafälle",
+   "es": "Cataratas del Niágara"
+  },
+  "wrong": [
+   {
+    "en": "Victoria Falls",
+    "de": "Victoriafälle",
+    "es": "Cataratas Victoria"
+   },
+   {
+    "en": "Iguazu Falls",
+    "de": "Iguazú-Wasserfälle",
+    "es": "Cataratas del Iguazú"
+   },
+   {
+    "en": "Angel Falls",
+    "de": "Salto Ángel",
+    "es": "Salto Ángel"
+   }
+  ]
+ },
+ {
+  "id": "venice",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I am built on more than a hundred small islands.",
+    "de": "Ich bin auf über hundert kleinen Inseln gebaut.",
+    "es": "Estoy construida sobre más de cien pequeñas islas."
+   },
+   {
+    "en": "I am slowly sinking and often flooded.",
+    "de": "Ich sinke langsam und werde oft überflutet.",
+    "es": "Me hundo poco a poco y a menudo me inundo."
+   },
+   {
+    "en": "I have no cars, only boats and canals.",
+    "de": "Ich habe keine Autos, nur Boote und Kanäle.",
+    "es": "No tengo coches, solo barcos y canales."
+   },
+   {
+    "en": "I am famous for gondolas and the Grand Canal.",
+    "de": "Ich bin berühmt für Gondeln und den Canal Grande.",
+    "es": "Soy famosa por las góndolas y el Gran Canal."
+   }
+  ],
+  "answer": {
+   "en": "Venice",
+   "de": "Venedig",
+   "es": "Venecia"
+  },
+  "wrong": [
+   {
+    "en": "Amsterdam",
+    "de": "Amsterdam",
+    "es": "Ámsterdam"
+   },
+   {
+    "en": "Bruges",
+    "de": "Brügge",
+    "es": "Brujas"
+   },
+   {
+    "en": "Florence",
+    "de": "Florenz",
+    "es": "Florencia"
+   }
+  ]
+ },
+ {
+  "id": "mount-fuji",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I am 3,776 metres high.",
+    "de": "Ich bin 3.776 Meter hoch.",
+    "es": "Mido 3.776 metros."
+   },
+   {
+    "en": "My last eruption was in 1707.",
+    "de": "Mein letzter Ausbruch war 1707.",
+    "es": "Mi última erupción fue en 1707."
+   },
+   {
+    "en": "I stand near Tokyo.",
+    "de": "Ich stehe nahe Tokio.",
+    "es": "Estoy cerca de Tokio."
+   },
+   {
+    "en": "I am Japan's highest mountain with a snowy cone.",
+    "de": "Ich bin Japans höchster Berg mit schneebedecktem Kegel.",
+    "es": "Soy la montaña más alta de Japón, con un cono nevado."
+   }
+  ],
+  "answer": {
+   "en": "Mount Fuji",
+   "de": "Fuji",
+   "es": "Monte Fuji"
+  },
+  "wrong": [
+   {
+    "en": "Mount Kilimanjaro",
+    "de": "Kilimandscharo",
+    "es": "Kilimanjaro"
+   },
+   {
+    "en": "Mount Etna",
+    "de": "Ätna",
+    "es": "Etna"
+   },
+   {
+    "en": "Mount Vesuvius",
+    "de": "Vesuv",
+    "es": "Vesubio"
+   }
+  ]
+ },
+ {
+  "id": "pyramids-giza",
+  "th": "geography",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was built about 4,500 years ago.",
+    "de": "Ich wurde vor etwa 4.500 Jahren gebaut.",
+    "es": "Me construyeron hace unos 4.500 años."
+   },
+   {
+    "en": "I was a tomb for pharaohs such as Khufu.",
+    "de": "Ich war Grabmal für Pharaonen wie Cheops.",
+    "es": "Fui tumba de faraones como Keops."
+   },
+   {
+    "en": "I am the only one of the Seven Wonders of the Ancient World still standing.",
+    "de": "Ich bin das einzige der Sieben Weltwunder der Antike, das noch steht.",
+    "es": "Soy la única de las Siete Maravillas del Mundo Antiguo que sigue en pie."
+   },
+   {
+    "en": "I stand near Cairo beside the Sphinx.",
+    "de": "Ich stehe bei Kairo neben der Sphinx.",
+    "es": "Estoy cerca de El Cairo junto a la Esfinge."
+   }
+  ],
+  "answer": {
+   "en": "Pyramids of Giza",
+   "de": "Pyramiden von Gizeh",
+   "es": "Pirámides de Guiza"
+  },
+  "wrong": [
+   {
+    "en": "Pyramids of Teotihuacán",
+    "de": "Pyramiden von Teotihuacán",
+    "es": "Pirámides de Teotihuacán"
+   },
+   {
+    "en": "Chichén Itzá",
+    "de": "Chichén Itzá",
+    "es": "Chichén Itzá"
+   },
+   {
+    "en": "Borobudur",
+    "de": "Borobudur",
+    "es": "Borobudur"
+   }
+  ]
+ },
+ {
+  "id": "brandenburg-gate",
+  "th": "geography",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was built between 1788 and 1791.",
+    "de": "Ich wurde zwischen 1788 und 1791 gebaut.",
+    "es": "Me construyeron entre 1788 y 1791."
+   },
+   {
+    "en": "A chariot with a goddess of victory stands on top of me.",
+    "de": "Auf mir steht ein Wagen mit der Siegesgöttin.",
+    "es": "Sobre mí hay un carro con la diosa de la victoria."
+   },
+   {
+    "en": "I stood right behind the wall that divided a city.",
+    "de": "Ich stand direkt hinter der Mauer, die eine Stadt teilte.",
+    "es": "Estaba justo junto al muro que dividía una ciudad."
+   },
+   {
+    "en": "I am the symbol of Berlin.",
+    "de": "Ich bin das Wahrzeichen Berlins.",
+    "es": "Soy el símbolo de Berlín."
+   }
+  ],
+  "answer": {
+   "en": "Brandenburg Gate",
+   "de": "Brandenburger Tor",
+   "es": "Puerta de Brandeburgo"
+  },
+  "wrong": [
+   {
+    "en": "Arc de Triomphe",
+    "de": "Triumphbogen",
+    "es": "Arco del Triunfo"
+   },
+   {
+    "en": "Arch of Constantine",
+    "de": "Konstantinsbogen",
+    "es": "Arco de Constantino"
+   },
+   {
+    "en": "Wellington Arch",
+    "de": "Wellington Arch",
+    "es": "Arco de Wellington"
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "th": "health",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I am about the size of your fist.",
+    "de": "Ich bin etwa so groß wie deine Faust.",
+    "es": "Soy más o menos del tamaño de tu puño."
+   },
+   {
+    "en": "I beat around 100,000 times a day.",
+    "de": "Ich schlage etwa 100.000 Mal am Tag.",
+    "es": "Latí unas 100.000 veces al día."
+   },
+   {
+    "en": "I have four chambers.",
+    "de": "Ich habe vier Kammern.",
+    "es": "Tengo cuatro cavidades."
+   },
+   {
+    "en": "I pump blood through your body.",
+    "de": "Ich pumpe Blut durch deinen Körper.",
+    "es": "Bombeo sangre por tu cuerpo."
+   }
+  ],
+  "answer": {
+   "en": "Heart",
+   "de": "Herz",
+   "es": "Corazón"
+  },
+  "wrong": [
+   {
+    "en": "Liver",
+    "de": "Leber",
+    "es": "Hígado"
+   },
+   {
+    "en": "Lungs",
+    "de": "Lunge",
+    "es": "Pulmones"
+   },
+   {
+    "en": "Kidney",
+    "de": "Niere",
+    "es": "Riñón"
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "th": "health",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I weigh about 1.4 kilograms.",
+    "de": "Ich wiege rund 1,4 Kilogramm.",
+    "es": "Peso unos 1,4 kilos."
+   },
+   {
+    "en": "I contain around 86 billion neurons.",
+    "de": "Ich enthalte etwa 86 Milliarden Nervenzellen.",
+    "es": "Tengo unos 86.000 millones de neuronas."
+   },
+   {
+    "en": "I use about a fifth of your body's energy.",
+    "de": "Ich verbrauche etwa ein Fünftel der Energie deines Körpers.",
+    "es": "Uso casi una quinta parte de la energía de tu cuerpo."
+   },
+   {
+    "en": "I sit in your skull and control your thoughts.",
+    "de": "Ich sitze in deinem Schädel und steuere deine Gedanken.",
+    "es": "Estoy en tu cráneo y controlo tus pensamientos."
+   }
+  ],
+  "answer": {
+   "en": "Brain",
+   "de": "Gehirn",
+   "es": "Cerebro"
+  },
+  "wrong": [
+   {
+    "en": "Heart",
+    "de": "Herz",
+    "es": "Corazón"
+   },
+   {
+    "en": "Spinal cord",
+    "de": "Rückenmark",
+    "es": "Médula espinal"
+   },
+   {
+    "en": "Liver",
+    "de": "Leber",
+    "es": "Hígado"
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I am the largest internal organ.",
+    "de": "Ich bin das größte innere Organ.",
+    "es": "Soy el órgano interno más grande."
+   },
+   {
+    "en": "I can regrow after part of me is removed.",
+    "de": "Ich kann nachwachsen, wenn ein Teil von mir entfernt wird.",
+    "es": "Puedo volver a crecer si me quitan una parte."
+   },
+   {
+    "en": "I make bile and filter your blood.",
+    "de": "Ich bilde Galle und filtere dein Blut.",
+    "es": "Produzco bilis y filtro tu sangre."
+   },
+   {
+    "en": "I sit on the right side under your ribs.",
+    "de": "Ich sitze rechts unter deinen Rippen.",
+    "es": "Estoy en el lado derecho, bajo las costillas."
+   }
+  ],
+  "answer": {
+   "en": "Liver",
+   "de": "Leber",
+   "es": "Hígado"
+  },
+  "wrong": [
+   {
+    "en": "Pancreas",
+    "de": "Bauchspeicheldrüse",
+    "es": "Páncreas"
+   },
+   {
+    "en": "Spleen",
+    "de": "Milz",
+    "es": "Bazo"
+   },
+   {
+    "en": "Kidney",
+    "de": "Niere",
+    "es": "Riñón"
+   }
+  ]
+ },
+ {
+  "id": "vitamin-d",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I am made in your skin when sunlight hits it.",
+    "de": "Ich werde in deiner Haut gebildet, wenn Sonnenlicht sie trifft.",
+    "es": "Me produce tu piel cuando le da el sol."
+   },
+   {
+    "en": "In dark winters many people lack me.",
+    "de": "In dunklen Wintern fehlt ich vielen Menschen.",
+    "es": "En inviernos oscuros mucha gente carece de mí."
+   },
+   {
+    "en": "I help your body absorb calcium.",
+    "de": "Ich helfe deinem Körper, Kalzium aufzunehmen.",
+    "es": "Ayudo a tu cuerpo a absorber calcio."
+   },
+   {
+    "en": "I keep your bones strong and am found in oily fish.",
+    "de": "Ich halte deine Knochen stark und stecke in fettem Fisch.",
+    "es": "Mantengo fuertes tus huesos y estoy en el pescado azul."
+   }
+  ],
+  "answer": {
+   "en": "Vitamin D",
+   "de": "Vitamin D",
+   "es": "Vitamina D"
+  },
+  "wrong": [
+   {
+    "en": "Vitamin C",
+    "de": "Vitamin C",
+    "es": "Vitamina C"
+   },
+   {
+    "en": "Vitamin B12",
+    "de": "Vitamin B12",
+    "es": "Vitamina B12"
+   },
+   {
+    "en": "Vitamin K",
+    "de": "Vitamin K",
+    "es": "Vitamina K"
+   }
+  ]
+ },
+ {
+  "id": "insulin",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was discovered in 1921 by Banting and Best.",
+    "de": "Ich wurde 1921 von Banting und Best entdeckt.",
+    "es": "Me descubrieron en 1921 Banting y Best."
+   },
+   {
+    "en": "I am a hormone made in the pancreas.",
+    "de": "Ich bin ein Hormon aus der Bauchspeicheldrüse.",
+    "es": "Soy una hormona producida en el páncreas."
+   },
+   {
+    "en": "I lower blood sugar.",
+    "de": "Ich senke den Blutzucker.",
+    "es": "Reduzco el azúcar en la sangre."
+   },
+   {
+    "en": "People with diabetes often inject me.",
+    "de": "Menschen mit Diabetes spritzen mich oft.",
+    "es": "Las personas con diabetes suelen inyectarme."
+   }
+  ],
+  "answer": {
+   "en": "Insulin",
+   "de": "Insulin",
+   "es": "Insulina"
+  },
+  "wrong": [
+   {
+    "en": "Adrenaline",
+    "de": "Adrenalin",
+    "es": "Adrenalina"
+   },
+   {
+    "en": "Cortisol",
+    "de": "Cortisol",
+    "es": "Cortisol"
+   },
+   {
+    "en": "Melatonin",
+    "de": "Melatonin",
+    "es": "Melatonina"
+   }
+  ]
+ },
+ {
+  "id": "stethoscope",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was invented by a French doctor in 1816.",
+    "de": "Ein französischer Arzt erfand mich 1816.",
+    "es": "Me inventó un médico francés en 1816."
+   },
+   {
+    "en": "My first version was a roll of paper.",
+    "de": "Meine erste Version war eine Papierrolle.",
+    "es": "Mi primera versión fue un rollo de papel."
+   },
+   {
+    "en": "Doctors hang me around their necks.",
+    "de": "Ärzte hängen mich um den Hals.",
+    "es": "Los médicos me cuelgan del cuello."
+   },
+   {
+    "en": "I let them listen to your heart and lungs.",
+    "de": "Mit mir hören sie dein Herz und deine Lunge ab.",
+    "es": "Con mi ayuda escuchan tu corazón y tus pulmones."
+   }
+  ],
+  "answer": {
+   "en": "Stethoscope",
+   "de": "Stethoskop",
+   "es": "Estetoscopio"
+  },
+  "wrong": [
+   {
+    "en": "Thermometer",
+    "de": "Thermometer",
+    "es": "Termómetro"
+   },
+   {
+    "en": "Otoscope",
+    "de": "Otoskop",
+    "es": "Otoscopio"
+   },
+   {
+    "en": "Syringe",
+    "de": "Spritze",
+    "es": "Jeringa"
+   }
+  ]
+ },
+ {
+  "id": "florence-nightingale",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1820 in an Italian city that gave me my first name.",
+    "de": "Ich wurde 1820 in einer italienischen Stadt geboren, die mir meinen Vornamen gab.",
+    "es": "Nací en 1820 en una ciudad italiana que me dio mi nombre."
+   },
+   {
+    "en": "I cared for soldiers in the Crimean War.",
+    "de": "Ich pflegte Soldaten im Krimkrieg.",
+    "es": "Cuidé a soldados en la guerra de Crimea."
+   },
+   {
+    "en": "I was called the Lady with the Lamp.",
+    "de": "Man nannte mich die Dame mit der Lampe.",
+    "es": "Me llamaban la Dama de la Lámpara."
+   },
+   {
+    "en": "I am considered the founder of modern nursing.",
+    "de": "Ich gelte als Begründerin der modernen Krankenpflege.",
+    "es": "Se me considera la fundadora de la enfermería moderna."
+   }
+  ],
+  "answer": {
+   "en": "Florence Nightingale",
+   "de": "Florence Nightingale",
+   "es": "Florence Nightingale"
+  },
+  "wrong": [
+   {
+    "en": "Mary Seacole",
+    "de": "Mary Seacole",
+    "es": "Mary Seacole"
+   },
+   {
+    "en": "Clara Barton",
+    "de": "Clara Barton",
+    "es": "Clara Barton"
+   },
+   {
+    "en": "Edith Cavell",
+    "de": "Edith Cavell",
+    "es": "Edith Cavell"
+   }
+  ]
+ },
+ {
+  "id": "louis-pasteur",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in France in 1822.",
+    "de": "Ich wurde 1822 in Frankreich geboren.",
+    "es": "Nací en Francia en 1822."
+   },
+   {
+    "en": "I developed a vaccine against rabies.",
+    "de": "Ich entwickelte einen Impfstoff gegen Tollwut.",
+    "es": "Desarrollé una vacuna contra la rabia."
+   },
+   {
+    "en": "I showed that germs cause disease.",
+    "de": "Ich zeigte, dass Keime Krankheiten verursachen.",
+    "es": "Demostré que los gérmenes causan enfermedades."
+   },
+   {
+    "en": "A heating process for milk is named after me.",
+    "de": "Ein Erhitzungsverfahren für Milch ist nach mir benannt.",
+    "es": "Un proceso de calentar la leche lleva mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Louis Pasteur",
+   "de": "Louis Pasteur",
+   "es": "Louis Pasteur"
+  },
+  "wrong": [
+   {
+    "en": "Robert Koch",
+    "de": "Robert Koch",
+    "es": "Robert Koch"
+   },
+   {
+    "en": "Joseph Lister",
+    "de": "Joseph Lister",
+    "es": "Joseph Lister"
+   },
+   {
+    "en": "Edward Jenner",
+    "de": "Edward Jenner",
+    "es": "Edward Jenner"
+   }
+  ]
+ },
+ {
+  "id": "edward-jenner",
+  "th": "health",
+  "diff": 3,
+  "clues": [
+   {
+    "en": "I was an English country doctor born in 1749.",
+    "de": "Ich war ein englischer Landarzt, geboren 1749.",
+    "es": "Fui un médico rural inglés nacido en 1749."
+   },
+   {
+    "en": "I noticed that milkmaids rarely got smallpox.",
+    "de": "Mir fiel auf, dass Melkerinnen selten an Pocken erkrankten.",
+    "es": "Noté que las lecheras rara vez contraían la viruela."
+   },
+   {
+    "en": "In 1796 I tested cowpox on a boy.",
+    "de": "1796 testete ich Kuhpocken an einem Jungen.",
+    "es": "En 1796 probé la viruela de las vacas en un niño."
+   },
+   {
+    "en": "I am the father of the vaccine.",
+    "de": "Ich bin der Vater der Impfung.",
+    "es": "Soy el padre de la vacuna."
+   }
+  ],
+  "answer": {
+   "en": "Edward Jenner",
+   "de": "Edward Jenner",
+   "es": "Edward Jenner"
+  },
+  "wrong": [
+   {
+    "en": "Louis Pasteur",
+    "de": "Louis Pasteur",
+    "es": "Louis Pasteur"
+   },
+   {
+    "en": "Alexander Fleming",
+    "de": "Alexander Fleming",
+    "es": "Alexander Fleming"
+   },
+   {
+    "en": "Joseph Lister",
+    "de": "Joseph Lister",
+    "es": "Joseph Lister"
+   }
+  ]
+ },
+ {
+  "id": "hippocrates",
+  "th": "health",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I lived on the Greek island of Kos around 400 BC.",
+    "de": "Ich lebte um 400 v. Chr. auf der griechischen Insel Kos.",
+    "es": "Viví en la isla griega de Cos hacia el 400 a. C."
+   },
+   {
+    "en": "I taught that illness has natural causes, not divine ones.",
+    "de": "Ich lehrte, dass Krankheiten natürliche und keine göttlichen Ursachen haben.",
+    "es": "Enseñé que las enfermedades tienen causas naturales, no divinas."
+   },
+   {
+    "en": "An oath for doctors is named after me.",
+    "de": "Ein Eid für Ärzte ist nach mir benannt.",
+    "es": "Un juramento de los médicos lleva mi nombre."
+   },
+   {
+    "en": "I am called the father of medicine.",
+    "de": "Man nennt mich den Vater der Medizin.",
+    "es": "Me llaman el padre de la medicina."
+   }
+  ],
+  "answer": {
+   "en": "Hippocrates",
+   "de": "Hippokrates",
+   "es": "Hipócrates"
+  },
+  "wrong": [
+   {
+    "en": "Galen",
+    "de": "Galen",
+    "es": "Galeno"
+   },
+   {
+    "en": "Avicenna",
+    "de": "Avicenna",
+    "es": "Avicena"
+   },
+   {
+    "en": "Aristotle",
+    "de": "Aristoteles",
+    "es": "Aristóteles"
+   }
+  ]
+ },
+ {
+  "id": "cleopatra",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born around 69 BC.",
+    "de": "Ich wurde etwa 69 v. Chr. geboren.",
+    "es": "Nací hacia el 69 a. C."
+   },
+   {
+    "en": "My family came from Macedonia, but I learned the Egyptian language.",
+    "de": "Meine Familie stammte aus Makedonien, aber ich lernte die ägyptische Sprache.",
+    "es": "Mi familia venía de Macedonia, pero aprendí la lengua egipcia."
+   },
+   {
+    "en": "I allied myself with Julius Caesar and Mark Antony.",
+    "de": "Ich verbündete mich mit Julius Caesar und Marcus Antonius.",
+    "es": "Me alié con Julio César y Marco Antonio."
+   },
+   {
+    "en": "I was the last pharaoh of Egypt.",
+    "de": "Ich war die letzte Pharaonin Ägyptens.",
+    "es": "Fui la última faraona de Egipto."
+   }
+  ],
+  "answer": {
+   "en": "Cleopatra",
+   "de": "Cleopatra",
+   "es": "Cleopatra"
+  },
+  "wrong": [
+   {
+    "en": "Nefertiti",
+    "de": "Nefertiti",
+    "es": "Nefertiti"
+   },
+   {
+    "en": "Hatshepsut",
+    "de": "Hatshepsut",
+    "es": "Hatshepsut"
+   },
+   {
+    "en": "Livia",
+    "de": "Livia",
+    "es": "Livia"
+   }
+  ]
+ },
+ {
+  "id": "julius-caesar",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I crossed the Rubicon in 49 BC.",
+    "de": "Ich überschritt 49 v. Chr. den Rubikon.",
+    "es": "Crucé el Rubicón en el 49 a. C."
+   },
+   {
+    "en": "I wrote: I came, I saw, I conquered.",
+    "de": "Ich schrieb: Ich kam, sah und siegte.",
+    "es": "Escribí: Vine, vi, vencí."
+   },
+   {
+    "en": "I was stabbed on the Ides of March in 44 BC.",
+    "de": "Ich wurde an den Iden des März 44 v. Chr. erstochen.",
+    "es": "Me apuñalaron en los idus de marzo del 44 a. C."
+   },
+   {
+    "en": "A month of the year is named after me.",
+    "de": "Ein Monat des Jahres ist nach mir benannt.",
+    "es": "Un mes del año lleva mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Julius Caesar",
+   "de": "Julius Caesar",
+   "es": "Julio César"
+  },
+  "wrong": [
+   {
+    "en": "Augustus",
+    "de": "Augustus",
+    "es": "Augusto"
+   },
+   {
+    "en": "Nero",
+    "de": "Nero",
+    "es": "Nerón"
+   },
+   {
+    "en": "Mark Antony",
+    "de": "Marcus Antonius",
+    "es": "Marco Antonio"
+   }
+  ]
+ },
+ {
+  "id": "napoleon",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Corsica in 1769.",
+    "de": "Ich wurde 1769 auf Korsika geboren.",
+    "es": "Nací en Córcega en 1769."
+   },
+   {
+    "en": "I crowned myself emperor in 1804.",
+    "de": "1804 krönte ich mich selbst zum Kaiser.",
+    "es": "En 1804 me coroné a mí mismo emperador."
+   },
+   {
+    "en": "I lost my final battle at Waterloo.",
+    "de": "Meine letzte Schlacht verlor ich bei Waterloo.",
+    "es": "Perdí mi última batalla en Waterloo."
+   },
+   {
+    "en": "I died in exile on Saint Helena.",
+    "de": "Ich starb im Exil auf Sankt Helena.",
+    "es": "Morí en el exilio en Santa Elena."
+   }
+  ],
+  "answer": {
+   "en": "Napoleon Bonaparte",
+   "de": "Napoleon Bonaparte",
+   "es": "Napoleón Bonaparte"
+  },
+  "wrong": [
+   {
+    "en": "Louis XIV",
+    "de": "Ludwig XIV.",
+    "es": "Luis XIV"
+   },
+   {
+    "en": "Charles de Gaulle",
+    "de": "Charles de Gaulle",
+    "es": "Charles de Gaulle"
+   },
+   {
+    "en": "Maximilien Robespierre",
+    "de": "Maximilien Robespierre",
+    "es": "Maximilien Robespierre"
+   }
+  ]
+ },
+ {
+  "id": "alexander-great",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Pella, Macedonia, in 356 BC.",
+    "de": "Ich wurde 356 v. Chr. in Pella in Makedonien geboren.",
+    "es": "Nací en Pela, Macedonia, en el 356 a. C."
+   },
+   {
+    "en": "Aristotle was my teacher.",
+    "de": "Aristoteles war mein Lehrer.",
+    "es": "Aristóteles fue mi maestro."
+   },
+   {
+    "en": "I conquered the Persian Empire and reached India.",
+    "de": "Ich eroberte das Perserreich und erreichte Indien.",
+    "es": "Conquisté el Imperio persa y llegué a la India."
+   },
+   {
+    "en": "I died in Babylon at the age of 32.",
+    "de": "Ich starb mit 32 Jahren in Babylon.",
+    "es": "Morí en Babilonia a los 32 años."
+   }
+  ],
+  "answer": {
+   "en": "Alexander the Great",
+   "de": "Alexander der Große",
+   "es": "Alejandro Magno"
+  },
+  "wrong": [
+   {
+    "en": "Hannibal",
+    "de": "Hannibal",
+    "es": "Hannibal"
+   },
+   {
+    "en": "Philip II",
+    "de": "Philipp II.",
+    "es": "Filipo II"
+   },
+   {
+    "en": "Leonidas",
+    "de": "Leonidas",
+    "es": "Leónidas"
+   }
+  ]
+ },
+ {
+  "id": "joan-of-arc",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was a peasant girl from Domrémy.",
+    "de": "Ich war ein Bauernmädchen aus Domrémy.",
+    "es": "Fui una campesina de Domrémy."
+   },
+   {
+    "en": "I said I heard voices of saints.",
+    "de": "Ich sagte, ich hörte die Stimmen von Heiligen.",
+    "es": "Dije que oía voces de santos."
+   },
+   {
+    "en": "I lifted the siege of Orléans in 1429.",
+    "de": "1429 befreite ich Orléans von der Belagerung.",
+    "es": "En 1429 levanté el asedio de Orleans."
+   },
+   {
+    "en": "I was burned at the stake in Rouen at about 19.",
+    "de": "Ich wurde mit etwa 19 in Rouen auf dem Scheiterhaufen verbrannt.",
+    "es": "Me quemaron en la hoguera en Ruan con unos 19 años."
+   }
+  ],
+  "answer": {
+   "en": "Joan of Arc",
+   "de": "Jeanne d'Arc",
+   "es": "Juana de Arco"
+  },
+  "wrong": [
+   {
+    "en": "Eleanor of Aquitaine",
+    "de": "Eleonore von Aquitanien",
+    "es": "Leonor de Aquitania"
+   },
+   {
+    "en": "Catherine de' Medici",
+    "de": "Katharina von Medici",
+    "es": "Catalina de Médici"
+   },
+   {
+    "en": "Marie Antoinette",
+    "de": "Marie Antoinette",
+    "es": "María Antonieta"
+   }
+  ]
+ },
+ {
+  "id": "columbus",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Genoa around 1451.",
+    "de": "Ich wurde um 1451 in Genua geboren.",
+    "es": "Nací en Génova hacia 1451."
+   },
+   {
+    "en": "The Spanish king and queen paid for my voyage.",
+    "de": "Das spanische Königspaar bezahlte meine Reise.",
+    "es": "Los reyes de España financiaron mi viaje."
+   },
+   {
+    "en": "I sailed with three ships: Niña, Pinta and Santa María.",
+    "de": "Ich segelte mit drei Schiffen: Niña, Pinta und Santa María.",
+    "es": "Navegué con tres barcos: la Niña, la Pinta y la Santa María."
+   },
+   {
+    "en": "In 1492 I reached the Caribbean, thinking it was Asia.",
+    "de": "1492 erreichte ich die Karibik und hielt sie für Asien.",
+    "es": "En 1492 llegué al Caribe pensando que era Asia."
+   }
+  ],
+  "answer": {
+   "en": "Christopher Columbus",
+   "de": "Christoph Kolumbus",
+   "es": "Cristóbal Colón"
+  },
+  "wrong": [
+   {
+    "en": "Amerigo Vespucci",
+    "de": "Amerigo Vespucci",
+    "es": "Amerigo Vespucci"
+   },
+   {
+    "en": "Vasco da Gama",
+    "de": "Vasco da Gama",
+    "es": "Vasco da Gama"
+   },
+   {
+    "en": "Ferdinand Magellan",
+    "de": "Ferdinand Magellan",
+    "es": "Fernando de Magallanes"
+   }
+  ]
+ },
+ {
+  "id": "anne-frank",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Frankfurt in 1929.",
+    "de": "Ich wurde 1929 in Frankfurt geboren.",
+    "es": "Nací en Fráncfort en 1929."
+   },
+   {
+    "en": "My family fled to the Netherlands.",
+    "de": "Meine Familie floh in die Niederlande.",
+    "es": "Mi familia huyó a los Países Bajos."
+   },
+   {
+    "en": "I hid for two years in a secret annex in Amsterdam.",
+    "de": "Ich versteckte mich zwei Jahre in einem Hinterhaus in Amsterdam.",
+    "es": "Me escondí dos años en un anexo secreto en Ámsterdam."
+   },
+   {
+    "en": "I wrote a famous diary.",
+    "de": "Ich schrieb ein berühmtes Tagebuch.",
+    "es": "Escribí un famoso diario."
+   }
+  ],
+  "answer": {
+   "en": "Anne Frank",
+   "de": "Anne Frank",
+   "es": "Ana Frank"
+  },
+  "wrong": [
+   {
+    "en": "Sophie Scholl",
+    "de": "Sophie Scholl",
+    "es": "Sophie Scholl"
+   },
+   {
+    "en": "Corrie ten Boom",
+    "de": "Corrie ten Boom",
+    "es": "Corrie ten Boom"
+   },
+   {
+    "en": "Irena Sendler",
+    "de": "Irena Sendler",
+    "es": "Irena Sendler"
+   }
+  ]
+ },
+ {
+  "id": "genghis-khan",
+  "th": "history",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born around 1162 under a different name, Temüjin.",
+    "de": "Ich wurde um 1162 unter dem Namen Temüdschin geboren.",
+    "es": "Nací hacia 1162 con el nombre de Temujin."
+   },
+   {
+    "en": "I united the nomadic tribes of Mongolia.",
+    "de": "Ich einte die Nomadenstämme der Mongolei.",
+    "es": "Uní a las tribus nómadas de Mongolia."
+   },
+   {
+    "en": "My horsemen built the largest land empire in history.",
+    "de": "Meine Reiter schufen das größte zusammenhängende Landreich der Geschichte.",
+    "es": "Mis jinetes crearon el mayor imperio terrestre de la historia."
+   },
+   {
+    "en": "I was the first Great Khan of the Mongols.",
+    "de": "Ich war der erste Großkhan der Mongolen.",
+    "es": "Fui el primer gran kan de los mongoles."
+   }
+  ],
+  "answer": {
+   "en": "Genghis Khan",
+   "de": "Dschingis Khan",
+   "es": "Gengis Kan"
+  },
+  "wrong": [
+   {
+    "en": "Kublai Khan",
+    "de": "Kublai Khan",
+    "es": "Kublai Kan"
+   },
+   {
+    "en": "Attila",
+    "de": "Attila",
+    "es": "Atila"
+   },
+   {
+    "en": "Tamerlane",
+    "de": "Timur",
+    "es": "Tamerlán"
+   }
+  ]
+ },
+ {
+  "id": "charlemagne",
+  "th": "history",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born around 748 and became King of the Franks.",
+    "de": "Ich wurde um 748 geboren und wurde König der Franken.",
+    "es": "Nací hacia el 748 y fui rey de los francos."
+   },
+   {
+    "en": "I made Aachen my favourite residence.",
+    "de": "Aachen wurde mein bevorzugter Wohnsitz.",
+    "es": "Hice de Aquisgrán mi residencia favorita."
+   },
+   {
+    "en": "I was crowned emperor by the Pope on Christmas Day 800.",
+    "de": "Der Papst krönte mich am Weihnachtstag 800 zum Kaiser.",
+    "es": "El Papa me coronó emperador el día de Navidad del 800."
+   },
+   {
+    "en": "They call me the father of Europe.",
+    "de": "Man nennt mich den Vater Europas.",
+    "es": "Me llaman el padre de Europa."
+   }
+  ],
+  "answer": {
+   "en": "Charlemagne",
+   "de": "Karl der Große",
+   "es": "Carlomagno"
+  },
+  "wrong": [
+   {
+    "en": "Clovis",
+    "de": "Chlodwig",
+    "es": "Clodoveo"
+   },
+   {
+    "en": "Otto the Great",
+    "de": "Otto der Große",
+    "es": "Otón el Grande"
+   },
+   {
+    "en": "Louis the Pious",
+    "de": "Ludwig der Fromme",
+    "es": "Ludovico Pío"
+   }
+  ]
+ },
+ {
+  "id": "queen-victoria",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I became queen at the age of 18 in 1837.",
+    "de": "Ich wurde 1837 mit 18 Jahren Königin.",
+    "es": "Me convertí en reina a los 18 años, en 1837."
+   },
+   {
+    "en": "I married my cousin Albert.",
+    "de": "Ich heiratete meinen Cousin Albert.",
+    "es": "Me casé con mi primo Alberto."
+   },
+   {
+    "en": "I was also Empress of India.",
+    "de": "Ich war auch Kaiserin von Indien.",
+    "es": "También fui emperatriz de la India."
+   },
+   {
+    "en": "A whole era of British history is named after me.",
+    "de": "Ein ganzes Zeitalter der britischen Geschichte trägt meinen Namen.",
+    "es": "Toda una época de la historia británica lleva mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Queen Victoria",
+   "de": "Königin Victoria",
+   "es": "Reina Victoria"
+  },
+  "wrong": [
+   {
+    "en": "Elizabeth I",
+    "de": "Elisabeth I.",
+    "es": "Isabel I"
+   },
+   {
+    "en": "Queen Anne",
+    "de": "Königin Anne",
+    "es": "Reina Ana"
+   },
+   {
+    "en": "Mary I",
+    "de": "Maria I.",
+    "es": "María I"
+   }
+  ]
+ },
+ {
+  "id": "gutenberg",
+  "th": "history",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Mainz around 1400.",
+    "de": "Ich wurde um 1400 in Mainz geboren.",
+    "es": "Nací en Maguncia hacia 1400."
+   },
+   {
+    "en": "I trained as a goldsmith.",
+    "de": "Ich war Goldschmied.",
+    "es": "Me formé como orfebre."
+   },
+   {
+    "en": "I developed movable metal type around 1450.",
+    "de": "Um 1450 entwickelte ich bewegliche Metalllettern.",
+    "es": "Hacia 1450 desarrollé los tipos móviles de metal."
+   },
+   {
+    "en": "My first big book was a Bible.",
+    "de": "Mein erstes großes Buch war eine Bibel.",
+    "es": "Mi primer gran libro fue una Biblia."
+   }
+  ],
+  "answer": {
+   "en": "Johannes Gutenberg",
+   "de": "Johannes Gutenberg",
+   "es": "Johannes Gutenberg"
+  },
+  "wrong": [
+   {
+    "en": "Martin Luther",
+    "de": "Martin Luther",
+    "es": "Martín Lutero"
+   },
+   {
+    "en": "William Caxton",
+    "de": "William Caxton",
+    "es": "William Caxton"
+   },
+   {
+    "en": "Aldus Manutius",
+    "de": "Aldus Manutius",
+    "es": "Aldus Manutius"
+   }
+  ]
+ },
+ {
+  "id": "magellan",
+  "th": "history",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Portugal around 1480.",
+    "de": "Ich wurde um 1480 in Portugal geboren.",
+    "es": "Nací en Portugal hacia 1480."
+   },
+   {
+    "en": "I sailed for Spain in 1519 with five ships.",
+    "de": "1519 segelte ich im Dienst Spaniens mit fünf Schiffen los.",
+    "es": "En 1519 zarpé al servicio de España con cinco barcos."
+   },
+   {
+    "en": "I died in the Philippines in 1521.",
+    "de": "Ich starb 1521 auf den Philippinen.",
+    "es": "Morí en Filipinas en 1521."
+   },
+   {
+    "en": "My expedition was the first to sail around the world.",
+    "de": "Meine Expedition umsegelte als erste die Welt.",
+    "es": "Mi expedición fue la primera en dar la vuelta al mundo."
+   }
+  ],
+  "answer": {
+   "en": "Ferdinand Magellan",
+   "de": "Ferdinand Magellan",
+   "es": "Fernando de Magallanes"
+  },
+  "wrong": [
+   {
+    "en": "Vasco da Gama",
+    "de": "Vasco da Gama",
+    "es": "Vasco da Gama"
+   },
+   {
+    "en": "Francis Drake",
+    "de": "Francis Drake",
+    "es": "Francis Drake"
+   },
+   {
+    "en": "Bartolomeu Dias",
+    "de": "Bartolomeu Dias",
+    "es": "Bartolomeu Dias"
+   }
+  ]
+ },
+ {
+  "id": "tutankhamun",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I became pharaoh at about nine years old.",
+    "de": "Ich wurde mit etwa neun Jahren Pharao.",
+    "es": "Me convertí en faraón con unos nueve años."
+   },
+   {
+    "en": "I died young, around the age of 19.",
+    "de": "Ich starb jung, mit etwa 19 Jahren.",
+    "es": "Morí joven, con unos 19 años."
+   },
+   {
+    "en": "Howard Carter found my tomb in 1922.",
+    "de": "Howard Carter entdeckte 1922 mein Grab.",
+    "es": "Howard Carter encontró mi tumba en 1922."
+   },
+   {
+    "en": "My golden mask is world famous.",
+    "de": "Meine goldene Maske ist weltberühmt.",
+    "es": "Mi máscara de oro es mundialmente famosa."
+   }
+  ],
+  "answer": {
+   "en": "Tutankhamun",
+   "de": "Tutanchamun",
+   "es": "Tutankamón"
+  },
+  "wrong": [
+   {
+    "en": "Ramesses II",
+    "de": "Ramses II.",
+    "es": "Ramsés II"
+   },
+   {
+    "en": "Akhenaten",
+    "de": "Echnaton",
+    "es": "Akenatón"
+   },
+   {
+    "en": "Khufu",
+    "de": "Cheops",
+    "es": "Keops"
+   }
+  ]
+ },
+ {
+  "id": "berlin-wall",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was built overnight in August 1961.",
+    "de": "Ich wurde im August 1961 über Nacht gebaut.",
+    "es": "Me construyeron de la noche a la mañana en agosto de 1961."
+   },
+   {
+    "en": "I divided a city for 28 years.",
+    "de": "Ich teilte eine Stadt 28 Jahre lang.",
+    "es": "Dividí una ciudad durante 28 años."
+   },
+   {
+    "en": "Many people died trying to cross me.",
+    "de": "Viele Menschen starben beim Versuch, mich zu überwinden.",
+    "es": "Muchas personas murieron al intentar cruzarme."
+   },
+   {
+    "en": "I fell on 9 November 1989.",
+    "de": "Ich fiel am 9. November 1989.",
+    "es": "Caí el 9 de noviembre de 1989."
+   }
+  ],
+  "answer": {
+   "en": "Berlin Wall",
+   "de": "Berliner Mauer",
+   "es": "Muro de Berlín"
+  },
+  "wrong": [
+   {
+    "en": "Great Wall of China",
+    "de": "Chinesische Mauer",
+    "es": "Gran Muralla China"
+   },
+   {
+    "en": "Hadrian's Wall",
+    "de": "Hadrianswall",
+    "es": "Muro de Adriano"
+   },
+   {
+    "en": "Iron Curtain",
+    "de": "Eiserner Vorhang",
+    "es": "Telón de Acero"
+   }
+  ]
+ },
+ {
+  "id": "marie-antoinette",
+  "th": "history",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Vienna in 1755.",
+    "de": "Ich wurde 1755 in Wien geboren.",
+    "es": "Nací en Viena en 1755."
+   },
+   {
+    "en": "I married the future king of France at 14.",
+    "de": "Mit 14 heiratete ich den künftigen König von Frankreich.",
+    "es": "Me casé con 14 años con el futuro rey de Francia."
+   },
+   {
+    "en": "I am wrongly said to have told the poor to eat cake.",
+    "de": "Fälschlich heißt es, ich hätte den Armen Kuchen empfohlen.",
+    "es": "Se me atribuye falsamente haber dicho que comieran pasteles."
+   },
+   {
+    "en": "I was guillotined in 1793.",
+    "de": "Ich wurde 1793 guillotiniert.",
+    "es": "Me guillotinaron en 1793."
+   }
+  ],
+  "answer": {
+   "en": "Marie Antoinette",
+   "de": "Marie Antoinette",
+   "es": "María Antonieta"
+  },
+  "wrong": [
+   {
+    "en": "Catherine the Great",
+    "de": "Katharina die Große",
+    "es": "Catalina la Grande"
+   },
+   {
+    "en": "Empress Elisabeth",
+    "de": "Kaiserin Elisabeth",
+    "es": "Emperatriz Isabel"
+   },
+   {
+    "en": "Joséphine de Beauharnais",
+    "de": "Joséphine de Beauharnais",
+    "es": "Joséphine de Beauharnais"
+   }
+  ]
+ },
+ {
+  "id": "angela-merkel",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Hamburg in 1954 and grew up in East Germany.",
+    "de": "Ich wurde 1954 in Hamburg geboren und wuchs in der DDR auf.",
+    "es": "Nací en Hamburgo en 1954 y crecí en la RDA."
+   },
+   {
+    "en": "I am a trained physicist with a doctorate.",
+    "de": "Ich bin promovierte Physikerin.",
+    "es": "Soy física con doctorado."
+   },
+   {
+    "en": "I became the first woman to lead Germany as chancellor.",
+    "de": "Ich wurde die erste Frau als deutsche Bundeskanzlerin.",
+    "es": "Fui la primera mujer canciller de Alemania."
+   },
+   {
+    "en": "I governed for 16 years, until 2021.",
+    "de": "Ich regierte 16 Jahre, bis 2021.",
+    "es": "Goberné 16 años, hasta 2021."
+   }
+  ],
+  "answer": {
+   "en": "Angela Merkel",
+   "de": "Angela Merkel",
+   "es": "Angela Merkel"
+  },
+  "wrong": [
+   {
+    "en": "Gerhard Schröder",
+    "de": "Gerhard Schröder",
+    "es": "Gerhard Schröder"
+   },
+   {
+    "en": "Helmut Kohl",
+    "de": "Helmut Kohl",
+    "es": "Helmut Kohl"
+   },
+   {
+    "en": "Ursula von der Leyen",
+    "de": "Ursula von der Leyen",
+    "es": "Ursula von der Leyen"
+   }
+  ]
+ },
+ {
+  "id": "obama",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Honolulu, Hawaii, in 1961.",
+    "de": "Ich wurde 1961 in Honolulu auf Hawaii geboren.",
+    "es": "Nací en Honolulu, Hawái, en 1961."
+   },
+   {
+    "en": "I served as a senator from Illinois.",
+    "de": "Ich war Senator für Illinois.",
+    "es": "Fui senador por Illinois."
+   },
+   {
+    "en": "I won the Nobel Peace Prize in 2009.",
+    "de": "2009 erhielt ich den Friedensnobelpreis.",
+    "es": "Gané el Premio Nobel de la Paz en 2009."
+   },
+   {
+    "en": "I was the 44th president and the first Black one.",
+    "de": "Ich war der 44. Präsident und der erste schwarze.",
+    "es": "Fui el 44.º presidente y el primero negro."
+   }
+  ],
+  "answer": {
+   "en": "Barack Obama",
+   "de": "Barack Obama",
+   "es": "Barack Obama"
+  },
+  "wrong": [
+   {
+    "en": "Joe Biden",
+    "de": "Joe Biden",
+    "es": "Joe Biden"
+   },
+   {
+    "en": "Bill Clinton",
+    "de": "Bill Clinton",
+    "es": "Bill Clinton"
+   },
+   {
+    "en": "George W. Bush",
+    "de": "George W. Bush",
+    "es": "George W. Bush"
+   }
+  ]
+ },
+ {
+  "id": "jfk",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Massachusetts in 1917.",
+    "de": "Ich wurde 1917 in Massachusetts geboren.",
+    "es": "Nací en Massachusetts en 1917."
+   },
+   {
+    "en": "I survived the sinking of my patrol boat in the Pacific.",
+    "de": "Ich überlebte den Untergang meines Patrouillenboots im Pazifik.",
+    "es": "Sobreviví al hundimiento de mi lancha patrullera en el Pacífico."
+   },
+   {
+    "en": "I became president in 1961, at the age of 43.",
+    "de": "1961 wurde ich mit 43 Jahren Präsident.",
+    "es": "Fui presidente en 1961, a los 43 años."
+   },
+   {
+    "en": "I was assassinated in Dallas in 1963.",
+    "de": "Ich wurde 1963 in Dallas ermordet.",
+    "es": "Me asesinaron en Dallas en 1963."
+   }
+  ],
+  "answer": {
+   "en": "John F. Kennedy",
+   "de": "John F. Kennedy",
+   "es": "John F. Kennedy"
+  },
+  "wrong": [
+   {
+    "en": "Lyndon B. Johnson",
+    "de": "Lyndon B. Johnson",
+    "es": "Lyndon B. Johnson"
+   },
+   {
+    "en": "Robert F. Kennedy",
+    "de": "Robert F. Kennedy",
+    "es": "Robert F. Kennedy"
+   },
+   {
+    "en": "Richard Nixon",
+    "de": "Richard Nixon",
+    "es": "Richard Nixon"
+   }
+  ]
+ },
+ {
+  "id": "mandela",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1918 in South Africa.",
+    "de": "Ich wurde 1918 in Südafrika geboren.",
+    "es": "Nací en 1918 en Sudáfrica."
+   },
+   {
+    "en": "I spent 27 years in prison, much of it on Robben Island.",
+    "de": "Ich verbrachte 27 Jahre im Gefängnis, viele davon auf Robben Island.",
+    "es": "Pasé 27 años en prisión, muchos en Robben Island."
+   },
+   {
+    "en": "I won the Nobel Peace Prize in 1993.",
+    "de": "1993 erhielt ich den Friedensnobelpreis.",
+    "es": "Gané el Premio Nobel de la Paz en 1993."
+   },
+   {
+    "en": "I became South Africa's first Black president in 1994.",
+    "de": "1994 wurde ich Südafrikas erster schwarzer Präsident.",
+    "es": "En 1994 me convertí en el primer presidente negro de Sudáfrica."
+   }
+  ],
+  "answer": {
+   "en": "Nelson Mandela",
+   "de": "Nelson Mandela",
+   "es": "Nelson Mandela"
+  },
+  "wrong": [
+   {
+    "en": "Desmond Tutu",
+    "de": "Desmond Tutu",
+    "es": "Desmond Tutu"
+   },
+   {
+    "en": "Thabo Mbeki",
+    "de": "Thabo Mbeki",
+    "es": "Thabo Mbeki"
+   },
+   {
+    "en": "Steve Biko",
+    "de": "Steve Biko",
+    "es": "Steve Biko"
+   }
+  ]
+ },
+ {
+  "id": "abraham-lincoln",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in a log cabin in Kentucky in 1809.",
+    "de": "Ich wurde 1809 in einer Blockhütte in Kentucky geboren.",
+    "es": "Nací en una cabaña de troncos en Kentucky en 1809."
+   },
+   {
+    "en": "I worked as a lawyer in Illinois.",
+    "de": "Ich arbeitete als Anwalt in Illinois.",
+    "es": "Trabajé como abogado en Illinois."
+   },
+   {
+    "en": "I gave the Gettysburg Address during the Civil War.",
+    "de": "Ich hielt im Bürgerkrieg die Gettysburg-Rede.",
+    "es": "Pronuncié el discurso de Gettysburg durante la Guerra Civil."
+   },
+   {
+    "en": "I was the 16th president and was shot at Ford's Theatre.",
+    "de": "Ich war der 16. Präsident und wurde im Ford's Theatre erschossen.",
+    "es": "Fui el 16.º presidente y me dispararon en el Teatro Ford."
+   }
+  ],
+  "answer": {
+   "en": "Abraham Lincoln",
+   "de": "Abraham Lincoln",
+   "es": "Abraham Lincoln"
+  },
+  "wrong": [
+   {
+    "en": "George Washington",
+    "de": "George Washington",
+    "es": "George Washington"
+   },
+   {
+    "en": "Ulysses S. Grant",
+    "de": "Ulysses S. Grant",
+    "es": "Ulysses S. Grant"
+   },
+   {
+    "en": "Thomas Jefferson",
+    "de": "Thomas Jefferson",
+    "es": "Thomas Jefferson"
+   }
+  ]
+ },
+ {
+  "id": "winston-churchill",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1874 at Blenheim Palace.",
+    "de": "Ich wurde 1874 im Blenheim Palace geboren.",
+    "es": "Nací en 1874 en el palacio de Blenheim."
+   },
+   {
+    "en": "I was famous for cigars and the V-sign.",
+    "de": "Ich war bekannt für Zigarren und das Victory-Zeichen.",
+    "es": "Era famoso por mis puros y el signo de la victoria."
+   },
+   {
+    "en": "I won the Nobel Prize in Literature in 1953.",
+    "de": "1953 erhielt ich den Literaturnobelpreis.",
+    "es": "Gané el Premio Nobel de Literatura en 1953."
+   },
+   {
+    "en": "I led Britain as prime minister through most of the Second World War.",
+    "de": "Ich führte Großbritannien als Premier durch den Großteil des Zweiten Weltkriegs.",
+    "es": "Dirigí Gran Bretaña como primer ministro durante gran parte de la Segunda Guerra Mundial."
+   }
+  ],
+  "answer": {
+   "en": "Winston Churchill",
+   "de": "Winston Churchill",
+   "es": "Winston Churchill"
+  },
+  "wrong": [
+   {
+    "en": "Neville Chamberlain",
+    "de": "Neville Chamberlain",
+    "es": "Neville Chamberlain"
+   },
+   {
+    "en": "Clement Attlee",
+    "de": "Clement Attlee",
+    "es": "Clement Attlee"
+   },
+   {
+    "en": "Anthony Eden",
+    "de": "Anthony Eden",
+    "es": "Anthony Eden"
+   }
+  ]
+ },
+ {
+  "id": "margaret-thatcher",
+  "th": "politics",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Grantham in 1925, a grocer's daughter.",
+    "de": "Ich wurde 1925 in Grantham als Tochter eines Lebensmittelhändlers geboren.",
+    "es": "Nací en Grantham en 1925, hija de un tendero."
+   },
+   {
+    "en": "I studied chemistry at Oxford.",
+    "de": "Ich studierte Chemie in Oxford.",
+    "es": "Estudié química en Oxford."
+   },
+   {
+    "en": "I won the Falklands War in 1982.",
+    "de": "1982 gewann ich den Falklandkrieg.",
+    "es": "Gané la guerra de las Malvinas en 1982."
+   },
+   {
+    "en": "I was the first female prime minister of the United Kingdom, the Iron Lady.",
+    "de": "Ich war die erste Premierministerin des Vereinigten Königreichs, die Eiserne Lady.",
+    "es": "Fui la primera mujer primera ministra del Reino Unido, la Dama de Hierro."
+   }
+  ],
+  "answer": {
+   "en": "Margaret Thatcher",
+   "de": "Margaret Thatcher",
+   "es": "Margaret Thatcher"
+  },
+  "wrong": [
+   {
+    "en": "Theresa May",
+    "de": "Theresa May",
+    "es": "Theresa May"
+   },
+   {
+    "en": "Indira Gandhi",
+    "de": "Indira Gandhi",
+    "es": "Indira Gandhi"
+   },
+   {
+    "en": "Golda Meir",
+    "de": "Golda Meir",
+    "es": "Golda Meir"
+   }
+  ]
+ },
+ {
+  "id": "mahatma-gandhi",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Porbandar in 1869.",
+    "de": "Ich wurde 1869 in Porbandar geboren.",
+    "es": "Nací en Porbandar en 1869."
+   },
+   {
+    "en": "I worked as a lawyer in South Africa.",
+    "de": "Ich arbeitete als Anwalt in Südafrika.",
+    "es": "Trabajé como abogado en Sudáfrica."
+   },
+   {
+    "en": "I led the Salt March in 1930.",
+    "de": "1930 führte ich den Salzmarsch an.",
+    "es": "En 1930 encabecé la Marcha de la Sal."
+   },
+   {
+    "en": "I won India's independence through nonviolence.",
+    "de": "Ich erkämpfte Indiens Unabhängigkeit mit Gewaltlosigkeit.",
+    "es": "Conseguí la independencia de la India mediante la no violencia."
+   }
+  ],
+  "answer": {
+   "en": "Mahatma Gandhi",
+   "de": "Mahatma Gandhi",
+   "es": "Mahatma Gandhi"
+  },
+  "wrong": [
+   {
+    "en": "Jawaharlal Nehru",
+    "de": "Jawaharlal Nehru",
+    "es": "Jawaharlal Nehru"
+   },
+   {
+    "en": "Muhammad Ali Jinnah",
+    "de": "Muhammad Ali Jinnah",
+    "es": "Muhammad Ali Jinnah"
+   },
+   {
+    "en": "Subhas Chandra Bose",
+    "de": "Subhas Chandra Bose",
+    "es": "Subhas Chandra Bose"
+   }
+  ]
+ },
+ {
+  "id": "mlk",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Atlanta in 1929.",
+    "de": "Ich wurde 1929 in Atlanta geboren.",
+    "es": "Nací en Atlanta en 1929."
+   },
+   {
+    "en": "I was a Baptist minister.",
+    "de": "Ich war Baptistenpastor.",
+    "es": "Fui pastor bautista."
+   },
+   {
+    "en": "I led the Montgomery bus boycott.",
+    "de": "Ich führte den Busboykott von Montgomery an.",
+    "es": "Lideré el boicot a los autobuses de Montgomery."
+   },
+   {
+    "en": "I said I had a dream in 1963.",
+    "de": "1963 sagte ich, ich hätte einen Traum.",
+    "es": "En 1963 dije que tenía un sueño."
+   }
+  ],
+  "answer": {
+   "en": "Martin Luther King Jr.",
+   "de": "Martin Luther King Jr.",
+   "es": "Martin Luther King Jr."
+  },
+  "wrong": [
+   {
+    "en": "Malcolm X",
+    "de": "Malcolm X",
+    "es": "Malcolm X"
+   },
+   {
+    "en": "Rosa Parks",
+    "de": "Rosa Parks",
+    "es": "Rosa Parks"
+   },
+   {
+    "en": "Jesse Jackson",
+    "de": "Jesse Jackson",
+    "es": "Jesse Jackson"
+   }
+  ]
+ },
+ {
+  "id": "gorbachev",
+  "th": "politics",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1931 in the Russian countryside.",
+    "de": "Ich wurde 1931 auf dem russischen Land geboren.",
+    "es": "Nací en 1931 en el campo ruso."
+   },
+   {
+    "en": "I became leader of the Soviet Union in 1985.",
+    "de": "1985 wurde ich Staatschef der Sowjetunion.",
+    "es": "En 1985 me convertí en líder de la Unión Soviética."
+   },
+   {
+    "en": "My policies were called glasnost and perestroika.",
+    "de": "Meine Politik hieß Glasnost und Perestroika.",
+    "es": "Mis políticas se llamaron glásnost y perestroika."
+   },
+   {
+    "en": "I won the Nobel Peace Prize in 1990 and was the last Soviet leader.",
+    "de": "1990 erhielt ich den Friedensnobelpreis und war der letzte Sowjetführer.",
+    "es": "Gané el Nobel de la Paz en 1990 y fui el último líder soviético."
+   }
+  ],
+  "answer": {
+   "en": "Mikhail Gorbachev",
+   "de": "Michail Gorbatschow",
+   "es": "Mijaíl Gorbachov"
+  },
+  "wrong": [
+   {
+    "en": "Boris Yeltsin",
+    "de": "Boris Jelzin",
+    "es": "Borís Yeltsin"
+   },
+   {
+    "en": "Leonid Brezhnev",
+    "de": "Leonid Breschnew",
+    "es": "Leonid Brézhnev"
+   },
+   {
+    "en": "Nikita Khrushchev",
+    "de": "Nikita Chruschtschow",
+    "es": "Nikita Jrushchov"
+   }
+  ]
+ },
+ {
+  "id": "queen-elizabeth-ii",
+  "th": "politics",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was 25 when I became queen in 1952.",
+    "de": "Ich war 25, als ich 1952 Königin wurde.",
+    "es": "Tenía 25 años cuando me convertí en reina en 1952."
+   },
+   {
+    "en": "I loved corgis and horses.",
+    "de": "Ich liebte Corgis und Pferde.",
+    "es": "Amaba los corgis y los caballos."
+   },
+   {
+    "en": "I celebrated my Platinum Jubilee in 2022.",
+    "de": "2022 feierte ich mein Platin-Jubiläum.",
+    "es": "En 2022 celebré mi Jubileo de Platino."
+   },
+   {
+    "en": "I reigned for 70 years, the longest of any British monarch.",
+    "de": "Ich regierte 70 Jahre, so lange wie kein anderer britischer Monarch.",
+    "es": "Reiné 70 años, más que ningún otro monarca británico."
+   }
+  ],
+  "answer": {
+   "en": "Queen Elizabeth II",
+   "de": "Königin Elisabeth II.",
+   "es": "Reina Isabel II"
+  },
+  "wrong": [
+   {
+    "en": "Queen Victoria",
+    "de": "Königin Victoria",
+    "es": "Reina Victoria"
+   },
+   {
+    "en": "Princess Diana",
+    "de": "Prinzessin Diana",
+    "es": "Princesa Diana"
+   },
+   {
+    "en": "Queen Margrethe II",
+    "de": "Königin Margrethe II.",
+    "es": "Reina Margarita II"
+   }
+  ]
+ },
+ {
+  "id": "franklin-roosevelt",
+  "th": "politics",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in New York in 1882.",
+    "de": "Ich wurde 1882 in New York geboren.",
+    "es": "Nací en Nueva York en 1882."
+   },
+   {
+    "en": "Polio left me unable to walk unaided.",
+    "de": "Polio ließ mich nicht mehr ohne Hilfe gehen.",
+    "es": "La polio me dejó sin poder caminar sin ayuda."
+   },
+   {
+    "en": "I launched the New Deal during the Great Depression.",
+    "de": "Ich startete den New Deal in der Weltwirtschaftskrise.",
+    "es": "Lancé el New Deal durante la Gran Depresión."
+   },
+   {
+    "en": "I was elected president four times and led the US in the Second World War.",
+    "de": "Ich wurde viermal zum Präsidenten gewählt und führte die USA im Zweiten Weltkrieg.",
+    "es": "Fui elegido presidente cuatro veces y dirigí EE. UU. en la Segunda Guerra Mundial."
+   }
+  ],
+  "answer": {
+   "en": "Franklin D. Roosevelt",
+   "de": "Franklin D. Roosevelt",
+   "es": "Franklin D. Roosevelt"
+  },
+  "wrong": [
+   {
+    "en": "Theodore Roosevelt",
+    "de": "Theodore Roosevelt",
+    "es": "Theodore Roosevelt"
+   },
+   {
+    "en": "Harry S. Truman",
+    "de": "Harry S. Truman",
+    "es": "Harry S. Truman"
+   },
+   {
+    "en": "Herbert Hoover",
+    "de": "Herbert Hoover",
+    "es": "Herbert Hoover"
+   }
+  ]
+ },
+ {
+  "id": "de-gaulle",
+  "th": "politics",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in Lille in 1890 and became a general.",
+    "de": "Ich wurde 1890 in Lille geboren und wurde General.",
+    "es": "Nací en Lille en 1890 y me hice general."
+   },
+   {
+    "en": "On 18 June 1940 I appealed from London for France to keep fighting.",
+    "de": "Am 18. Juni 1940 rief ich von London aus Frankreich zum Weiterkämpfen auf.",
+    "es": "El 18 de junio de 1940 llamé desde Londres a Francia a seguir luchando."
+   },
+   {
+    "en": "I founded the Fifth Republic in 1958.",
+    "de": "1958 gründete ich die Fünfte Republik.",
+    "es": "En 1958 fundé la Quinta República."
+   },
+   {
+    "en": "A Paris airport carries my name.",
+    "de": "Ein Pariser Flughafen trägt meinen Namen.",
+    "es": "Un aeropuerto de París lleva mi nombre."
+   }
+  ],
+  "answer": {
+   "en": "Charles de Gaulle",
+   "de": "Charles de Gaulle",
+   "es": "Charles de Gaulle"
+  },
+  "wrong": [
+   {
+    "en": "Philippe Pétain",
+    "de": "Philippe Pétain",
+    "es": "Philippe Pétain"
+   },
+   {
+    "en": "Georges Pompidou",
+    "de": "Georges Pompidou",
+    "es": "Georges Pompidou"
+   },
+   {
+    "en": "François Mitterrand",
+    "de": "François Mitterrand",
+    "es": "François Mitterrand"
+   }
+  ]
+ },
+ {
+  "id": "willy-brandt",
+  "th": "politics",
+  "diff": 3,
+  "clues": [
+   {
+    "en": "I was born in Lübeck in 1913 under a different name.",
+    "de": "Ich wurde 1913 in Lübeck unter anderem Namen geboren.",
+    "es": "Nací en Lübeck en 1913 con otro nombre."
+   },
+   {
+    "en": "I was mayor of West Berlin when the wall went up.",
+    "de": "Ich war Regierender Bürgermeister von West-Berlin, als die Mauer gebaut wurde.",
+    "es": "Era alcalde de Berlín Occidental cuando se levantó el muro."
+   },
+   {
+    "en": "I knelt in Warsaw in 1970 at a memorial.",
+    "de": "1970 kniete ich in Warschau vor einem Mahnmal nieder.",
+    "es": "En 1970 me arrodillé en Varsovia ante un monumento."
+   },
+   {
+    "en": "I won the Nobel Peace Prize in 1971 for my Ostpolitik.",
+    "de": "1971 erhielt ich für meine Ostpolitik den Friedensnobelpreis.",
+    "es": "Gané el Nobel de la Paz en 1971 por mi Ostpolitik."
+   }
+  ],
+  "answer": {
+   "en": "Willy Brandt",
+   "de": "Willy Brandt",
+   "es": "Willy Brandt"
+  },
+  "wrong": [
+   {
+    "en": "Helmut Schmidt",
+    "de": "Helmut Schmidt",
+    "es": "Helmut Schmidt"
+   },
+   {
+    "en": "Konrad Adenauer",
+    "de": "Konrad Adenauer",
+    "es": "Konrad Adenauer"
+   },
+   {
+    "en": "Helmut Kohl",
+    "de": "Helmut Kohl",
+    "es": "Helmut Kohl"
+   }
+  ]
+ },
+ {
+  "id": "rubiks-cube",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was invented in 1974 by a Hungarian architect.",
+    "de": "Ich wurde 1974 von einem ungarischen Architekten erfunden.",
+    "es": "Me inventó en 1974 un arquitecto húngaro."
+   },
+   {
+    "en": "I have over 43 quintillion possible positions.",
+    "de": "Ich habe über 43 Trillionen mögliche Stellungen.",
+    "es": "Tengo más de 43 trillones de posiciones posibles."
+   },
+   {
+    "en": "I come in six colours.",
+    "de": "Ich habe sechs Farben.",
+    "es": "Tengo seis colores."
+   },
+   {
+    "en": "I am a twisting 3x3 puzzle cube.",
+    "de": "Ich bin ein drehbarer 3x3-Zauberwürfel.",
+    "es": "Soy un cubo mágico giratorio de 3x3."
+   }
+  ],
+  "answer": {
+   "en": "Rubik's Cube",
+   "de": "Zauberwürfel",
+   "es": "Cubo de Rubik"
+  },
+  "wrong": [
+   {
+    "en": "Sudoku",
+    "de": "Sudoku",
+    "es": "Sudoku"
+   },
+   {
+    "en": "Tangram",
+    "de": "Tangram",
+    "es": "Tangram"
+   },
+   {
+    "en": "Jenga",
+    "de": "Jenga",
+    "es": "Jenga"
+   }
+  ]
+ },
+ {
+  "id": "moon",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I am about 384,000 kilometres away.",
+    "de": "Ich bin etwa 384.000 Kilometer entfernt.",
+    "es": "Estoy a unos 384.000 kilómetros."
+   },
+   {
+    "en": "I cause the tides on Earth.",
+    "de": "Ich verursache die Gezeiten der Erde.",
+    "es": "Causo las mareas en la Tierra."
+   },
+   {
+    "en": "I always show you the same face.",
+    "de": "Ich zeige dir immer dieselbe Seite.",
+    "es": "Siempre te muestro la misma cara."
+   },
+   {
+    "en": "Twelve people have walked on me.",
+    "de": "Zwölf Menschen sind auf mir gelaufen.",
+    "es": "Doce personas han caminado sobre mí."
+   }
+  ],
+  "answer": {
+   "en": "Moon",
+   "de": "Mond",
+   "es": "Luna"
+  },
+  "wrong": [
+   {
+    "en": "Mars",
+    "de": "Mars",
+    "es": "Marte"
+   },
+   {
+    "en": "Phobos",
+    "de": "Phobos",
+    "es": "Fobos"
+   },
+   {
+    "en": "Europa",
+    "de": "Europa",
+    "es": "Europa"
+   }
+  ]
+ },
+ {
+  "id": "iss",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I have been continuously occupied since November 2000.",
+    "de": "Ich bin seit November 2000 durchgehend bewohnt.",
+    "es": "Estoy habitada de forma continua desde noviembre de 2000."
+   },
+   {
+    "en": "I was built by five space agencies.",
+    "de": "Fünf Raumfahrtagenturen haben mich gebaut.",
+    "es": "Me construyeron cinco agencias espaciales."
+   },
+   {
+    "en": "I orbit Earth about every 90 minutes.",
+    "de": "Ich umkreise die Erde etwa alle 90 Minuten.",
+    "es": "Doy una vuelta a la Tierra cada 90 minutos aproximadamente."
+   },
+   {
+    "en": "I am the International Space Station.",
+    "de": "Ich bin die Internationale Raumstation.",
+    "es": "Soy la Estación Espacial Internacional."
+   }
+  ],
+  "answer": {
+   "en": "International Space Station",
+   "de": "Internationale Raumstation",
+   "es": "Estación Espacial Internacional"
+  },
+  "wrong": [
+   {
+    "en": "Mir",
+    "de": "Mir",
+    "es": "Mir"
+   },
+   {
+    "en": "Skylab",
+    "de": "Skylab",
+    "es": "Skylab"
+   },
+   {
+    "en": "Tiangong",
+    "de": "Tiangong",
+    "es": "Tiangong"
+   }
+  ]
+ },
+ {
+  "id": "wikipedia",
+  "th": "mint",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was launched in 2001.",
+    "de": "Ich wurde 2001 gestartet.",
+    "es": "Me lanzaron en 2001."
+   },
+   {
+    "en": "I am run by a nonprofit foundation.",
+    "de": "Ich werde von einer gemeinnützigen Stiftung betrieben.",
+    "es": "Me gestiona una fundación sin ánimo de lucro."
+   },
+   {
+    "en": "Volunteers write and edit my articles.",
+    "de": "Freiwillige schreiben und bearbeiten meine Artikel.",
+    "es": "Voluntarios escriben y editan mis artículos."
+   },
+   {
+    "en": "I am the free online encyclopedia.",
+    "de": "Ich bin die freie Online-Enzyklopädie.",
+    "es": "Soy la enciclopedia libre en línea."
+   }
+  ],
+  "answer": {
+   "en": "Wikipedia",
+   "de": "Wikipedia",
+   "es": "Wikipedia"
+  },
+  "wrong": [
+   {
+    "en": "Encarta",
+    "de": "Encarta",
+    "es": "Encarta"
+   },
+   {
+    "en": "Britannica",
+    "de": "Britannica",
+    "es": "Britannica"
+   },
+   {
+    "en": "YouTube",
+    "de": "YouTube",
+    "es": "YouTube"
+   }
+  ]
+ }
+]

@@ -1,5 +1,7 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Next boss’s special game": "Das Spezialspiel des nächsten Bosses",
+  "The next run starts at Bronze with 3 hearts.": "Der nächste Lauf startet bei Bronze mit 3 Herzen.",
   "Single player": "Einzelspieler",
   "Two players": "Zwei Spieler",
   "Adventure": "Abenteuer",
@@ -422,6 +424,8 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Next boss’s special game": "El juego especial del próximo jefe",
+  "The next run starts at Bronze with 3 hearts.": "La próxima partida empieza en Bronce con 3 corazones.",
   "Single player": "Un jugador",
   "Two players": "Dos jugadores",
   "Adventure": "Aventura",

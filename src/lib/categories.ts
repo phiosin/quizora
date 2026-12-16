@@ -1,13 +1,15 @@
 import { t } from './i18n';
 import type { DifficultySetting, Level } from './types';
 
-export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade' | 'music' | 'odd' | 'year' | 'first' | 'sudden' | 'blitz' | 'image';
+export type CategoryKind = 'map' | 'path' | 'chrono' | 'capitals' | 'trivia' | 'cascade' | 'music' | 'odd' | 'year' | 'first' | 'sudden' | 'blitz' | 'image' | 'bank' | 'number' | 'rank' | 'pairs';
 
 export interface Category {
   id: string;
   name: string;
   emoji: string;
   kind: CategoryKind;
+  /** kind 'bank': which bank game. */
+  bank?: import('./banks').BankGame;
   map?: string; // map file id
   region?: string; // capitals region filter
   /** Trivia theme in the question bank (legacy ids point at a new one, or none for a mix). */
@@ -76,6 +78,17 @@ export const CATEGORIES: Category[] = [
   // Cascade: name 1, then 2, … then 6 answers. The mix can be picked anywhere, themes in Practice.
   { id: 'cas-mix', name: t('Cascade'), emoji: '🪜', kind: 'cascade' },
   { id: 'odd-mix', name: t('Odd One Out'), emoji: '🧩', kind: 'odd' },
+  // the newer banks, all multiple choice
+  { id: 'bk-tf', name: t('True or False'), emoji: '✅', kind: 'bank', bank: 'tf' },
+  { id: 'bk-quote', name: t('Finish the Quote'), emoji: '💬', kind: 'bank', bank: 'quote' },
+  { id: 'bk-hilo', name: t('Higher or Lower'), emoji: '↕️', kind: 'bank', bank: 'hilo' },
+  { id: 'bk-flags', name: t('Flags'), emoji: '🏳️', kind: 'bank', bank: 'flags' },
+  { id: 'bk-logos', name: t('Logos'), emoji: '🏷️', kind: 'bank', bank: 'logos' },
+  { id: 'bk-zoom', name: t('Zoom'), emoji: '🔍', kind: 'bank', bank: 'zoom' },
+  { id: 'bk-whoami', name: t('Who am I?'), emoji: '🕵️', kind: 'bank', bank: 'whoami' },
+  { id: 'bk-close', name: t('Close Call'), emoji: '🎯', kind: 'number' },
+  { id: 'bk-rank', name: t('Rank it'), emoji: '🥇', kind: 'rank' },
+  { id: 'bk-pairs', name: t('Pairs'), emoji: '🔗', kind: 'pairs' },
   // Music (needs sound): Practice and arcades where the player said sound is OK
   { id: 'mu-mix', name: t('Music quiz'), emoji: '🎧', kind: 'music', hidden: true },
   // Journey games (unlocked step by step)
@@ -113,6 +126,10 @@ export const CATEGORY_GROUPS: { kind: CategoryKind; title: string }[] = [
   { kind: 'sudden', title: t('💀 Sudden Death') },
   { kind: 'blitz', title: t('⚡ Blitz') },
   { kind: 'image', title: t('Image quiz') },
+  { kind: 'bank', title: t('New games') },
+  { kind: 'number', title: t('Close Call') },
+  { kind: 'rank', title: t('Rank it') },
+  { kind: 'pairs', title: t('Pairs') },
 ];
 
 export const LEVELS: Level[] = [1, 2, 3, 4, 5, 6];

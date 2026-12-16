@@ -265,7 +265,21 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       {mode === 'sudden' && picked !== null && picked !== q.answer && <div className="feedback bad center sudden-out">{t('💀 Out! One wrong answer ends it.')}</div>}
       {picked === null && <PowerBar can={can} onUse={applyPower} />}
       {saved && picked === null && <div className="feedback center power-saved"><span className="pu-icon">♥</span> {t('Second chance! That one doesn’t count. Try again.')}</div>}
+      {q.img && (
+        <div className={`q-img ${q.zoom ? 'zoom' : ''} ${picked !== null ? 'shown' : ''}`} key={`img-${i}-${swapN}`}>
+          <img src={q.img} alt="" referrerPolicy="no-referrer" style={q.zoom ? ({ '--zoom-s': `${spec.perQuestion}s` } as React.CSSProperties) : undefined} />
+        </div>
+      )}
       <div className="question">{q.text}</div>
+      {q.clues && (
+        <ol className="clues" key={`clues-${i}-${swapN}`}>
+          {q.clues
+            .slice(0, picked !== null ? q.clues.length : Math.min(q.clues.length, 1 + Math.floor((1 - left / spec.perQuestion) * q.clues.length)))
+            .map((c, k) => (
+              <li key={k}>{c}</li>
+            ))}
+        </ol>
+      )}
       {q.hint && picked === null && mode !== 'blitz' && left <= spec.perQuestion / 2 && (
         <div className="odd-hint">
           <Icon name="hint" size={16} /> {q.hint}

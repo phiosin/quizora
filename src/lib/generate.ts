@@ -1,3 +1,4 @@
+import { BANK_TIME, localizeBanks, pickBank, pickNumbers, pickPairs, pickRanks, type BankGame } from './banks';
 import { localizeOdd, pickOdd } from './odd';
 import { NATIONAL_SETS, REGIONAL_EVENTS, REGIONAL_FROM } from './regional';
 import { localizeImages, pickImages } from './images';
@@ -399,6 +400,7 @@ export async function localizeChoice(qs: ChoiceQuestion[]): Promise<ChoiceQuesti
   qs = await localizeQuestions(qs);
   qs = await localizeOdd(qs, t('Which one is the odd one out?'));
   qs = await localizeImages(qs);
+  qs = await localizeBanks(qs);
   if (!qs.some((q) => q.cap)) return qs;
   const caps = await loadCapitals().catch(() => null);
   if (!caps) return qs;
@@ -410,6 +412,14 @@ export async function localizeChoice(qs: ChoiceQuestion[]): Promise<ChoiceQuesti
     if (!c || opts.some((o) => !o)) return q;
     return capitalQuestion(c, q.cap.rev, opts as Capital[]);
   });
+}
+
+// ---------------- The newer banks (True or False, Quote, Higher or Lower, Flags, Logos, Zoom, Who am I?) ----------------
+async function bankRound(catId: string, g: BankGame, level: Level): Promise<RoundSpec> {
+  const questions = await pickBank(g, level);
+  if (!questions.length) throw new Error('Could not load questions. Please try again.');
+  // the faster levels take a little time off
+  return { type: 'choice', category: catId, level, questions, perQuestion: Math.max(5, BANK_TIME[g] - (level >= 5 ? 2 : 0)) };
 }
 
 // ---------------- Trivia (our own bank, in three languages) ----------------
@@ -570,6 +580,10 @@ export async function generateRound(categoryId: string, level: Level, forceType?
     const questions = await pickMusic(level);
     return { type: 'music', category: cat.id, level, questions, snippet: MUSIC_SNIPPET[level], perQuestion: MUSIC_TIME[level] };
   }
+  if (cat.kind === 'bank') return bankRound(cat.id, cat.bank!, level);
+  if (cat.kind === 'number') return { type: 'number', category: cat.id, level, items: await pickNumbers(level, 6), perItem: level >= 5 ? 16 : 20 };
+  if (cat.kind === 'rank') return { type: 'rank', category: cat.id, level, sets: await pickRanks(level, 3), perSet: level >= 5 ? 25 : 30 };
+  if (cat.kind === 'pairs') return { type: 'pairs', category: cat.id, level, sets: await pickPairs(level, 3), perSet: level >= 5 ? 25 : 30 };
   if (cat.kind === 'year') return yearRound(level);
   if (cat.kind === 'first') return firstRound(level);
   if (cat.kind === 'sudden') return suddenRound(level);

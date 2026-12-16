@@ -1,0 +1,1010 @@
+[
+{
+"id": "apple",
+"th": "mint",
+"diff": 1,
+"name": "Apple",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/250px-Apple_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Samsung",
+"Microsoft",
+"Huawei"
+]
+},
+{
+"id": "android",
+"th": "mint",
+"diff": 1,
+"name": "Android",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Android_robot.svg/250px-Android_robot.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Windows",
+"Linux",
+"iOS"
+]
+},
+{
+"id": "firefox",
+"th": "mint",
+"diff": 1,
+"name": "Firefox",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/250px-Firefox_logo%2C_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Chrome",
+"Safari",
+"Opera"
+]
+},
+{
+"id": "chrome",
+"th": "mint",
+"diff": 1,
+"name": "Google Chrome",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/250px-Google_Chrome_icon_%28February_2022%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Firefox",
+"Safari",
+"Edge"
+]
+},
+{
+"id": "whatsapp",
+"th": "mint",
+"diff": 1,
+"name": "WhatsApp",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/250px-WhatsApp.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Telegram",
+"Signal",
+"Viber"
+]
+},
+{
+"id": "spotify",
+"th": "mint",
+"diff": 1,
+"name": "Spotify",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Spotify_logo_without_text.svg/250px-Spotify_logo_without_text.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Deezer",
+"SoundCloud",
+"Tidal"
+]
+},
+{
+"id": "mastodon",
+"th": "mint",
+"diff": 3,
+"name": "Mastodon",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mastodon_Logotype_%28Simple%29.svg/250px-Mastodon_Logotype_%28Simple%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Bluesky",
+"Threads",
+"Tumblr"
+]
+},
+{
+"id": "twitter",
+"th": "mint",
+"diff": 1,
+"name": "Twitter",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Logo_of_Twitter.svg/250px-Logo_of_Twitter.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Facebook",
+"Tumblr",
+"Pinterest"
+]
+},
+{
+"id": "github",
+"th": "mint",
+"diff": 2,
+"name": "GitHub",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/250px-Octicons-mark-github.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"GitLab",
+"Bitbucket",
+"SourceForge"
+]
+},
+{
+"id": "linux",
+"th": "mint",
+"diff": 1,
+"name": "Linux",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/250px-Tux.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"FreeBSD",
+"Ubuntu",
+"Debian"
+]
+},
+{
+"id": "python",
+"th": "mint",
+"diff": 2,
+"name": "Python",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/250px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Java",
+"Ruby",
+"Rust"
+]
+},
+{
+"id": "rust",
+"th": "mint",
+"diff": 3,
+"name": "Rust",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rust_programming_language_black_logo.svg/250px-Rust_programming_language_black_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Go",
+"Swift",
+"Kotlin"
+]
+},
+{
+"id": "docker",
+"th": "mint",
+"diff": 3,
+"name": "Docker",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/250px-Docker_%28container_engine%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Kubernetes",
+"Vagrant",
+"Ansible"
+]
+},
+{
+"id": "instagram",
+"th": "mint",
+"diff": 1,
+"name": "Instagram",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/250px-Instagram_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Snapchat",
+"TikTok",
+"Pinterest"
+]
+},
+{
+"id": "facebook",
+"th": "mint",
+"diff": 1,
+"name": "Facebook",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Facebook_Logo_%282019%29.png/250px-Facebook_Logo_%282019%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Instagram",
+"LinkedIn",
+"Snapchat"
+]
+},
+{
+"id": "youtube",
+"th": "mint",
+"diff": 1,
+"name": "YouTube",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/YouTube_icon_%282013-2017%29.svg/250px-YouTube_icon_%282013-2017%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Vimeo",
+"Twitch",
+"Dailymotion"
+]
+},
+{
+"id": "telegram",
+"th": "mint",
+"diff": 2,
+"name": "Telegram",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/250px-Telegram_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"WhatsApp",
+"Signal",
+"Discord"
+]
+},
+{
+"id": "reddit",
+"th": "mint",
+"diff": 2,
+"name": "Reddit",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Reddit_logo.svg/250px-Reddit_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Digg",
+"Quora",
+"Tumblr"
+]
+},
+{
+"id": "tiktok",
+"th": "mint",
+"diff": 1,
+"name": "TikTok",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/TikTok_logo.svg/250px-TikTok_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Instagram",
+"Snapchat",
+"Triller"
+]
+},
+{
+"id": "amazon",
+"th": "mint",
+"diff": 2,
+"name": "Amazon",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Amazon_icon.svg/250px-Amazon_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"eBay",
+"Alibaba",
+"Zalando"
+]
+},
+{
+"id": "netflix",
+"th": "pop",
+"diff": 1,
+"name": "Netflix",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Netflix_icon.svg/250px-Netflix_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Hulu",
+"Disney+",
+"HBO"
+]
+},
+{
+"id": "wikipedia",
+"th": "mint",
+"diff": 2,
+"name": "Wikipedia",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/250px-Wikipedia-logo-v2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Britannica",
+"Wiktionary",
+"Quora"
+]
+},
+{
+"id": "vlc",
+"th": "mint",
+"diff": 3,
+"name": "VLC",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/VLC_Icon.svg/250px-VLC_Icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Winamp",
+"PotPlayer",
+"Kodi"
+]
+},
+{
+"id": "blender",
+"th": "mint",
+"diff": 3,
+"name": "Blender",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/250px-Blender_logo_no_text.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Maya",
+"Unity",
+"Cinema 4D"
+]
+},
+{
+"id": "mercedes",
+"th": "pop",
+"diff": 1,
+"name": "Mercedes-Benz",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Logo.svg/250px-Mercedes-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"BMW",
+"Audi",
+"Volvo"
+]
+},
+{
+"id": "bmw",
+"th": "pop",
+"diff": 1,
+"name": "BMW",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/250px-BMW.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Mercedes-Benz",
+"Audi",
+"Mini"
+]
+},
+{
+"id": "audi",
+"th": "pop",
+"diff": 1,
+"name": "Audi",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/250px-Audi-Logo_2016.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"BMW",
+"Volkswagen",
+"Opel"
+]
+},
+{
+"id": "vw",
+"th": "pop",
+"diff": 1,
+"name": "Volkswagen",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/250px-Volkswagen_logo_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Opel",
+"Skoda",
+"Seat"
+]
+},
+{
+"id": "toyota",
+"th": "pop",
+"diff": 2,
+"name": "Toyota",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Toyota_carlogo.svg/250px-Toyota_carlogo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Honda",
+"Nissan",
+"Mazda"
+]
+},
+{
+"id": "peugeot",
+"th": "pop",
+"diff": 2,
+"name": "Peugeot",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Peugeot_Logo.svg/250px-Peugeot_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Renault",
+"Citroen",
+"Fiat"
+]
+},
+{
+"id": "renault",
+"th": "pop",
+"diff": 2,
+"name": "Renault",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Renault_2021.svg/250px-Renault_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Peugeot",
+"Citroen",
+"Fiat"
+]
+},
+{
+"id": "opel",
+"th": "pop",
+"diff": 2,
+"name": "Opel",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Opel-Logo_2017.svg/250px-Opel-Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Volkswagen",
+"Ford",
+"Skoda"
+]
+},
+{
+"id": "ford",
+"th": "pop",
+"diff": 1,
+"name": "Ford",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ford_logo_flat.svg/250px-Ford_logo_flat.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Chevrolet",
+"Dodge",
+"Opel"
+]
+},
+{
+"id": "chevrolet",
+"th": "pop",
+"diff": 2,
+"name": "Chevrolet",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Chevrolet-logo.png/250px-Chevrolet-logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Ford",
+"Dodge",
+"Cadillac"
+]
+},
+{
+"id": "harley",
+"th": "pop",
+"diff": 3,
+"name": "Harley-Davidson",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Harley-Davidson_logo.svg/250px-Harley-Davidson_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Ducati",
+"Indian",
+"Yamaha"
+]
+},
+{
+"id": "ducati",
+"th": "pop",
+"diff": 3,
+"name": "Ducati",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ducati_red_logo.svg/250px-Ducati_red_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Harley-Davidson",
+"Yamaha",
+"Aprilia"
+]
+},
+{
+"id": "tesla",
+"th": "pop",
+"diff": 1,
+"name": "Tesla",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tesla_T_symbol.svg/250px-Tesla_T_symbol.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Rivian",
+"Lucid",
+"Polestar"
+]
+},
+{
+"id": "mini",
+"th": "pop",
+"diff": 2,
+"name": "Mini",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/MINI_logo.svg/250px-MINI_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Fiat",
+"Smart",
+"Austin"
+]
+},
+{
+"id": "mcdonalds",
+"th": "health",
+"diff": 1,
+"name": "McDonald's",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/250px-McDonald%27s_Golden_Arches.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Burger King",
+"KFC",
+"Wendy's"
+]
+},
+{
+"id": "cocacola",
+"th": "health",
+"diff": 1,
+"name": "Coca-Cola",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/250px-Coca-Cola_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Pepsi",
+"Fanta",
+"Sprite"
+]
+},
+{
+"id": "pepsi",
+"th": "health",
+"diff": 1,
+"name": "Pepsi",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pepsi_logo_2014.svg/250px-Pepsi_logo_2014.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Coca-Cola",
+"Dr Pepper",
+"Fanta"
+]
+},
+{
+"id": "kfc",
+"th": "health",
+"diff": 1,
+"name": "KFC",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/KFC_logo.svg/250px-KFC_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"McDonald's",
+"Popeyes",
+"Subway"
+]
+},
+{
+"id": "burgerking",
+"th": "health",
+"diff": 1,
+"name": "Burger King",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Burger_King_2020.svg/250px-Burger_King_2020.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"McDonald's",
+"Wendy's",
+"Five Guys"
+]
+},
+{
+"id": "subway",
+"th": "health",
+"diff": 2,
+"name": "Subway",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Subway_2016_logo.svg/250px-Subway_2016_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Quiznos",
+"Domino's",
+"Pizza Hut"
+]
+},
+{
+"id": "pizzahut",
+"th": "health",
+"diff": 2,
+"name": "Pizza Hut",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pizza_Hut_logo.svg/250px-Pizza_Hut_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Domino's",
+"Papa John's",
+"Subway"
+]
+},
+{
+"id": "dominos",
+"th": "health",
+"diff": 2,
+"name": "Domino's",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Domino%27s_pizza_logo.svg/250px-Domino%27s_pizza_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Pizza Hut",
+"Papa John's",
+"Little Caesars"
+]
+},
+{
+"id": "nutella",
+"th": "health",
+"diff": 2,
+"name": "Nutella",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nutella_logo.svg/250px-Nutella_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Nesquik",
+"Milka",
+"Kinder"
+]
+},
+{
+"id": "heinz",
+"th": "health",
+"diff": 3,
+"name": "Heinz",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Heinz_logo.svg/250px-Heinz_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Kraft",
+"Knorr",
+"Hellmann's"
+]
+},
+{
+"id": "fanta",
+"th": "health",
+"diff": 2,
+"name": "Fanta",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fanta_logo.svg/250px-Fanta_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Sprite",
+"Mirinda",
+"7UP"
+]
+},
+{
+"id": "nike",
+"th": "sport",
+"diff": 1,
+"name": "Nike",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/250px-Logo_NIKE.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Adidas",
+"Puma",
+"Reebok"
+]
+},
+{
+"id": "adidas",
+"th": "sport",
+"diff": 1,
+"name": "Adidas",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/250px-Adidas_2022_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Nike",
+"Puma",
+"Reebok"
+]
+},
+{
+"id": "reebok",
+"th": "sport",
+"diff": 2,
+"name": "Reebok",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Reebok_2019_logo.svg/250px-Reebok_2019_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Nike",
+"Adidas",
+"Fila"
+]
+},
+{
+"id": "underarmour",
+"th": "sport",
+"diff": 2,
+"name": "Under Armour",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Under_armour_logo.svg/250px-Under_armour_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Nike",
+"Puma",
+"Reebok"
+]
+},
+{
+"id": "newbalance",
+"th": "sport",
+"diff": 2,
+"name": "New Balance",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/New_Balance_logo.svg/250px-New_Balance_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Nike",
+"Asics",
+"Saucony"
+]
+},
+{
+"id": "asics",
+"th": "sport",
+"diff": 3,
+"name": "Asics",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Asics_Logo.svg/250px-Asics_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Mizuno",
+"New Balance",
+"Brooks"
+]
+},
+{
+"id": "fila",
+"th": "sport",
+"diff": 2,
+"name": "Fila",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Fila_logo.svg/250px-Fila_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Kappa",
+"Ellesse",
+"Lotto"
+]
+},
+{
+"id": "kappa",
+"th": "sport",
+"diff": 3,
+"name": "Kappa",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kappa_logo.svg/250px-Kappa_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Fila",
+"Lotto",
+"Umbro"
+]
+},
+{
+"id": "umbro",
+"th": "sport",
+"diff": 3,
+"name": "Umbro",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Umbro_logo.svg/250px-Umbro_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Kappa",
+"Hummel",
+"Diadora"
+]
+},
+{
+"id": "converse",
+"th": "sport",
+"diff": 2,
+"name": "Converse",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Converse_logo.svg/250px-Converse_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Vans",
+"Keds",
+"Nike"
+]
+},
+{
+"id": "vans",
+"th": "sport",
+"diff": 2,
+"name": "Vans",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Vans_%28brand%29_logo.svg/250px-Vans_%28brand%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Converse",
+"Supra",
+"DC"
+]
+},
+{
+"id": "pirelli",
+"th": "pop",
+"diff": 3,
+"name": "Pirelli",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pirelli_-_logo_black_%28Italy%2C_1970%29.svg/250px-Pirelli_-_logo_black_%28Italy%2C_1970%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Michelin",
+"Bridgestone",
+"Dunlop"
+]
+},
+{
+"id": "lego",
+"th": "pop",
+"diff": 1,
+"name": "LEGO",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/250px-LEGO_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Playmobil",
+"Mattel",
+"Hasbro"
+]
+},
+{
+"id": "ikea",
+"th": "pop",
+"diff": 1,
+"name": "IKEA",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ikea_logo.svg/250px-Ikea_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"H&M",
+"Jysk",
+"Hornbach"
+]
+},
+{
+"id": "mastercard",
+"th": "pop",
+"diff": 2,
+"name": "Mastercard",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/250px-Mastercard-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Visa",
+"Amex",
+"PayPal"
+]
+},
+{
+"id": "paypal",
+"th": "pop",
+"diff": 2,
+"name": "PayPal",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/250px-PayPal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Venmo",
+"Klarna",
+"Stripe"
+]
+},
+{
+"id": "superman",
+"th": "pop",
+"diff": 1,
+"name": "Superman",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Superman_shield.svg/250px-Superman_shield.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Batman",
+"Flash",
+"Wonder Woman"
+]
+},
+{
+"id": "playstation",
+"th": "gaming",
+"diff": 1,
+"name": "PlayStation",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_logo.svg/250px-PlayStation_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Xbox",
+"Nintendo",
+"Sega"
+]
+},
+{
+"id": "xbox",
+"th": "gaming",
+"diff": 1,
+"name": "Xbox",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Xbox_one_logo.svg/250px-Xbox_one_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"PlayStation",
+"Nintendo",
+"Sega"
+]
+},
+{
+"id": "nintendo",
+"th": "gaming",
+"diff": 1,
+"name": "Nintendo",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Nintendo.svg/250px-Nintendo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Sega",
+"Sony",
+"Atari"
+]
+},
+{
+"id": "sega",
+"th": "gaming",
+"diff": 2,
+"name": "Sega",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/SEGA_logo.svg/250px-SEGA_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Nintendo",
+"Atari",
+"Namco"
+]
+},
+{
+"id": "steam",
+"th": "gaming",
+"diff": 2,
+"name": "Steam",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_icon_logo.svg/250px-Steam_icon_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Epic Games",
+"GOG",
+"Origin"
+]
+},
+{
+"id": "pokemon",
+"th": "gaming",
+"diff": 1,
+"name": "Pokemon",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/250px-International_Pok%C3%A9mon_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Digimon",
+"Yu-Gi-Oh",
+"Beyblade"
+]
+},
+{
+"id": "fortnite",
+"th": "gaming",
+"diff": 2,
+"name": "Fortnite",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Fortnite_F_lettermark_logo.png/250px-Fortnite_F_lettermark_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Apex Legends",
+"PUBG",
+"Valorant"
+]
+},
+{
+"id": "zelda",
+"th": "gaming",
+"diff": 3,
+"name": "The Legend of Zelda",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Legend_of_Zelda_logo.svg/250px-The_Legend_of_Zelda_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Final Fantasy",
+"Mario",
+"Metroid"
+]
+},
+{
+"id": "twitch",
+"th": "gaming",
+"diff": 2,
+"name": "Twitch",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Twitch_Glitch_Logo_Purple.svg/250px-Twitch_Glitch_Logo_Purple.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"YouTube",
+"Kick",
+"Mixer"
+]
+},
+{
+"id": "unity",
+"th": "gaming",
+"diff": 3,
+"name": "Unity",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Unity_2021.svg/250px-Unity_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Unreal Engine",
+"Godot",
+"GameMaker"
+]
+},
+{
+"id": "bayern",
+"th": "football",
+"diff": 1,
+"name": "Bayern Munich",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg/250px-FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Dortmund",
+"Leverkusen",
+"Schalke"
+]
+},
+{
+"id": "dortmund",
+"th": "football",
+"diff": 1,
+"name": "Borussia Dortmund",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/250px-Borussia_Dortmund_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Bayern Munich",
+"Schalke",
+"Leipzig"
+]
+},
+{
+"id": "juventus",
+"th": "football",
+"diff": 2,
+"name": "Juventus",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/250px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"AC Milan",
+"Inter",
+"Roma"
+]
+},
+{
+"id": "acmilan",
+"th": "football",
+"diff": 2,
+"name": "AC Milan",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/250px-Logo_of_AC_Milan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Inter",
+"Juventus",
+"Napoli"
+]
+},
+{
+"id": "inter",
+"th": "football",
+"diff": 2,
+"name": "Inter Milan",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FC_Internazionale_Milano_2021.svg/250px-FC_Internazionale_Milano_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"AC Milan",
+"Juventus",
+"Napoli"
+]
+},
+{
+"id": "schalke",
+"th": "football",
+"diff": 3,
+"name": "Schalke 04",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/FC_Schalke_04_Logo.svg/250px-FC_Schalke_04_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Dortmund",
+"Werder Bremen",
+"HSV"
+]
+},
+{
+"id": "fifa",
+"th": "football",
+"diff": 2,
+"name": "FIFA",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/FIFA_logo_without_slogan.svg/250px-FIFA_logo_without_slogan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"UEFA",
+"IOC",
+"UEFA Europa League"
+]
+},
+{
+"id": "olympic",
+"th": "sport",
+"diff": 1,
+"name": "Olympic Games",
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Olympic_rings_without_rims.svg/250px-Olympic_rings_without_rims.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"wrong": [
+"Paralympics",
+"FIFA",
+"UEFA"
+]
+}
+]

@@ -1,0 +1,4802 @@
+[
+ {
+  "id": "great-wall-space",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "The Great Wall of China is visible from the Moon with the naked eye.",
+   "de": "Die Chinesische Mauer ist mit bloßem Auge vom Mond aus zu sehen.",
+   "es": "La Gran Muralla China se ve desde la Luna a simple vista."
+  },
+  "true": false,
+  "why": {
+   "en": "It is far too narrow to be seen even from low orbit without aid.",
+   "de": "Sie ist viel zu schmal, um selbst aus niedriger Umlaufbahn ohne Hilfsmittel erkannt zu werden.",
+   "es": "Es demasiado estrecha para verse sin ayuda, incluso desde órbita baja."
+  }
+ },
+ {
+  "id": "lightning-twice",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Lightning never strikes the same place twice.",
+   "de": "Der Blitz schlägt nie zweimal an derselben Stelle ein.",
+   "es": "El rayo nunca cae dos veces en el mismo lugar."
+  },
+  "true": false,
+  "why": {
+   "en": "Tall structures like the Empire State Building are hit about 20 times a year.",
+   "de": "Hohe Gebäude wie das Empire State Building werden etwa 20 Mal im Jahr getroffen.",
+   "es": "Edificios altos como el Empire State reciben unos 20 rayos al año."
+  }
+ },
+ {
+  "id": "honey-never-spoils",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Honey can stay edible for thousands of years.",
+   "de": "Honig kann tausende Jahre lang genießbar bleiben.",
+   "es": "La miel puede seguir siendo comestible durante miles de años."
+  },
+  "true": true,
+  "why": {
+   "en": "Its low water content and acidity stop bacteria from growing.",
+   "de": "Der geringe Wassergehalt und die Säure verhindern Bakterienwachstum.",
+   "es": "Su poca agua y su acidez impiden que crezcan bacterias."
+  }
+ },
+ {
+  "id": "goldfish-memory",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Goldfish have a memory of only three seconds.",
+   "de": "Goldfische haben nur ein Gedächtnis von drei Sekunden.",
+   "es": "Los peces dorados solo tienen memoria de tres segundos."
+  },
+  "true": false,
+  "why": {
+   "en": "They can remember things for months and even learn tricks.",
+   "de": "Sie können sich monatelang etwas merken und sogar Tricks lernen.",
+   "es": "Pueden recordar durante meses e incluso aprender trucos."
+  }
+ },
+ {
+  "id": "bulls-red",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Bulls get angry because of the color red.",
+   "de": "Stiere werden wütend, wenn sie die Farbe Rot sehen.",
+   "es": "Los toros se enfurecen por el color rojo."
+  },
+  "true": false,
+  "why": {
+   "en": "Bulls are colorblind to red; the moving cape provokes them.",
+   "de": "Stiere sind rot-blind; der bewegte Umhang reizt sie.",
+   "es": "Los toros no distinguen el rojo; les provoca el movimiento de la capa."
+  }
+ },
+ {
+  "id": "bananas-berries",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Botanically, a banana is a berry, but a strawberry is not.",
+   "de": "Botanisch gesehen ist eine Banane eine Beere, eine Erdbeere aber nicht.",
+   "es": "Botánicamente, el plátano es una baya, pero la fresa no."
+  },
+  "true": true,
+  "why": {
+   "en": "Strawberries are accessory fruits with seeds on the outside.",
+   "de": "Erdbeeren sind Sammelnussfrüchte mit Samen außen.",
+   "es": "Las fresas son frutos accesorios con las semillas por fuera."
+  }
+ },
+ {
+  "id": "napoleon-short",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Napoleon was unusually short for his time.",
+   "de": "Napoleon war für seine Zeit ungewöhnlich klein.",
+   "es": "Napoleón era inusualmente bajo para su época."
+  },
+  "true": false,
+  "why": {
+   "en": "He was about 1.68 m, average or slightly above for a Frenchman then.",
+   "de": "Er war etwa 1,68 m groß, damals durchschnittlich oder etwas darüber.",
+   "es": "Medía unos 1,68 m, algo normal o superior para un francés de entonces."
+  }
+ },
+ {
+  "id": "vikings-horns",
+  "th": "history",
+  "diff": 1,
+  "s": {
+   "en": "Vikings wore horned helmets in battle.",
+   "de": "Wikinger trugen in der Schlacht Helme mit Hörnern.",
+   "es": "Los vikingos llevaban cascos con cuernos en combate."
+  },
+  "true": false,
+  "why": {
+   "en": "The image comes from 19th-century opera costumes.",
+   "de": "Das Bild stammt von Opernkostümen des 19. Jahrhunderts.",
+   "es": "La imagen viene de los trajes de ópera del siglo XIX."
+  }
+ },
+ {
+  "id": "octopus-hearts",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "An octopus has three hearts.",
+   "de": "Ein Oktopus hat drei Herzen.",
+   "es": "Un pulpo tiene tres corazones."
+  },
+  "true": true,
+  "why": {
+   "en": "Two pump blood through the gills and one through the body.",
+   "de": "Zwei pumpen Blut durch die Kiemen, eines durch den Körper.",
+   "es": "Dos bombean sangre a las branquias y uno al resto del cuerpo."
+  }
+ },
+ {
+  "id": "sahara-largest",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "The Sahara is the largest desert on Earth.",
+   "de": "Die Sahara ist die größte Wüste der Erde.",
+   "es": "El Sahara es el desierto más grande de la Tierra."
+  },
+  "true": false,
+  "why": {
+   "en": "Antarctica is larger; the Sahara is the largest hot desert.",
+   "de": "Die Antarktis ist größer; die Sahara ist die größte Heißwüste.",
+   "es": "La Antártida es mayor; el Sahara es el mayor desierto cálido."
+  }
+ },
+ {
+  "id": "tongue-map",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Different parts of the tongue taste only sweet, sour, salty or bitter.",
+   "de": "Verschiedene Teile der Zunge schmecken nur süß, sauer, salzig oder bitter.",
+   "es": "Distintas zonas de la lengua saborean solo dulce, ácido, salado o amargo."
+  },
+  "true": false,
+  "why": {
+   "en": "The tongue map is a myth; all tastes are sensed across the tongue.",
+   "de": "Die Zungenkarte ist ein Mythos; alle Geschmäcker werden überall wahrgenommen.",
+   "es": "El mapa de la lengua es un mito; todos los sabores se perciben en toda ella."
+  }
+ },
+ {
+  "id": "bolt-100m",
+  "th": "sport",
+  "diff": 1,
+  "s": {
+   "en": "Usain Bolt's 100 m world record is 9.58 seconds.",
+   "de": "Usain Bolts 100-m-Weltrekord liegt bei 9,58 Sekunden.",
+   "es": "El récord mundial de Usain Bolt en 100 m es de 9,58 segundos."
+  },
+  "true": true,
+  "why": {
+   "en": "He set it at the 2009 World Championships in Berlin.",
+   "de": "Er stellte ihn 2009 bei der WM in Berlin auf.",
+   "es": "Lo logró en el Mundial de Berlín de 2009."
+  }
+ },
+ {
+  "id": "tomato-fruit",
+  "th": "health",
+  "diff": 1,
+  "s": {
+   "en": "Botanically, a tomato is a fruit.",
+   "de": "Botanisch gesehen ist eine Tomate eine Frucht.",
+   "es": "Botánicamente, el tomate es una fruta."
+  },
+  "true": true,
+  "why": {
+   "en": "It develops from a flower's ovary and contains seeds.",
+   "de": "Sie entsteht aus dem Fruchtknoten einer Blüte und enthält Samen.",
+   "es": "Se desarrolla del ovario de una flor y contiene semillas."
+  }
+ },
+ {
+  "id": "einstein-math",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Albert Einstein failed math at school.",
+   "de": "Albert Einstein ist in Mathe in der Schule durchgefallen.",
+   "es": "Albert Einstein suspendió matemáticas en el colegio."
+  },
+  "true": false,
+  "why": {
+   "en": "He excelled at math and mastered calculus by about 15.",
+   "de": "Er war ausgezeichnet in Mathe und beherrschte mit etwa 15 die Analysis.",
+   "es": "Era excelente en matemáticas y dominaba el cálculo hacia los 15 años."
+  }
+ },
+ {
+  "id": "venus-hotter",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Venus is hotter than Mercury even though it is farther from the Sun.",
+   "de": "Die Venus ist heißer als der Merkur, obwohl sie weiter von der Sonne entfernt ist.",
+   "es": "Venus es más caliente que Mercurio aunque está más lejos del Sol."
+  },
+  "true": true,
+  "why": {
+   "en": "Its thick CO2 atmosphere causes a runaway greenhouse effect.",
+   "de": "Ihre dichte CO2-Atmosphäre verursacht einen extremen Treibhauseffekt.",
+   "es": "Su densa atmósfera de CO2 provoca un efecto invernadero extremo."
+  }
+ },
+ {
+  "id": "bats-blind",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Bats are blind.",
+   "de": "Fledermäuse sind blind.",
+   "es": "Los murciélagos son ciegos."
+  },
+  "true": false,
+  "why": {
+   "en": "All bat species can see; many also use echolocation.",
+   "de": "Alle Fledermausarten können sehen; viele nutzen zusätzlich Echoortung.",
+   "es": "Todos los murciélagos ven; muchos además usan ecolocalización."
+  }
+ },
+ {
+  "id": "messi-ballon-8",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Lionel Messi has won the Ballon d'Or eight times.",
+   "de": "Lionel Messi hat den Ballon d'Or achtmal gewonnen.",
+   "es": "Lionel Messi ha ganado el Balón de Oro ocho veces."
+  },
+  "true": true,
+  "why": {
+   "en": "His eighth came in 2023, extending his own record.",
+   "de": "Den achten gewann er 2023 und baute seinen Rekord aus.",
+   "es": "El octavo llegó en 2023, ampliando su propio récord."
+  }
+ },
+ {
+  "id": "brazil-wc-5",
+  "th": "football",
+  "diff": 1,
+  "s": {
+   "en": "Brazil has won the men's football World Cup five times.",
+   "de": "Brasilien hat die Fußball-WM der Männer fünfmal gewonnen.",
+   "es": "Brasil ha ganado el Mundial masculino de fútbol cinco veces."
+  },
+  "true": true,
+  "why": {
+   "en": "Titles came in 1958, 1962, 1970, 1994 and 2002.",
+   "de": "Die Titel kamen 1958, 1962, 1970, 1994 und 2002.",
+   "es": "Los títulos llegaron en 1958, 1962, 1970, 1994 y 2002."
+  }
+ },
+ {
+  "id": "uk-first-wc",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "England hosted the first football World Cup in 1930.",
+   "de": "England war 1930 Gastgeber der ersten Fußball-WM.",
+   "es": "Inglaterra fue anfitriona del primer Mundial de fútbol en 1930."
+  },
+  "true": false,
+  "why": {
+   "en": "Uruguay hosted and won the first World Cup in 1930.",
+   "de": "Uruguay war 1930 Gastgeber und gewann die erste WM.",
+   "es": "Uruguay fue anfitrión y ganó el primer Mundial en 1930."
+  }
+ },
+ {
+  "id": "tetris-russia",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Tetris was created by a Soviet engineer.",
+   "de": "Tetris wurde von einem sowjetischen Ingenieur erfunden.",
+   "es": "Tetris fue creado por un ingeniero soviético."
+  },
+  "true": true,
+  "why": {
+   "en": "Alexey Pajitnov made it in Moscow in 1984.",
+   "de": "Alexei Paschitnow entwickelte es 1984 in Moskau.",
+   "es": "Alexey Pázhitnov lo creó en Moscú en 1984."
+  }
+ },
+ {
+  "id": "mario-plumber-first",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Mario's first appearance was as a plumber.",
+   "de": "Marios erster Auftritt war als Klempner.",
+   "es": "La primera aparición de Mario fue como fontanero."
+  },
+  "true": false,
+  "why": {
+   "en": "He debuted as a carpenter named Jumpman in Donkey Kong.",
+   "de": "Er debütierte als Zimmermann namens Jumpman in Donkey Kong.",
+   "es": "Debutó como carpintero llamado Jumpman en Donkey Kong."
+  }
+ },
+ {
+  "id": "zelda-link",
+  "th": "gaming",
+  "diff": 1,
+  "s": {
+   "en": "In The Legend of Zelda, the hero is called Zelda.",
+   "de": "In The Legend of Zelda heißt der Held Zelda.",
+   "es": "En The Legend of Zelda, el héroe se llama Zelda."
+  },
+  "true": false,
+  "why": {
+   "en": "The hero is Link; Zelda is the princess.",
+   "de": "Der Held heißt Link; Zelda ist die Prinzessin.",
+   "es": "El héroe es Link; Zelda es la princesa."
+  }
+ },
+ {
+  "id": "minecraft-best",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Minecraft is the best-selling video game of all time.",
+   "de": "Minecraft ist das meistverkaufte Videospiel aller Zeiten.",
+   "es": "Minecraft es el videojuego más vendido de todos los tiempos."
+  },
+  "true": true,
+  "why": {
+   "en": "It has sold over 300 million copies.",
+   "de": "Es hat sich über 300 Millionen Mal verkauft.",
+   "es": "Ha vendido más de 300 millones de copias."
+  }
+ },
+ {
+  "id": "mona-lisa-louvre",
+  "th": "arts",
+  "diff": 1,
+  "s": {
+   "en": "The Mona Lisa hangs in the Louvre in Paris.",
+   "de": "Die Mona Lisa hängt im Louvre in Paris.",
+   "es": "La Mona Lisa cuelga en el Louvre de París."
+  },
+  "true": true,
+  "why": {
+   "en": "It has been there since the early 19th century, apart from short breaks.",
+   "de": "Sie hängt dort, von kurzen Unterbrechungen abgesehen, seit dem frühen 19. Jahrhundert.",
+   "es": "Está allí desde principios del siglo XIX, salvo breves pausas."
+  }
+ },
+ {
+  "id": "van-gogh-sold",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "Van Gogh was wealthy and famous during his lifetime.",
+   "de": "Van Gogh war zu Lebzeiten reich und berühmt.",
+   "es": "Van Gogh fue rico y famoso en vida."
+  },
+  "true": false,
+  "why": {
+   "en": "He sold very few works and died in poverty.",
+   "de": "Er verkaufte kaum Werke und starb in Armut.",
+   "es": "Vendió muy pocas obras y murió en la pobreza."
+  }
+ },
+ {
+  "id": "beethoven-deaf",
+  "th": "arts",
+  "diff": 1,
+  "s": {
+   "en": "Beethoven composed some of his greatest works while almost completely deaf.",
+   "de": "Beethoven komponierte einige seiner größten Werke fast völlig taub.",
+   "es": "Beethoven compuso algunas de sus mejores obras casi sordo por completo."
+  },
+  "true": true,
+  "why": {
+   "en": "His Ninth Symphony premiered when he could barely hear.",
+   "de": "Seine Neunte Symphonie wurde uraufgeführt, als er kaum etwas hörte.",
+   "es": "Su Novena Sinfonía se estrenó cuando apenas oía."
+  }
+ },
+ {
+  "id": "shakespeare-sonnets",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "Shakespeare wrote 154 sonnets.",
+   "de": "Shakespeare schrieb 154 Sonette.",
+   "es": "Shakespeare escribió 154 sonetos."
+  },
+  "true": true,
+  "why": {
+   "en": "They were published in 1609.",
+   "de": "Sie wurden 1609 veröffentlicht.",
+   "es": "Se publicaron en 1609."
+  }
+ },
+ {
+  "id": "australia-capital",
+  "th": "geography",
+  "diff": 1,
+  "s": {
+   "en": "Sydney is the capital of Australia.",
+   "de": "Sydney ist die Hauptstadt Australiens.",
+   "es": "Sídney es la capital de Australia."
+  },
+  "true": false,
+  "why": {
+   "en": "The capital is Canberra.",
+   "de": "Die Hauptstadt ist Canberra.",
+   "es": "La capital es Canberra."
+  }
+ },
+ {
+  "id": "russia-largest",
+  "th": "geography",
+  "diff": 1,
+  "s": {
+   "en": "Russia is the largest country in the world by area.",
+   "de": "Russland ist flächenmäßig das größte Land der Welt.",
+   "es": "Rusia es el país más grande del mundo por superficie."
+  },
+  "true": true,
+  "why": {
+   "en": "It covers about 17 million square kilometres.",
+   "de": "Es umfasst rund 17 Millionen Quadratkilometer.",
+   "es": "Abarca unos 17 millones de kilómetros cuadrados."
+  }
+ },
+ {
+  "id": "africa-countries",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Africa has more countries than any other continent.",
+   "de": "Afrika hat mehr Länder als jeder andere Kontinent.",
+   "es": "África tiene más países que cualquier otro continente."
+  },
+  "true": true,
+  "why": {
+   "en": "It has 54 recognised countries.",
+   "de": "Es hat 54 anerkannte Länder.",
+   "es": "Tiene 54 países reconocidos."
+  }
+ },
+ {
+  "id": "nile-longest",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "The Amazon is clearly longer than the Nile.",
+   "de": "Der Amazonas ist eindeutig länger als der Nil.",
+   "es": "El Amazonas es claramente más largo que el Nilo."
+  },
+  "true": false,
+  "why": {
+   "en": "The Nile is usually listed as longer, though it is debated.",
+   "de": "Der Nil gilt meist als länger, wenn auch umstritten.",
+   "es": "Normalmente se considera más largo el Nilo, aunque se debate."
+  }
+ },
+ {
+  "id": "vatican-smallest",
+  "th": "geography",
+  "diff": 1,
+  "s": {
+   "en": "Vatican City is the smallest country in the world.",
+   "de": "Die Vatikanstadt ist das kleinste Land der Welt.",
+   "es": "La Ciudad del Vaticano es el país más pequeño del mundo."
+  },
+  "true": true,
+  "why": {
+   "en": "It covers only about 0.44 square kilometres.",
+   "de": "Sie umfasst nur etwa 0,44 Quadratkilometer.",
+   "es": "Ocupa solo unos 0,44 kilómetros cuadrados."
+  }
+ },
+ {
+  "id": "canada-lakes",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Canada has more lakes than the rest of the world combined.",
+   "de": "Kanada hat mehr Seen als der Rest der Welt zusammen.",
+   "es": "Canadá tiene más lagos que el resto del mundo junto."
+  },
+  "true": true,
+  "why": {
+   "en": "It holds an estimated 60 percent of the world's lakes.",
+   "de": "Es hat schätzungsweise 60 Prozent aller Seen der Welt.",
+   "es": "Tiene aproximadamente el 60 % de los lagos del mundo."
+  }
+ },
+ {
+  "id": "chile-long",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Chile is more than 4,000 km long but only about 175 km wide on average.",
+   "de": "Chile ist über 4000 km lang, aber im Schnitt nur etwa 175 km breit.",
+   "es": "Chile mide más de 4000 km de largo pero de ancho solo unos 175 km de media."
+  },
+  "true": true,
+  "why": {
+   "en": "It stretches along the Andes and the Pacific coast.",
+   "de": "Es erstreckt sich entlang der Anden und der Pazifikküste.",
+   "es": "Se extiende a lo largo de los Andes y la costa del Pacífico."
+  }
+ },
+ {
+  "id": "mount-everest-tallest",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Mount Everest is the tallest mountain measured from base to peak.",
+   "de": "Der Mount Everest ist der höchste Berg, gemessen von Fuß bis Gipfel.",
+   "es": "El Everest es la montaña más alta medida de la base a la cima."
+  },
+  "true": false,
+  "why": {
+   "en": "Mauna Kea is taller from its base on the seafloor.",
+   "de": "Mauna Kea ist vom Meeresboden aus gemessen höher.",
+   "es": "El Mauna Kea es más alto medido desde su base en el fondo marino."
+  }
+ },
+ {
+  "id": "berlin-wall-1989",
+  "th": "history",
+  "diff": 1,
+  "s": {
+   "en": "The Berlin Wall fell in 1989.",
+   "de": "Die Berliner Mauer fiel 1989.",
+   "es": "El Muro de Berlín cayó en 1989."
+  },
+  "true": true,
+  "why": {
+   "en": "It opened on 9 November 1989.",
+   "de": "Sie wurde am 9. November 1989 geöffnet.",
+   "es": "Se abrió el 9 de noviembre de 1989."
+  }
+ },
+ {
+  "id": "cleopatra-time",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "de": "Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Großen Pyramide.",
+   "es": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide."
+  },
+  "true": true,
+  "why": {
+   "en": "The pyramid is about 2,500 years older than she was.",
+   "de": "Die Pyramide ist rund 2500 Jahre älter als sie.",
+   "es": "La pirámide es unos 2500 años anterior a ella."
+  }
+ },
+ {
+  "id": "salem-burned",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Salem witch trial victims were burned at the stake.",
+   "de": "Die Opfer der Hexenprozesse von Salem wurden verbrannt.",
+   "es": "Las víctimas de las brujas de Salem fueron quemadas en la hoguera."
+  },
+  "true": false,
+  "why": {
+   "en": "Most were hanged; one man was pressed to death.",
+   "de": "Die meisten wurden gehängt; ein Mann wurde zu Tode gepresst.",
+   "es": "La mayoría fue ahorcada; un hombre murió aplastado."
+  }
+ },
+ {
+  "id": "columbus-flat",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Columbus proved that people thought the Earth was flat.",
+   "de": "Kolumbus bewies, dass die Menschen die Erde für flach hielten.",
+   "es": "Colón demostró que la gente creía que la Tierra era plana."
+  },
+  "true": false,
+  "why": {
+   "en": "Educated Europeans already knew Earth was round.",
+   "de": "Gebildete Europäer wussten schon, dass die Erde rund ist.",
+   "es": "Los europeos cultos ya sabían que la Tierra era redonda."
+  }
+ },
+ {
+  "id": "moon-landing-69",
+  "th": "history",
+  "diff": 1,
+  "s": {
+   "en": "The first Moon landing took place in 1969.",
+   "de": "Die erste Mondlandung fand 1969 statt.",
+   "es": "El primer alunizaje tuvo lugar en 1969."
+  },
+  "true": true,
+  "why": {
+   "en": "Apollo 11 landed on 20 July 1969.",
+   "de": "Apollo 11 landete am 20. Juli 1969.",
+   "es": "El Apolo 11 alunizó el 20 de julio de 1969."
+  }
+ },
+ {
+  "id": "romans-vomit",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Ancient Romans used a vomitorium to vomit during feasts.",
+   "de": "Die alten Römer erbrachen sich bei Festen in einem Vomitorium.",
+   "es": "Los antiguos romanos usaban un vomitorio para vomitar en los banquetes."
+  },
+  "true": false,
+  "why": {
+   "en": "A vomitorium was an exit passage in a stadium.",
+   "de": "Ein Vomitorium war ein Ausgang in einem Stadion.",
+   "es": "Un vomitorio era un pasillo de salida en un estadio."
+  }
+ },
+ {
+  "id": "sharks-cancer",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "Sharks do not get cancer.",
+   "de": "Haie bekommen keinen Krebs.",
+   "es": "Los tiburones no tienen cáncer."
+  },
+  "true": false,
+  "why": {
+   "en": "Sharks do get cancer, including tumours in cartilage.",
+   "de": "Haie bekommen Krebs, auch Tumore im Knorpel.",
+   "es": "Los tiburones sí tienen cáncer, incluso en el cartílago."
+  }
+ },
+ {
+  "id": "cracking-knuckles",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Cracking your knuckles causes arthritis.",
+   "de": "Knöchelknacken verursacht Arthritis.",
+   "es": "Crujirse los nudillos causa artritis."
+  },
+  "true": false,
+  "why": {
+   "en": "Studies find no link between knuckle cracking and arthritis.",
+   "de": "Studien finden keinen Zusammenhang zwischen Knacken und Arthritis.",
+   "es": "Los estudios no encuentran relación entre crujirse los nudillos y la artritis."
+  }
+ },
+ {
+  "id": "brain-10",
+  "th": "health",
+  "diff": 1,
+  "s": {
+   "en": "Humans use only 10 percent of their brain.",
+   "de": "Menschen nutzen nur 10 Prozent ihres Gehirns.",
+   "es": "Los humanos solo usan el 10 % de su cerebro."
+  },
+  "true": false,
+  "why": {
+   "en": "Brain imaging shows we use virtually all of it.",
+   "de": "Bildgebung zeigt, dass wir praktisch das ganze Gehirn nutzen.",
+   "es": "Las imágenes cerebrales muestran que usamos casi todo."
+  }
+ },
+ {
+  "id": "bones-206",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "An adult human body has 206 bones.",
+   "de": "Ein erwachsener Mensch hat 206 Knochen.",
+   "es": "Un cuerpo humano adulto tiene 206 huesos."
+  },
+  "true": true,
+  "why": {
+   "en": "Babies are born with around 270 that fuse over time.",
+   "de": "Babys haben rund 270, die mit der Zeit verwachsen.",
+   "es": "Los bebés nacen con unos 270 que se fusionan con el tiempo."
+  }
+ },
+ {
+  "id": "sugar-hyper",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Sugar makes children hyperactive.",
+   "de": "Zucker macht Kinder hyperaktiv.",
+   "es": "El azúcar vuelve hiperactivos a los niños."
+  },
+  "true": false,
+  "why": {
+   "en": "Controlled studies find no effect of sugar on behavior.",
+   "de": "Kontrollierte Studien finden keinen Einfluss von Zucker aufs Verhalten.",
+   "es": "Los estudios controlados no hallan efecto del azúcar en la conducta."
+  }
+ },
+ {
+  "id": "wasabi-tuna",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "Most \"wasabi\" served in restaurants outside Japan is real wasabi.",
+   "de": "Der meiste \"Wasabi\" in Restaurants außerhalb Japans ist echter Wasabi.",
+   "es": "La mayor parte del \"wasabi\" de los restaurantes fuera de Japón es wasabi auténtico."
+  },
+  "true": false,
+  "why": {
+   "en": "It is usually horseradish mixed with mustard and green dye.",
+   "de": "Meist ist es Meerrettich mit Senf und grüner Farbe.",
+   "es": "Suele ser rábano picante con mostaza y colorante verde."
+  }
+ },
+ {
+  "id": "carrots-vision",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Eating carrots gives you night vision.",
+   "de": "Karotten essen verleiht Nachtsicht.",
+   "es": "Comer zanahorias da visión nocturna."
+  },
+  "true": false,
+  "why": {
+   "en": "The story was British WWII propaganda to hide radar.",
+   "de": "Die Geschichte war britische Propaganda im Zweiten Weltkrieg, um Radar zu verbergen.",
+   "es": "La historia fue propaganda británica en la guerra para ocultar el radar."
+  }
+ },
+ {
+  "id": "blood-blue",
+  "th": "health",
+  "diff": 1,
+  "s": {
+   "en": "Deoxygenated blood in your veins is blue.",
+   "de": "Sauerstoffarmes Blut in den Venen ist blau.",
+   "es": "La sangre sin oxígeno en las venas es azul."
+  },
+  "true": false,
+  "why": {
+   "en": "It is dark red; veins just look blue through skin.",
+   "de": "Es ist dunkelrot; Venen wirken durch die Haut nur blau.",
+   "es": "Es rojo oscuro; las venas solo parecen azules a través de la piel."
+  }
+ },
+ {
+  "id": "heart-size",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Your heart is roughly the size of your fist.",
+   "de": "Dein Herz ist ungefähr so groß wie deine Faust.",
+   "es": "Tu corazón tiene aproximadamente el tamaño de tu puño."
+  },
+  "true": true,
+  "why": {
+   "en": "It weighs about 250 to 350 grams in adults.",
+   "de": "Es wiegt bei Erwachsenen etwa 250 bis 350 Gramm.",
+   "es": "Pesa unos 250 a 350 gramos en adultos."
+  }
+ },
+ {
+  "id": "skin-largest",
+  "th": "health",
+  "diff": 1,
+  "s": {
+   "en": "The skin is the largest organ of the human body.",
+   "de": "Die Haut ist das größte Organ des menschlichen Körpers.",
+   "es": "La piel es el órgano más grande del cuerpo humano."
+  },
+  "true": true,
+  "why": {
+   "en": "It covers about 1.5 to 2 square metres in an adult.",
+   "de": "Sie bedeckt bei Erwachsenen etwa 1,5 bis 2 Quadratmeter.",
+   "es": "Cubre unos 1,5 a 2 metros cuadrados en un adulto."
+  }
+ },
+ {
+  "id": "hair-shave",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Shaving makes hair grow back thicker.",
+   "de": "Rasieren lässt Haare dicker nachwachsen.",
+   "es": "Afeitarse hace que el vello crezca más grueso."
+  },
+  "true": false,
+  "why": {
+   "en": "It only feels coarser because the tip is blunt.",
+   "de": "Es fühlt sich nur gröber an, weil die Spitze stumpf ist.",
+   "es": "Solo parece más áspero porque la punta queda roma."
+  }
+ },
+ {
+  "id": "cold-colds",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Going outside with wet hair gives you a cold.",
+   "de": "Mit nassen Haaren nach draußen zu gehen verursacht eine Erkältung.",
+   "es": "Salir con el pelo mojado provoca un resfriado."
+  },
+  "true": false,
+  "why": {
+   "en": "Colds are caused by viruses, not by cold temperatures.",
+   "de": "Erkältungen werden durch Viren verursacht, nicht durch Kälte.",
+   "es": "Los resfriados los causan los virus, no el frío."
+  }
+ },
+ {
+  "id": "vitaminc-colds",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Vitamin C reliably prevents the common cold.",
+   "de": "Vitamin C verhindert zuverlässig eine Erkältung.",
+   "es": "La vitamina C previene de forma fiable el resfriado común."
+  },
+  "true": false,
+  "why": {
+   "en": "It may shorten colds slightly but does not prevent them.",
+   "de": "Sie verkürzt Erkältungen höchstens leicht, verhindert sie aber nicht.",
+   "es": "Puede acortarlos algo, pero no los previene."
+  }
+ },
+ {
+  "id": "sleep-hours",
+  "th": "health",
+  "diff": 1,
+  "s": {
+   "en": "Most adults need around seven to nine hours of sleep a night.",
+   "de": "Die meisten Erwachsenen brauchen etwa sieben bis neun Stunden Schlaf pro Nacht.",
+   "es": "La mayoría de los adultos necesita entre siete y nueve horas de sueño por noche."
+  },
+  "true": true,
+  "why": {
+   "en": "This is the range recommended by sleep experts.",
+   "de": "Das ist der von Schlafexperten empfohlene Bereich.",
+   "es": "Es el rango que recomiendan los expertos del sueño."
+  }
+ },
+ {
+  "id": "water-8",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Everyone must drink exactly eight glasses of water a day.",
+   "de": "Jeder muss genau acht Gläser Wasser pro Tag trinken.",
+   "es": "Todos deben beber exactamente ocho vasos de agua al día."
+  },
+  "true": false,
+  "why": {
+   "en": "Needs vary, and food and other drinks also provide water.",
+   "de": "Der Bedarf variiert, und Essen und andere Getränke liefern ebenfalls Wasser.",
+   "es": "Las necesidades varían y la comida y otras bebidas también aportan agua."
+  }
+ },
+ {
+  "id": "spinach-iron",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "Spinach contains unusually huge amounts of iron compared with other vegetables.",
+   "de": "Spinat enthält ungewöhnlich viel Eisen im Vergleich zu anderem Gemüse.",
+   "es": "Las espinacas contienen una cantidad de hierro enorme comparada con otras verduras."
+  },
+  "true": false,
+  "why": {
+   "en": "The myth came from a misplaced decimal point; it has about 2.7 mg per 100 g.",
+   "de": "Der Mythos stammt von einem verrutschten Komma; es sind etwa 2,7 mg pro 100 g.",
+   "es": "El mito vino de una coma mal puesta; tiene unos 2,7 mg por 100 g."
+  }
+ },
+ {
+  "id": "eggs-cholesterol",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "For most healthy people, eating eggs has only a small effect on blood cholesterol.",
+   "de": "Für die meisten Gesunden hat Eieressen nur einen kleinen Effekt auf das Blutcholesterin.",
+   "es": "En la mayoría de las personas sanas, comer huevos apenas afecta al colesterol en sangre."
+  },
+  "true": true,
+  "why": {
+   "en": "Saturated fat influences it more than dietary cholesterol.",
+   "de": "Gesättigte Fette wirken stärker als Nahrungscholesterin.",
+   "es": "Las grasas saturadas influyen más que el colesterol de la dieta."
+  }
+ },
+ {
+  "id": "sun-vitd",
+  "th": "health",
+  "diff": 1,
+  "s": {
+   "en": "Your skin makes vitamin D when exposed to sunlight.",
+   "de": "Deine Haut bildet Vitamin D, wenn sie Sonnenlicht ausgesetzt ist.",
+   "es": "Tu piel produce vitamina D al exponerse a la luz solar."
+  },
+  "true": true,
+  "why": {
+   "en": "UVB rays trigger its production in the skin.",
+   "de": "UVB-Strahlen lösen die Bildung in der Haut aus.",
+   "es": "Los rayos UVB desencadenan su producción en la piel."
+  }
+ },
+ {
+  "id": "dna-double",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "DNA has the shape of a double helix.",
+   "de": "DNA hat die Form einer Doppelhelix.",
+   "es": "El ADN tiene forma de doble hélice."
+  },
+  "true": true,
+  "why": {
+   "en": "Watson, Crick and Franklin's work revealed it in 1953.",
+   "de": "Watson, Crick und Franklins Arbeit enthüllten sie 1953.",
+   "es": "El trabajo de Watson, Crick y Franklin lo reveló en 1953."
+  }
+ },
+ {
+  "id": "sound-space",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Sound travels through the vacuum of space.",
+   "de": "Schall breitet sich im Vakuum des Weltraums aus.",
+   "es": "El sonido viaja por el vacío del espacio."
+  },
+  "true": false,
+  "why": {
+   "en": "Sound needs a medium like air or water to travel.",
+   "de": "Schall braucht ein Medium wie Luft oder Wasser.",
+   "es": "El sonido necesita un medio como el aire o el agua."
+  }
+ },
+ {
+  "id": "water-boils-100",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Water always boils at 100 degrees Celsius.",
+   "de": "Wasser kocht immer bei 100 Grad Celsius.",
+   "es": "El agua siempre hierve a 100 grados Celsius."
+  },
+  "true": false,
+  "why": {
+   "en": "Only at sea-level pressure; it boils lower at altitude.",
+   "de": "Nur bei Meeresspiegeldruck; in der Höhe kocht es früher.",
+   "es": "Solo a presión del nivel del mar; en altura hierve antes."
+  }
+ },
+ {
+  "id": "lightning-hotter",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Lightning is hotter than the surface of the Sun.",
+   "de": "Ein Blitz ist heißer als die Oberfläche der Sonne.",
+   "es": "Un rayo es más caliente que la superficie del Sol."
+  },
+  "true": true,
+  "why": {
+   "en": "It reaches about 30,000 °C versus the Sun's roughly 5,500 °C.",
+   "de": "Er erreicht etwa 30.000 °C gegenüber rund 5.500 °C der Sonne.",
+   "es": "Alcanza unos 30.000 °C frente a unos 5.500 °C del Sol."
+  }
+ },
+ {
+  "id": "glass-liquid",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Old window glass is thicker at the bottom because glass flows slowly.",
+   "de": "Altes Fensterglas ist unten dicker, weil Glas langsam fließt.",
+   "es": "El vidrio antiguo es más grueso abajo porque el vidrio fluye lentamente."
+  },
+  "true": false,
+  "why": {
+   "en": "Glass is an amorphous solid; the unevenness came from manufacturing.",
+   "de": "Glas ist ein amorpher Feststoff; die Unebenheit stammt aus der Herstellung.",
+   "es": "El vidrio es un sólido amorfo; la irregularidad venía de su fabricación."
+  }
+ },
+ {
+  "id": "diamond-coal",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Diamonds are formed from compressed coal.",
+   "de": "Diamanten entstehen aus gepresster Kohle.",
+   "es": "Los diamantes se forman a partir de carbón comprimido."
+  },
+  "true": false,
+  "why": {
+   "en": "Most are older than land plants and form from deep-earth carbon.",
+   "de": "Die meisten sind älter als Landpflanzen und entstehen aus Kohlenstoff tief in der Erde.",
+   "es": "La mayoría es más antigua que las plantas terrestres y se forma de carbono profundo."
+  }
+ },
+ {
+  "id": "hydrogen-lightest",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Hydrogen is the lightest element.",
+   "de": "Wasserstoff ist das leichteste Element.",
+   "es": "El hidrógeno es el elemento más ligero."
+  },
+  "true": true,
+  "why": {
+   "en": "Its atomic number is 1.",
+   "de": "Seine Ordnungszahl ist 1.",
+   "es": "Su número atómico es 1."
+  }
+ },
+ {
+  "id": "mercury-liquid",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Mercury is liquid at room temperature.",
+   "de": "Quecksilber ist bei Raumtemperatur flüssig.",
+   "es": "El mercurio es líquido a temperatura ambiente."
+  },
+  "true": true,
+  "why": {
+   "en": "It is the only metal that is liquid under normal conditions.",
+   "de": "Es das einzige Metall, das unter Normalbedingungen flüssig ist.",
+   "es": "Es el único metal líquido en condiciones normales."
+  }
+ },
+ {
+  "id": "earth-sun-closer",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Earth is hotter in summer because it is closer to the Sun.",
+   "de": "Die Erde ist im Sommer wärmer, weil sie der Sonne näher ist.",
+   "es": "La Tierra es más cálida en verano porque está más cerca del Sol."
+  },
+  "true": false,
+  "why": {
+   "en": "Seasons come from Earth's axial tilt; in January we are closest.",
+   "de": "Die Jahreszeiten entstehen durch die Neigung der Achse; im Januar sind wir am nächsten.",
+   "es": "Las estaciones se deben a la inclinación del eje; en enero estamos más cerca."
+  }
+ },
+ {
+  "id": "jupiter-gas",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Jupiter is a gas giant without a solid surface.",
+   "de": "Jupiter ist ein Gasriese ohne feste Oberfläche.",
+   "es": "Júpiter es un gigante gaseoso sin superficie sólida."
+  },
+  "true": true,
+  "why": {
+   "en": "It is mostly hydrogen and helium.",
+   "de": "Er besteht überwiegend aus Wasserstoff und Helium.",
+   "es": "Es sobre todo hidrógeno y helio."
+  }
+ },
+ {
+  "id": "sun-star",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "The Sun is a star.",
+   "de": "Die Sonne ist ein Stern.",
+   "es": "El Sol es una estrella."
+  },
+  "true": true,
+  "why": {
+   "en": "It is a yellow dwarf, one of billions in the Milky Way.",
+   "de": "Sie ist ein Gelber Zwerg, einer von Milliarden in der Milchstraße.",
+   "es": "Es una enana amarilla, una de miles de millones en la Vía Láctea."
+  }
+ },
+ {
+  "id": "spider-insect",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Spiders are insects.",
+   "de": "Spinnen sind Insekten.",
+   "es": "Las arañas son insectos."
+  },
+  "true": false,
+  "why": {
+   "en": "They are arachnids with eight legs, while insects have six.",
+   "de": "Sie sind Spinnentiere mit acht Beinen, Insekten haben sechs.",
+   "es": "Son arácnidos con ocho patas; los insectos tienen seis."
+  }
+ },
+ {
+  "id": "dolphin-mammal",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Dolphins are mammals, not fish.",
+   "de": "Delfine sind Säugetiere, keine Fische.",
+   "es": "Los delfines son mamíferos, no peces."
+  },
+  "true": true,
+  "why": {
+   "en": "They breathe air and nurse their young with milk.",
+   "de": "Sie atmen Luft und säugen ihre Jungen.",
+   "es": "Respiran aire y amamantan a sus crías."
+  }
+ },
+ {
+  "id": "camel-hump",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "A camel's hump stores water.",
+   "de": "Der Höcker eines Kamels speichert Wasser.",
+   "es": "La joroba de un camello almacena agua."
+  },
+  "true": false,
+  "why": {
+   "en": "It stores fat that can be used as energy.",
+   "de": "Er speichert Fett, das als Energie dient.",
+   "es": "Almacena grasa que se usa como energía."
+  }
+ },
+ {
+  "id": "ostrich-sand",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Ostriches bury their heads in the sand when scared.",
+   "de": "Strauße stecken bei Angst den Kopf in den Sand.",
+   "es": "Los avestruces entierran la cabeza en la arena cuando se asustan."
+  },
+  "true": false,
+  "why": {
+   "en": "They lie low and press their necks to the ground.",
+   "de": "Sie legen sich flach und drücken den Hals auf den Boden.",
+   "es": "Se tumban y pegan el cuello al suelo."
+  }
+ },
+ {
+  "id": "sloth-slow",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Some sloths only come down from trees about once a week.",
+   "de": "Manche Faultiere kommen nur etwa einmal pro Woche vom Baum herunter.",
+   "es": "Algunos perezosos solo bajan del árbol más o menos una vez por semana."
+  },
+  "true": true,
+  "why": {
+   "en": "They descend mainly to defecate.",
+   "de": "Sie steigen hauptsächlich zum Koten hinab.",
+   "es": "Bajan principalmente para defecar."
+  }
+ },
+ {
+  "id": "shark-older",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Sharks are older than trees.",
+   "de": "Haie sind älter als Bäume.",
+   "es": "Los tiburones son más antiguos que los árboles."
+  },
+  "true": true,
+  "why": {
+   "en": "Sharks date back over 400 million years; trees about 350 million.",
+   "de": "Haie gibt es seit über 400 Millionen Jahren, Bäume seit etwa 350 Millionen.",
+   "es": "Los tiburones existen desde hace más de 400 millones de años; los árboles, unos 350."
+  }
+ },
+ {
+  "id": "cows-stomach",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Cows have only one stomach.",
+   "de": "Kühe haben nur einen Magen.",
+   "es": "Las vacas tienen un solo estómago."
+  },
+  "true": false,
+  "why": {
+   "en": "They have one stomach with four compartments.",
+   "de": "Sie haben einen Magen mit vier Kammern.",
+   "es": "Tienen un estómago con cuatro compartimentos."
+  }
+ },
+ {
+  "id": "penguins-north",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Penguins live naturally at the North Pole.",
+   "de": "Pinguine leben natürlich am Nordpol.",
+   "es": "Los pingüinos viven de forma natural en el Polo Norte."
+  },
+  "true": false,
+  "why": {
+   "en": "They live in the Southern Hemisphere, not the Arctic.",
+   "de": "Sie leben auf der Südhalbkugel, nicht in der Arktis.",
+   "es": "Viven en el hemisferio sur, no en el Ártico."
+  }
+ },
+ {
+  "id": "eiffel-grows",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "The Eiffel Tower can grow taller by several centimetres in summer.",
+   "de": "Der Eiffelturm kann im Sommer um mehrere Zentimeter wachsen.",
+   "es": "La Torre Eiffel puede crecer varios centímetros en verano."
+  },
+  "true": true,
+  "why": {
+   "en": "The iron expands when heated by the sun.",
+   "de": "Das Eisen dehnt sich bei Sonne aus.",
+   "es": "El hierro se dilata con el calor del sol."
+  }
+ },
+ {
+  "id": "internet-1969",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "The first message on ARPANET, a forerunner of the internet, was sent in 1969.",
+   "de": "Die erste Nachricht im ARPANET, einem Vorläufer des Internets, wurde 1969 gesendet.",
+   "es": "El primer mensaje en ARPANET, precursor de internet, se envió en 1969."
+  },
+  "true": true,
+  "why": {
+   "en": "It was meant to be \"LOGIN\" but the system crashed after \"LO\".",
+   "de": "Es sollte \"LOGIN\" heißen, doch das System stürzte nach \"LO\" ab.",
+   "es": "Debía decir \"LOGIN\", pero el sistema falló tras \"LO\"."
+  }
+ },
+ {
+  "id": "www-internet",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "The World Wide Web and the internet are the same thing.",
+   "de": "Das World Wide Web und das Internet sind dasselbe.",
+   "es": "La World Wide Web e internet son lo mismo."
+  },
+  "true": false,
+  "why": {
+   "en": "The web is a service running on top of the internet.",
+   "de": "Das Web ist ein Dienst, der auf dem Internet läuft.",
+   "es": "La web es un servicio que funciona sobre internet."
+  }
+ },
+ {
+  "id": "first-programmer",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Ada Lovelace is often called the first computer programmer.",
+   "de": "Ada Lovelace gilt oft als erste Programmiererin.",
+   "es": "A Ada Lovelace se la considera a menudo la primera programadora."
+  },
+  "true": true,
+  "why": {
+   "en": "She wrote an algorithm for Babbage's Analytical Engine in the 1840s.",
+   "de": "Sie schrieb in den 1840ern einen Algorithmus für Babbages Analytical Engine.",
+   "es": "Escribió en la década de 1840 un algoritmo para la Máquina Analítica de Babbage."
+  }
+ },
+ {
+  "id": "bluetooth-king",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Bluetooth is named after a Danish king.",
+   "de": "Bluetooth ist nach einem dänischen König benannt.",
+   "es": "Bluetooth lleva el nombre de un rey danés."
+  },
+  "true": true,
+  "why": {
+   "en": "Harald Bluetooth united Denmark and Norway in the 10th century.",
+   "de": "Harald Blauzahn einte im 10. Jahrhundert Dänemark und Norwegen.",
+   "es": "Harald Diente Azul unió Dinamarca y Noruega en el siglo X."
+  }
+ },
+ {
+  "id": "google-name",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "The name Google comes from a misspelling of googol.",
+   "de": "Der Name Google stammt von einer falschen Schreibweise von Googol.",
+   "es": "El nombre Google viene de una falta de ortografía de googol."
+  },
+  "true": true,
+  "why": {
+   "en": "A googol is 1 followed by 100 zeros.",
+   "de": "Ein Googol ist eine 1 mit 100 Nullen.",
+   "es": "Un googol es un 1 seguido de 100 ceros."
+  }
+ },
+ {
+  "id": "sharks-teeth",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Sharks continually lose and regrow teeth throughout their lives.",
+   "de": "Haie verlieren und ersetzen ihre Zähne ein Leben lang.",
+   "es": "Los tiburones pierden y reponen dientes durante toda su vida."
+  },
+  "true": true,
+  "why": {
+   "en": "Some sharks go through thousands of teeth.",
+   "de": "Manche Haie verbrauchen tausende Zähne.",
+   "es": "Algunos tiburones usan miles de dientes."
+  }
+ },
+ {
+  "id": "us-no-language",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "The United States has no official language at federal level.",
+   "de": "Die USA haben auf Bundesebene keine Amtssprache.",
+   "es": "Estados Unidos no tiene idioma oficial a nivel federal."
+  },
+  "true": true,
+  "why": {
+   "en": "English is widely used but not written into federal law as official.",
+   "de": "Englisch ist weit verbreitet, aber auf Bundesebene nicht als Amtssprache festgelegt.",
+   "es": "El inglés es muy usado, pero no es oficial por ley federal."
+  }
+ },
+ {
+  "id": "switzerland-eu",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "Switzerland is a member of the European Union.",
+   "de": "Die Schweiz ist Mitglied der Europäischen Union.",
+   "es": "Suiza es miembro de la Unión Europea."
+  },
+  "true": false,
+  "why": {
+   "en": "It has bilateral agreements but never joined the EU.",
+   "de": "Sie hat bilaterale Abkommen, ist der EU aber nie beigetreten.",
+   "es": "Tiene acuerdos bilaterales, pero nunca ingresó en la UE."
+  }
+ },
+ {
+  "id": "un-members",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "The United Nations has 193 member states.",
+   "de": "Die Vereinten Nationen haben 193 Mitgliedstaaten.",
+   "es": "Las Naciones Unidas tienen 193 Estados miembros."
+  },
+  "true": true,
+  "why": {
+   "en": "South Sudan joined as the newest member in 2011.",
+   "de": "Südsudan trat 2011 als jüngstes Mitglied bei.",
+   "es": "Sudán del Sur ingresó en 2011 como el miembro más reciente."
+  }
+ },
+ {
+  "id": "security-council",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "The UN Security Council has five permanent members.",
+   "de": "Der UN-Sicherheitsrat hat fünf ständige Mitglieder.",
+   "es": "El Consejo de Seguridad de la ONU tiene cinco miembros permanentes."
+  },
+  "true": true,
+  "why": {
+   "en": "They are the US, UK, France, Russia and China.",
+   "de": "Es sind die USA, Großbritannien, Frankreich, Russland und China.",
+   "es": "Son EE. UU., Reino Unido, Francia, Rusia y China."
+  }
+ },
+ {
+  "id": "eu-27",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "The European Union currently has 27 member states.",
+   "de": "Die Europäische Union hat derzeit 27 Mitgliedstaaten.",
+   "es": "La Unión Europea tiene actualmente 27 Estados miembros."
+  },
+  "true": true,
+  "why": {
+   "en": "The UK left in 2020, reducing it from 28.",
+   "de": "Das Vereinigte Königreich trat 2020 aus, vorher waren es 28.",
+   "es": "Reino Unido salió en 2020; antes eran 28."
+  }
+ },
+ {
+  "id": "euro-countries",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "Every EU member state uses the euro.",
+   "de": "Jeder EU-Mitgliedstaat nutzt den Euro.",
+   "es": "Todos los Estados miembros de la UE usan el euro."
+  },
+  "true": false,
+  "why": {
+   "en": "Countries like Poland, Sweden and Denmark keep their own currencies.",
+   "de": "Länder wie Polen, Schweden und Dänemark behalten eigene Währungen.",
+   "es": "Países como Polonia, Suecia y Dinamarca conservan su moneda."
+  }
+ },
+ {
+  "id": "queen-longest",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "Queen Elizabeth II was Britain's longest-reigning monarch.",
+   "de": "Elisabeth II. war Großbritanniens am längsten regierende Monarchin.",
+   "es": "Isabel II fue la monarca que más tiempo reinó en Gran Bretaña."
+  },
+  "true": true,
+  "why": {
+   "en": "She reigned for 70 years, from 1952 to 2022.",
+   "de": "Sie regierte 70 Jahre, von 1952 bis 2022.",
+   "es": "Reinó 70 años, de 1952 a 2022."
+  }
+ },
+ {
+  "id": "us-president-term",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "US presidents are limited to two elected terms by the Constitution.",
+   "de": "US-Präsidenten sind laut Verfassung auf zwei gewählte Amtszeiten beschränkt.",
+   "es": "La Constitución limita a los presidentes de EE. UU. a dos mandatos electos."
+  },
+  "true": true,
+  "why": {
+   "en": "The 22nd Amendment set this after Franklin Roosevelt's four wins.",
+   "de": "Der 22. Zusatzartikel führte dies nach Franklin Roosevelts vier Siegen ein.",
+   "es": "La Enmienda 22 lo fijó tras las cuatro victorias de Franklin Roosevelt."
+  }
+ },
+ {
+  "id": "nato-1949",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "NATO was founded in 1949.",
+   "de": "Die NATO wurde 1949 gegründet.",
+   "es": "La OTAN se fundó en 1949."
+  },
+  "true": true,
+  "why": {
+   "en": "Twelve countries signed the North Atlantic Treaty in Washington.",
+   "de": "Zwölf Länder unterzeichneten den Nordatlantikvertrag in Washington.",
+   "es": "Doce países firmaron el Tratado del Atlántico Norte en Washington."
+  }
+ },
+ {
+  "id": "swiss-women-vote",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "Swiss women only gained the national vote in 1971.",
+   "de": "Schweizer Frauen erhielten erst 1971 das nationale Wahlrecht.",
+   "es": "Las suizas solo obtuvieron el voto nacional en 1971."
+  },
+  "true": true,
+  "why": {
+   "en": "Appenzell Innerrhoden allowed it locally only in 1990.",
+   "de": "Appenzell Innerrhoden erlaubte es lokal erst 1990.",
+   "es": "Appenzell Rodas Interiores lo permitió a nivel local solo en 1990."
+  }
+ },
+ {
+  "id": "new-zealand-women",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "New Zealand was the first self-governing country to give women the vote.",
+   "de": "Neuseeland war das erste selbstverwaltete Land mit Frauenwahlrecht.",
+   "es": "Nueva Zelanda fue el primer país autogobernado en dar el voto a las mujeres."
+  },
+  "true": true,
+  "why": {
+   "en": "It did so in 1893.",
+   "de": "Das geschah 1893.",
+   "es": "Lo hizo en 1893."
+  }
+ },
+ {
+  "id": "germany-chancellor",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "Angela Merkel was German chancellor for 16 years.",
+   "de": "Angela Merkel war 16 Jahre lang deutsche Bundeskanzlerin.",
+   "es": "Angela Merkel fue canciller alemana durante 16 años."
+  },
+  "true": true,
+  "why": {
+   "en": "She served from 2005 to 2021.",
+   "de": "Sie amtierte von 2005 bis 2021.",
+   "es": "Ejerció de 2005 a 2021."
+  }
+ },
+ {
+  "id": "australia-vote",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "Voting is compulsory in Australia.",
+   "de": "Wählen ist in Australien Pflicht.",
+   "es": "Votar es obligatorio en Australia."
+  },
+  "true": true,
+  "why": {
+   "en": "Non-voters can be fined.",
+   "de": "Nichtwähler können mit Geldstrafen belegt werden.",
+   "es": "A quienes no votan se les puede multar."
+  }
+ },
+ {
+  "id": "brazil-capital",
+  "th": "politics",
+  "diff": 1,
+  "s": {
+   "en": "Rio de Janeiro is the capital of Brazil.",
+   "de": "Rio de Janeiro ist die Hauptstadt Brasiliens.",
+   "es": "Río de Janeiro es la capital de Brasil."
+  },
+  "true": false,
+  "why": {
+   "en": "The capital is Brasília, built in the 1950s.",
+   "de": "Die Hauptstadt ist Brasília, in den 1950ern erbaut.",
+   "es": "La capital es Brasilia, construida en los años 50."
+  }
+ },
+ {
+  "id": "liechtenstein-army",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "Liechtenstein has no standing army.",
+   "de": "Liechtenstein hat keine stehende Armee.",
+   "es": "Liechtenstein no tiene ejército permanente."
+  },
+  "true": true,
+  "why": {
+   "en": "It abolished its army in 1868.",
+   "de": "Es schaffte seine Armee 1868 ab.",
+   "es": "Abolió su ejército en 1868."
+  }
+ },
+ {
+  "id": "costa-rica-army",
+  "th": "politics",
+  "diff": 3,
+  "s": {
+   "en": "Costa Rica abolished its army in 1948.",
+   "de": "Costa Rica schaffte 1948 seine Armee ab.",
+   "es": "Costa Rica abolió su ejército en 1948."
+  },
+  "true": true,
+  "why": {
+   "en": "The money went to education and health instead.",
+   "de": "Das Geld floss stattdessen in Bildung und Gesundheit.",
+   "es": "El dinero se destinó a educación y sanidad."
+  }
+ },
+ {
+  "id": "titanic-lifeboats",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "The Titanic carried lifeboats for only about half the people on board.",
+   "de": "Die Titanic hatte Rettungsboote nur für etwa die Hälfte der Menschen an Bord.",
+   "es": "El Titanic llevaba botes salvavidas solo para la mitad de las personas a bordo."
+  },
+  "true": true,
+  "why": {
+   "en": "It had 20 boats for over 2,200 people.",
+   "de": "Es hatte 20 Boote für über 2200 Menschen.",
+   "es": "Tenía 20 botes para más de 2200 personas."
+  }
+ },
+ {
+  "id": "pyramid-slaves",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "The Egyptian pyramids were built mainly by slaves.",
+   "de": "Die ägyptischen Pyramiden wurden hauptsächlich von Sklaven gebaut.",
+   "es": "Las pirámides egipcias las construyeron sobre todo esclavos."
+  },
+  "true": false,
+  "why": {
+   "en": "Evidence points to paid, fed Egyptian laborers.",
+   "de": "Funde deuten auf bezahlte, versorgte ägyptische Arbeiter hin.",
+   "es": "Los hallazgos apuntan a obreros egipcios pagados y alimentados."
+  }
+ },
+ {
+  "id": "ww1-start",
+  "th": "history",
+  "diff": 1,
+  "s": {
+   "en": "World War I began in 1914.",
+   "de": "Der Erste Weltkrieg begann 1914.",
+   "es": "La Primera Guerra Mundial comenzó en 1914."
+  },
+  "true": true,
+  "why": {
+   "en": "It followed the assassination of Archduke Franz Ferdinand.",
+   "de": "Er folgte auf die Ermordung von Erzherzog Franz Ferdinand.",
+   "es": "Siguió al asesinato del archiduque Francisco Fernando."
+  }
+ },
+ {
+  "id": "ww2-end",
+  "th": "history",
+  "diff": 1,
+  "s": {
+   "en": "World War II ended in 1949.",
+   "de": "Der Zweite Weltkrieg endete 1949.",
+   "es": "La Segunda Guerra Mundial terminó en 1949."
+  },
+  "true": false,
+  "why": {
+   "en": "It ended in 1945.",
+   "de": "Er endete 1945.",
+   "es": "Terminó en 1945."
+  }
+ },
+ {
+  "id": "magna-carta",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "The Magna Carta was sealed in 1215.",
+   "de": "Die Magna Carta wurde 1215 besiegelt.",
+   "es": "La Carta Magna se selló en 1215."
+  },
+  "true": true,
+  "why": {
+   "en": "King John agreed to it at Runnymede.",
+   "de": "König Johann stimmte ihr bei Runnymede zu.",
+   "es": "El rey Juan la aceptó en Runnymede."
+  }
+ },
+ {
+  "id": "declaration-signed",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "The US Declaration of Independence was signed by all delegates on 4 July 1776.",
+   "de": "Die US-Unabhängigkeitserklärung wurde am 4. Juli 1776 von allen Delegierten unterzeichnet.",
+   "es": "La Declaración de Independencia de EE. UU. fue firmada por todos los delegados el 4 de julio de 1776."
+  },
+  "true": false,
+  "why": {
+   "en": "It was adopted on 4 July, but most signed on 2 August.",
+   "de": "Sie wurde am 4. Juli angenommen, die meisten unterschrieben am 2. August.",
+   "es": "Se adoptó el 4 de julio, pero la mayoría firmó el 2 de agosto."
+  }
+ },
+ {
+  "id": "oxford-aztec",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Oxford University is older than the Aztec Empire.",
+   "de": "Die Universität Oxford ist älter als das Aztekenreich.",
+   "es": "La Universidad de Oxford es más antigua que el Imperio azteca."
+  },
+  "true": true,
+  "why": {
+   "en": "Teaching began around 1096; Tenochtitlan was founded in 1325.",
+   "de": "Der Unterricht begann um 1096; Tenochtitlan wurde 1325 gegründet.",
+   "es": "La enseñanza comenzó hacia 1096; Tenochtitlan se fundó en 1325."
+  }
+ },
+ {
+  "id": "hundred-years",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "The Hundred Years' War lasted exactly 100 years.",
+   "de": "Der Hundertjährige Krieg dauerte genau 100 Jahre.",
+   "es": "La Guerra de los Cien Años duró exactamente 100 años."
+  },
+  "true": false,
+  "why": {
+   "en": "It lasted 116 years, from 1337 to 1453.",
+   "de": "Er dauerte 116 Jahre, von 1337 bis 1453.",
+   "es": "Duró 116 años, de 1337 a 1453."
+  }
+ },
+ {
+  "id": "shortest-war",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "The shortest recorded war, between Britain and Zanzibar, lasted under an hour.",
+   "de": "Der kürzeste bekannte Krieg, zwischen Großbritannien und Sansibar, dauerte unter einer Stunde.",
+   "es": "La guerra más corta registrada, entre Gran Bretaña y Zanzíbar, duró menos de una hora."
+  },
+  "true": true,
+  "why": {
+   "en": "It took place on 27 August 1896.",
+   "de": "Er fand am 27. August 1896 statt.",
+   "es": "Ocurrió el 27 de agosto de 1896."
+  }
+ },
+ {
+  "id": "printing-press",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Gutenberg introduced movable-type printing to Europe around 1450.",
+   "de": "Gutenberg führte um 1450 den Buchdruck mit beweglichen Lettern in Europa ein.",
+   "es": "Gutenberg introdujo en Europa la imprenta de tipos móviles hacia 1450."
+  },
+  "true": true,
+  "why": {
+   "en": "His Bible was among the first major books printed this way.",
+   "de": "Seine Bibel gehörte zu den ersten großen so gedruckten Büchern.",
+   "es": "Su Biblia fue uno de los primeros grandes libros impresos así."
+  }
+ },
+ {
+  "id": "marie-curie",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Marie Curie won Nobel Prizes in two different sciences.",
+   "de": "Marie Curie gewann Nobelpreise in zwei verschiedenen Wissenschaften.",
+   "es": "Marie Curie ganó premios Nobel en dos ciencias distintas."
+  },
+  "true": true,
+  "why": {
+   "en": "Physics in 1903 and chemistry in 1911.",
+   "de": "Physik 1903 und Chemie 1911.",
+   "es": "Física en 1903 y Química en 1911."
+  }
+ },
+ {
+  "id": "french-revolution",
+  "th": "history",
+  "diff": 1,
+  "s": {
+   "en": "The French Revolution began in 1789.",
+   "de": "Die Französische Revolution begann 1789.",
+   "es": "La Revolución francesa comenzó en 1789."
+  },
+  "true": true,
+  "why": {
+   "en": "The Bastille was stormed on 14 July.",
+   "de": "Die Bastille wurde am 14. Juli gestürmt.",
+   "es": "La Bastilla fue tomada el 14 de julio."
+  }
+ },
+ {
+  "id": "marie-antoinette",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Marie Antoinette said \"Let them eat cake.\"",
+   "de": "Marie Antoinette sagte \"Dann sollen sie doch Kuchen essen.\"",
+   "es": "María Antonieta dijo \"Que coman pastel\"."
+  },
+  "true": false,
+  "why": {
+   "en": "There is no evidence she said it; the line predates her.",
+   "de": "Es gibt keinen Beleg dafür; der Satz ist älter als sie.",
+   "es": "No hay pruebas de que lo dijera; la frase es anterior a ella."
+  }
+ },
+ {
+  "id": "cinderella-glass",
+  "th": "arts",
+  "diff": 3,
+  "s": {
+   "en": "Cinderella's original slippers were always made of glass in every version.",
+   "de": "Aschenputtels Schuhe waren in jeder Version schon immer aus Glas.",
+   "es": "Las zapatillas de Cenicienta eran siempre de cristal en todas las versiones."
+  },
+  "true": false,
+  "why": {
+   "en": "The Brothers Grimm version has golden slippers.",
+   "de": "In der Version der Brüder Grimm sind sie golden.",
+   "es": "En la versión de los hermanos Grimm son doradas."
+  }
+ },
+ {
+  "id": "bible-bestseller",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "The Bible is the best-selling book of all time.",
+   "de": "Die Bibel ist das meistverkaufte Buch aller Zeiten.",
+   "es": "La Biblia es el libro más vendido de todos los tiempos."
+  },
+  "true": true,
+  "why": {
+   "en": "Billions of copies have been printed.",
+   "de": "Es wurden Milliarden Exemplare gedruckt.",
+   "es": "Se han impreso miles de millones de ejemplares."
+  }
+ },
+ {
+  "id": "picasso-blue",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "Picasso had a \"Blue Period\" in the early 1900s.",
+   "de": "Picasso hatte Anfang des 20. Jahrhunderts eine \"Blaue Periode\".",
+   "es": "Picasso tuvo un \"Período Azul\" a principios del siglo XX."
+  },
+  "true": true,
+  "why": {
+   "en": "Paintings from 1901 to 1904 are dominated by blue tones.",
+   "de": "Gemälde von 1901 bis 1904 sind von Blautönen geprägt.",
+   "es": "Las obras de 1901 a 1904 están dominadas por tonos azules."
+  }
+ },
+ {
+  "id": "scream-munch",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "Edvard Munch painted The Scream.",
+   "de": "Edvard Munch malte Der Schrei.",
+   "es": "Edvard Munch pintó El grito."
+  },
+  "true": true,
+  "why": {
+   "en": "He made several versions between 1893 and 1910.",
+   "de": "Er schuf zwischen 1893 und 1910 mehrere Fassungen.",
+   "es": "Hizo varias versiones entre 1893 y 1910."
+  }
+ },
+ {
+  "id": "dali-spanish",
+  "th": "arts",
+  "diff": 1,
+  "s": {
+   "en": "Salvador Dalí was a Spanish surrealist painter.",
+   "de": "Salvador Dalí war ein spanischer surrealistischer Maler.",
+   "es": "Salvador Dalí fue un pintor surrealista español."
+  },
+  "true": true,
+  "why": {
+   "en": "He was born in Figueres, Catalonia.",
+   "de": "Er wurde in Figueres in Katalonien geboren.",
+   "es": "Nació en Figueres, Cataluña."
+  }
+ },
+ {
+  "id": "mozart-age",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "Mozart composed his first pieces at age five.",
+   "de": "Mozart komponierte seine ersten Stücke mit fünf Jahren.",
+   "es": "Mozart compuso sus primeras piezas a los cinco años."
+  },
+  "true": true,
+  "why": {
+   "en": "He was a child prodigy from Salzburg.",
+   "de": "Er war ein Wunderkind aus Salzburg.",
+   "es": "Era un niño prodigio de Salzburgo."
+  }
+ },
+ {
+  "id": "mozart-requiem",
+  "th": "arts",
+  "diff": 3,
+  "s": {
+   "en": "Mozart left his Requiem unfinished at his death.",
+   "de": "Mozart hinterließ sein Requiem bei seinem Tod unvollendet.",
+   "es": "Mozart dejó su Réquiem inacabado al morir."
+  },
+  "true": true,
+  "why": {
+   "en": "His student Süssmayr completed it.",
+   "de": "Sein Schüler Süßmayr vollendete es.",
+   "es": "Su alumno Süssmayr lo completó."
+  }
+ },
+ {
+  "id": "sistine-michelangelo",
+  "th": "arts",
+  "diff": 1,
+  "s": {
+   "en": "Michelangelo painted the ceiling of the Sistine Chapel.",
+   "de": "Michelangelo malte die Decke der Sixtinischen Kapelle.",
+   "es": "Miguel Ángel pintó el techo de la Capilla Sixtina."
+  },
+  "true": true,
+  "why": {
+   "en": "He worked on it from 1508 to 1512.",
+   "de": "Er arbeitete von 1508 bis 1512 daran.",
+   "es": "Trabajó en ella de 1508 a 1512."
+  }
+ },
+ {
+  "id": "hamlet-denmark",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "Shakespeare's Hamlet is set in Denmark.",
+   "de": "Shakespeares Hamlet spielt in Dänemark.",
+   "es": "El Hamlet de Shakespeare transcurre en Dinamarca."
+  },
+  "true": true,
+  "why": {
+   "en": "The story takes place at Elsinore Castle.",
+   "de": "Die Handlung spielt auf Schloss Helsingör.",
+   "es": "La historia ocurre en el castillo de Elsinor."
+  }
+ },
+ {
+  "id": "harry-potter-books",
+  "th": "arts",
+  "diff": 1,
+  "s": {
+   "en": "There are seven main Harry Potter novels.",
+   "de": "Es gibt sieben Hauptromane von Harry Potter.",
+   "es": "Hay siete novelas principales de Harry Potter."
+  },
+  "true": true,
+  "why": {
+   "en": "The series ends with the Deathly Hallows.",
+   "de": "Die Reihe endet mit den Heiligtümern des Todes.",
+   "es": "La serie termina con Las Reliquias de la Muerte."
+  }
+ },
+ {
+  "id": "sherlock-quote",
+  "th": "arts",
+  "diff": 3,
+  "s": {
+   "en": "Sherlock Holmes says \"Elementary, my dear Watson\" in Conan Doyle's stories.",
+   "de": "Sherlock Holmes sagt in Conan Doyles Geschichten \"Elementar, mein lieber Watson\".",
+   "es": "Sherlock Holmes dice \"Elemental, mi querido Watson\" en los relatos de Conan Doyle."
+  },
+  "true": false,
+  "why": {
+   "en": "The exact phrase never appears in the original stories.",
+   "de": "Der genaue Satz kommt in den Originalgeschichten nie vor.",
+   "es": "La frase exacta no aparece en los relatos originales."
+  }
+ },
+ {
+  "id": "frankenstein-monster",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "In Mary Shelley's novel, Frankenstein is the name of the monster.",
+   "de": "In Mary Shelleys Roman ist Frankenstein der Name des Monsters.",
+   "es": "En la novela de Mary Shelley, Frankenstein es el nombre del monstruo."
+  },
+  "true": false,
+  "why": {
+   "en": "Frankenstein is the scientist; the creature has no name.",
+   "de": "Frankenstein ist der Wissenschaftler; die Kreatur hat keinen Namen.",
+   "es": "Frankenstein es el científico; la criatura no tiene nombre."
+  }
+ },
+ {
+  "id": "titanic-oscars",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Titanic (1997) won 11 Academy Awards.",
+   "de": "Titanic (1997) gewann 11 Oscars.",
+   "es": "Titanic (1997) ganó 11 premios Óscar."
+  },
+  "true": true,
+  "why": {
+   "en": "It tied the record with Ben-Hur and later The Return of the King.",
+   "de": "Er egalisierte den Rekord von Ben Hur und später Die Rückkehr des Königs.",
+   "es": "Igualó el récord de Ben-Hur y más tarde El retorno del rey."
+  }
+ },
+ {
+  "id": "star-wars-luke",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "In The Empire Strikes Back, Darth Vader says \"Luke, I am your father\" word for word.",
+   "de": "In Das Imperium schlägt zurück sagt Darth Vader wörtlich \"Luke, ich bin dein Vater\".",
+   "es": "En El Imperio contraataca, Darth Vader dice literalmente \"Luke, soy tu padre\"."
+  },
+  "true": false,
+  "why": {
+   "en": "He actually says \"No, I am your father.\"",
+   "de": "Er sagt tatsächlich \"Nein, ich bin dein Vater\".",
+   "es": "En realidad dice \"No, yo soy tu padre\"."
+  }
+ },
+ {
+  "id": "beatles-members",
+  "th": "pop",
+  "diff": 1,
+  "s": {
+   "en": "The Beatles had four members.",
+   "de": "Die Beatles hatten vier Mitglieder.",
+   "es": "Los Beatles tenían cuatro miembros."
+  },
+  "true": true,
+  "why": {
+   "en": "John, Paul, George and Ringo.",
+   "de": "John, Paul, George und Ringo.",
+   "es": "John, Paul, George y Ringo."
+  }
+ },
+ {
+  "id": "queen-mercury",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Freddie Mercury was born in Zanzibar.",
+   "de": "Freddie Mercury wurde auf Sansibar geboren.",
+   "es": "Freddie Mercury nació en Zanzíbar."
+  },
+  "true": true,
+  "why": {
+   "en": "His birth name was Farrokh Bulsara.",
+   "de": "Sein Geburtsname war Farrokh Bulsara.",
+   "es": "Su nombre de nacimiento era Farrokh Bulsara."
+  }
+ },
+ {
+  "id": "thriller-best",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Michael Jackson's Thriller is among the best-selling albums ever.",
+   "de": "Michael Jacksons Thriller gehört zu den meistverkauften Alben aller Zeiten.",
+   "es": "Thriller de Michael Jackson es uno de los álbumes más vendidos de la historia."
+  },
+  "true": true,
+  "why": {
+   "en": "It has sold an estimated 70 million copies.",
+   "de": "Es hat sich schätzungsweise 70 Millionen Mal verkauft.",
+   "es": "Ha vendido unos 70 millones de copias."
+  }
+ },
+ {
+  "id": "swift-eras",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Taylor Swift's Eras Tour became the highest-grossing concert tour of all time.",
+   "de": "Taylor Swifts Eras Tour wurde die einträglichste Konzerttour aller Zeiten.",
+   "es": "La gira Eras de Taylor Swift fue la gira de conciertos más taquillera de la historia."
+  },
+  "true": true,
+  "why": {
+   "en": "It earned more than a billion dollars.",
+   "de": "Sie spielte über eine Milliarde Dollar ein.",
+   "es": "Recaudó más de mil millones de dólares."
+  }
+ },
+ {
+  "id": "friends-seasons",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "The sitcom Friends ran for ten seasons.",
+   "de": "Die Sitcom Friends lief zehn Staffeln lang.",
+   "es": "La comedia Friends duró diez temporadas."
+  },
+  "true": true,
+  "why": {
+   "en": "It aired from 1994 to 2004.",
+   "de": "Sie lief von 1994 bis 2004.",
+   "es": "Se emitió de 1994 a 2004."
+  }
+ },
+ {
+  "id": "simpsons-springfield",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "The Simpsons has aired for more than 35 seasons.",
+   "de": "Die Simpsons laufen schon über 35 Staffeln.",
+   "es": "Los Simpson llevan emitiéndose más de 35 temporadas."
+  },
+  "true": true,
+  "why": {
+   "en": "It is the longest-running US animated series.",
+   "de": "Sie ist die am längsten laufende US-Zeichentrickserie.",
+   "es": "Es la serie de animación estadounidense más longeva."
+  }
+ },
+ {
+  "id": "got-hbo",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Game of Thrones was broadcast by HBO.",
+   "de": "Game of Thrones wurde von HBO ausgestrahlt.",
+   "es": "Juego de tronos fue emitida por HBO."
+  },
+  "true": true,
+  "why": {
+   "en": "It ran from 2011 to 2019 for eight seasons.",
+   "de": "Sie lief von 2011 bis 2019 über acht Staffeln.",
+   "es": "Se emitió de 2011 a 2019 durante ocho temporadas."
+  }
+ },
+ {
+  "id": "avatar-top",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "Avatar (2009) grossed more than two billion dollars worldwide.",
+   "de": "Avatar (2009) spielte weltweit mehr als zwei Milliarden Dollar ein.",
+   "es": "Avatar (2009) recaudó más de dos mil millones de dólares en todo el mundo."
+  },
+  "true": true,
+  "why": {
+   "en": "It became the highest-grossing film at the time.",
+   "de": "Er wurde damals der erfolgreichste Film.",
+   "es": "Se convirtió entonces en la película más taquillera."
+  }
+ },
+ {
+  "id": "disney-first",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "Snow White was Disney's first animated short film.",
+   "de": "Schneewittchen war Disneys erster animierter Kurzfilm.",
+   "es": "Blancanieves fue el primer cortometraje animado de Disney."
+  },
+  "true": false,
+  "why": {
+   "en": "It was the first full-length cel-animated feature, in 1937.",
+   "de": "Es war der erste abendfüllende Zeichentrickfilm, 1937.",
+   "es": "Fue el primer largometraje de animación tradicional, en 1937."
+  }
+ },
+ {
+  "id": "pikachu-name",
+  "th": "pop",
+  "diff": 1,
+  "s": {
+   "en": "Pikachu is an Electric-type Pokémon.",
+   "de": "Pikachu ist ein Pokémon vom Typ Elektro.",
+   "es": "Pikachu es un Pokémon de tipo Eléctrico."
+  },
+  "true": true,
+  "why": {
+   "en": "It evolves from Pichu and into Raichu.",
+   "de": "Es entwickelt sich aus Pichu zu Raichu.",
+   "es": "Evoluciona de Pichu a Raichu."
+  }
+ },
+ {
+  "id": "shrek-first",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "The first Shrek film came out in 2001.",
+   "de": "Der erste Shrek-Film erschien 2001.",
+   "es": "La primera película de Shrek se estrenó en 2001."
+  },
+  "true": true,
+  "why": {
+   "en": "It won the first-ever Oscar for Best Animated Feature.",
+   "de": "Er gewann den ersten Oscar für den besten Animationsfilm.",
+   "es": "Ganó el primer Óscar a la mejor película de animación."
+  }
+ },
+ {
+  "id": "lotr-films",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "The Lord of the Rings film trilogy was filmed in New Zealand.",
+   "de": "Die Herr-der-Ringe-Trilogie wurde in Neuseeland gedreht.",
+   "es": "La trilogía de El Señor de los Anillos se rodó en Nueva Zelanda."
+  },
+  "true": true,
+  "why": {
+   "en": "Director Peter Jackson is a New Zealander.",
+   "de": "Regisseur Peter Jackson stammt aus Neuseeland.",
+   "es": "El director Peter Jackson es neozelandés."
+  }
+ },
+ {
+  "id": "oscar-statue",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "The Oscar statuette is made of solid gold.",
+   "de": "Die Oscar-Statuette besteht aus massivem Gold.",
+   "es": "La estatuilla del Óscar es de oro macizo."
+  },
+  "true": false,
+  "why": {
+   "en": "It is gold-plated bronze alloy.",
+   "de": "Sie besteht aus vergoldeter Bronzelegierung.",
+   "es": "Es una aleación de bronce bañada en oro."
+  }
+ },
+ {
+  "id": "youtube-first",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "The first video on YouTube was uploaded in 2005.",
+   "de": "Das erste YouTube-Video wurde 2005 hochgeladen.",
+   "es": "El primer vídeo de YouTube se subió en 2005."
+  },
+  "true": true,
+  "why": {
+   "en": "It was \"Me at the zoo\".",
+   "de": "Es hieß \"Me at the zoo\".",
+   "es": "Se titulaba \"Me at the zoo\"."
+  }
+ },
+ {
+  "id": "twitter-x",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Twitter was renamed X in 2023.",
+   "de": "Twitter wurde 2023 in X umbenannt.",
+   "es": "Twitter pasó a llamarse X en 2023."
+  },
+  "true": true,
+  "why": {
+   "en": "Elon Musk announced the rebrand in July.",
+   "de": "Elon Musk kündigte das Rebranding im Juli an.",
+   "es": "Elon Musk anunció el cambio de marca en julio."
+  }
+ },
+ {
+  "id": "instagram-owner",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Instagram is owned by Meta.",
+   "de": "Instagram gehört Meta.",
+   "es": "Instagram pertenece a Meta."
+  },
+  "true": true,
+  "why": {
+   "en": "Facebook bought it in 2012 for about a billion dollars.",
+   "de": "Facebook kaufte es 2012 für rund eine Milliarde Dollar.",
+   "es": "Facebook lo compró en 2012 por unos mil millones de dólares."
+  }
+ },
+ {
+  "id": "bond-actors",
+  "th": "pop",
+  "diff": 2,
+  "s": {
+   "en": "Sean Connery was the only actor to play James Bond in the official films.",
+   "de": "Sean Connery war der einzige Darsteller von James Bond in den offiziellen Filmen.",
+   "es": "Sean Connery fue el único actor en interpretar a James Bond en las películas oficiales."
+  },
+  "true": false,
+  "why": {
+   "en": "Seven actors have played him, including Craig and Moore.",
+   "de": "Sieben Schauspieler haben ihn gespielt, darunter Craig und Moore.",
+   "es": "Siete actores lo han interpretado, entre ellos Craig y Moore."
+  }
+ },
+ {
+  "id": "bohemian-rhapsody",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "Queen's Bohemian Rhapsody runs for nearly six minutes.",
+   "de": "Queens Bohemian Rhapsody dauert fast sechs Minuten.",
+   "es": "Bohemian Rhapsody de Queen dura casi seis minutos."
+  },
+  "true": true,
+  "why": {
+   "en": "It was unusually long for a hit single in 1975.",
+   "de": "Das war 1975 für eine Hitsingle ungewöhnlich lang.",
+   "es": "Era inusualmente larga para un sencillo de éxito en 1975."
+  }
+ },
+ {
+  "id": "abba-sweden",
+  "th": "pop",
+  "diff": 1,
+  "s": {
+   "en": "ABBA is a Swedish pop group.",
+   "de": "ABBA ist eine schwedische Popgruppe.",
+   "es": "ABBA es un grupo de pop sueco."
+  },
+  "true": true,
+  "why": {
+   "en": "They won Eurovision in 1974 with Waterloo.",
+   "de": "Sie gewannen 1974 mit Waterloo den Eurovision Song Contest.",
+   "es": "Ganaron Eurovisión en 1974 con Waterloo."
+  }
+ },
+ {
+  "id": "shakira-colombia",
+  "th": "pop",
+  "diff": 1,
+  "s": {
+   "en": "Shakira was born in Colombia.",
+   "de": "Shakira wurde in Kolumbien geboren.",
+   "es": "Shakira nació en Colombia."
+  },
+  "true": true,
+  "why": {
+   "en": "She comes from Barranquilla.",
+   "de": "Sie stammt aus Barranquilla.",
+   "es": "Es de Barranquilla."
+  }
+ },
+ {
+  "id": "despacito-views",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "Despacito was the first video to reach three billion YouTube views.",
+   "de": "Despacito war das erste Video mit drei Milliarden YouTube-Aufrufen.",
+   "es": "Despacito fue el primer vídeo en alcanzar tres mil millones de reproducciones en YouTube."
+  },
+  "true": true,
+  "why": {
+   "en": "It reached the milestone in 2017.",
+   "de": "Es erreichte die Marke 2017.",
+   "es": "Alcanzó la marca en 2017."
+  }
+ },
+ {
+  "id": "olympics-ancient",
+  "th": "sport",
+  "diff": 1,
+  "s": {
+   "en": "The ancient Olympic Games were held in Olympia in Greece.",
+   "de": "Die antiken Olympischen Spiele fanden in Olympia in Griechenland statt.",
+   "es": "Los antiguos Juegos Olímpicos se celebraban en Olimpia, Grecia."
+  },
+  "true": true,
+  "why": {
+   "en": "They began in 776 BC according to tradition.",
+   "de": "Sie begannen der Überlieferung nach 776 v. Chr.",
+   "es": "Comenzaron en el 776 a. C. según la tradición."
+  }
+ },
+ {
+  "id": "marathon-distance",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "A marathon is 42.195 kilometres long.",
+   "de": "Ein Marathon ist 42,195 Kilometer lang.",
+   "es": "Un maratón mide 42,195 kilómetros."
+  },
+  "true": true,
+  "why": {
+   "en": "The odd distance was set at the 1908 London Olympics.",
+   "de": "Die krumme Distanz wurde bei Olympia 1908 in London festgelegt.",
+   "es": "La distancia se fijó en los Juegos de Londres de 1908."
+  }
+ },
+ {
+  "id": "golf-moon",
+  "th": "sport",
+  "diff": 3,
+  "s": {
+   "en": "Golf has been played on the Moon.",
+   "de": "Golf wurde auf dem Mond gespielt.",
+   "es": "Se ha jugado al golf en la Luna."
+  },
+  "true": true,
+  "why": {
+   "en": "Alan Shepard hit golf balls on Apollo 14 in 1971.",
+   "de": "Alan Shepard schlug 1971 bei Apollo 14 Golfbälle.",
+   "es": "Alan Shepard golpeó pelotas de golf en el Apolo 14 en 1971."
+  }
+ },
+ {
+  "id": "tennis-love",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "In tennis, \"love\" means zero.",
+   "de": "Im Tennis bedeutet \"love\" null.",
+   "es": "En tenis, \"love\" significa cero."
+  },
+  "true": true,
+  "why": {
+   "en": "It may come from the French \"l'oeuf\", an egg shape.",
+   "de": "Es kommt vielleicht vom französischen \"l'oeuf\", dem Ei.",
+   "es": "Puede venir del francés \"l'oeuf\", el huevo."
+  }
+ },
+ {
+  "id": "wimbledon-grass",
+  "th": "sport",
+  "diff": 1,
+  "s": {
+   "en": "Wimbledon is played on grass courts.",
+   "de": "Wimbledon wird auf Rasenplätzen gespielt.",
+   "es": "Wimbledon se juega en pistas de hierba."
+  },
+  "true": true,
+  "why": {
+   "en": "It is the oldest tennis tournament in the world.",
+   "de": "Es ist das älteste Tennisturnier der Welt.",
+   "es": "Es el torneo de tenis más antiguo del mundo."
+  }
+ },
+ {
+  "id": "nadal-roland",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "Rafael Nadal won the French Open 14 times.",
+   "de": "Rafael Nadal gewann die French Open 14-mal.",
+   "es": "Rafael Nadal ganó Roland Garros 14 veces."
+  },
+  "true": true,
+  "why": {
+   "en": "It is a record for a single Grand Slam tournament.",
+   "de": "Das ist Rekord für ein einzelnes Grand-Slam-Turnier.",
+   "es": "Es récord para un solo torneo de Grand Slam."
+  }
+ },
+ {
+  "id": "basketball-hoop",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "A basketball hoop is 10 feet (3.05 m) high.",
+   "de": "Ein Basketballkorb hängt in 10 Fuß (3,05 m) Höhe.",
+   "es": "Una canasta de baloncesto está a 10 pies (3,05 m) de altura."
+  },
+  "true": true,
+  "why": {
+   "en": "The height was set when the game was invented in 1891.",
+   "de": "Die Höhe wurde bei der Erfindung des Spiels 1891 festgelegt.",
+   "es": "La altura se fijó al inventarse el juego en 1891."
+  }
+ },
+ {
+  "id": "jordan-bulls",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "Michael Jordan won six NBA championships with the Chicago Bulls.",
+   "de": "Michael Jordan gewann sechs NBA-Titel mit den Chicago Bulls.",
+   "es": "Michael Jordan ganó seis títulos de la NBA con los Chicago Bulls."
+  },
+  "true": true,
+  "why": {
+   "en": "He won two sets of three in a row, in the 1990s.",
+   "de": "Er gewann in den 1990ern zweimal drei in Folge.",
+   "es": "Ganó dos tríos de títulos seguidos en los años 90."
+  }
+ },
+ {
+  "id": "f1-schumacher",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "Michael Schumacher and Lewis Hamilton share the record of seven F1 world titles.",
+   "de": "Michael Schumacher und Lewis Hamilton teilen den Rekord von sieben F1-Weltmeistertiteln.",
+   "es": "Michael Schumacher y Lewis Hamilton comparten el récord de siete títulos mundiales de F1."
+  },
+  "true": true,
+  "why": {
+   "en": "Schumacher won his titles between 1994 and 2004.",
+   "de": "Schumacher gewann seine Titel zwischen 1994 und 2004.",
+   "es": "Schumacher ganó sus títulos entre 1994 y 2004."
+  }
+ },
+ {
+  "id": "tour-de-france-yellow",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "The leader of the Tour de France wears a yellow jersey.",
+   "de": "Der Führende der Tour de France trägt ein gelbes Trikot.",
+   "es": "El líder del Tour de Francia lleva un maillot amarillo."
+  },
+  "true": true,
+  "why": {
+   "en": "The color matched the paper of the sponsoring newspaper.",
+   "de": "Die Farbe entsprach dem Papier der Zeitung, die das Rennen sponserte.",
+   "es": "El color coincidía con el papel del periódico organizador."
+  }
+ },
+ {
+  "id": "cricket-days",
+  "th": "sport",
+  "diff": 3,
+  "s": {
+   "en": "A cricket Test match can last up to five days.",
+   "de": "Ein Cricket-Testspiel kann bis zu fünf Tage dauern.",
+   "es": "Un partido de cricket Test puede durar hasta cinco días."
+  },
+  "true": true,
+  "why": {
+   "en": "It can still end in a draw.",
+   "de": "Es kann trotzdem unentschieden enden.",
+   "es": "Aun así puede acabar en empate."
+  }
+ },
+ {
+  "id": "chess-gm",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "Chess is an Olympic sport at the Summer Games.",
+   "de": "Schach ist eine olympische Sportart bei den Sommerspielen.",
+   "es": "El ajedrez es un deporte olímpico en los Juegos de Verano."
+  },
+  "true": false,
+  "why": {
+   "en": "It has its own Chess Olympiad but is not in the Games.",
+   "de": "Es hat eine eigene Schacholympiade, ist aber nicht bei Olympia.",
+   "es": "Tiene su propia Olimpiada de Ajedrez, pero no está en los Juegos."
+  }
+ },
+ {
+  "id": "rugby-ball",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "A rugby ball is perfectly round.",
+   "de": "Ein Rugbyball ist perfekt rund.",
+   "es": "Un balón de rugby es perfectamente redondo."
+  },
+  "true": false,
+  "why": {
+   "en": "It is oval with pointed ends.",
+   "de": "Er ist oval mit spitzen Enden.",
+   "es": "Es ovalado con extremos puntiagudos."
+  }
+ },
+ {
+  "id": "paris-24",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "The 2024 Summer Olympics were held in Paris.",
+   "de": "Die Olympischen Sommerspiele 2024 fanden in Paris statt.",
+   "es": "Los Juegos Olímpicos de verano de 2024 se celebraron en París."
+  },
+  "true": true,
+  "why": {
+   "en": "It was the city's third time hosting the Games.",
+   "de": "Es war das dritte Mal, dass die Stadt die Spiele ausrichtete.",
+   "es": "Fue la tercera vez que la ciudad acogió los Juegos."
+  }
+ },
+ {
+  "id": "bolt-medals",
+  "th": "sport",
+  "diff": 3,
+  "s": {
+   "en": "Usain Bolt won eight Olympic gold medals.",
+   "de": "Usain Bolt gewann acht olympische Goldmedaillen.",
+   "es": "Usain Bolt ganó ocho medallas de oro olímpicas."
+  },
+  "true": true,
+  "why": {
+   "en": "One was later stripped for a teammate's doping, leaving eight officially.",
+   "de": "Eine wurde später wegen Dopings eines Teamkollegen aberkannt; offiziell blieben acht.",
+   "es": "Una se retiró luego por dopaje de un compañero, y quedaron ocho oficiales."
+  }
+ },
+ {
+  "id": "phelps-gold",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "Michael Phelps has won 23 Olympic gold medals.",
+   "de": "Michael Phelps hat 23 olympische Goldmedaillen gewonnen.",
+   "es": "Michael Phelps ha ganado 23 medallas de oro olímpicas."
+  },
+  "true": true,
+  "why": {
+   "en": "He is the most decorated Olympian ever.",
+   "de": "Er ist der erfolgreichste Olympionike aller Zeiten.",
+   "es": "Es el olímpico más condecorado de la historia."
+  }
+ },
+ {
+  "id": "ski-jump",
+  "th": "sport",
+  "diff": 3,
+  "s": {
+   "en": "Ski jumping is a Summer Olympic event.",
+   "de": "Skispringen ist eine olympische Sommerdisziplin.",
+   "es": "El salto de esquí es una prueba olímpica de verano."
+  },
+  "true": false,
+  "why": {
+   "en": "It is a Winter Olympic event.",
+   "de": "Es ist eine olympische Winterdisziplin.",
+   "es": "Es una prueba olímpica de invierno."
+  }
+ },
+ {
+  "id": "curling-stones",
+  "th": "sport",
+  "diff": 3,
+  "s": {
+   "en": "Curling stones are made of granite.",
+   "de": "Curlingsteine bestehen aus Granit.",
+   "es": "Las piedras de curling son de granito."
+  },
+  "true": true,
+  "why": {
+   "en": "They weigh about 19 kilograms each.",
+   "de": "Sie wiegen etwa 19 Kilogramm.",
+   "es": "Pesan unos 19 kilogramos cada una."
+  }
+ },
+ {
+  "id": "offside-1863",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "The offside rule has existed in some form since the 19th century.",
+   "de": "Die Abseitsregel gibt es in irgendeiner Form seit dem 19. Jahrhundert.",
+   "es": "La regla del fuera de juego existe de alguna forma desde el siglo XIX."
+  },
+  "true": true,
+  "why": {
+   "en": "It was part of the first Football Association rules in 1863.",
+   "de": "Sie gehörte schon zu den ersten Regeln des englischen Verbands 1863.",
+   "es": "Formaba parte de las primeras reglas de la Federación Inglesa en 1863."
+  }
+ },
+ {
+  "id": "germany-wc-4",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Germany has won the men's World Cup four times.",
+   "de": "Deutschland hat die Männer-WM viermal gewonnen.",
+   "es": "Alemania ha ganado el Mundial masculino cuatro veces."
+  },
+  "true": true,
+  "why": {
+   "en": "In 1954, 1974, 1990 and 2014.",
+   "de": "1954, 1974, 1990 und 2014.",
+   "es": "En 1954, 1974, 1990 y 2014."
+  }
+ },
+ {
+  "id": "maradona-hand",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Maradona scored the \"Hand of God\" goal against England in 1986.",
+   "de": "Maradona erzielte 1986 gegen England das \"Hand-Gottes\"-Tor.",
+   "es": "Maradona marcó el gol de \"la mano de Dios\" a Inglaterra en 1986."
+  },
+  "true": true,
+  "why": {
+   "en": "Argentina won that quarter-final 2-1.",
+   "de": "Argentinien gewann das Viertelfinale 2:1.",
+   "es": "Argentina ganó ese cuartofinal 2-1."
+  }
+ },
+ {
+  "id": "pele-wc",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Pelé won three World Cups as a player.",
+   "de": "Pelé gewann als Spieler drei Weltmeisterschaften.",
+   "es": "Pelé ganó tres Mundiales como jugador."
+  },
+  "true": true,
+  "why": {
+   "en": "He won in 1958, 1962 and 1970.",
+   "de": "Er siegte 1958, 1962 und 1970.",
+   "es": "Ganó en 1958, 1962 y 1970."
+  }
+ },
+ {
+  "id": "ronaldo-ucl",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Cristiano Ronaldo is the all-time top scorer in the Champions League.",
+   "de": "Cristiano Ronaldo ist der beste Torschütze der Champions-League-Geschichte.",
+   "es": "Cristiano Ronaldo es el máximo goleador histórico de la Liga de Campeones."
+  },
+  "true": true,
+  "why": {
+   "en": "He scored 140 goals in the competition.",
+   "de": "Er erzielte 140 Tore im Wettbewerb.",
+   "es": "Marcó 140 goles en la competición."
+  }
+ },
+ {
+  "id": "england-wc-66",
+  "th": "football",
+  "diff": 1,
+  "s": {
+   "en": "England won the men's World Cup in 1966.",
+   "de": "England gewann die Männer-WM 1966.",
+   "es": "Inglaterra ganó el Mundial masculino en 1966."
+  },
+  "true": true,
+  "why": {
+   "en": "They beat West Germany 4-2 after extra time at Wembley.",
+   "de": "Sie schlugen Westdeutschland nach Verlängerung in Wembley 4:2.",
+   "es": "Vencieron a Alemania Occidental 4-2 en la prórroga en Wembley."
+  }
+ },
+ {
+  "id": "first-var",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "VAR was used at the men's World Cup for the first time in 2010.",
+   "de": "Der Videoschiedsrichter kam bei der Männer-WM erstmals 2010 zum Einsatz.",
+   "es": "El VAR se usó por primera vez en un Mundial masculino en 2010."
+  },
+  "true": false,
+  "why": {
+   "en": "It debuted at the 2018 World Cup in Russia.",
+   "de": "Er debütierte bei der WM 2018 in Russland.",
+   "es": "Debutó en el Mundial de Rusia 2018."
+  }
+ },
+ {
+  "id": "real-madrid-ucl",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Real Madrid has won the European Cup or Champions League more than any other club.",
+   "de": "Real Madrid hat den Europapokal bzw. die Champions League häufiger gewonnen als jeder andere Klub.",
+   "es": "El Real Madrid ha ganado la Copa de Europa o la Liga de Campeones más veces que ningún otro club."
+  },
+  "true": true,
+  "why": {
+   "en": "It has 15 titles.",
+   "de": "Der Verein hat 15 Titel.",
+   "es": "Tiene 15 títulos."
+  }
+ },
+ {
+  "id": "penalty-12",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "A football penalty is taken from 11 metres (12 yards).",
+   "de": "Ein Elfmeter wird aus 11 Metern (12 Yards) geschossen.",
+   "es": "Un penalti se lanza desde 11 metros (12 yardas)."
+  },
+  "true": true,
+  "why": {
+   "en": "Hence the German name Elfmeter.",
+   "de": "Daher der deutsche Name Elfmeter.",
+   "es": "Por eso en alemán se llama Elfmeter."
+  }
+ },
+ {
+  "id": "goal-width",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "A standard football goal is 7.32 metres wide.",
+   "de": "Ein reguläres Fußballtor ist 7,32 Meter breit.",
+   "es": "Una portería reglamentaria de fútbol mide 7,32 metros de ancho."
+  },
+  "true": true,
+  "why": {
+   "en": "That is 8 yards, with a height of 2.44 metres.",
+   "de": "Das sind 8 Yards bei 2,44 Meter Höhe.",
+   "es": "Son 8 yardas, con 2,44 metros de altura."
+  }
+ },
+ {
+  "id": "women-wc-first",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "The first women's football World Cup was held in 1930.",
+   "de": "Die erste Fußball-WM der Frauen fand 1930 statt.",
+   "es": "El primer Mundial femenino de fútbol se celebró en 1930."
+  },
+  "true": false,
+  "why": {
+   "en": "It took place in 1991 in China.",
+   "de": "Sie fand 1991 in China statt.",
+   "es": "Se celebró en 1991 en China."
+  }
+ },
+ {
+  "id": "usa-women-wc",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "The United States has won the most Women's World Cups.",
+   "de": "Die USA haben die meisten Frauen-Weltmeisterschaften gewonnen.",
+   "es": "Estados Unidos ha ganado más Mundiales femeninos que nadie."
+  },
+  "true": true,
+  "why": {
+   "en": "They have four titles, last in 2019.",
+   "de": "Sie haben vier Titel, zuletzt 2019.",
+   "es": "Tiene cuatro títulos, el último en 2019."
+  }
+ },
+ {
+  "id": "spain-2010",
+  "th": "football",
+  "diff": 1,
+  "s": {
+   "en": "Spain won the men's World Cup in 2010.",
+   "de": "Spanien gewann die Männer-WM 2010.",
+   "es": "España ganó el Mundial masculino en 2010."
+  },
+  "true": true,
+  "why": {
+   "en": "Andrés Iniesta scored the winner against the Netherlands.",
+   "de": "Andrés Iniesta erzielte das Siegtor gegen die Niederlande.",
+   "es": "Andrés Iniesta marcó el gol de la victoria ante Países Bajos."
+  }
+ },
+ {
+  "id": "italy-2006",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Italy won the 2006 World Cup final on penalties.",
+   "de": "Italien gewann das WM-Finale 2006 im Elfmeterschießen.",
+   "es": "Italia ganó la final del Mundial 2006 en los penaltis."
+  },
+  "true": true,
+  "why": {
+   "en": "They beat France after Zidane's red card.",
+   "de": "Sie schlugen Frankreich nach Zidanes Roter Karte.",
+   "es": "Venció a Francia tras la roja a Zidane."
+  }
+ },
+ {
+  "id": "leicester-2016",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Leicester City won the Premier League in 2015-16 as 5000-1 outsiders.",
+   "de": "Leicester City gewann die Premier League 2015/16 als 5000:1-Außenseiter.",
+   "es": "El Leicester City ganó la Premier League 2015-16 con cuota de 5000 a 1."
+  },
+  "true": true,
+  "why": {
+   "en": "It is often called the greatest sporting upset.",
+   "de": "Es gilt oft als größte Überraschung im Sport.",
+   "es": "Se considera a menudo la mayor sorpresa deportiva."
+  }
+ },
+ {
+  "id": "messi-barca",
+  "th": "football",
+  "diff": 1,
+  "s": {
+   "en": "Lionel Messi has never played for Barcelona.",
+   "de": "Lionel Messi hat nie für Barcelona gespielt.",
+   "es": "Lionel Messi nunca ha jugado en el Barcelona."
+  },
+  "true": false,
+  "why": {
+   "en": "He played there for over 20 years.",
+   "de": "Er spielte dort über 20 Jahre.",
+   "es": "Jugó allí más de 20 años."
+  }
+ },
+ {
+  "id": "mbappe-final",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "Kylian Mbappé scored a hat-trick in the 2022 World Cup final.",
+   "de": "Kylian Mbappé erzielte im WM-Finale 2022 einen Hattrick.",
+   "es": "Kylian Mbappé marcó un hat-trick en la final del Mundial 2022."
+  },
+  "true": true,
+  "why": {
+   "en": "France still lost to Argentina on penalties.",
+   "de": "Frankreich verlor trotzdem im Elfmeterschießen gegen Argentinien.",
+   "es": "Francia aun así perdió contra Argentina en los penaltis."
+  }
+ },
+ {
+  "id": "qatar-winter",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "The 2022 World Cup was played in November and December.",
+   "de": "Die WM 2022 wurde im November und Dezember gespielt.",
+   "es": "El Mundial de 2022 se jugó en noviembre y diciembre."
+  },
+  "true": true,
+  "why": {
+   "en": "Qatar's summer heat made a winter date necessary.",
+   "de": "Wegen der Sommerhitze in Katar war ein Winter-Termin nötig.",
+   "es": "El calor del verano en Catar obligó a jugar en invierno."
+  }
+ },
+ {
+  "id": "wembley-london",
+  "th": "football",
+  "diff": 1,
+  "s": {
+   "en": "The new Wembley Stadium is in London.",
+   "de": "Das neue Wembley-Stadion steht in London.",
+   "es": "El nuevo estadio de Wembley está en Londres."
+  },
+  "true": true,
+  "why": {
+   "en": "It holds about 90,000 spectators.",
+   "de": "Es fasst etwa 90.000 Zuschauer.",
+   "es": "Tiene capacidad para unos 90.000 espectadores."
+  }
+ },
+ {
+  "id": "camp-nou",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "FC Barcelona's home ground is the Camp Nou.",
+   "de": "Die Heimstätte des FC Barcelona ist das Camp Nou.",
+   "es": "El estadio del FC Barcelona es el Camp Nou."
+  },
+  "true": true,
+  "why": {
+   "en": "It was Europe's largest football stadium.",
+   "de": "Es war Europas größtes Fußballstadion.",
+   "es": "Era el mayor estadio de fútbol de Europa."
+  }
+ },
+ {
+  "id": "fifa-founded",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "FIFA was founded in Paris in 1904.",
+   "de": "Die FIFA wurde 1904 in Paris gegründet.",
+   "es": "La FIFA se fundó en París en 1904."
+  },
+  "true": true,
+  "why": {
+   "en": "It is now headquartered in Zurich.",
+   "de": "Sie hat heute ihren Sitz in Zürich.",
+   "es": "Hoy tiene su sede en Zúrich."
+  }
+ },
+ {
+  "id": "red-yellow-cards",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "Yellow and red cards were introduced at the 1970 World Cup.",
+   "de": "Gelbe und Rote Karten wurden bei der WM 1970 eingeführt.",
+   "es": "Las tarjetas amarilla y roja se introdujeron en el Mundial de 1970."
+  },
+  "true": true,
+  "why": {
+   "en": "The idea came to referee Ken Aston at a traffic light.",
+   "de": "Die Idee kam Schiedsrichter Ken Aston an einer Ampel.",
+   "es": "La idea se le ocurrió al árbitro Ken Aston ante un semáforo."
+  }
+ },
+ {
+  "id": "goalkeeper-1912",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "Goalkeepers have always been allowed to handle the ball anywhere on the pitch.",
+   "de": "Torhüter durften den Ball schon immer überall auf dem Feld mit der Hand spielen.",
+   "es": "Los porteros siempre han podido tocar el balón con la mano en todo el campo."
+  },
+  "true": false,
+  "why": {
+   "en": "Since 1912 keepers may use hands only in their own penalty area.",
+   "de": "Seit 1912 dürfen Torhüter die Hände nur im eigenen Strafraum benutzen.",
+   "es": "Desde 1912 los porteros solo usan las manos en su área."
+  }
+ },
+ {
+  "id": "fastest-goal",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "The fastest goal in World Cup history came after only 11 seconds.",
+   "de": "Das schnellste Tor der WM-Geschichte fiel nach nur 11 Sekunden.",
+   "es": "El gol más rápido de la historia de los Mundiales llegó a los 11 segundos."
+  },
+  "true": true,
+  "why": {
+   "en": "Hakan Şükür scored it for Turkey in 2002.",
+   "de": "Hakan Şükür erzielte es 2002 für die Türkei.",
+   "es": "Hakan Şükür lo marcó para Turquía en 2002."
+  }
+ },
+ {
+  "id": "brazil-7-1",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "Germany beat Brazil 7-1 in the 2014 World Cup semi-final.",
+   "de": "Deutschland schlug Brasilien im WM-Halbfinale 2014 mit 7:1.",
+   "es": "Alemania ganó 7-1 a Brasil en la semifinal del Mundial 2014."
+  },
+  "true": true,
+  "why": {
+   "en": "It was played in Belo Horizonte.",
+   "de": "Es wurde in Belo Horizonte gespielt.",
+   "es": "Se jugó en Belo Horizonte."
+  }
+ },
+ {
+  "id": "mario-kart-first",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "The first Mario Kart game appeared on the Super Nintendo.",
+   "de": "Das erste Mario Kart erschien auf dem Super Nintendo.",
+   "es": "El primer Mario Kart apareció en la Super Nintendo."
+  },
+  "true": true,
+  "why": {
+   "en": "It came out in 1992.",
+   "de": "Es erschien 1992.",
+   "es": "Salió en 1992."
+  }
+ },
+ {
+  "id": "pacman-ghosts",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Pac-Man's four ghosts are named Blinky, Pinky, Inky and Clyde.",
+   "de": "Pac-Mans vier Geister heißen Blinky, Pinky, Inky und Clyde.",
+   "es": "Los cuatro fantasmas de Pac-Man se llaman Blinky, Pinky, Inky y Clyde."
+  },
+  "true": true,
+  "why": {
+   "en": "The game was released in 1980.",
+   "de": "Das Spiel erschien 1980.",
+   "es": "El juego salió en 1980."
+  }
+ },
+ {
+  "id": "sonic-sega",
+  "th": "gaming",
+  "diff": 1,
+  "s": {
+   "en": "Sonic the Hedgehog is a mascot of Sega.",
+   "de": "Sonic the Hedgehog ist ein Maskottchen von Sega.",
+   "es": "Sonic el erizo es una mascota de Sega."
+  },
+  "true": true,
+  "why": {
+   "en": "He debuted on the Mega Drive in 1991.",
+   "de": "Er debütierte 1991 auf dem Mega Drive.",
+   "es": "Debutó en la Mega Drive en 1991."
+  }
+ },
+ {
+  "id": "wii-sports",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Wii Sports came bundled with the Nintendo Wii.",
+   "de": "Wii Sports wurde mit der Nintendo Wii mitgeliefert.",
+   "es": "Wii Sports venía incluido con la Nintendo Wii."
+  },
+  "true": true,
+  "why": {
+   "en": "It sold over 80 million copies.",
+   "de": "Es verkaufte sich über 80 Millionen Mal.",
+   "es": "Vendió más de 80 millones de copias."
+  }
+ },
+ {
+  "id": "gta-v-revenue",
+  "th": "gaming",
+  "diff": 3,
+  "s": {
+   "en": "Grand Theft Auto V has sold over 190 million copies.",
+   "de": "Grand Theft Auto V hat sich über 190 Millionen Mal verkauft.",
+   "es": "Grand Theft Auto V ha vendido más de 190 millones de copias."
+  },
+  "true": true,
+  "why": {
+   "en": "It first launched in 2013.",
+   "de": "Es erschien erstmals 2013.",
+   "es": "Se lanzó por primera vez en 2013."
+  }
+ },
+ {
+  "id": "pong-first",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Pong was the first commercially sold arcade game.",
+   "de": "Pong war das erste kommerziell verkaufte Arcade-Spiel.",
+   "es": "Pong fue el primer juego arcade vendido comercialmente."
+  },
+  "true": false,
+  "why": {
+   "en": "Computer Space preceded it in 1971; Pong came in 1972.",
+   "de": "Computer Space ging 1971 voraus; Pong erschien 1972.",
+   "es": "Computer Space lo precedió en 1971; Pong llegó en 1972."
+  }
+ },
+ {
+  "id": "fortnite-epic",
+  "th": "gaming",
+  "diff": 1,
+  "s": {
+   "en": "Fortnite was made by Epic Games.",
+   "de": "Fortnite wurde von Epic Games entwickelt.",
+   "es": "Fortnite fue creado por Epic Games."
+  },
+  "true": true,
+  "why": {
+   "en": "Its battle royale mode launched in 2017.",
+   "de": "Der Battle-Royale-Modus startete 2017.",
+   "es": "Su modo battle royale salió en 2017."
+  }
+ },
+ {
+  "id": "pokemon-first-gen",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "The first generation of Pokémon had 151 creatures.",
+   "de": "Die erste Pokémon-Generation hatte 151 Wesen.",
+   "es": "La primera generación de Pokémon tenía 151 criaturas."
+  },
+  "true": true,
+  "why": {
+   "en": "Mew is number 151.",
+   "de": "Mew trägt die Nummer 151.",
+   "es": "Mew es el número 151."
+  }
+ },
+ {
+  "id": "playstation-sony",
+  "th": "gaming",
+  "diff": 1,
+  "s": {
+   "en": "The first PlayStation was released by Sony in 1994 in Japan.",
+   "de": "Die erste PlayStation brachte Sony 1994 in Japan heraus.",
+   "es": "La primera PlayStation la lanzó Sony en 1994 en Japón."
+  },
+  "true": true,
+  "why": {
+   "en": "It started as a failed Nintendo CD add-on project.",
+   "de": "Sie begann als gescheitertes CD-Zusatzprojekt mit Nintendo.",
+   "es": "Empezó como un proyecto fallido de complemento de CD con Nintendo."
+  }
+ },
+ {
+  "id": "doom-pregnancy",
+  "th": "gaming",
+  "diff": 3,
+  "s": {
+   "en": "Fans have managed to run the game Doom on a pregnancy test.",
+   "de": "Fans haben es geschafft, das Spiel Doom auf einem Schwangerschaftstest laufen zu lassen.",
+   "es": "Los fans han logrado ejecutar el juego Doom en un test de embarazo."
+  },
+  "true": true,
+  "why": {
+   "en": "It has also been ported to calculators and printers.",
+   "de": "Es wurde auch auf Taschenrechner und Drucker portiert.",
+   "es": "También se ha portado a calculadoras e impresoras."
+  }
+ },
+ {
+  "id": "tetris-gameboy",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Tetris came bundled with the Game Boy.",
+   "de": "Tetris wurde mit dem Game Boy mitgeliefert.",
+   "es": "Tetris venía incluido con la Game Boy."
+  },
+  "true": true,
+  "why": {
+   "en": "It helped make the handheld a worldwide success.",
+   "de": "Es machte den Handheld zum weltweiten Erfolg.",
+   "es": "Ayudó a que la portátil triunfara en todo el mundo."
+  }
+ },
+ {
+  "id": "steve-minecraft",
+  "th": "gaming",
+  "diff": 3,
+  "s": {
+   "en": "Minecraft was first developed by a large studio team at Microsoft.",
+   "de": "Minecraft wurde zuerst von einem großen Studioteam bei Microsoft entwickelt.",
+   "es": "Minecraft fue desarrollado primero por un gran equipo de Microsoft."
+  },
+  "true": false,
+  "why": {
+   "en": "Markus Persson began it alone in 2009; Microsoft bought it in 2014.",
+   "de": "Markus Persson begann es 2009 allein; Microsoft kaufte es 2014.",
+   "es": "Markus Persson lo empezó solo en 2009; Microsoft lo compró en 2014."
+  }
+ },
+ {
+  "id": "chess-deepblue",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "IBM's Deep Blue beat world chess champion Garry Kasparov in 1997.",
+   "de": "IBMs Deep Blue besiegte 1997 Schachweltmeister Garri Kasparow.",
+   "es": "Deep Blue de IBM venció al campeón mundial de ajedrez Garri Kaspárov en 1997."
+  },
+  "true": true,
+  "why": {
+   "en": "It won a six-game match 3.5 to 2.5.",
+   "de": "Es gewann den Sechs-Partien-Wettkampf 3,5 zu 2,5.",
+   "es": "Ganó el match de seis partidas por 3,5 a 2,5."
+  }
+ },
+ {
+  "id": "tokyo-biggest",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Tokyo is the most populous metropolitan area in the world.",
+   "de": "Tokio ist der bevölkerungsreichste Ballungsraum der Welt.",
+   "es": "Tokio es el área metropolitana más poblada del mundo."
+  },
+  "true": true,
+  "why": {
+   "en": "Greater Tokyo has around 37 million people.",
+   "de": "Groß-Tokio hat rund 37 Millionen Einwohner.",
+   "es": "El Gran Tokio tiene unos 37 millones de habitantes."
+  }
+ },
+ {
+  "id": "istanbul-continents",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Istanbul lies on two continents.",
+   "de": "Istanbul liegt auf zwei Kontinenten.",
+   "es": "Estambul está en dos continentes."
+  },
+  "true": true,
+  "why": {
+   "en": "The Bosphorus separates its European and Asian sides.",
+   "de": "Der Bosporus trennt die europäische und die asiatische Seite.",
+   "es": "El Bósforo separa su lado europeo del asiático."
+  }
+ },
+ {
+  "id": "turkey-capital",
+  "th": "geography",
+  "diff": 1,
+  "s": {
+   "en": "Istanbul is the capital of Turkey.",
+   "de": "Istanbul ist die Hauptstadt der Türkei.",
+   "es": "Estambul es la capital de Turquía."
+  },
+  "true": false,
+  "why": {
+   "en": "The capital is Ankara.",
+   "de": "Die Hauptstadt ist Ankara.",
+   "es": "La capital es Ankara."
+  }
+ },
+ {
+  "id": "dead-sea",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "The Dead Sea shore is the lowest land point on Earth.",
+   "de": "Das Ufer des Toten Meeres ist der tiefste Landpunkt der Erde.",
+   "es": "La orilla del Mar Muerto es el punto terrestre más bajo de la Tierra."
+  },
+  "true": true,
+  "why": {
+   "en": "It lies about 430 metres below sea level.",
+   "de": "Es liegt rund 430 Meter unter dem Meeresspiegel.",
+   "es": "Está a unos 430 metros bajo el nivel del mar."
+  }
+ },
+ {
+  "id": "nz-sheep",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "New Zealand has several times more sheep than people.",
+   "de": "Neuseeland hat mehrere Mal mehr Schafe als Menschen.",
+   "es": "Nueva Zelanda tiene varias veces más ovejas que personas."
+  },
+  "true": true,
+  "why": {
+   "en": "There are about five sheep for every person.",
+   "de": "Es gibt etwa fünf Schafe pro Person.",
+   "es": "Hay unas cinco ovejas por persona."
+  }
+ },
+ {
+  "id": "greenland-island",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Greenland is the largest island in the world.",
+   "de": "Grönland ist die größte Insel der Welt.",
+   "es": "Groenlandia es la isla más grande del mundo."
+  },
+  "true": true,
+  "why": {
+   "en": "Australia counts as a continent, not an island.",
+   "de": "Australien gilt als Kontinent, nicht als Insel.",
+   "es": "Australia se considera un continente, no una isla."
+  }
+ },
+ {
+  "id": "amazon-brazil",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "The Amazon rainforest lies entirely within Brazil.",
+   "de": "Der Amazonas-Regenwald liegt komplett in Brasilien.",
+   "es": "La selva amazónica está por completo en Brasil."
+  },
+  "true": false,
+  "why": {
+   "en": "It spans nine countries, with Brazil holding about 60 percent.",
+   "de": "Er erstreckt sich über neun Länder, Brasilien hat etwa 60 Prozent.",
+   "es": "Abarca nueve países; Brasil tiene cerca del 60 %."
+  }
+ },
+ {
+  "id": "iceland-no-mosquitoes",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Iceland has no native mosquitoes.",
+   "de": "Island hat keine heimischen Stechmücken.",
+   "es": "Islandia no tiene mosquitos autóctonos."
+  },
+  "true": true,
+  "why": {
+   "en": "Its climate swings freeze their breeding cycle.",
+   "de": "Die Klimaschwankungen unterbrechen ihren Brutzyklus.",
+   "es": "Sus cambios de clima interrumpen su ciclo de cría."
+  }
+ },
+ {
+  "id": "mexico-city-sinking",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Mexico City is slowly sinking.",
+   "de": "Mexiko-Stadt sinkt langsam ab.",
+   "es": "Ciudad de México se hunde lentamente."
+  },
+  "true": true,
+  "why": {
+   "en": "It is built on an old lakebed and groundwater is pumped out.",
+   "de": "Sie steht auf einem alten Seebett, und Grundwasser wird abgepumpt.",
+   "es": "Está construida sobre un antiguo lecho lacustre y se extrae agua subterránea."
+  }
+ },
+ {
+  "id": "panama-pacific",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "At the Panama Canal's Atlantic entrance, you travel mostly southeast to reach the Pacific.",
+   "de": "Am atlantischen Eingang des Panamakanals fährt man hauptsächlich nach Südosten zum Pazifik.",
+   "es": "En la entrada atlántica del Canal de Panamá se navega sobre todo al sureste hacia el Pacífico."
+  },
+  "true": true,
+  "why": {
+   "en": "The isthmus bends so the Pacific entrance is east of the Atlantic one.",
+   "de": "Die Landenge ist so gebogen, dass der Pazifik-Eingang östlich liegt.",
+   "es": "El istmo se curva de modo que la entrada del Pacífico queda al este."
+  }
+ },
+ {
+  "id": "sydney-opera",
+  "th": "geography",
+  "diff": 1,
+  "s": {
+   "en": "The Sydney Opera House was designed by a Danish architect.",
+   "de": "Das Opernhaus von Sydney wurde von einem dänischen Architekten entworfen.",
+   "es": "La Ópera de Sídney la diseñó un arquitecto danés."
+  },
+  "true": true,
+  "why": {
+   "en": "Jørn Utzon won the competition in 1957.",
+   "de": "Jørn Utzon gewann 1957 den Wettbewerb.",
+   "es": "Jørn Utzon ganó el concurso en 1957."
+  }
+ },
+ {
+  "id": "two-capitals-bolivia",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Bolivia has two capitals.",
+   "de": "Bolivien hat zwei Hauptstädte.",
+   "es": "Bolivia tiene dos capitales."
+  },
+  "true": true,
+  "why": {
+   "en": "Sucre is the constitutional capital, La Paz the seat of government.",
+   "de": "Sucre ist die Verfassungshauptstadt, La Paz der Regierungssitz.",
+   "es": "Sucre es la capital constitucional y La Paz la sede del gobierno."
+  }
+ },
+ {
+  "id": "nepal-flag",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Nepal's flag is not rectangular.",
+   "de": "Nepals Flagge ist nicht rechteckig.",
+   "es": "La bandera de Nepal no es rectangular."
+  },
+  "true": true,
+  "why": {
+   "en": "It is two stacked pennants and the only non-quadrilateral national flag.",
+   "de": "Sie besteht aus zwei übereinanderliegenden Wimpeln und ist die einzige nicht viereckige Nationalflagge.",
+   "es": "Son dos banderines apilados, la única bandera nacional no cuadrangular."
+  }
+ },
+ {
+  "id": "sweden-islands",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Sweden has more islands than any other country.",
+   "de": "Schweden hat mehr Inseln als jedes andere Land.",
+   "es": "Suecia tiene más islas que cualquier otro país."
+  },
+  "true": true,
+  "why": {
+   "en": "It has about 267,000 islands.",
+   "de": "Es hat rund 267.000 Inseln.",
+   "es": "Tiene unas 267.000 islas."
+  }
+ },
+ {
+  "id": "indonesia-islands",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Indonesia consists of more than 17,000 islands.",
+   "de": "Indonesien besteht aus mehr als 17.000 Inseln.",
+   "es": "Indonesia consta de más de 17.000 islas."
+  },
+  "true": true,
+  "why": {
+   "en": "It is the world's largest archipelagic country.",
+   "de": "Es der größte Inselstaat der Welt.",
+   "es": "Es el mayor país archipiélago del mundo."
+  }
+ },
+ {
+  "id": "alaska-russia",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "From Alaska you can see Russia across the Bering Strait.",
+   "de": "Von Alaska aus sieht man Russland über die Beringstraße.",
+   "es": "Desde Alaska se puede ver Rusia al otro lado del estrecho de Bering."
+  },
+  "true": true,
+  "why": {
+   "en": "The Diomede Islands are only about 4 km apart.",
+   "de": "Die Diomedes-Inseln liegen nur etwa 4 km auseinander.",
+   "es": "Las islas Diómedes distan solo unos 4 km."
+  }
+ },
+ {
+  "id": "south-africa-capitals",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "South Africa has three capital cities.",
+   "de": "Südafrika hat drei Hauptstädte.",
+   "es": "Sudáfrica tiene tres capitales."
+  },
+  "true": true,
+  "why": {
+   "en": "Pretoria, Cape Town and Bloemfontein.",
+   "de": "Pretoria, Kapstadt und Bloemfontein.",
+   "es": "Pretoria, Ciudad del Cabo y Bloemfontein."
+  }
+ },
+ {
+  "id": "rain-atacama",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Some parts of the Atacama Desert have gone years without rain.",
+   "de": "In manchen Teilen der Atacama-Wüste hat es jahrelang nicht geregnet.",
+   "es": "En algunas partes del desierto de Atacama no ha llovido en años."
+  },
+  "true": true,
+  "why": {
+   "en": "It is the driest non-polar place on Earth.",
+   "de": "Sie ist der trockenste Ort außerhalb der Polargebiete.",
+   "es": "Es el lugar más seco de la Tierra fuera de los polos."
+  }
+ },
+ {
+  "id": "gibraltar-strait",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Only about 14 km of water separate Europe and Africa at the Strait of Gibraltar.",
+   "de": "An der Straße von Gibraltar trennen Europa und Afrika nur etwa 14 km Wasser.",
+   "es": "En el estrecho de Gibraltar solo unos 14 km de agua separan Europa y África."
+  },
+  "true": true,
+  "why": {
+   "en": "Spain and Morocco face each other across it.",
+   "de": "Spanien und Marokko liegen sich dort gegenüber.",
+   "es": "España y Marruecos se miran a través de él."
+  }
+ },
+ {
+  "id": "bermuda-triangle",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "The Bermuda Triangle has far more shipwrecks than any other ocean region.",
+   "de": "Das Bermuda-Dreieck hat weit mehr Schiffswracks als jede andere Meeresregion.",
+   "es": "El Triángulo de las Bermudas tiene muchos más naufragios que cualquier otra zona oceánica."
+  },
+  "true": false,
+  "why": {
+   "en": "Insurers and coast guards report no unusual loss rate there.",
+   "de": "Versicherer und Küstenwachen melden dort keine ungewöhnlichen Verluste.",
+   "es": "Aseguradoras y guardacostas no registran pérdidas inusuales allí."
+  }
+ },
+ {
+  "id": "venice-islands",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Venice is built across more than 100 small islands.",
+   "de": "Venedig ist auf mehr als 100 kleinen Inseln erbaut.",
+   "es": "Venecia está construida sobre más de 100 pequeñas islas."
+  },
+  "true": true,
+  "why": {
+   "en": "Canals and bridges connect them.",
+   "de": "Kanäle und Brücken verbinden sie.",
+   "es": "Canales y puentes las conectan."
+  }
+ },
+ {
+  "id": "fiji-time",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Fiji lies close to the International Date Line and is among the first to start each new day.",
+   "de": "Fidschi liegt nahe der Datumsgrenze und gehört zu den ersten, die den Tag beginnen.",
+   "es": "Fiyi está cerca de la línea de cambio de fecha y es de los primeros en empezar cada día."
+  },
+  "true": true,
+  "why": {
+   "en": "Kiribati and Tonga see the day even earlier.",
+   "de": "Kiribati und Tonga sehen den Tag noch früher.",
+   "es": "Kiribati y Tonga ven el día aún antes."
+  }
+ },
+ {
+  "id": "mt-fuji-volcano",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Mount Fuji is an active volcano.",
+   "de": "Der Fuji ist ein aktiver Vulkan.",
+   "es": "El monte Fuji es un volcán activo."
+  },
+  "true": true,
+  "why": {
+   "en": "Its last eruption was in 1707.",
+   "de": "Der letzte Ausbruch war 1707.",
+   "es": "Su última erupción fue en 1707."
+  }
+ },
+ {
+  "id": "perth-isolated",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "Perth is one of the most isolated major cities in the world.",
+   "de": "Perth ist eine der abgelegensten Großstädte der Welt.",
+   "es": "Perth es una de las grandes ciudades más aisladas del mundo."
+  },
+  "true": true,
+  "why": {
+   "en": "The nearest city of similar size is about 2,100 km away.",
+   "de": "Die nächste Stadt ähnlicher Größe ist rund 2100 km entfernt.",
+   "es": "La ciudad de tamaño similar más cercana está a unos 2100 km."
+  }
+ },
+ {
+  "id": "rainbow-circle",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "A rainbow is actually a full circle.",
+   "de": "Ein Regenbogen ist eigentlich ein Vollkreis.",
+   "es": "Un arcoíris es en realidad un círculo completo."
+  },
+  "true": true,
+  "why": {
+   "en": "The ground usually blocks the lower part from view.",
+   "de": "Der Boden verdeckt meist den unteren Teil.",
+   "es": "El suelo suele tapar la parte inferior."
+  }
+ },
+ {
+  "id": "black-box-orange",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "The \"black boxes\" on aircraft are actually painted bright orange.",
+   "de": "Die \"Black Boxes\" in Flugzeugen sind in Wahrheit leuchtend orange.",
+   "es": "Las \"cajas negras\" de los aviones son en realidad de color naranja brillante."
+  },
+  "true": true,
+  "why": {
+   "en": "The color makes them easier to find after a crash.",
+   "de": "Die Farbe erleichtert das Auffinden nach einem Absturz.",
+   "es": "El color facilita encontrarlas tras un accidente."
+  }
+ },
+ {
+  "id": "moon-leaving",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "The Moon is slowly drifting away from Earth.",
+   "de": "Der Mond entfernt sich langsam von der Erde.",
+   "es": "La Luna se aleja lentamente de la Tierra."
+  },
+  "true": true,
+  "why": {
+   "en": "By about 3.8 centimetres each year.",
+   "de": "Um etwa 3,8 Zentimeter pro Jahr.",
+   "es": "Unos 3,8 centímetros cada año."
+  }
+ },
+ {
+  "id": "day-venus",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "A day on Venus is longer than its year.",
+   "de": "Ein Tag auf der Venus ist länger als ihr Jahr.",
+   "es": "Un día en Venus dura más que su año."
+  },
+  "true": true,
+  "why": {
+   "en": "It rotates once in about 243 Earth days but orbits in 225.",
+   "de": "Sie dreht sich einmal in etwa 243 Erdtagen, umrundet die Sonne aber in 225.",
+   "es": "Gira una vez en unos 243 días terrestres y orbita en 225."
+  }
+ },
+ {
+  "id": "saturn-float",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Saturn is less dense than water.",
+   "de": "Saturn ist weniger dicht als Wasser.",
+   "es": "Saturno es menos denso que el agua."
+  },
+  "true": true,
+  "why": {
+   "en": "Its average density is about 0.69 g per cm³.",
+   "de": "Seine mittlere Dichte beträgt etwa 0,69 g pro cm³.",
+   "es": "Su densidad media es de unos 0,69 g por cm³."
+  }
+ },
+ {
+  "id": "sun-yellow",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "The Sun is actually yellow.",
+   "de": "Die Sonne ist eigentlich gelb.",
+   "es": "El Sol es en realidad amarillo."
+  },
+  "true": false,
+  "why": {
+   "en": "It emits all colors and is essentially white.",
+   "de": "Sie strahlt alle Farben ab und ist im Kern weiß.",
+   "es": "Emite todos los colores y es esencialmente blanca."
+  }
+ },
+ {
+  "id": "mars-red",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Mars is red because of iron oxide on its surface.",
+   "de": "Der Mars ist wegen Eisenoxid auf seiner Oberfläche rot.",
+   "es": "Marte es rojo por el óxido de hierro de su superficie."
+  },
+  "true": true,
+  "why": {
+   "en": "It is basically rust dust.",
+   "de": "Es im Grunde Rostpulver.",
+   "es": "Es básicamente polvo de óxido."
+  }
+ },
+ {
+  "id": "elements-118",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "The periodic table currently has 118 confirmed elements.",
+   "de": "Das Periodensystem hat derzeit 118 bestätigte Elemente.",
+   "es": "La tabla periódica tiene actualmente 118 elementos confirmados."
+  },
+  "true": true,
+  "why": {
+   "en": "The last, oganesson, was named in 2016.",
+   "de": "Das letzte, Oganesson, wurde 2016 benannt.",
+   "es": "El último, oganesón, se nombró en 2016."
+  }
+ },
+ {
+  "id": "gold-au",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "The chemical symbol for gold is Au.",
+   "de": "Das chemische Symbol für Gold ist Au.",
+   "es": "El símbolo químico del oro es Au."
+  },
+  "true": true,
+  "why": {
+   "en": "It comes from the Latin \"aurum\".",
+   "de": "Es stammt vom lateinischen \"aurum\".",
+   "es": "Viene del latín \"aurum\"."
+  }
+ },
+ {
+  "id": "water-expands",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Water expands when it freezes.",
+   "de": "Wasser dehnt sich beim Gefrieren aus.",
+   "es": "El agua se expande al congelarse."
+  },
+  "true": true,
+  "why": {
+   "en": "That is why ice floats and pipes can burst.",
+   "de": "Deshalb schwimmt Eis und Rohre können platzen.",
+   "es": "Por eso el hielo flota y las tuberías pueden reventar."
+  }
+ },
+ {
+  "id": "heavier-feather",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "A kilogram of iron weighs more than a kilogram of feathers.",
+   "de": "Ein Kilogramm Eisen wiegt mehr als ein Kilogramm Federn.",
+   "es": "Un kilo de hierro pesa más que un kilo de plumas."
+  },
+  "true": false,
+  "why": {
+   "en": "Both weigh exactly one kilogram.",
+   "de": "Beide wiegen genau ein Kilogramm.",
+   "es": "Ambos pesan exactamente un kilo."
+  }
+ },
+ {
+  "id": "human-dna-banana",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Humans share about 60 percent of their genes with bananas.",
+   "de": "Menschen teilen etwa 60 Prozent ihrer Gene mit Bananen.",
+   "es": "Los humanos comparten cerca del 60 % de sus genes con los plátanos."
+  },
+  "true": true,
+  "why": {
+   "en": "Many basic cell functions are shared by all life.",
+   "de": "Viele Grundfunktionen der Zelle teilt alles Leben.",
+   "es": "Muchas funciones celulares básicas son comunes a todos los seres vivos."
+  }
+ },
+ {
+  "id": "speed-light",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Light travels at about 300,000 kilometres per second.",
+   "de": "Licht bewegt sich mit etwa 300.000 Kilometern pro Sekunde.",
+   "es": "La luz viaja a unos 300.000 kilómetros por segundo."
+  },
+  "true": true,
+  "why": {
+   "en": "Sunlight takes about eight minutes to reach Earth.",
+   "de": "Sonnenlicht braucht etwa acht Minuten bis zur Erde.",
+   "es": "La luz del Sol tarda unos ocho minutos en llegar a la Tierra."
+  }
+ },
+ {
+  "id": "sound-water",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Sound travels faster in water than in air.",
+   "de": "Schall breitet sich im Wasser schneller aus als in Luft.",
+   "es": "El sonido viaja más rápido en el agua que en el aire."
+  },
+  "true": true,
+  "why": {
+   "en": "About four times faster.",
+   "de": "Etwa viermal so schnell.",
+   "es": "Aproximadamente cuatro veces más rápido."
+  }
+ },
+ {
+  "id": "chameleon-camouflage",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Chameleons change color mainly to blend into their background.",
+   "de": "Chamäleons wechseln die Farbe hauptsächlich, um sich dem Hintergrund anzupassen.",
+   "es": "Los camaleones cambian de color sobre todo para mimetizarse con el fondo."
+  },
+  "true": false,
+  "why": {
+   "en": "Color changes mostly signal mood, temperature and communication.",
+   "de": "Farbwechsel zeigen vor allem Stimmung, Temperatur und Kommunikation an.",
+   "es": "Los cambios de color indican sobre todo ánimo, temperatura y comunicación."
+  }
+ },
+ {
+  "id": "bees-die-sting",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "All bees die after stinging.",
+   "de": "Alle Bienen sterben nach dem Stechen.",
+   "es": "Todas las abejas mueren tras picar."
+  },
+  "true": false,
+  "why": {
+   "en": "Only honey bees do; most bees and wasps can sting repeatedly.",
+   "de": "Nur Honigbienen; die meisten Bienen und Wespen können mehrfach stechen.",
+   "es": "Solo las melíferas; la mayoría de abejas y avispas puede picar varias veces."
+  }
+ },
+ {
+  "id": "lemmings-suicide",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Lemmings deliberately jump off cliffs in mass suicide.",
+   "de": "Lemminge stürzen sich absichtlich in Massenselbstmord von Klippen.",
+   "es": "Los lemmings se lanzan a propósito por acantilados en un suicidio masivo."
+  },
+  "true": false,
+  "why": {
+   "en": "The myth was popularised by a staged 1958 Disney film.",
+   "de": "Der Mythos wurde durch einen gestellten Disney-Film von 1958 populär.",
+   "es": "El mito se popularizó con una película de Disney de 1958 escenificada."
+  }
+ },
+ {
+  "id": "mother-bird",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "A mother bird will abandon her chicks if a human touches them.",
+   "de": "Ein Vogelweibchen verlässt seine Küken, wenn ein Mensch sie berührt.",
+   "es": "Una madre pájaro abandona a sus polluelos si un humano los toca."
+  },
+  "true": false,
+  "why": {
+   "en": "Most birds have a poor sense of smell and keep caring for them.",
+   "de": "Die meisten Vögel riechen schlecht und kümmern sich weiter.",
+   "es": "La mayoría de las aves huele poco y sigue cuidándolos."
+  }
+ },
+ {
+  "id": "toads-warts",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Touching a toad gives you warts.",
+   "de": "Eine Kröte anzufassen gibt Warzen.",
+   "es": "Tocar un sapo da verrugas."
+  },
+  "true": false,
+  "why": {
+   "en": "Warts are caused by human viruses, not by toads.",
+   "de": "Warzen werden von menschlichen Viren verursacht, nicht von Kröten.",
+   "es": "Las verrugas las causa un virus humano, no los sapos."
+  }
+ },
+ {
+  "id": "dog-years",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "One dog year always equals exactly seven human years.",
+   "de": "Ein Hundejahr entspricht immer genau sieben Menschenjahren.",
+   "es": "Un año de perro equivale siempre exactamente a siete años humanos."
+  },
+  "true": false,
+  "why": {
+   "en": "Dogs age faster early in life and the rate varies by size.",
+   "de": "Hunde altern anfangs schneller und je nach Größe unterschiedlich.",
+   "es": "Los perros envejecen más rápido al principio y varía según el tamaño."
+  }
+ },
+ {
+  "id": "dogs-colorblind",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Dogs see only in black and white.",
+   "de": "Hunde sehen nur Schwarz-Weiß.",
+   "es": "Los perros solo ven en blanco y negro."
+  },
+  "true": false,
+  "why": {
+   "en": "They see blues and yellows but have trouble with red and green.",
+   "de": "Sie sehen Blau und Gelb, haben aber Probleme mit Rot und Grün.",
+   "es": "Ven azules y amarillos, pero tienen problemas con rojo y verde."
+  }
+ },
+ {
+  "id": "cats-nine-lives",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Cats always land on their feet unharmed.",
+   "de": "Katzen landen immer unverletzt auf den Füßen.",
+   "es": "Los gatos siempre caen de pie sin hacerse daño."
+  },
+  "true": false,
+  "why": {
+   "en": "They twist in mid-air but can still be badly injured by falls.",
+   "de": "Sie drehen sich in der Luft, können sich aber schwer verletzen.",
+   "es": "Se giran en el aire, pero aun así pueden herirse gravemente."
+  }
+ },
+ {
+  "id": "elephants-mice",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Elephants are naturally afraid of mice.",
+   "de": "Elefanten haben von Natur aus Angst vor Mäusen.",
+   "es": "Los elefantes temen por naturaleza a los ratones."
+  },
+  "true": false,
+  "why": {
+   "en": "There is no evidence for this; the idea is an old myth.",
+   "de": "Dafür gibt es keinen Beleg; es ist ein alter Mythos.",
+   "es": "No hay pruebas; es un viejo mito."
+  }
+ },
+ {
+  "id": "daddy-longlegs",
+  "th": "mint",
+  "diff": 3,
+  "s": {
+   "en": "Daddy longlegs spiders are the most venomous spiders but their fangs are too short to bite.",
+   "de": "Weberknechte sind die giftigsten Spinnen, aber ihre Kieferklauen sind zu kurz zum Beißen.",
+   "es": "Las patudas son las arañas más venenosas, pero sus colmillos son demasiado cortos para morder."
+  },
+  "true": false,
+  "why": {
+   "en": "Harvestmen are not spiders and have no venom glands.",
+   "de": "Weberknechte sind keine Spinnen und haben keine Giftdrüsen.",
+   "es": "Los opiliones no son arañas y carecen de glándulas de veneno."
+  }
+ },
+ {
+  "id": "cleopatra-pyramids",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Cleopatra lived in the time of the pyramid builders.",
+   "de": "Kleopatra lebte zur Zeit der Pyramidenbauer.",
+   "es": "Cleopatra vivió en la época de los constructores de las pirámides."
+  },
+  "true": false,
+  "why": {
+   "en": "She lived about 2,500 years after the pyramids were built.",
+   "de": "Sie lebte etwa 2500 Jahre nach dem Pyramidenbau.",
+   "es": "Vivió unos 2500 años después de construirse las pirámides."
+  }
+ },
+ {
+  "id": "einstein-nobel",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Einstein won the Nobel Prize for his theory of relativity.",
+   "de": "Einstein erhielt den Nobelpreis für seine Relativitätstheorie.",
+   "es": "Einstein ganó el Nobel por su teoría de la relatividad."
+  },
+  "true": false,
+  "why": {
+   "en": "It was awarded for the photoelectric effect in 1921.",
+   "de": "Er wurde 1921 für den photoelektrischen Effekt vergeben.",
+   "es": "Se lo dieron en 1921 por el efecto fotoeléctrico."
+  }
+ },
+ {
+  "id": "edison-bulb",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Thomas Edison invented the first electric light bulb.",
+   "de": "Thomas Edison erfand die erste elektrische Glühbirne.",
+   "es": "Thomas Edison inventó la primera bombilla eléctrica."
+  },
+  "true": false,
+  "why": {
+   "en": "Others built bulbs earlier; Edison made a practical long-lasting one.",
+   "de": "Andere bauten früher Glühlampen; Edison machte sie praxistauglich.",
+   "es": "Otros las hicieron antes; Edison logró una práctica y duradera."
+  }
+ },
+ {
+  "id": "washington-teeth",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "George Washington had wooden teeth.",
+   "de": "George Washington hatte Holzzähne.",
+   "es": "George Washington tenía dientes de madera."
+  },
+  "true": false,
+  "why": {
+   "en": "His dentures were made of ivory, metal and human teeth.",
+   "de": "Seine Zähne bestanden aus Elfenbein, Metall und Menschenzähnen.",
+   "es": "Su dentadura era de marfil, metal y dientes humanos."
+  }
+ },
+ {
+  "id": "medieval-flat",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Medieval Europeans widely believed the Earth was flat.",
+   "de": "Mittelalterliche Europäer glaubten weithin, die Erde sei flach.",
+   "es": "Los europeos medievales creían ampliamente que la Tierra era plana."
+  },
+  "true": false,
+  "why": {
+   "en": "Scholars knew it was a sphere from antiquity onward.",
+   "de": "Gelehrte wussten seit der Antike, dass sie eine Kugel ist.",
+   "es": "Los eruditos sabían desde la Antigüedad que era una esfera."
+  }
+ },
+ {
+  "id": "nero-fiddle",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Emperor Nero played the violin while Rome burned.",
+   "de": "Kaiser Nero spielte Geige, während Rom brannte.",
+   "es": "El emperador Nerón tocaba el violín mientras Roma ardía."
+  },
+  "true": false,
+  "why": {
+   "en": "Violins did not exist yet, and he may not have been in Rome.",
+   "de": "Geigen gab es noch nicht, und er war vielleicht gar nicht in Rom.",
+   "es": "Aún no existían los violines, y quizá ni estaba en Roma."
+  }
+ },
+ {
+  "id": "wright-1903",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "The Wright brothers made their first flight in 1913.",
+   "de": "Die Brüder Wright flogen erstmals 1913.",
+   "es": "Los hermanos Wright volaron por primera vez en 1913."
+  },
+  "true": false,
+  "why": {
+   "en": "They flew at Kitty Hawk in 1903.",
+   "de": "Sie flogen 1903 bei Kitty Hawk.",
+   "es": "Volaron en Kitty Hawk en 1903."
+  }
+ },
+ {
+  "id": "hitler-austria",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Adolf Hitler was born in Austria.",
+   "de": "Adolf Hitler wurde in Österreich geboren.",
+   "es": "Adolf Hitler nació en Austria."
+  },
+  "true": true,
+  "why": {
+   "en": "He was born in Braunau am Inn in 1889.",
+   "de": "Er wurde 1889 in Braunau am Inn geboren.",
+   "es": "Nació en Braunau am Inn en 1889."
+  }
+ },
+ {
+  "id": "lincoln-slaves",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "The Emancipation Proclamation freed all slaves in the US immediately.",
+   "de": "Die Emanzipationsproklamation befreite sofort alle Sklaven in den USA.",
+   "es": "La Proclamación de Emancipación liberó de inmediato a todos los esclavos de EE. UU."
+  },
+  "true": false,
+  "why": {
+   "en": "It applied to Confederate states; the 13th Amendment ended slavery.",
+   "de": "Sie galt für Rebellenstaaten; der 13. Zusatzartikel beendete die Sklaverei.",
+   "es": "Se aplicó a los estados confederados; la Enmienda 13 abolió la esclavitud."
+  }
+ },
+ {
+  "id": "statue-liberty-france",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "The Statue of Liberty was a gift from France.",
+   "de": "Die Freiheitsstatue war ein Geschenk Frankreichs.",
+   "es": "La Estatua de la Libertad fue un regalo de Francia."
+  },
+  "true": true,
+  "why": {
+   "en": "It was dedicated in New York in 1886.",
+   "de": "Sie wurde 1886 in New York eingeweiht.",
+   "es": "Se inauguró en Nueva York en 1886."
+  }
+ },
+ {
+  "id": "eating-night",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Eating late at night makes you gain more weight than eating the same food earlier.",
+   "de": "Spätes Essen macht stärker dick als dieselbe Mahlzeit früher.",
+   "es": "Comer tarde por la noche engorda más que comer lo mismo antes."
+  },
+  "true": false,
+  "why": {
+   "en": "Total calories matter far more than the time of day.",
+   "de": "Die Gesamtkalorien zählen weit mehr als die Tageszeit.",
+   "es": "Las calorías totales importan mucho más que la hora."
+  }
+ },
+ {
+  "id": "fat-makes-fat",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "Fat-free foods are always healthier than regular ones.",
+   "de": "Fettfreie Lebensmittel sind immer gesünder als normale.",
+   "es": "Los alimentos sin grasa son siempre más sanos que los normales."
+  },
+  "true": false,
+  "why": {
+   "en": "They often contain extra sugar to replace taste.",
+   "de": "Sie enthalten oft zusätzlichen Zucker als Geschmacksersatz.",
+   "es": "A menudo llevan más azúcar para compensar el sabor."
+  }
+ },
+ {
+  "id": "swallow-gum",
+  "th": "health",
+  "diff": 1,
+  "s": {
+   "en": "Swallowed chewing gum stays in your stomach for seven years.",
+   "de": "Verschluckter Kaugummi bleibt sieben Jahre im Magen.",
+   "es": "El chicle tragado permanece siete años en el estómago."
+  },
+  "true": false,
+  "why": {
+   "en": "It passes through your system in a few days.",
+   "de": "Er wird innerhalb weniger Tage ausgeschieden.",
+   "es": "Pasa por el organismo en unos días."
+  }
+ },
+ {
+  "id": "tongue-strong",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "The tongue is the strongest muscle in the body.",
+   "de": "Die Zunge ist der stärkste Muskel des Körpers.",
+   "es": "La lengua es el músculo más fuerte del cuerpo."
+  },
+  "true": false,
+  "why": {
+   "en": "The masseter in the jaw or the heart are stronger by most measures.",
+   "de": "Der Kaumuskel oder das Herz sind meist stärker.",
+   "es": "El masetero o el corazón son más fuertes según la mayoría de medidas."
+  }
+ },
+ {
+  "id": "microwave-radiation",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Microwaved food becomes radioactive.",
+   "de": "Mikrowellenessen wird radioaktiv.",
+   "es": "La comida del microondas se vuelve radiactiva."
+  },
+  "true": false,
+  "why": {
+   "en": "Microwaves just heat water molecules and leave no radiation.",
+   "de": "Mikrowellen erhitzen nur Wassermoleküle und hinterlassen keine Strahlung.",
+   "es": "Las microondas solo calientan moléculas de agua y no dejan radiación."
+  }
+ },
+ {
+  "id": "eyes-reading",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "Reading in dim light permanently damages your eyes.",
+   "de": "Lesen bei schwachem Licht schädigt die Augen dauerhaft.",
+   "es": "Leer con poca luz daña los ojos de forma permanente."
+  },
+  "true": false,
+  "why": {
+   "en": "It can cause strain and tiredness but no lasting harm.",
+   "de": "Es kann ermüden, schadet aber nicht dauerhaft.",
+   "es": "Puede cansar la vista, pero no causa daño duradero."
+  }
+ },
+ {
+  "id": "alcohol-warms",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "Alcohol warms you up in cold weather.",
+   "de": "Alkohol wärmt bei kaltem Wetter.",
+   "es": "El alcohol te calienta cuando hace frío."
+  },
+  "true": false,
+  "why": {
+   "en": "It widens blood vessels and actually makes you lose heat faster.",
+   "de": "Er weitet die Gefäße und lässt dich Wärme schneller verlieren.",
+   "es": "Dilata los vasos y en realidad te hace perder calor más rápido."
+  }
+ },
+ {
+  "id": "hair-nails-grow",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "Hair and nails keep growing after death.",
+   "de": "Haare und Nägel wachsen nach dem Tod weiter.",
+   "es": "El pelo y las uñas siguen creciendo tras la muerte."
+  },
+  "true": false,
+  "why": {
+   "en": "The skin dries out and retracts, which only looks like growth.",
+   "de": "Die Haut trocknet aus und zieht sich zurück, was nur nach Wachstum aussieht.",
+   "es": "La piel se seca y se retrae, lo que solo parece crecimiento."
+  }
+ },
+ {
+  "id": "left-brain",
+  "th": "health",
+  "diff": 2,
+  "s": {
+   "en": "People are either left-brained (logical) or right-brained (creative).",
+   "de": "Menschen sind entweder linkshirnig (logisch) oder rechtshirnig (kreativ).",
+   "es": "Las personas son del hemisferio izquierdo (lógicas) o del derecho (creativas)."
+  },
+  "true": false,
+  "why": {
+   "en": "Brain imaging shows no such dominant-side personality types.",
+   "de": "Bildgebung zeigt keine solchen Persönlichkeitstypen.",
+   "es": "Las imágenes cerebrales no muestran tales tipos de personalidad."
+  }
+ },
+ {
+  "id": "mozart-effect",
+  "th": "health",
+  "diff": 3,
+  "s": {
+   "en": "Listening to Mozart makes babies permanently smarter.",
+   "de": "Mozart zu hören macht Babys dauerhaft klüger.",
+   "es": "Escuchar a Mozart vuelve más inteligentes a los bebés de forma permanente."
+  },
+  "true": false,
+  "why": {
+   "en": "The \"Mozart effect\" was a small, short-lived effect in adults.",
+   "de": "Der \"Mozart-Effekt\" war ein kleiner, kurzlebiger Effekt bei Erwachsenen.",
+   "es": "El \"efecto Mozart\" fue pequeño y breve, y en adultos."
+  }
+ },
+ {
+  "id": "mona-lisa-painter",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "The Mona Lisa was painted by Michelangelo.",
+   "de": "Die Mona Lisa wurde von Michelangelo gemalt.",
+   "es": "La Mona Lisa fue pintada por Miguel Ángel."
+  },
+  "true": false,
+  "why": {
+   "en": "Leonardo da Vinci painted it.",
+   "de": "Leonardo da Vinci malte sie.",
+   "es": "La pintó Leonardo da Vinci."
+  }
+ },
+ {
+  "id": "dracula-author",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "The novel Dracula was written by Mary Shelley.",
+   "de": "Der Roman Dracula wurde von Mary Shelley geschrieben.",
+   "es": "La novela Drácula fue escrita por Mary Shelley."
+  },
+  "true": false,
+  "why": {
+   "en": "Bram Stoker wrote it in 1897.",
+   "de": "Bram Stoker schrieb ihn 1897.",
+   "es": "Bram Stoker la escribió en 1897."
+  }
+ },
+ {
+  "id": "sphinx-nose",
+  "th": "arts",
+  "diff": 3,
+  "s": {
+   "en": "Napoleon's cannons shot the nose off the Great Sphinx.",
+   "de": "Napoleons Kanonen schossen der Großen Sphinx die Nase ab.",
+   "es": "Los cañones de Napoleón destrozaron la nariz de la Gran Esfinge."
+  },
+  "true": false,
+  "why": {
+   "en": "The nose was already missing centuries earlier.",
+   "de": "Die Nase fehlte schon Jahrhunderte früher.",
+   "es": "La nariz ya faltaba siglos antes."
+  }
+ },
+ {
+  "id": "violin-viola",
+  "th": "arts",
+  "diff": 3,
+  "s": {
+   "en": "A violin is larger than a viola.",
+   "de": "Eine Geige ist größer als eine Bratsche.",
+   "es": "Un violín es más grande que una viola."
+  },
+  "true": false,
+  "why": {
+   "en": "The viola is slightly larger and lower in pitch.",
+   "de": "Die Bratsche ist etwas größer und tiefer.",
+   "es": "La viola es algo más grande y más grave."
+  }
+ },
+ {
+  "id": "mozart-salieri",
+  "th": "arts",
+  "diff": 3,
+  "s": {
+   "en": "Salieri poisoned Mozart.",
+   "de": "Salieri vergiftete Mozart.",
+   "es": "Salieri envenenó a Mozart."
+  },
+  "true": false,
+  "why": {
+   "en": "There is no evidence; the story is a legend popularised by fiction.",
+   "de": "Es gibt keinen Beleg; die Geschichte ist eine durch Fiktion verbreitete Legende.",
+   "es": "No hay pruebas; es una leyenda popularizada por la ficción."
+  }
+ },
+ {
+  "id": "dune-author",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "Dune was written by Frank Herbert.",
+   "de": "Dune wurde von Frank Herbert geschrieben.",
+   "es": "Dune fue escrita por Frank Herbert."
+  },
+  "true": true,
+  "why": {
+   "en": "It was first published in 1965.",
+   "de": "Es erschien erstmals 1965.",
+   "es": "Se publicó por primera vez en 1965."
+  }
+ },
+ {
+  "id": "cubism-braque",
+  "th": "arts",
+  "diff": 3,
+  "s": {
+   "en": "Pablo Picasso co-founded the Cubist movement with Georges Braque.",
+   "de": "Pablo Picasso gründete den Kubismus gemeinsam mit Georges Braque.",
+   "es": "Pablo Picasso cofundó el cubismo con Georges Braque."
+  },
+  "true": true,
+  "why": {
+   "en": "They developed it around 1907 to 1914.",
+   "de": "Sie entwickelten ihn etwa von 1907 bis 1914.",
+   "es": "Lo desarrollaron aproximadamente entre 1907 y 1914."
+  }
+ },
+ {
+  "id": "mona-lisa-brows",
+  "th": "arts",
+  "diff": 2,
+  "s": {
+   "en": "The Mona Lisa has no eyebrows because Leonardo forgot them.",
+   "de": "Die Mona Lisa hat keine Augenbrauen, weil Leonardo sie vergaß.",
+   "es": "La Mona Lisa no tiene cejas porque Leonardo se olvidó de ellas."
+  },
+  "true": false,
+  "why": {
+   "en": "They likely faded or were removed during cleaning over time.",
+   "de": "Sie sind wohl verblasst oder wurden bei Reinigungen entfernt.",
+   "es": "Probablemente se desvanecieron o se perdieron en limpiezas."
+  }
+ },
+ {
+  "id": "throw-in-goal",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "A goal can be scored directly from a throw-in.",
+   "de": "Ein Tor kann direkt aus einem Einwurf erzielt werden.",
+   "es": "Se puede marcar un gol directamente de un saque de banda."
+  },
+  "true": false,
+  "why": {
+   "en": "A goal cannot be scored directly from a throw-in.",
+   "de": "Aus einem Einwurf kann kein Tor direkt erzielt werden.",
+   "es": "No se puede marcar directamente de un saque de banda."
+  }
+ },
+ {
+  "id": "olympic-goal",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "A goal can be scored directly from a corner kick.",
+   "de": "Ein Tor kann direkt aus einer Ecke erzielt werden.",
+   "es": "Se puede marcar un gol directamente de un saque de esquina."
+  },
+  "true": true,
+  "why": {
+   "en": "It is called an \"Olympic goal\".",
+   "de": "Man nennt es ein \"olympisches Tor\".",
+   "es": "Se llama \"gol olímpico\"."
+  }
+ },
+ {
+  "id": "wc-trophy",
+  "th": "football",
+  "diff": 3,
+  "s": {
+   "en": "The current FIFA World Cup trophy is the original Jules Rimet trophy.",
+   "de": "Die heutige WM-Trophäe ist die originale Jules-Rimet-Trophäe.",
+   "es": "El trofeo actual del Mundial es el original Jules Rimet."
+  },
+  "true": false,
+  "why": {
+   "en": "Brazil kept Jules Rimet in 1970; the current one dates from 1974.",
+   "de": "Brasilien durfte den Rimet-Pokal 1970 behalten; der heutige stammt von 1974.",
+   "es": "Brasil se quedó la Jules Rimet en 1970; la actual es de 1974."
+  }
+ },
+ {
+  "id": "wc-2026",
+  "th": "football",
+  "diff": 2,
+  "s": {
+   "en": "The 2026 World Cup is hosted by three countries.",
+   "de": "Die WM 2026 wird von drei Ländern ausgerichtet.",
+   "es": "El Mundial 2026 lo organizan tres países."
+  },
+  "true": true,
+  "why": {
+   "en": "The USA, Canada and Mexico share hosting.",
+   "de": "Die USA, Kanada und Mexiko teilen sich die Ausrichtung.",
+   "es": "EE. UU., Canadá y México lo organizan juntos."
+  }
+ },
+ {
+  "id": "mario-mushroom",
+  "th": "gaming",
+  "diff": 1,
+  "s": {
+   "en": "In Super Mario, Princess Peach is the sister of Mario.",
+   "de": "In Super Mario ist Prinzessin Peach die Schwester von Mario.",
+   "es": "En Super Mario, la princesa Peach es la hermana de Mario."
+  },
+  "true": false,
+  "why": {
+   "en": "She is the ruler of the Mushroom Kingdom, not related to him.",
+   "de": "Sie ist Herrscherin des Pilzkönigreichs und nicht mit ihm verwandt.",
+   "es": "Es la gobernante del Reino Champiñón y no es pariente suya."
+  }
+ },
+ {
+  "id": "pacman-name",
+  "th": "gaming",
+  "diff": 3,
+  "s": {
+   "en": "Pac-Man was originally called \"Puck Man\" in Japan.",
+   "de": "Pac-Man hieß in Japan ursprünglich \"Puck Man\".",
+   "es": "Pac-Man se llamaba originalmente \"Puck Man\" en Japón."
+  },
+  "true": true,
+  "why": {
+   "en": "It was renamed for the West so vandals could not change the P to an F.",
+   "de": "Er wurde für den Westen umbenannt, damit niemand das P zum F ändert.",
+   "es": "Se rebautizó para Occidente para que nadie cambiara la P por una F."
+  }
+ },
+ {
+  "id": "sims-best",
+  "th": "gaming",
+  "diff": 3,
+  "s": {
+   "en": "Grand Theft Auto is the best-selling PC game series ever.",
+   "de": "Grand Theft Auto ist die meistverkaufte PC-Spielreihe aller Zeiten.",
+   "es": "Grand Theft Auto es la serie de PC más vendida de la historia."
+  },
+  "true": false,
+  "why": {
+   "en": "The Sims is the best-selling PC franchise.",
+   "de": "Die Sims ist die meistverkaufte PC-Reihe.",
+   "es": "Los Sims es la franquicia de PC más vendida."
+  }
+ },
+ {
+  "id": "pokemon-yellow",
+  "th": "gaming",
+  "diff": 2,
+  "s": {
+   "en": "Pikachu was the very first Pokémon in the Pokédex.",
+   "de": "Pikachu war das allererste Pokémon im Pokédex.",
+   "es": "Pikachu fue el primer Pokémon de la Pokédex."
+  },
+  "true": false,
+  "why": {
+   "en": "Bulbasaur is number 1; Pikachu is number 25.",
+   "de": "Bisasam ist Nummer 1; Pikachu ist Nummer 25.",
+   "es": "Bulbasaur es el número 1; Pikachu es el 25."
+  }
+ },
+ {
+  "id": "uk-capital-scot",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "Edinburgh is the capital of the United Kingdom.",
+   "de": "Edinburgh ist die Hauptstadt des Vereinigten Königreichs.",
+   "es": "Edimburgo es la capital del Reino Unido."
+  },
+  "true": false,
+  "why": {
+   "en": "London is the capital; Edinburgh is Scotland's.",
+   "de": "London ist die Hauptstadt; Edinburgh ist die Schottlands.",
+   "es": "Londres es la capital; Edimburgo es la de Escocia."
+  }
+ },
+ {
+  "id": "us-capital-ny",
+  "th": "politics",
+  "diff": 1,
+  "s": {
+   "en": "New York City is the capital of the United States.",
+   "de": "New York City ist die Hauptstadt der Vereinigten Staaten.",
+   "es": "Nueva York es la capital de Estados Unidos."
+  },
+  "true": false,
+  "why": {
+   "en": "The capital is Washington, D.C.",
+   "de": "Die Hauptstadt ist Washington, D.C.",
+   "es": "La capital es Washington D. C."
+  }
+ },
+ {
+  "id": "canada-capital",
+  "th": "politics",
+  "diff": 1,
+  "s": {
+   "en": "Toronto is the capital of Canada.",
+   "de": "Toronto ist die Hauptstadt Kanadas.",
+   "es": "Toronto es la capital de Canadá."
+  },
+  "true": false,
+  "why": {
+   "en": "The capital is Ottawa.",
+   "de": "Die Hauptstadt ist Ottawa.",
+   "es": "La capital es Ottawa."
+  }
+ },
+ {
+  "id": "switz-capital",
+  "th": "politics",
+  "diff": 2,
+  "s": {
+   "en": "Zurich is the capital of Switzerland.",
+   "de": "Zürich ist die Hauptstadt der Schweiz.",
+   "es": "Zúrich es la capital de Suiza."
+  },
+  "true": false,
+  "why": {
+   "en": "The federal city is Bern.",
+   "de": "Die Bundesstadt ist Bern.",
+   "es": "La ciudad federal es Berna."
+  }
+ },
+ {
+  "id": "oscars-lion-king",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "The Lion King (1994) won the Oscar for Best Animated Feature.",
+   "de": "Der König der Löwen (1994) gewann den Oscar als bester Animationsfilm.",
+   "es": "El rey león (1994) ganó el Óscar a la mejor película de animación."
+  },
+  "true": false,
+  "why": {
+   "en": "That category did not exist until 2002.",
+   "de": "Diese Kategorie gab es erst ab 2002.",
+   "es": "Esa categoría no existió hasta 2002."
+  }
+ },
+ {
+  "id": "michael-jackson-moonwalk",
+  "th": "pop",
+  "diff": 3,
+  "s": {
+   "en": "Michael Jackson invented the moonwalk dance move.",
+   "de": "Michael Jackson erfand den Moonwalk.",
+   "es": "Michael Jackson inventó el moonwalk."
+  },
+  "true": false,
+  "why": {
+   "en": "He popularised it in 1983, but others had done it earlier.",
+   "de": "Er machte ihn 1983 berühmt, andere tanzten ihn schon früher.",
+   "es": "Lo popularizó en 1983, pero otros ya lo habían hecho antes."
+  }
+ },
+ {
+  "id": "sport-fencing",
+  "th": "sport",
+  "diff": 2,
+  "s": {
+   "en": "Football is the oldest Olympic sport.",
+   "de": "Fußball ist die älteste olympische Sportart.",
+   "es": "El fútbol es el deporte olímpico más antiguo."
+  },
+  "true": false,
+  "why": {
+   "en": "Running was the first event of the ancient Games.",
+   "de": "Laufen war der erste Wettbewerb der antiken Spiele.",
+   "es": "Correr fue la primera prueba de los antiguos Juegos."
+  }
+ },
+ {
+  "id": "sumo-japan",
+  "th": "sport",
+  "diff": 1,
+  "s": {
+   "en": "Sumo wrestling comes from Japan.",
+   "de": "Sumō stammt aus Japan.",
+   "es": "El sumo viene de Japón."
+  },
+  "true": true,
+  "why": {
+   "en": "It is considered Japan's national sport.",
+   "de": "Es gilt als Japans Nationalsport.",
+   "es": "Se considera el deporte nacional de Japón."
+  }
+ },
+ {
+  "id": "baseball-uk",
+  "th": "sport",
+  "diff": 3,
+  "s": {
+   "en": "Baseball was invented in the United States by Abner Doubleday in 1839.",
+   "de": "Baseball wurde 1839 in den USA von Abner Doubleday erfunden.",
+   "es": "El béisbol fue inventado en EE. UU. por Abner Doubleday en 1839."
+  },
+  "true": false,
+  "why": {
+   "en": "The Doubleday story is a myth; the game evolved from older bat-and-ball games.",
+   "de": "Die Doubleday-Geschichte ist ein Mythos; das Spiel entwickelte sich aus älteren Schlagballspielen.",
+   "es": "La historia de Doubleday es un mito; el juego evolucionó de otros más antiguos."
+  }
+ },
+ {
+  "id": "nile-countries",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "The Nile flows through exactly three countries.",
+   "de": "Der Nil fließt durch genau drei Länder.",
+   "es": "El Nilo fluye por exactamente tres países."
+  },
+  "true": false,
+  "why": {
+   "en": "Its basin spans eleven countries, with the river itself crossing several.",
+   "de": "Sein Einzugsgebiet umfasst elf Länder, der Fluss selbst durchquert mehrere.",
+   "es": "Su cuenca abarca once países y el río mismo cruza varios."
+  }
+ },
+ {
+  "id": "oz-kangaroo-name",
+  "th": "geography",
+  "diff": 3,
+  "s": {
+   "en": "New Zealand is part of Australia.",
+   "de": "Neuseeland gehört zu Australien.",
+   "es": "Nueva Zelanda forma parte de Australia."
+  },
+  "true": false,
+  "why": {
+   "en": "It is an independent country about 2,000 km to the east.",
+   "de": "Es ein unabhängiges Land, rund 2000 km östlich.",
+   "es": "Es un país independiente a unos 2000 km al este."
+  }
+ }
+]

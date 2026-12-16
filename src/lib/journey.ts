@@ -25,7 +25,17 @@ export type GameKey =
   | 'sudden'
   | 'capitals'
   | 'blitz'
-  | 'specials';
+  | 'specials'
+  | 'truefalse'
+  | 'quote'
+  | 'hilo'
+  | 'flags'
+  | 'logos'
+  | 'zoom'
+  | 'whoami'
+  | 'closecall'
+  | 'rank'
+  | 'pairs';
 
 export interface GameInfo {
   emoji: string;
@@ -50,6 +60,16 @@ export const GAMES: Record<GameKey, GameInfo> = {
   capitals: { emoji: '🏛️', name: t('Capitals'), how: t('Capitals of the world.'), practice: 'cap-world' },
   blitz: { emoji: '⚡', name: t('Blitz'), how: t('45 seconds, as many right answers as you can.'), practice: 'blitz' },
   specials: { emoji: '🌊', name: t('Rivers & US states'), how: t('The specialist maps: European rivers and US states.'), practice: 'map-rivers' },
+  truefalse: { emoji: '✅', name: t('True or False'), how: t('Quick statements: true or false?'), practice: 'bk-tf' },
+  quote: { emoji: '💬', name: t('Finish the Quote'), how: t('Famous lines: pick how they end.'), practice: 'bk-quote' },
+  hilo: { emoji: '↕️', name: t('Higher or Lower'), how: t('Two things: which has more?'), practice: 'bk-hilo' },
+  flags: { emoji: '🏳️', name: t('Flags'), how: t('Whose flag is it?'), practice: 'bk-flags' },
+  logos: { emoji: '🏷️', name: t('Logos'), how: t('Whose logo is it?'), practice: 'bk-logos' },
+  zoom: { emoji: '🔍', name: t('Zoom'), how: t('A picture, very close up, zooming out: what is it?'), practice: 'bk-zoom' },
+  whoami: { emoji: '🕵️', name: t('Who am I?'), how: t('Clues get easier: answer early for more points.'), practice: 'bk-whoami' },
+  closecall: { emoji: '🎯', name: t('Close Call'), how: t('How tall, how many, how much? Guess the number.'), practice: 'bk-close' },
+  rank: { emoji: '🥇', name: t('Rank it'), how: t('Five things: from the most to the least.'), practice: 'bk-rank' },
+  pairs: { emoji: '🔗', name: t('Pairs'), how: t('Match four pairs.'), practice: 'bk-pairs' },
 };
 
 export interface Boss {
@@ -76,7 +96,7 @@ export const CHAPTERS: Chapter[] = [
   {
     level: 1,
     games: ['timeline', 'hop', 'map', 'quiz'],
-    bossGames: ['timeline', 'hop'],
+    bossGames: ['truefalse'],
     boss: {
       emoji: '🦉',
       name: t('Grimhoot'),
@@ -90,7 +110,7 @@ export const CHAPTERS: Chapter[] = [
   {
     level: 2,
     games: ['year', 'first'],
-    bossGames: ['year', 'first'],
+    bossGames: ['hilo'],
     boss: {
       emoji: '🦊',
       name: t('Madame Renard'),
@@ -104,7 +124,7 @@ export const CHAPTERS: Chapter[] = [
   {
     level: 3,
     games: ['image', 'music'],
-    bossGames: ['image', 'music'],
+    bossGames: ['zoom'],
     boss: {
       emoji: '🎩',
       name: t('The Maestro'),
@@ -118,7 +138,7 @@ export const CHAPTERS: Chapter[] = [
   {
     level: 4,
     games: ['odd', 'cascade'],
-    bossGames: ['odd', 'cascade'],
+    bossGames: ['cascade'],
     boss: {
       emoji: '🐙',
       name: t('Dr. Octavia'),
@@ -132,7 +152,7 @@ export const CHAPTERS: Chapter[] = [
   {
     level: 5,
     games: ['sudden', 'capitals'],
-    bossGames: ['sudden', 'capitals'],
+    bossGames: ['whoami'],
     boss: {
       emoji: '🐻',
       name: t('Captain Atlas'),
@@ -146,7 +166,7 @@ export const CHAPTERS: Chapter[] = [
   {
     level: 6,
     games: ['blitz', 'specials'],
-    bossGames: [],
+    bossGames: ['blitz'],
     boss: {
       emoji: '🐉',
       name: t('The Grandmaster'),
@@ -258,7 +278,9 @@ export const unlockLevel = (g: GameKey): Level => CHAPTERS.find((c) => c.games.i
 export const unlockedGames = (_j?: JourneyState): GameKey[] => (Object.keys(GAMES) as GameKey[]).filter((g) => available(g));
 
 /** The bosses' special games: they turn up outside boss fights too, just less often. */
-export const SPECIAL_GAMES: GameKey[] = ['blitz', 'cascade', 'sudden'];
+export const SPECIAL_GAMES: GameKey[] = ['truefalse', 'hilo', 'zoom', 'cascade', 'whoami', 'blitz'];
+/** Each boss's special game, the first round of its fight. */
+export const BOSS_SPECIAL: Record<Level, GameKey> = { 1: 'truefalse', 2: 'hilo', 3: 'zoom', 4: 'cascade', 5: 'whoami', 6: 'blitz' };
 
 /** Image quiz only once its category exists (the data is still being built). */
 const imageCat = (): Category | undefined => CATEGORIES.find((c) => (c.kind as string) === 'image');
@@ -293,6 +315,14 @@ export function gameOfCategory(c: Category): GameKey | null {
       return 'blitz';
     case 'image':
       return 'image';
+    case 'number':
+      return 'closecall';
+    case 'rank':
+      return 'rank';
+    case 'pairs':
+      return 'pairs';
+    case 'bank':
+      return ({ tf: 'truefalse', quote: 'quote', hilo: 'hilo', flags: 'flags', logos: 'logos', zoom: 'zoom', whoami: 'whoami' } as const)[c.bank!];
   }
   return null;
 }
@@ -365,6 +395,26 @@ async function buildGame(g: GameKey, o: Opts): Promise<RoundSpec> {
       return blitzRound(level);
     case 'specials':
       return generateRound(Math.random() < 0.5 ? 'map-rivers' : 'map-us', level);
+    case 'truefalse':
+      return generateRound('bk-tf', level);
+    case 'quote':
+      return generateRound('bk-quote', level);
+    case 'hilo':
+      return generateRound('bk-hilo', level);
+    case 'flags':
+      return generateRound('bk-flags', level);
+    case 'logos':
+      return generateRound('bk-logos', level);
+    case 'zoom':
+      return generateRound('bk-zoom', level);
+    case 'whoami':
+      return generateRound('bk-whoami', level);
+    case 'closecall':
+      return generateRound('bk-close', level);
+    case 'rank':
+      return generateRound('bk-rank', level);
+    case 'pairs':
+      return generateRound('bk-pairs', level);
   }
 }
 
@@ -380,10 +430,12 @@ function distinct(keys: GameKey[], sound: boolean, n: number): GameKey[] {
 }
 
 /** The map games: only one of them per game, so a game never turns into a geography session. */
-const GEO_GAMES: GameKey[] = ['hop', 'map', 'capitals', 'specials'];
+const GEO_GAMES: GameKey[] = ['hop', 'map', 'capitals', 'specials', 'flags'];
 /** The history games share one pool of events: one of them per game too, or it feels like the same game twice. */
 const HISTORY_GAMES: GameKey[] = ['timeline', 'year', 'first'];
-const FAMILIES = [GEO_GAMES, HISTORY_GAMES];
+/** Higher or Lower, Close Call and Rank it share the numbers bank. */
+const NUMBER_GAMES: GameKey[] = ['hilo', 'closecall', 'rank'];
+const FAMILIES = [GEO_GAMES, HISTORY_GAMES, NUMBER_GAMES];
 const clashes = (x: GameKey, out: GameKey[]) => FAMILIES.some((f) => f.includes(x) && out.some((o) => f.includes(o)));
 /** Like distinct, but with at most one map game and one history game. */
 function mixed(keys: GameKey[], sound: boolean, n: number): GameKey[] {
@@ -455,6 +507,11 @@ export function maxScore(spec: RoundSpec): number {
       return PATH_MAX * spec.puzzles.length;
     case 'cascade':
       return cascadeMax(spec);
+    case 'number':
+      return 100 * spec.items.length;
+    case 'rank':
+    case 'pairs':
+      return 100 * spec.sets.length;
   }
 }
 
@@ -485,6 +542,11 @@ export function nominalMax(spec: RoundSpec): number {
       return PATH_MAX * spec.puzzles.length;
     case 'cascade':
       return cascadeMax(spec);
+    case 'number':
+      return 100 * spec.items.length;
+    case 'rank':
+    case 'pairs':
+      return 100 * spec.sets.length;
   }
 }
 
@@ -492,10 +554,9 @@ export function nominalMax(spec: RoundSpec): number {
 export async function buildBossRounds(level: Level, sound: boolean): Promise<RoundSpec[]> {
   const ch = chapterOf(level);
   const j = loadJourney();
-  const keys =
-    ch.bossGames.length > 0
-      ? distinct([...ch.bossGames, 'quiz', 'odd'], sound, ch.boss.rounds)
-      : distinct(shuffle(unlockedGames(j)), sound, ch.boss.rounds);
+  // the boss's special game first, then a good mix of the rest
+  const rest = shuffle(unlockedGames(j).filter((g) => !SPECIAL_GAMES.includes(g)));
+  const keys = mixed([BOSS_SPECIAL[level], ...rest], sound, ch.boss.rounds);
   return Promise.all(keys.map((g) => buildGame(g, { level, vetoed: [], sound })));
 }
 

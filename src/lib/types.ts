@@ -26,6 +26,14 @@ export interface ChoiceQuestion {
   pic?: string;
   /** The four pictures, in option order (not stored). */
   pics?: import('./images').ImgOpt[];
+  /** One of the newer banks (True or False, Quote, Higher or Lower, Flags, Logos, Zoom, Who am I?). */
+  bk?: import('./banks').BankRef;
+  /** A picture above the question (flag, logo, zoom). */
+  img?: string;
+  /** Zoom: the picture starts very close and zooms out while the clock runs. */
+  zoom?: boolean;
+  /** Who am I?: clues, hardest first; one more appears as the clock runs. */
+  clues?: string[];
 }
 
 /** One Cascade step: name n answers from a set. */
@@ -42,6 +50,30 @@ export interface MusicQuestion {
 }
 
 export type RoundSpec =
+  | {
+      /** Close Call: guess each item's number on a slider (sets from numbers.json). */
+      type: 'number';
+      category: string;
+      level: Level;
+      items: { set: string; id: string }[];
+      perItem: number;
+    }
+  | {
+      /** Rank it: put five items of a set in order (most first). */
+      type: 'rank';
+      category: string;
+      level: Level;
+      sets: { set: string; ids: string[] }[];
+      perSet: number;
+    }
+  | {
+      /** Pairs: match four left items to their right items. idx = pair indexes in the bank set. */
+      type: 'pairs';
+      category: string;
+      level: Level;
+      sets: { id: string; idx: number[] }[];
+      perSet: number;
+    }
   | {
       /** Guess the year of each event on a slider. ranges[i] = slider [min, max]; tol[i] = years that still count as right. */
       type: 'year';

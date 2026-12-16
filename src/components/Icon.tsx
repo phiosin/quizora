@@ -89,6 +89,14 @@ export function catIcon(c: Pick<Category, 'id' | 'kind' | 'trivia'>): IconName {
       return 'blitz';
     case 'image':
       return 'image';
+    case 'number':
+      return 'star';
+    case 'rank':
+      return 'medal';
+    case 'pairs':
+      return 'link';
+    case 'bank':
+      return ({ 'bk-tf': 'check', 'bk-quote': 'quill', 'bk-hilo': 'shuffle', 'bk-flags': 'flag', 'bk-logos': 'stamp', 'bk-zoom': 'info', 'bk-whoami': 'user' } as Record<string, IconName>)[c.id] ?? 'trivia';
   }
   return 'trivia';
 }
@@ -112,6 +120,16 @@ export const GAME_ICON: Record<GameKey, IconName> = {
   capitals: 'capitals',
   blitz: 'blitz',
   specials: 'rivers',
+  truefalse: 'check',
+  quote: 'quill',
+  hilo: 'shuffle',
+  flags: 'flag',
+  logos: 'stamp',
+  zoom: 'info',
+  whoami: 'user',
+  closecall: 'star',
+  rank: 'medal',
+  pairs: 'link',
 };
 
 /** Each level's boss portrait. */

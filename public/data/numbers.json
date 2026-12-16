@@ -1,0 +1,4812 @@
+[
+ {
+  "id": "protein",
+  "th": "health",
+  "ask": {
+   "en": "Which has more protein?",
+   "de": "Was hat mehr Eiweiß?",
+   "es": "¿Cuál tiene más proteína?"
+  },
+  "how": {
+   "en": "How much protein does {x} have per 100 g?",
+   "de": "Wie viel Eiweiß hat {x} pro 100 g?",
+   "es": "¿Cuánta proteína tiene {x} por cada 100 g?"
+  },
+  "rank": {
+   "en": "Most protein first",
+   "de": "Das meiste Eiweiß zuerst",
+   "es": "Más proteína primero"
+  },
+  "unit": {
+   "en": "g",
+   "de": "g",
+   "es": "g"
+  },
+  "items": [
+   {
+    "id": "parmesan",
+    "name": {
+     "en": "Parmesan",
+     "de": "Parmesan",
+     "es": "Parmesano"
+    },
+    "value": 36,
+    "diff": 2
+   },
+   {
+    "id": "chicken",
+    "name": {
+     "en": "Chicken breast (cooked)",
+     "de": "Hähnchenbrust (gebraten)",
+     "es": "Pechuga de pollo (cocida)"
+    },
+    "value": 31,
+    "diff": 1
+   },
+   {
+    "id": "peanuts",
+    "name": {
+     "en": "Peanuts",
+     "de": "Erdnüsse",
+     "es": "Cacahuetes"
+    },
+    "value": 26,
+    "diff": 1
+   },
+   {
+    "id": "almonds",
+    "name": {
+     "en": "Almonds",
+     "de": "Mandeln",
+     "es": "Almendras"
+    },
+    "value": 21,
+    "diff": 2
+   },
+   {
+    "id": "soybeans",
+    "name": {
+     "en": "Soybeans (cooked)",
+     "de": "Sojabohnen (gekocht)",
+     "es": "Soja (cocida)"
+    },
+    "value": 18,
+    "diff": 3
+   },
+   {
+    "id": "eggs",
+    "name": {
+     "en": "Eggs",
+     "de": "Eier",
+     "es": "Huevos"
+    },
+    "value": 13,
+    "diff": 1
+   },
+   {
+    "id": "cottage",
+    "name": {
+     "en": "Cottage cheese",
+     "de": "Hüttenkäse",
+     "es": "Requesón"
+    },
+    "value": 11,
+    "diff": 2
+   },
+   {
+    "id": "lentils",
+    "name": {
+     "en": "Lentils (cooked)",
+     "de": "Linsen (gekocht)",
+     "es": "Lentejas (cocidas)"
+    },
+    "value": 9,
+    "diff": 2
+   },
+   {
+    "id": "milk",
+    "name": {
+     "en": "Milk",
+     "de": "Milch",
+     "es": "Leche"
+    },
+    "value": 3.4,
+    "diff": 1
+   },
+   {
+    "id": "rice",
+    "name": {
+     "en": "Rice (cooked)",
+     "de": "Reis (gekocht)",
+     "es": "Arroz (cocido)"
+    },
+    "value": 2.7,
+    "diff": 2
+   },
+   {
+    "id": "potato",
+    "name": {
+     "en": "Potato",
+     "de": "Kartoffel",
+     "es": "Patata"
+    },
+    "value": 2,
+    "diff": 2
+   },
+   {
+    "id": "banana",
+    "name": {
+     "en": "Banana",
+     "de": "Banane",
+     "es": "Plátano"
+    },
+    "value": 1.1,
+    "diff": 1
+   },
+   {
+    "id": "apple",
+    "name": {
+     "en": "Apple",
+     "de": "Apfel",
+     "es": "Manzana"
+    },
+    "value": 0.3,
+    "diff": 1
+   }
+  ]
+ },
+ {
+  "id": "calories",
+  "th": "health",
+  "ask": {
+   "en": "Which has more calories?",
+   "de": "Was hat mehr Kalorien?",
+   "es": "¿Cuál tiene más calorías?"
+  },
+  "how": {
+   "en": "How many kcal does {x} have per 100 g?",
+   "de": "Wie viele kcal hat {x} pro 100 g?",
+   "es": "¿Cuántas kcal tiene {x} por cada 100 g?"
+  },
+  "rank": {
+   "en": "Most calories first",
+   "de": "Die meisten Kalorien zuerst",
+   "es": "Más calorías primero"
+  },
+  "unit": {
+   "en": "kcal",
+   "de": "kcal",
+   "es": "kcal"
+  },
+  "items": [
+   {
+    "id": "oil",
+    "name": {
+     "en": "Olive oil",
+     "de": "Olivenöl",
+     "es": "Aceite de oliva"
+    },
+    "value": 884,
+    "diff": 1
+   },
+   {
+    "id": "butter",
+    "name": {
+     "en": "Butter",
+     "de": "Butter",
+     "es": "Mantequilla"
+    },
+    "value": 717,
+    "diff": 1
+   },
+   {
+    "id": "peanuts",
+    "name": {
+     "en": "Peanuts",
+     "de": "Erdnüsse",
+     "es": "Cacahuetes"
+    },
+    "value": 567,
+    "diff": 2
+   },
+   {
+    "id": "cheddar",
+    "name": {
+     "en": "Cheddar",
+     "de": "Cheddar",
+     "es": "Queso cheddar"
+    },
+    "value": 403,
+    "diff": 2
+   },
+   {
+    "id": "bread",
+    "name": {
+     "en": "White bread",
+     "de": "Weißbrot",
+     "es": "Pan blanco"
+    },
+    "value": 265,
+    "diff": 1
+   },
+   {
+    "id": "salmon",
+    "name": {
+     "en": "Salmon (cooked)",
+     "de": "Lachs (gegart)",
+     "es": "Salmón (cocinado)"
+    },
+    "value": 206,
+    "diff": 3
+   },
+   {
+    "id": "chicken",
+    "name": {
+     "en": "Chicken breast (cooked)",
+     "de": "Hähnchenbrust (gebraten)",
+     "es": "Pechuga de pollo (cocida)"
+    },
+    "value": 165,
+    "diff": 2
+   },
+   {
+    "id": "egg",
+    "name": {
+     "en": "Egg (boiled)",
+     "de": "Ei (gekocht)",
+     "es": "Huevo (cocido)"
+    },
+    "value": 143,
+    "diff": 2
+   },
+   {
+    "id": "rice",
+    "name": {
+     "en": "Rice (cooked)",
+     "de": "Reis (gekocht)",
+     "es": "Arroz (cocido)"
+    },
+    "value": 130,
+    "diff": 2
+   },
+   {
+    "id": "banana",
+    "name": {
+     "en": "Banana",
+     "de": "Banane",
+     "es": "Plátano"
+    },
+    "value": 89,
+    "diff": 1
+   },
+   {
+    "id": "milk",
+    "name": {
+     "en": "Whole milk",
+     "de": "Vollmilch",
+     "es": "Leche entera"
+    },
+    "value": 61,
+    "diff": 2
+   },
+   {
+    "id": "apple",
+    "name": {
+     "en": "Apple",
+     "de": "Apfel",
+     "es": "Manzana"
+    },
+    "value": 52,
+    "diff": 1
+   },
+   {
+    "id": "carrot",
+    "name": {
+     "en": "Carrot",
+     "de": "Karotte",
+     "es": "Zanahoria"
+    },
+    "value": 41,
+    "diff": 2
+   },
+   {
+    "id": "watermelon",
+    "name": {
+     "en": "Watermelon",
+     "de": "Wassermelone",
+     "es": "Sandía"
+    },
+    "value": 30,
+    "diff": 2
+   },
+   {
+    "id": "cucumber",
+    "name": {
+     "en": "Cucumber",
+     "de": "Gurke",
+     "es": "Pepino"
+    },
+    "value": 15,
+    "diff": 1
+   }
+  ]
+ },
+ {
+  "id": "vitamin-c",
+  "th": "health",
+  "ask": {
+   "en": "Which has more vitamin C?",
+   "de": "Was hat mehr Vitamin C?",
+   "es": "¿Cuál tiene más vitamina C?"
+  },
+  "how": {
+   "en": "How much vitamin C does {x} have per 100 g?",
+   "de": "Wie viel Vitamin C hat {x} pro 100 g?",
+   "es": "¿Cuánta vitamina C tiene {x} por cada 100 g?"
+  },
+  "rank": {
+   "en": "Most vitamin C first",
+   "de": "Das meiste Vitamin C zuerst",
+   "es": "Más vitamina C primero"
+  },
+  "unit": {
+   "en": "mg",
+   "de": "mg",
+   "es": "mg"
+  },
+  "items": [
+   {
+    "id": "guava",
+    "name": {
+     "en": "Guava",
+     "de": "Guave",
+     "es": "Guayaba"
+    },
+    "value": 228,
+    "diff": 3
+   },
+   {
+    "id": "pepper",
+    "name": {
+     "en": "Red bell pepper",
+     "de": "Rote Paprika",
+     "es": "Pimiento rojo"
+    },
+    "value": 128,
+    "diff": 2
+   },
+   {
+    "id": "kiwi",
+    "name": {
+     "en": "Kiwi",
+     "de": "Kiwi",
+     "es": "Kiwi"
+    },
+    "value": 93,
+    "diff": 2
+   },
+   {
+    "id": "strawberry",
+    "name": {
+     "en": "Strawberries",
+     "de": "Erdbeeren",
+     "es": "Fresas"
+    },
+    "value": 59,
+    "diff": 2
+   },
+   {
+    "id": "orange",
+    "name": {
+     "en": "Orange",
+     "de": "Orange",
+     "es": "Naranja"
+    },
+    "value": 53,
+    "diff": 1
+   },
+   {
+    "id": "cauliflower",
+    "name": {
+     "en": "Cauliflower",
+     "de": "Blumenkohl",
+     "es": "Coliflor"
+    },
+    "value": 48,
+    "diff": 3
+   },
+   {
+    "id": "mango",
+    "name": {
+     "en": "Mango",
+     "de": "Mango",
+     "es": "Mango"
+    },
+    "value": 36,
+    "diff": 2
+   },
+   {
+    "id": "spinach",
+    "name": {
+     "en": "Spinach",
+     "de": "Spinat",
+     "es": "Espinacas"
+    },
+    "value": 28,
+    "diff": 2
+   },
+   {
+    "id": "potato",
+    "name": {
+     "en": "Potato",
+     "de": "Kartoffel",
+     "es": "Patata"
+    },
+    "value": 20,
+    "diff": 3
+   },
+   {
+    "id": "tomato",
+    "name": {
+     "en": "Tomato",
+     "de": "Tomate",
+     "es": "Tomate"
+    },
+    "value": 14,
+    "diff": 2
+   },
+   {
+    "id": "blueberry",
+    "name": {
+     "en": "Blueberries",
+     "de": "Heidelbeeren",
+     "es": "Arándanos"
+    },
+    "value": 9.7,
+    "diff": 3
+   },
+   {
+    "id": "banana",
+    "name": {
+     "en": "Banana",
+     "de": "Banane",
+     "es": "Plátano"
+    },
+    "value": 8.7,
+    "diff": 2
+   },
+   {
+    "id": "carrot",
+    "name": {
+     "en": "Carrot",
+     "de": "Karotte",
+     "es": "Zanahoria"
+    },
+    "value": 5.9,
+    "diff": 2
+   },
+   {
+    "id": "apple",
+    "name": {
+     "en": "Apple",
+     "de": "Apfel",
+     "es": "Manzana"
+    },
+    "value": 4.6,
+    "diff": 1
+   },
+   {
+    "id": "cucumber",
+    "name": {
+     "en": "Cucumber",
+     "de": "Gurke",
+     "es": "Pepino"
+    },
+    "value": 2.8,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "iron",
+  "th": "health",
+  "ask": {
+   "en": "Which has more iron?",
+   "de": "Was hat mehr Eisen?",
+   "es": "¿Cuál tiene más hierro?"
+  },
+  "how": {
+   "en": "How much iron does {x} have per 100 g?",
+   "de": "Wie viel Eisen hat {x} pro 100 g?",
+   "es": "¿Cuánto hierro tiene {x} por cada 100 g?"
+  },
+  "rank": {
+   "en": "Most iron first",
+   "de": "Das meiste Eisen zuerst",
+   "es": "Más hierro primero"
+  },
+  "unit": {
+   "en": "mg",
+   "de": "mg",
+   "es": "mg"
+  },
+  "items": [
+   {
+    "id": "choc",
+    "name": {
+     "en": "Dark chocolate",
+     "de": "Zartbitterschokolade",
+     "es": "Chocolate negro"
+    },
+    "value": 11.9,
+    "diff": 3
+   },
+   {
+    "id": "pumpkin",
+    "name": {
+     "en": "Pumpkin seeds",
+     "de": "Kürbiskerne",
+     "es": "Pipas de calabaza"
+    },
+    "value": 8.8,
+    "diff": 3
+   },
+   {
+    "id": "cashews",
+    "name": {
+     "en": "Cashews",
+     "de": "Cashewnüsse",
+     "es": "Anacardos"
+    },
+    "value": 6.7,
+    "diff": 3
+   },
+   {
+    "id": "oats",
+    "name": {
+     "en": "Oats",
+     "de": "Haferflocken",
+     "es": "Copos de avena"
+    },
+    "value": 4.3,
+    "diff": 2
+   },
+   {
+    "id": "lentils",
+    "name": {
+     "en": "Lentils (cooked)",
+     "de": "Linsen (gekocht)",
+     "es": "Lentejas (cocidas)"
+    },
+    "value": 3.3,
+    "diff": 2
+   },
+   {
+    "id": "spinach",
+    "name": {
+     "en": "Spinach (raw)",
+     "de": "Spinat (roh)",
+     "es": "Espinacas (crudas)"
+    },
+    "value": 2.7,
+    "diff": 1
+   },
+   {
+    "id": "eggs",
+    "name": {
+     "en": "Eggs",
+     "de": "Eier",
+     "es": "Huevos"
+    },
+    "value": 1.8,
+    "diff": 2
+   },
+   {
+    "id": "quinoa",
+    "name": {
+     "en": "Quinoa (cooked)",
+     "de": "Quinoa (gekocht)",
+     "es": "Quinoa (cocida)"
+    },
+    "value": 1.5,
+    "diff": 3
+   },
+   {
+    "id": "chicken",
+    "name": {
+     "en": "Chicken breast (cooked)",
+     "de": "Hähnchenbrust (gebraten)",
+     "es": "Pechuga de pollo (cocida)"
+    },
+    "value": 1,
+    "diff": 2
+   },
+   {
+    "id": "potato",
+    "name": {
+     "en": "Potato",
+     "de": "Kartoffel",
+     "es": "Patata"
+    },
+    "value": 0.8,
+    "diff": 2
+   },
+   {
+    "id": "banana",
+    "name": {
+     "en": "Banana",
+     "de": "Banane",
+     "es": "Plátano"
+    },
+    "value": 0.26,
+    "diff": 2
+   },
+   {
+    "id": "apple",
+    "name": {
+     "en": "Apple",
+     "de": "Apfel",
+     "es": "Manzana"
+    },
+    "value": 0.12,
+    "diff": 2
+   },
+   {
+    "id": "milk",
+    "name": {
+     "en": "Milk",
+     "de": "Milch",
+     "es": "Leche"
+    },
+    "value": 0.03,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "sugar",
+  "th": "health",
+  "ask": {
+   "en": "Which has more sugar?",
+   "de": "Was hat mehr Zucker?",
+   "es": "¿Cuál tiene más azúcar?"
+  },
+  "how": {
+   "en": "How much sugar does {x} have per 100 g?",
+   "de": "Wie viel Zucker hat {x} pro 100 g?",
+   "es": "¿Cuánto azúcar tiene {x} por cada 100 g?"
+  },
+  "rank": {
+   "en": "Most sugar first",
+   "de": "Der meiste Zucker zuerst",
+   "es": "Más azúcar primero"
+  },
+  "unit": {
+   "en": "g",
+   "de": "g",
+   "es": "g"
+  },
+  "items": [
+   {
+    "id": "sugar",
+    "name": {
+     "en": "Table sugar",
+     "de": "Haushaltszucker",
+     "es": "Azúcar"
+    },
+    "value": 100,
+    "diff": 1
+   },
+   {
+    "id": "honey",
+    "name": {
+     "en": "Honey",
+     "de": "Honig",
+     "es": "Miel"
+    },
+    "value": 82,
+    "diff": 1
+   },
+   {
+    "id": "dates",
+    "name": {
+     "en": "Dates",
+     "de": "Datteln",
+     "es": "Dátiles"
+    },
+    "value": 63,
+    "diff": 2
+   },
+   {
+    "id": "choc",
+    "name": {
+     "en": "Milk chocolate",
+     "de": "Milchschokolade",
+     "es": "Chocolate con leche"
+    },
+    "value": 52,
+    "diff": 1
+   },
+   {
+    "id": "gummy",
+    "name": {
+     "en": "Gummy bears",
+     "de": "Gummibärchen",
+     "es": "Ositos de goma"
+    },
+    "value": 46,
+    "diff": 2
+   },
+   {
+    "id": "ketchup",
+    "name": {
+     "en": "Ketchup",
+     "de": "Ketchup",
+     "es": "Kétchup"
+    },
+    "value": 22,
+    "diff": 2
+   },
+   {
+    "id": "grapes",
+    "name": {
+     "en": "Grapes",
+     "de": "Trauben",
+     "es": "Uvas"
+    },
+    "value": 16,
+    "diff": 2
+   },
+   {
+    "id": "mango",
+    "name": {
+     "en": "Mango",
+     "de": "Mango",
+     "es": "Mango"
+    },
+    "value": 14,
+    "diff": 2
+   },
+   {
+    "id": "banana",
+    "name": {
+     "en": "Banana",
+     "de": "Banane",
+     "es": "Plátano"
+    },
+    "value": 12,
+    "diff": 2
+   },
+   {
+    "id": "cola",
+    "name": {
+     "en": "Cola",
+     "de": "Cola",
+     "es": "Cola"
+    },
+    "value": 10.6,
+    "diff": 1
+   },
+   {
+    "id": "oj",
+    "name": {
+     "en": "Orange juice",
+     "de": "Orangensaft",
+     "es": "Zumo de naranja"
+    },
+    "value": 8.4,
+    "diff": 2
+   },
+   {
+    "id": "milk",
+    "name": {
+     "en": "Milk",
+     "de": "Milch",
+     "es": "Leche"
+    },
+    "value": 5,
+    "diff": 2
+   },
+   {
+    "id": "cucumber",
+    "name": {
+     "en": "Cucumber",
+     "de": "Gurke",
+     "es": "Pepino"
+    },
+    "value": 1.7,
+    "diff": 2
+   },
+   {
+    "id": "avocado",
+    "name": {
+     "en": "Avocado",
+     "de": "Avocado",
+     "es": "Aguacate"
+    },
+    "value": 0.7,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "fat",
+  "th": "health",
+  "ask": {
+   "en": "Which has more fat?",
+   "de": "Was hat mehr Fett?",
+   "es": "¿Cuál tiene más grasa?"
+  },
+  "how": {
+   "en": "How much fat does {x} have per 100 g?",
+   "de": "Wie viel Fett hat {x} pro 100 g?",
+   "es": "¿Cuánta grasa tiene {x} por cada 100 g?"
+  },
+  "rank": {
+   "en": "Most fat first",
+   "de": "Das meiste Fett zuerst",
+   "es": "Más grasa primero"
+  },
+  "unit": {
+   "en": "g",
+   "de": "g",
+   "es": "g"
+  },
+  "items": [
+   {
+    "id": "oil",
+    "name": {
+     "en": "Olive oil",
+     "de": "Olivenöl",
+     "es": "Aceite de oliva"
+    },
+    "value": 100,
+    "diff": 1
+   },
+   {
+    "id": "butter",
+    "name": {
+     "en": "Butter",
+     "de": "Butter",
+     "es": "Mantequilla"
+    },
+    "value": 81,
+    "diff": 1
+   },
+   {
+    "id": "walnuts",
+    "name": {
+     "en": "Walnuts",
+     "de": "Walnüsse",
+     "es": "Nueces"
+    },
+    "value": 65,
+    "diff": 2
+   },
+   {
+    "id": "peanuts",
+    "name": {
+     "en": "Peanuts",
+     "de": "Erdnüsse",
+     "es": "Cacahuetes"
+    },
+    "value": 49,
+    "diff": 2
+   },
+   {
+    "id": "choc",
+    "name": {
+     "en": "Dark chocolate",
+     "de": "Zartbitterschokolade",
+     "es": "Chocolate negro"
+    },
+    "value": 43,
+    "diff": 2
+   },
+   {
+    "id": "cheddar",
+    "name": {
+     "en": "Cheddar",
+     "de": "Cheddar",
+     "es": "Queso cheddar"
+    },
+    "value": 33,
+    "diff": 2
+   },
+   {
+    "id": "avocado",
+    "name": {
+     "en": "Avocado",
+     "de": "Avocado",
+     "es": "Aguacate"
+    },
+    "value": 15,
+    "diff": 2
+   },
+   {
+    "id": "salmon",
+    "name": {
+     "en": "Salmon",
+     "de": "Lachs",
+     "es": "Salmón"
+    },
+    "value": 13,
+    "diff": 3
+   },
+   {
+    "id": "egg",
+    "name": {
+     "en": "Egg",
+     "de": "Ei",
+     "es": "Huevo"
+    },
+    "value": 10,
+    "diff": 2
+   },
+   {
+    "id": "hummus",
+    "name": {
+     "en": "Hummus",
+     "de": "Hummus",
+     "es": "Hummus"
+    },
+    "value": 8.6,
+    "diff": 3
+   },
+   {
+    "id": "oats",
+    "name": {
+     "en": "Oats",
+     "de": "Haferflocken",
+     "es": "Copos de avena"
+    },
+    "value": 6.5,
+    "diff": 3
+   },
+   {
+    "id": "milk",
+    "name": {
+     "en": "Whole milk",
+     "de": "Vollmilch",
+     "es": "Leche entera"
+    },
+    "value": 3.3,
+    "diff": 2
+   },
+   {
+    "id": "rice",
+    "name": {
+     "en": "Rice (cooked)",
+     "de": "Reis (gekocht)",
+     "es": "Arroz (cocido)"
+    },
+    "value": 0.3,
+    "diff": 2
+   },
+   {
+    "id": "apple",
+    "name": {
+     "en": "Apple",
+     "de": "Apfel",
+     "es": "Manzana"
+    },
+    "value": 0.2,
+    "diff": 1
+   },
+   {
+    "id": "potato",
+    "name": {
+     "en": "Potato",
+     "de": "Kartoffel",
+     "es": "Patata"
+    },
+    "value": 0.1,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "fibre",
+  "th": "health",
+  "ask": {
+   "en": "Which has more fibre?",
+   "de": "Was hat mehr Ballaststoffe?",
+   "es": "¿Cuál tiene más fibra?"
+  },
+  "how": {
+   "en": "How much fibre does {x} have per 100 g?",
+   "de": "Wie viele Ballaststoffe hat {x} pro 100 g?",
+   "es": "¿Cuánta fibra tiene {x} por cada 100 g?"
+  },
+  "rank": {
+   "en": "Most fibre first",
+   "de": "Die meisten Ballaststoffe zuerst",
+   "es": "Más fibra primero"
+  },
+  "unit": {
+   "en": "g",
+   "de": "g",
+   "es": "g"
+  },
+  "items": [
+   {
+    "id": "chia",
+    "name": {
+     "en": "Chia seeds",
+     "de": "Chiasamen",
+     "es": "Semillas de chía"
+    },
+    "value": 34,
+    "diff": 3
+   },
+   {
+    "id": "flax",
+    "name": {
+     "en": "Flaxseed",
+     "de": "Leinsamen",
+     "es": "Semillas de lino"
+    },
+    "value": 27,
+    "diff": 3
+   },
+   {
+    "id": "popcorn",
+    "name": {
+     "en": "Popcorn",
+     "de": "Popcorn",
+     "es": "Palomitas"
+    },
+    "value": 14.5,
+    "diff": 2
+   },
+   {
+    "id": "almonds",
+    "name": {
+     "en": "Almonds",
+     "de": "Mandeln",
+     "es": "Almendras"
+    },
+    "value": 12.5,
+    "diff": 2
+   },
+   {
+    "id": "oats",
+    "name": {
+     "en": "Oats",
+     "de": "Haferflocken",
+     "es": "Copos de avena"
+    },
+    "value": 10.6,
+    "diff": 2
+   },
+   {
+    "id": "lentils",
+    "name": {
+     "en": "Lentils (cooked)",
+     "de": "Linsen (gekocht)",
+     "es": "Lentejas (cocidas)"
+    },
+    "value": 7.9,
+    "diff": 2
+   },
+   {
+    "id": "avocado",
+    "name": {
+     "en": "Avocado",
+     "de": "Avocado",
+     "es": "Aguacate"
+    },
+    "value": 6.7,
+    "diff": 2
+   },
+   {
+    "id": "wholemeal",
+    "name": {
+     "en": "Wholemeal bread",
+     "de": "Vollkornbrot",
+     "es": "Pan integral"
+    },
+    "value": 6,
+    "diff": 2
+   },
+   {
+    "id": "carrot",
+    "name": {
+     "en": "Carrot",
+     "de": "Karotte",
+     "es": "Zanahoria"
+    },
+    "value": 2.8,
+    "diff": 2
+   },
+   {
+    "id": "apple",
+    "name": {
+     "en": "Apple",
+     "de": "Apfel",
+     "es": "Manzana"
+    },
+    "value": 2.4,
+    "diff": 1
+   },
+   {
+    "id": "corn",
+    "name": {
+     "en": "Sweet corn",
+     "de": "Mais",
+     "es": "Maíz dulce"
+    },
+    "value": 2,
+    "diff": 2
+   },
+   {
+    "id": "brown",
+    "name": {
+     "en": "Brown rice (cooked)",
+     "de": "Naturreis (gekocht)",
+     "es": "Arroz integral (cocido)"
+    },
+    "value": 1.8,
+    "diff": 2
+   },
+   {
+    "id": "cucumber",
+    "name": {
+     "en": "Cucumber",
+     "de": "Gurke",
+     "es": "Pepino"
+    },
+    "value": 0.5,
+    "diff": 2
+   },
+   {
+    "id": "white",
+    "name": {
+     "en": "White rice (cooked)",
+     "de": "Weißer Reis (gekocht)",
+     "es": "Arroz blanco (cocido)"
+    },
+    "value": 0.4,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "caffeine",
+  "th": "health",
+  "ask": {
+   "en": "Which has more caffeine?",
+   "de": "Was hat mehr Koffein?",
+   "es": "¿Cuál tiene más cafeína?"
+  },
+  "how": {
+   "en": "How much caffeine is in a typical serving of {x}?",
+   "de": "Wie viel Koffein steckt in einer üblichen Portion {x}?",
+   "es": "¿Cuánta cafeína hay en una ración normal de {x}?"
+  },
+  "rank": {
+   "en": "Most caffeine first",
+   "de": "Das meiste Koffein zuerst",
+   "es": "Más cafeína primero"
+  },
+  "unit": {
+   "en": "mg",
+   "de": "mg",
+   "es": "mg"
+  },
+  "items": [
+   {
+    "id": "energy-large",
+    "name": {
+     "en": "Energy drink (large can)",
+     "de": "Energydrink (große Dose)",
+     "es": "Bebida energética (lata grande)"
+    },
+    "value": 160,
+    "diff": 2
+   },
+   {
+    "id": "coffee",
+    "name": {
+     "en": "Filter coffee (cup)",
+     "de": "Filterkaffee (Tasse)",
+     "es": "Café de filtro (taza)"
+    },
+    "value": 95,
+    "diff": 1
+   },
+   {
+    "id": "redbull",
+    "name": {
+     "en": "Red Bull (250 ml)",
+     "de": "Red Bull (250 ml)",
+     "es": "Red Bull (250 ml)"
+    },
+    "value": 80,
+    "diff": 1
+   },
+   {
+    "id": "espresso",
+    "name": {
+     "en": "Espresso (single shot)",
+     "de": "Espresso (einfach)",
+     "es": "Espresso (solo)"
+    },
+    "value": 63,
+    "diff": 1
+   },
+   {
+    "id": "dew",
+    "name": {
+     "en": "Mountain Dew (can)",
+     "de": "Mountain Dew (Dose)",
+     "es": "Mountain Dew (lata)"
+    },
+    "value": 54,
+    "diff": 3
+   },
+   {
+    "id": "blacktea",
+    "name": {
+     "en": "Black tea (cup)",
+     "de": "Schwarztee (Tasse)",
+     "es": "Té negro (taza)"
+    },
+    "value": 47,
+    "diff": 2
+   },
+   {
+    "id": "drpepper",
+    "name": {
+     "en": "Dr Pepper (can)",
+     "de": "Dr Pepper (Dose)",
+     "es": "Dr Pepper (lata)"
+    },
+    "value": 41,
+    "diff": 3
+   },
+   {
+    "id": "cola",
+    "name": {
+     "en": "Cola (can)",
+     "de": "Cola (Dose)",
+     "es": "Cola (lata)"
+    },
+    "value": 34,
+    "diff": 2
+   },
+   {
+    "id": "greentea",
+    "name": {
+     "en": "Green tea (cup)",
+     "de": "Grüner Tee (Tasse)",
+     "es": "Té verde (taza)"
+    },
+    "value": 28,
+    "diff": 2
+   },
+   {
+    "id": "choc",
+    "name": {
+     "en": "Milk chocolate (bar)",
+     "de": "Milchschokolade (Tafel)",
+     "es": "Chocolate con leche (tableta)"
+    },
+    "value": 7,
+    "diff": 3
+   },
+   {
+    "id": "hotchoc",
+    "name": {
+     "en": "Hot chocolate (cup)",
+     "de": "Heiße Schokolade (Tasse)",
+     "es": "Chocolate caliente (taza)"
+    },
+    "value": 5,
+    "diff": 3
+   },
+   {
+    "id": "decaf",
+    "name": {
+     "en": "Decaf coffee (cup)",
+     "de": "Entkoffeinierter Kaffee (Tasse)",
+     "es": "Café descafeinado (taza)"
+    },
+    "value": 2,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "calories-burned",
+  "th": "health",
+  "ask": {
+   "en": "Which burns more calories per hour?",
+   "de": "Was verbrennt pro Stunde mehr Kalorien?",
+   "es": "¿Cuál quema más calorías por hora?"
+  },
+  "how": {
+   "en": "How many kcal does {x} burn in an hour (70 kg person)?",
+   "de": "Wie viele kcal verbrennt {x} in einer Stunde (70 kg)?",
+   "es": "¿Cuántas kcal quema {x} en una hora (persona de 70 kg)?"
+  },
+  "rank": {
+   "en": "Most calories burned first",
+   "de": "Der höchste Verbrauch zuerst",
+   "es": "Mayor gasto primero"
+  },
+  "unit": {
+   "en": "kcal",
+   "de": "kcal",
+   "es": "kcal"
+  },
+  "items": [
+   {
+    "id": "rope",
+    "name": {
+     "en": "Jumping rope",
+     "de": "Seilspringen",
+     "es": "Saltar a la comba"
+    },
+    "value": 750,
+    "diff": 2
+   },
+   {
+    "id": "running",
+    "name": {
+     "en": "Running (10 km/h)",
+     "de": "Laufen (10 km/h)",
+     "es": "Correr (10 km/h)"
+    },
+    "value": 600,
+    "diff": 1
+   },
+   {
+    "id": "cycling",
+    "name": {
+     "en": "Cycling (moderate)",
+     "de": "Radfahren (moderat)",
+     "es": "Ciclismo (moderado)"
+    },
+    "value": 500,
+    "diff": 2
+   },
+   {
+    "id": "swimming",
+    "name": {
+     "en": "Swimming",
+     "de": "Schwimmen",
+     "es": "Natación"
+    },
+    "value": 420,
+    "diff": 2
+   },
+   {
+    "id": "hiking",
+    "name": {
+     "en": "Hiking",
+     "de": "Wandern",
+     "es": "Senderismo"
+    },
+    "value": 370,
+    "diff": 2
+   },
+   {
+    "id": "golf",
+    "name": {
+     "en": "Golf (carrying clubs)",
+     "de": "Golf (Schläger tragen)",
+     "es": "Golf (cargando los palos)"
+    },
+    "value": 330,
+    "diff": 3
+   },
+   {
+    "id": "walking",
+    "name": {
+     "en": "Brisk walking",
+     "de": "Zügiges Gehen",
+     "es": "Caminar rápido"
+    },
+    "value": 300,
+    "diff": 1
+   },
+   {
+    "id": "gardening",
+    "name": {
+     "en": "Gardening",
+     "de": "Gartenarbeit",
+     "es": "Jardinería"
+    },
+    "value": 270,
+    "diff": 3
+   },
+   {
+    "id": "weights",
+    "name": {
+     "en": "Weight training",
+     "de": "Krafttraining",
+     "es": "Pesas"
+    },
+    "value": 220,
+    "diff": 2
+   },
+   {
+    "id": "yoga",
+    "name": {
+     "en": "Yoga",
+     "de": "Yoga",
+     "es": "Yoga"
+    },
+    "value": 180,
+    "diff": 2
+   },
+   {
+    "id": "bowling",
+    "name": {
+     "en": "Bowling",
+     "de": "Bowling",
+     "es": "Bolos"
+    },
+    "value": 150,
+    "diff": 3
+   },
+   {
+    "id": "standing",
+    "name": {
+     "en": "Standing",
+     "de": "Stehen",
+     "es": "Estar de pie"
+    },
+    "value": 130,
+    "diff": 2
+   },
+   {
+    "id": "tv",
+    "name": {
+     "en": "Watching TV",
+     "de": "Fernsehen",
+     "es": "Ver la tele"
+    },
+    "value": 90,
+    "diff": 1
+   },
+   {
+    "id": "sleeping",
+    "name": {
+     "en": "Sleeping",
+     "de": "Schlafen",
+     "es": "Dormir"
+    },
+    "value": 65,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "population",
+  "th": "geography",
+  "ask": {
+   "en": "Which country has more people?",
+   "de": "Welches Land hat mehr Einwohner?",
+   "es": "¿Qué país tiene más habitantes?"
+  },
+  "how": {
+   "en": "How many people live in {x}?",
+   "de": "Wie viele Menschen leben in {x}?",
+   "es": "¿Cuántas personas viven en {x}?"
+  },
+  "rank": {
+   "en": "Most people first",
+   "de": "Die meisten Einwohner zuerst",
+   "es": "Más habitantes primero"
+  },
+  "unit": {
+   "en": "million",
+   "de": "Mio.",
+   "es": "millones"
+  },
+  "items": [
+   {
+    "id": "india",
+    "name": {
+     "en": "India",
+     "de": "Indien",
+     "es": "India"
+    },
+    "value": 1430,
+    "diff": 1
+   },
+   {
+    "id": "usa",
+    "name": {
+     "en": "USA",
+     "de": "USA",
+     "es": "EE. UU."
+    },
+    "value": 340,
+    "diff": 1
+   },
+   {
+    "id": "indonesia",
+    "name": {
+     "en": "Indonesia",
+     "de": "Indonesien",
+     "es": "Indonesia"
+    },
+    "value": 278,
+    "diff": 2
+   },
+   {
+    "id": "brazil",
+    "name": {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    },
+    "value": 216,
+    "diff": 1
+   },
+   {
+    "id": "bangladesh",
+    "name": {
+     "en": "Bangladesh",
+     "de": "Bangladesch",
+     "es": "Bangladés"
+    },
+    "value": 173,
+    "diff": 2
+   },
+   {
+    "id": "russia",
+    "name": {
+     "en": "Russia",
+     "de": "Russland",
+     "es": "Rusia"
+    },
+    "value": 144,
+    "diff": 1
+   },
+   {
+    "id": "japan",
+    "name": {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    },
+    "value": 124,
+    "diff": 1
+   },
+   {
+    "id": "germany",
+    "name": {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    },
+    "value": 84,
+    "diff": 1
+   },
+   {
+    "id": "uk",
+    "name": {
+     "en": "United Kingdom",
+     "de": "Vereinigtes Königreich",
+     "es": "Reino Unido"
+    },
+    "value": 68,
+    "diff": 1
+   },
+   {
+    "id": "italy",
+    "name": {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    },
+    "value": 59,
+    "diff": 1
+   },
+   {
+    "id": "spain",
+    "name": {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    },
+    "value": 48,
+    "diff": 1
+   },
+   {
+    "id": "canada",
+    "name": {
+     "en": "Canada",
+     "de": "Kanada",
+     "es": "Canadá"
+    },
+    "value": 40,
+    "diff": 2
+   },
+   {
+    "id": "australia",
+    "name": {
+     "en": "Australia",
+     "de": "Australien",
+     "es": "Australia"
+    },
+    "value": 26.6,
+    "diff": 2
+   },
+   {
+    "id": "netherlands",
+    "name": {
+     "en": "Netherlands",
+     "de": "Niederlande",
+     "es": "Países Bajos"
+    },
+    "value": 17.9,
+    "diff": 2
+   },
+   {
+    "id": "sweden",
+    "name": {
+     "en": "Sweden",
+     "de": "Schweden",
+     "es": "Suecia"
+    },
+    "value": 10.5,
+    "diff": 2
+   },
+   {
+    "id": "switzerland",
+    "name": {
+     "en": "Switzerland",
+     "de": "Schweiz",
+     "es": "Suiza"
+    },
+    "value": 8.8,
+    "diff": 2
+   },
+   {
+    "id": "norway",
+    "name": {
+     "en": "Norway",
+     "de": "Norwegen",
+     "es": "Noruega"
+    },
+    "value": 5.5,
+    "diff": 2
+   },
+   {
+    "id": "iceland",
+    "name": {
+     "en": "Iceland",
+     "de": "Island",
+     "es": "Islandia"
+    },
+    "value": 0.4,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "country-area",
+  "th": "geography",
+  "ask": {
+   "en": "Which country is bigger?",
+   "de": "Welches Land ist größer?",
+   "es": "¿Qué país es más grande?"
+  },
+  "how": {
+   "en": "How big is {x}?",
+   "de": "Wie groß ist {x}?",
+   "es": "¿Qué tamaño tiene {x}?"
+  },
+  "rank": {
+   "en": "Biggest first",
+   "de": "Das Größte zuerst",
+   "es": "El más grande primero"
+  },
+  "unit": {
+   "en": "million km²",
+   "de": "Mio. km²",
+   "es": "mill. km²"
+  },
+  "items": [
+   {
+    "id": "russia",
+    "name": {
+     "en": "Russia",
+     "de": "Russland",
+     "es": "Rusia"
+    },
+    "value": 17.1,
+    "diff": 1
+   },
+   {
+    "id": "canada",
+    "name": {
+     "en": "Canada",
+     "de": "Kanada",
+     "es": "Canadá"
+    },
+    "value": 10,
+    "diff": 1
+   },
+   {
+    "id": "brazil",
+    "name": {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    },
+    "value": 8.5,
+    "diff": 1
+   },
+   {
+    "id": "australia",
+    "name": {
+     "en": "Australia",
+     "de": "Australien",
+     "es": "Australia"
+    },
+    "value": 7.7,
+    "diff": 1
+   },
+   {
+    "id": "india",
+    "name": {
+     "en": "India",
+     "de": "Indien",
+     "es": "India"
+    },
+    "value": 3.29,
+    "diff": 2
+   },
+   {
+    "id": "argentina",
+    "name": {
+     "en": "Argentina",
+     "de": "Argentinien",
+     "es": "Argentina"
+    },
+    "value": 2.78,
+    "diff": 2
+   },
+   {
+    "id": "algeria",
+    "name": {
+     "en": "Algeria",
+     "de": "Algerien",
+     "es": "Argelia"
+    },
+    "value": 2.38,
+    "diff": 3
+   },
+   {
+    "id": "saudi",
+    "name": {
+     "en": "Saudi Arabia",
+     "de": "Saudi-Arabien",
+     "es": "Arabia Saudí"
+    },
+    "value": 2.15,
+    "diff": 2
+   },
+   {
+    "id": "egypt",
+    "name": {
+     "en": "Egypt",
+     "de": "Ägypten",
+     "es": "Egipto"
+    },
+    "value": 1,
+    "diff": 2
+   },
+   {
+    "id": "france",
+    "name": {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    },
+    "value": 0.55,
+    "diff": 2
+   },
+   {
+    "id": "germany",
+    "name": {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    },
+    "value": 0.357,
+    "diff": 2
+   },
+   {
+    "id": "italy",
+    "name": {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    },
+    "value": 0.301,
+    "diff": 2
+   },
+   {
+    "id": "uk",
+    "name": {
+     "en": "United Kingdom",
+     "de": "Vereinigtes Königreich",
+     "es": "Reino Unido"
+    },
+    "value": 0.244,
+    "diff": 2
+   },
+   {
+    "id": "iceland",
+    "name": {
+     "en": "Iceland",
+     "de": "Island",
+     "es": "Islandia"
+    },
+    "value": 0.103,
+    "diff": 3
+   },
+   {
+    "id": "switzerland",
+    "name": {
+     "en": "Switzerland",
+     "de": "Schweiz",
+     "es": "Suiza"
+    },
+    "value": 0.041,
+    "diff": 3
+   },
+   {
+    "id": "monaco",
+    "name": {
+     "en": "Monaco",
+     "de": "Monaco",
+     "es": "Mónaco"
+    },
+    "value": 0.002,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "mountains",
+  "th": "geography",
+  "ask": {
+   "en": "Which is higher?",
+   "de": "Was ist höher?",
+   "es": "¿Cuál es más alto?"
+  },
+  "how": {
+   "en": "How high is {x}?",
+   "de": "Wie hoch ist {x}?",
+   "es": "¿Qué altura tiene {x}?"
+  },
+  "rank": {
+   "en": "Highest first",
+   "de": "Das Höchste zuerst",
+   "es": "El más alto primero"
+  },
+  "unit": {
+   "en": "m",
+   "de": "m",
+   "es": "m"
+  },
+  "items": [
+   {
+    "id": "everest",
+    "name": {
+     "en": "Mount Everest",
+     "de": "Mount Everest",
+     "es": "Monte Everest"
+    },
+    "value": 8849,
+    "diff": 1
+   },
+   {
+    "id": "aconcagua",
+    "name": {
+     "en": "Aconcagua",
+     "de": "Aconcagua",
+     "es": "Aconcagua"
+    },
+    "value": 6961,
+    "diff": 3
+   },
+   {
+    "id": "kili",
+    "name": {
+     "en": "Kilimanjaro",
+     "de": "Kilimandscharo",
+     "es": "Kilimanjaro"
+    },
+    "value": 5895,
+    "diff": 1
+   },
+   {
+    "id": "montblanc",
+    "name": {
+     "en": "Mont Blanc",
+     "de": "Mont Blanc",
+     "es": "Mont Blanc"
+    },
+    "value": 4806,
+    "diff": 1
+   },
+   {
+    "id": "maunakea",
+    "name": {
+     "en": "Mauna Kea",
+     "de": "Mauna Kea",
+     "es": "Mauna Kea"
+    },
+    "value": 4207,
+    "diff": 3
+   },
+   {
+    "id": "fuji",
+    "name": {
+     "en": "Mount Fuji",
+     "de": "Fuji",
+     "es": "Monte Fuji"
+    },
+    "value": 3776,
+    "diff": 2
+   },
+   {
+    "id": "etna",
+    "name": {
+     "en": "Mount Etna",
+     "de": "Ätna",
+     "es": "Etna"
+    },
+    "value": 3357,
+    "diff": 2
+   },
+   {
+    "id": "zugspitze",
+    "name": {
+     "en": "Zugspitze",
+     "de": "Zugspitze",
+     "es": "Zugspitze"
+    },
+    "value": 2962,
+    "diff": 2
+   },
+   {
+    "id": "kosciuszko",
+    "name": {
+     "en": "Mount Kosciuszko",
+     "de": "Mount Kosciuszko",
+     "es": "Monte Kosciuszko"
+    },
+    "value": 2228,
+    "diff": 3
+   },
+   {
+    "id": "bennevis",
+    "name": {
+     "en": "Ben Nevis",
+     "de": "Ben Nevis",
+     "es": "Ben Nevis"
+    },
+    "value": 1345,
+    "diff": 3
+   },
+   {
+    "id": "table",
+    "name": {
+     "en": "Table Mountain",
+     "de": "Tafelberg",
+     "es": "Montaña de la Mesa"
+    },
+    "value": 1086,
+    "diff": 3
+   },
+   {
+    "id": "uluru",
+    "name": {
+     "en": "Uluru",
+     "de": "Uluru",
+     "es": "Uluru"
+    },
+    "value": 863,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "rivers",
+  "th": "geography",
+  "ask": {
+   "en": "Which river is longer?",
+   "de": "Welcher Fluss ist länger?",
+   "es": "¿Qué río es más largo?"
+  },
+  "how": {
+   "en": "How long is {x}?",
+   "de": "Wie lang ist {x}?",
+   "es": "¿Qué longitud tiene {x}?"
+  },
+  "rank": {
+   "en": "Longest first",
+   "de": "Der Längste zuerst",
+   "es": "El más largo primero"
+  },
+  "unit": {
+   "en": "km",
+   "de": "km",
+   "es": "km"
+  },
+  "items": [
+   {
+    "id": "nile",
+    "name": {
+     "en": "Nile",
+     "de": "Nil",
+     "es": "Nilo"
+    },
+    "value": 6650,
+    "diff": 1
+   },
+   {
+    "id": "mekong",
+    "name": {
+     "en": "Mekong",
+     "de": "Mekong",
+     "es": "Mekong"
+    },
+    "value": 4350,
+    "diff": 3
+   },
+   {
+    "id": "mississippi",
+    "name": {
+     "en": "Mississippi",
+     "de": "Mississippi",
+     "es": "Misisipi"
+    },
+    "value": 3730,
+    "diff": 2
+   },
+   {
+    "id": "danube",
+    "name": {
+     "en": "Danube",
+     "de": "Donau",
+     "es": "Danubio"
+    },
+    "value": 2850,
+    "diff": 2
+   },
+   {
+    "id": "ganges",
+    "name": {
+     "en": "Ganges",
+     "de": "Ganges",
+     "es": "Ganges"
+    },
+    "value": 2525,
+    "diff": 2
+   },
+   {
+    "id": "orinoco",
+    "name": {
+     "en": "Orinoco",
+     "de": "Orinoco",
+     "es": "Orinoco"
+    },
+    "value": 2140,
+    "diff": 3
+   },
+   {
+    "id": "rhine",
+    "name": {
+     "en": "Rhine",
+     "de": "Rhein",
+     "es": "Rin"
+    },
+    "value": 1230,
+    "diff": 2
+   },
+   {
+    "id": "elbe",
+    "name": {
+     "en": "Elbe",
+     "de": "Elbe",
+     "es": "Elba"
+    },
+    "value": 1094,
+    "diff": 3
+   },
+   {
+    "id": "seine",
+    "name": {
+     "en": "Seine",
+     "de": "Seine",
+     "es": "Sena"
+    },
+    "value": 777,
+    "diff": 2
+   },
+   {
+    "id": "po",
+    "name": {
+     "en": "Po",
+     "de": "Po",
+     "es": "Po"
+    },
+    "value": 652,
+    "diff": 3
+   },
+   {
+    "id": "hudson",
+    "name": {
+     "en": "Hudson",
+     "de": "Hudson",
+     "es": "Hudson"
+    },
+    "value": 507,
+    "diff": 3
+   },
+   {
+    "id": "tiber",
+    "name": {
+     "en": "Tiber",
+     "de": "Tiber",
+     "es": "Tíber"
+    },
+    "value": 406,
+    "diff": 3
+   },
+   {
+    "id": "thames",
+    "name": {
+     "en": "Thames",
+     "de": "Themse",
+     "es": "Támesis"
+    },
+    "value": 346,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "buildings",
+  "th": "geography",
+  "ask": {
+   "en": "Which is taller?",
+   "de": "Was ist höher?",
+   "es": "¿Cuál es más alto?"
+  },
+  "how": {
+   "en": "How tall is {x}?",
+   "de": "Wie hoch ist {x}?",
+   "es": "¿Qué altura tiene {x}?"
+  },
+  "rank": {
+   "en": "Tallest first",
+   "de": "Das Höchste zuerst",
+   "es": "El más alto primero"
+  },
+  "unit": {
+   "en": "m",
+   "de": "m",
+   "es": "m"
+  },
+  "items": [
+   {
+    "id": "burj",
+    "name": {
+     "en": "Burj Khalifa",
+     "de": "Burj Khalifa",
+     "es": "Burj Khalifa"
+    },
+    "value": 828,
+    "diff": 1
+   },
+   {
+    "id": "shanghai",
+    "name": {
+     "en": "Shanghai Tower",
+     "de": "Shanghai Tower",
+     "es": "Torre de Shanghái"
+    },
+    "value": 632,
+    "diff": 2
+   },
+   {
+    "id": "cn",
+    "name": {
+     "en": "CN Tower",
+     "de": "CN Tower",
+     "es": "Torre CN"
+    },
+    "value": 553,
+    "diff": 2
+   },
+   {
+    "id": "empire",
+    "name": {
+     "en": "Empire State Building",
+     "de": "Empire State Building",
+     "es": "Empire State Building"
+    },
+    "value": 443,
+    "diff": 1
+   },
+   {
+    "id": "eiffel",
+    "name": {
+     "en": "Eiffel Tower",
+     "de": "Eiffelturm",
+     "es": "Torre Eiffel"
+    },
+    "value": 330,
+    "diff": 1
+   },
+   {
+    "id": "needle",
+    "name": {
+     "en": "Space Needle",
+     "de": "Space Needle",
+     "es": "Space Needle"
+    },
+    "value": 184,
+    "diff": 3
+   },
+   {
+    "id": "cologne",
+    "name": {
+     "en": "Cologne Cathedral",
+     "de": "Kölner Dom",
+     "es": "Catedral de Colonia"
+    },
+    "value": 157,
+    "diff": 2
+   },
+   {
+    "id": "pyramid",
+    "name": {
+     "en": "Great Pyramid of Giza",
+     "de": "Cheops-Pyramide",
+     "es": "Gran Pirámide de Guiza"
+    },
+    "value": 139,
+    "diff": 1
+   },
+   {
+    "id": "liberty",
+    "name": {
+     "en": "Statue of Liberty",
+     "de": "Freiheitsstatue",
+     "es": "Estatua de la Libertad"
+    },
+    "value": 93,
+    "diff": 1
+   },
+   {
+    "id": "taj",
+    "name": {
+     "en": "Taj Mahal",
+     "de": "Taj Mahal",
+     "es": "Taj Mahal"
+    },
+    "value": 73,
+    "diff": 2
+   },
+   {
+    "id": "opera",
+    "name": {
+     "en": "Sydney Opera House",
+     "de": "Sydney Opernhaus",
+     "es": "Ópera de Sídney"
+    },
+    "value": 65,
+    "diff": 2
+   },
+   {
+    "id": "pisa",
+    "name": {
+     "en": "Leaning Tower of Pisa",
+     "de": "Schiefer Turm von Pisa",
+     "es": "Torre de Pisa"
+    },
+    "value": 56,
+    "diff": 1
+   },
+   {
+    "id": "colosseum",
+    "name": {
+     "en": "Colosseum",
+     "de": "Kolosseum",
+     "es": "Coliseo"
+    },
+    "value": 48,
+    "diff": 2
+   },
+   {
+    "id": "brandenburg",
+    "name": {
+     "en": "Brandenburg Gate",
+     "de": "Brandenburger Tor",
+     "es": "Puerta de Brandeburgo"
+    },
+    "value": 26,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "landmark-age",
+  "th": "history",
+  "ask": {
+   "en": "Which is older?",
+   "de": "Was ist älter?",
+   "es": "¿Cuál es más antiguo?"
+  },
+  "how": {
+   "en": "How old is {x}?",
+   "de": "Wie alt ist {x}?",
+   "es": "¿Cuántos años tiene {x}?"
+  },
+  "rank": {
+   "en": "Oldest first",
+   "de": "Das Älteste zuerst",
+   "es": "El más antiguo primero"
+  },
+  "unit": {
+   "en": "years",
+   "de": "Jahre",
+   "es": "años"
+  },
+  "items": [
+   {
+    "id": "stonehenge",
+    "name": {
+     "en": "Stonehenge",
+     "de": "Stonehenge",
+     "es": "Stonehenge"
+    },
+    "value": 5000,
+    "diff": 2
+   },
+   {
+    "id": "pyramid",
+    "name": {
+     "en": "Great Pyramid of Giza",
+     "de": "Cheops-Pyramide",
+     "es": "Gran Pirámide de Guiza"
+    },
+    "value": 4500,
+    "diff": 1
+   },
+   {
+    "id": "parthenon",
+    "name": {
+     "en": "Parthenon (Athens)",
+     "de": "Parthenon (Athen)",
+     "es": "Partenón (Atenas)"
+    },
+    "value": 2450,
+    "diff": 2
+   },
+   {
+    "id": "colosseum",
+    "name": {
+     "en": "Colosseum",
+     "de": "Kolosseum",
+     "es": "Coliseo"
+    },
+    "value": 1950,
+    "diff": 1
+   },
+   {
+    "id": "hagia",
+    "name": {
+     "en": "Hagia Sophia",
+     "de": "Hagia Sophia",
+     "es": "Santa Sofía"
+    },
+    "value": 1490,
+    "diff": 3
+   },
+   {
+    "id": "chichen",
+    "name": {
+     "en": "Chichén Itzá",
+     "de": "Chichén Itzá",
+     "es": "Chichén Itzá"
+    },
+    "value": 1100,
+    "diff": 3
+   },
+   {
+    "id": "angkor",
+    "name": {
+     "en": "Angkor Wat",
+     "de": "Angkor Wat",
+     "es": "Angkor Wat"
+    },
+    "value": 880,
+    "diff": 3
+   },
+   {
+    "id": "machu",
+    "name": {
+     "en": "Machu Picchu",
+     "de": "Machu Picchu",
+     "es": "Machu Picchu"
+    },
+    "value": 570,
+    "diff": 2
+   },
+   {
+    "id": "taj",
+    "name": {
+     "en": "Taj Mahal",
+     "de": "Taj Mahal",
+     "es": "Taj Mahal"
+    },
+    "value": 370,
+    "diff": 2
+   },
+   {
+    "id": "bigben",
+    "name": {
+     "en": "Big Ben (tower)",
+     "de": "Big Ben (Turm)",
+     "es": "Big Ben (torre)"
+    },
+    "value": 165,
+    "diff": 3
+   },
+   {
+    "id": "eiffel",
+    "name": {
+     "en": "Eiffel Tower",
+     "de": "Eiffelturm",
+     "es": "Torre Eiffel"
+    },
+    "value": 135,
+    "diff": 1
+   },
+   {
+    "id": "empire",
+    "name": {
+     "en": "Empire State Building",
+     "de": "Empire State Building",
+     "es": "Empire State Building"
+    },
+    "value": 95,
+    "diff": 2
+   },
+   {
+    "id": "opera",
+    "name": {
+     "en": "Sydney Opera House",
+     "de": "Sydney Opernhaus",
+     "es": "Ópera de Sídney"
+    },
+    "value": 50,
+    "diff": 2
+   },
+   {
+    "id": "burj",
+    "name": {
+     "en": "Burj Khalifa",
+     "de": "Burj Khalifa",
+     "es": "Burj Khalifa"
+    },
+    "value": 15,
+    "diff": 1
+   }
+  ]
+ },
+ {
+  "id": "animal-speed",
+  "th": "mint",
+  "ask": {
+   "en": "Which is faster?",
+   "de": "Was ist schneller?",
+   "es": "¿Cuál es más rápido?"
+  },
+  "how": {
+   "en": "How fast can {x} go?",
+   "de": "Wie schnell kann {x} werden?",
+   "es": "¿A qué velocidad puede ir {x}?"
+  },
+  "rank": {
+   "en": "Fastest first",
+   "de": "Das Schnellste zuerst",
+   "es": "El más rápido primero"
+  },
+  "unit": {
+   "en": "km/h",
+   "de": "km/h",
+   "es": "km/h"
+  },
+  "items": [
+   {
+    "id": "falcon",
+    "name": {
+     "en": "Peregrine falcon (diving)",
+     "de": "Wanderfalke (Sturzflug)",
+     "es": "Halcón peregrino (en picado)"
+    },
+    "value": 390,
+    "diff": 2
+   },
+   {
+    "id": "cheetah",
+    "name": {
+     "en": "Cheetah",
+     "de": "Gepard",
+     "es": "Guepardo"
+    },
+    "value": 110,
+    "diff": 1
+   },
+   {
+    "id": "pronghorn",
+    "name": {
+     "en": "Pronghorn",
+     "de": "Gabelbock",
+     "es": "Berrendo"
+    },
+    "value": 88,
+    "diff": 3
+   },
+   {
+    "id": "lion",
+    "name": {
+     "en": "Lion",
+     "de": "Löwe",
+     "es": "León"
+    },
+    "value": 80,
+    "diff": 1
+   },
+   {
+    "id": "ostrich",
+    "name": {
+     "en": "Ostrich",
+     "de": "Strauß",
+     "es": "Avestruz"
+    },
+    "value": 70,
+    "diff": 2
+   },
+   {
+    "id": "horse",
+    "name": {
+     "en": "Horse",
+     "de": "Pferd",
+     "es": "Caballo"
+    },
+    "value": 55,
+    "diff": 1
+   },
+   {
+    "id": "bolt",
+    "name": {
+     "en": "Usain Bolt",
+     "de": "Usain Bolt",
+     "es": "Usain Bolt"
+    },
+    "value": 44,
+    "diff": 1
+   },
+   {
+    "id": "elephant",
+    "name": {
+     "en": "Elephant",
+     "de": "Elefant",
+     "es": "Elefante"
+    },
+    "value": 35,
+    "diff": 2
+   },
+   {
+    "id": "chicken",
+    "name": {
+     "en": "Chicken",
+     "de": "Huhn",
+     "es": "Gallina"
+    },
+    "value": 14,
+    "diff": 2
+   },
+   {
+    "id": "tortoise",
+    "name": {
+     "en": "Tortoise",
+     "de": "Schildkröte",
+     "es": "Tortuga"
+    },
+    "value": 0.3,
+    "diff": 2
+   },
+   {
+    "id": "sloth",
+    "name": {
+     "en": "Sloth",
+     "de": "Faultier",
+     "es": "Perezoso"
+    },
+    "value": 0.24,
+    "diff": 3
+   },
+   {
+    "id": "snail",
+    "name": {
+     "en": "Garden snail",
+     "de": "Gartenschnecke",
+     "es": "Caracol de jardín"
+    },
+    "value": 0.05,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "animal-weight",
+  "th": "mint",
+  "ask": {
+   "en": "Which is heavier?",
+   "de": "Was ist schwerer?",
+   "es": "¿Cuál pesa más?"
+  },
+  "how": {
+   "en": "How much does {x} weigh?",
+   "de": "Wie viel wiegt {x}?",
+   "es": "¿Cuánto pesa {x}?"
+  },
+  "rank": {
+   "en": "Heaviest first",
+   "de": "Das Schwerste zuerst",
+   "es": "El más pesado primero"
+  },
+  "unit": {
+   "en": "kg",
+   "de": "kg",
+   "es": "kg"
+  },
+  "items": [
+   {
+    "id": "whale",
+    "name": {
+     "en": "Blue whale",
+     "de": "Blauwal",
+     "es": "Ballena azul"
+    },
+    "value": 150000,
+    "diff": 1
+   },
+   {
+    "id": "elephant",
+    "name": {
+     "en": "African elephant",
+     "de": "Afrikanischer Elefant",
+     "es": "Elefante africano"
+    },
+    "value": 6000,
+    "diff": 1
+   },
+   {
+    "id": "rhino",
+    "name": {
+     "en": "White rhino",
+     "de": "Breitmaulnashorn",
+     "es": "Rinoceronte blanco"
+    },
+    "value": 2300,
+    "diff": 2
+   },
+   {
+    "id": "hippo",
+    "name": {
+     "en": "Hippo",
+     "de": "Nilpferd",
+     "es": "Hipopótamo"
+    },
+    "value": 1500,
+    "diff": 2
+   },
+   {
+    "id": "giraffe",
+    "name": {
+     "en": "Giraffe",
+     "de": "Giraffe",
+     "es": "Jirafa"
+    },
+    "value": 1200,
+    "diff": 2
+   },
+   {
+    "id": "cow",
+    "name": {
+     "en": "Cow",
+     "de": "Kuh",
+     "es": "Vaca"
+    },
+    "value": 700,
+    "diff": 1
+   },
+   {
+    "id": "polar",
+    "name": {
+     "en": "Polar bear",
+     "de": "Eisbär",
+     "es": "Oso polar"
+    },
+    "value": 450,
+    "diff": 2
+   },
+   {
+    "id": "lion",
+    "name": {
+     "en": "Lion",
+     "de": "Löwe",
+     "es": "León"
+    },
+    "value": 190,
+    "diff": 2
+   },
+   {
+    "id": "gorilla",
+    "name": {
+     "en": "Gorilla",
+     "de": "Gorilla",
+     "es": "Gorila"
+    },
+    "value": 160,
+    "diff": 2
+   },
+   {
+    "id": "human",
+    "name": {
+     "en": "Human",
+     "de": "Mensch",
+     "es": "Humano"
+    },
+    "value": 70,
+    "diff": 1
+   },
+   {
+    "id": "wolf",
+    "name": {
+     "en": "Wolf",
+     "de": "Wolf",
+     "es": "Lobo"
+    },
+    "value": 40,
+    "diff": 2
+   },
+   {
+    "id": "cat",
+    "name": {
+     "en": "Domestic cat",
+     "de": "Hauskatze",
+     "es": "Gato doméstico"
+    },
+    "value": 4,
+    "diff": 1
+   },
+   {
+    "id": "rabbit",
+    "name": {
+     "en": "Rabbit",
+     "de": "Kaninchen",
+     "es": "Conejo"
+    },
+    "value": 2,
+    "diff": 1
+   },
+   {
+    "id": "mouse",
+    "name": {
+     "en": "Mouse",
+     "de": "Maus",
+     "es": "Ratón"
+    },
+    "value": 0.02,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "animal-lifespan",
+  "th": "mint",
+  "ask": {
+   "en": "Which lives longer?",
+   "de": "Wer lebt länger?",
+   "es": "¿Cuál vive más?"
+  },
+  "how": {
+   "en": "How old can {x} get?",
+   "de": "Wie alt kann {x} werden?",
+   "es": "¿Cuántos años puede vivir {x}?"
+  },
+  "rank": {
+   "en": "Longest life first",
+   "de": "Das längste Leben zuerst",
+   "es": "La vida más larga primero"
+  },
+  "unit": {
+   "en": "years",
+   "de": "Jahre",
+   "es": "años"
+  },
+  "items": [
+   {
+    "id": "shark",
+    "name": {
+     "en": "Greenland shark",
+     "de": "Grönlandhai",
+     "es": "Tiburón de Groenlandia"
+    },
+    "value": 270,
+    "diff": 3
+   },
+   {
+    "id": "bowhead",
+    "name": {
+     "en": "Bowhead whale",
+     "de": "Grönlandwal",
+     "es": "Ballena de Groenlandia"
+    },
+    "value": 200,
+    "diff": 3
+   },
+   {
+    "id": "tortoise",
+    "name": {
+     "en": "Giant tortoise",
+     "de": "Riesenschildkröte",
+     "es": "Tortuga gigante"
+    },
+    "value": 150,
+    "diff": 2
+   },
+   {
+    "id": "human",
+    "name": {
+     "en": "Human",
+     "de": "Mensch",
+     "es": "Humano"
+    },
+    "value": 80,
+    "diff": 1
+   },
+   {
+    "id": "elephant",
+    "name": {
+     "en": "Elephant",
+     "de": "Elefant",
+     "es": "Elefante"
+    },
+    "value": 65,
+    "diff": 2
+   },
+   {
+    "id": "horse",
+    "name": {
+     "en": "Horse",
+     "de": "Pferd",
+     "es": "Caballo"
+    },
+    "value": 28,
+    "diff": 2
+   },
+   {
+    "id": "cow",
+    "name": {
+     "en": "Cow",
+     "de": "Kuh",
+     "es": "Vaca"
+    },
+    "value": 20,
+    "diff": 2
+   },
+   {
+    "id": "cat",
+    "name": {
+     "en": "Cat",
+     "de": "Katze",
+     "es": "Gato"
+    },
+    "value": 15,
+    "diff": 1
+   },
+   {
+    "id": "dog",
+    "name": {
+     "en": "Dog",
+     "de": "Hund",
+     "es": "Perro"
+    },
+    "value": 12,
+    "diff": 1
+   },
+   {
+    "id": "rabbit",
+    "name": {
+     "en": "Rabbit",
+     "de": "Kaninchen",
+     "es": "Conejo"
+    },
+    "value": 9,
+    "diff": 2
+   },
+   {
+    "id": "chicken",
+    "name": {
+     "en": "Chicken",
+     "de": "Huhn",
+     "es": "Gallina"
+    },
+    "value": 7,
+    "diff": 2
+   },
+   {
+    "id": "hamster",
+    "name": {
+     "en": "Hamster",
+     "de": "Hamster",
+     "es": "Hámster"
+    },
+    "value": 2.5,
+    "diff": 2
+   },
+   {
+    "id": "mouse",
+    "name": {
+     "en": "Mouse",
+     "de": "Maus",
+     "es": "Ratón"
+    },
+    "value": 2,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "solar-distance",
+  "th": "mint",
+  "ask": {
+   "en": "Which is farther from the Sun?",
+   "de": "Was ist weiter von der Sonne entfernt?",
+   "es": "¿Cuál está más lejos del Sol?"
+  },
+  "how": {
+   "en": "How far from the Sun is {x}?",
+   "de": "Wie weit ist {x} von der Sonne entfernt?",
+   "es": "¿A qué distancia del Sol está {x}?"
+  },
+  "rank": {
+   "en": "Farthest first",
+   "de": "Das Weiteste zuerst",
+   "es": "El más lejano primero"
+  },
+  "unit": {
+   "en": "million km",
+   "de": "Mio. km",
+   "es": "mill. km"
+  },
+  "items": [
+   {
+    "id": "mercury",
+    "name": {
+     "en": "Mercury",
+     "de": "Merkur",
+     "es": "Mercurio"
+    },
+    "value": 58,
+    "diff": 1
+   },
+   {
+    "id": "venus",
+    "name": {
+     "en": "Venus",
+     "de": "Venus",
+     "es": "Venus"
+    },
+    "value": 108,
+    "diff": 1
+   },
+   {
+    "id": "earth",
+    "name": {
+     "en": "Earth",
+     "de": "Erde",
+     "es": "Tierra"
+    },
+    "value": 150,
+    "diff": 1
+   },
+   {
+    "id": "mars",
+    "name": {
+     "en": "Mars",
+     "de": "Mars",
+     "es": "Marte"
+    },
+    "value": 228,
+    "diff": 1
+   },
+   {
+    "id": "ceres",
+    "name": {
+     "en": "Ceres",
+     "de": "Ceres",
+     "es": "Ceres"
+    },
+    "value": 414,
+    "diff": 3
+   },
+   {
+    "id": "jupiter",
+    "name": {
+     "en": "Jupiter",
+     "de": "Jupiter",
+     "es": "Júpiter"
+    },
+    "value": 778,
+    "diff": 1
+   },
+   {
+    "id": "saturn",
+    "name": {
+     "en": "Saturn",
+     "de": "Saturn",
+     "es": "Saturno"
+    },
+    "value": 1434,
+    "diff": 1
+   },
+   {
+    "id": "uranus",
+    "name": {
+     "en": "Uranus",
+     "de": "Uranus",
+     "es": "Urano"
+    },
+    "value": 2871,
+    "diff": 2
+   },
+   {
+    "id": "neptune",
+    "name": {
+     "en": "Neptune",
+     "de": "Neptun",
+     "es": "Neptuno"
+    },
+    "value": 4495,
+    "diff": 2
+   },
+   {
+    "id": "halley",
+    "name": {
+     "en": "Halley's Comet (farthest point)",
+     "de": "Halleyscher Komet (fernster Punkt)",
+     "es": "Cometa Halley (punto más lejano)"
+    },
+    "value": 5250,
+    "diff": 3
+   },
+   {
+    "id": "pluto",
+    "name": {
+     "en": "Pluto",
+     "de": "Pluto",
+     "es": "Plutón"
+    },
+    "value": 5906,
+    "diff": 2
+   },
+   {
+    "id": "makemake",
+    "name": {
+     "en": "Makemake",
+     "de": "Makemake",
+     "es": "Makemake"
+    },
+    "value": 6850,
+    "diff": 3
+   },
+   {
+    "id": "eris",
+    "name": {
+     "en": "Eris",
+     "de": "Eris",
+     "es": "Eris"
+    },
+    "value": 10150,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "space-size",
+  "th": "mint",
+  "ask": {
+   "en": "Which is bigger?",
+   "de": "Was ist größer?",
+   "es": "¿Cuál es más grande?"
+  },
+  "how": {
+   "en": "What is the diameter of {x}?",
+   "de": "Welchen Durchmesser hat {x}?",
+   "es": "¿Qué diámetro tiene {x}?"
+  },
+  "rank": {
+   "en": "Biggest first",
+   "de": "Das Größte zuerst",
+   "es": "El más grande primero"
+  },
+  "unit": {
+   "en": "km",
+   "de": "km",
+   "es": "km"
+  },
+  "items": [
+   {
+    "id": "sun",
+    "name": {
+     "en": "Sun",
+     "de": "Sonne",
+     "es": "Sol"
+    },
+    "value": 1392700,
+    "diff": 1
+   },
+   {
+    "id": "jupiter",
+    "name": {
+     "en": "Jupiter",
+     "de": "Jupiter",
+     "es": "Júpiter"
+    },
+    "value": 139800,
+    "diff": 1
+   },
+   {
+    "id": "saturn",
+    "name": {
+     "en": "Saturn",
+     "de": "Saturn",
+     "es": "Saturno"
+    },
+    "value": 116500,
+    "diff": 1
+   },
+   {
+    "id": "uranus",
+    "name": {
+     "en": "Uranus",
+     "de": "Uranus",
+     "es": "Urano"
+    },
+    "value": 50700,
+    "diff": 2
+   },
+   {
+    "id": "earth",
+    "name": {
+     "en": "Earth",
+     "de": "Erde",
+     "es": "Tierra"
+    },
+    "value": 12742,
+    "diff": 1
+   },
+   {
+    "id": "mars",
+    "name": {
+     "en": "Mars",
+     "de": "Mars",
+     "es": "Marte"
+    },
+    "value": 6779,
+    "diff": 1
+   },
+   {
+    "id": "mercury",
+    "name": {
+     "en": "Mercury",
+     "de": "Merkur",
+     "es": "Mercurio"
+    },
+    "value": 4879,
+    "diff": 2
+   },
+   {
+    "id": "moon",
+    "name": {
+     "en": "Moon",
+     "de": "Mond",
+     "es": "Luna"
+    },
+    "value": 3475,
+    "diff": 1
+   },
+   {
+    "id": "pluto",
+    "name": {
+     "en": "Pluto",
+     "de": "Pluto",
+     "es": "Plutón"
+    },
+    "value": 2377,
+    "diff": 2
+   },
+   {
+    "id": "ceres",
+    "name": {
+     "en": "Ceres",
+     "de": "Ceres",
+     "es": "Ceres"
+    },
+    "value": 940,
+    "diff": 3
+   },
+   {
+    "id": "phobos",
+    "name": {
+     "en": "Phobos",
+     "de": "Phobos",
+     "es": "Fobos"
+    },
+    "value": 22,
+    "diff": 3
+   },
+   {
+    "id": "halley",
+    "name": {
+     "en": "Halley's Comet (nucleus)",
+     "de": "Halleyscher Komet (Kern)",
+     "es": "Cometa Halley (núcleo)"
+    },
+    "value": 11,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "melting-point",
+  "th": "mint",
+  "ask": {
+   "en": "Which melts at a higher temperature?",
+   "de": "Was schmilzt bei höherer Temperatur?",
+   "es": "¿Qué se funde a mayor temperatura?"
+  },
+  "how": {
+   "en": "At what temperature does {x} melt?",
+   "de": "Bei welcher Temperatur schmilzt {x}?",
+   "es": "¿A qué temperatura se funde {x}?"
+  },
+  "rank": {
+   "en": "Highest first",
+   "de": "Das Höchste zuerst",
+   "es": "El más alto primero"
+  },
+  "unit": {
+   "en": "°C",
+   "de": "°C",
+   "es": "°C"
+  },
+  "items": [
+   {
+    "id": "tungsten",
+    "name": {
+     "en": "Tungsten",
+     "de": "Wolfram",
+     "es": "Wolframio"
+    },
+    "value": 3422,
+    "diff": 3
+   },
+   {
+    "id": "platinum",
+    "name": {
+     "en": "Platinum",
+     "de": "Platin",
+     "es": "Platino"
+    },
+    "value": 1768,
+    "diff": 3
+   },
+   {
+    "id": "iron",
+    "name": {
+     "en": "Iron",
+     "de": "Eisen",
+     "es": "Hierro"
+    },
+    "value": 1538,
+    "diff": 2
+   },
+   {
+    "id": "gold",
+    "name": {
+     "en": "Gold",
+     "de": "Gold",
+     "es": "Oro"
+    },
+    "value": 1064,
+    "diff": 1
+   },
+   {
+    "id": "silver",
+    "name": {
+     "en": "Silver",
+     "de": "Silber",
+     "es": "Plata"
+    },
+    "value": 962,
+    "diff": 2
+   },
+   {
+    "id": "aluminium",
+    "name": {
+     "en": "Aluminium",
+     "de": "Aluminium",
+     "es": "Aluminio"
+    },
+    "value": 660,
+    "diff": 2
+   },
+   {
+    "id": "zinc",
+    "name": {
+     "en": "Zinc",
+     "de": "Zink",
+     "es": "Zinc"
+    },
+    "value": 420,
+    "diff": 3
+   },
+   {
+    "id": "lead",
+    "name": {
+     "en": "Lead",
+     "de": "Blei",
+     "es": "Plomo"
+    },
+    "value": 327,
+    "diff": 2
+   },
+   {
+    "id": "bismuth",
+    "name": {
+     "en": "Bismuth",
+     "de": "Wismut",
+     "es": "Bismuto"
+    },
+    "value": 271,
+    "diff": 3
+   },
+   {
+    "id": "tin",
+    "name": {
+     "en": "Tin",
+     "de": "Zinn",
+     "es": "Estaño"
+    },
+    "value": 232,
+    "diff": 2
+   },
+   {
+    "id": "lithium",
+    "name": {
+     "en": "Lithium",
+     "de": "Lithium",
+     "es": "Litio"
+    },
+    "value": 181,
+    "diff": 3
+   },
+   {
+    "id": "sodium",
+    "name": {
+     "en": "Sodium",
+     "de": "Natrium",
+     "es": "Sodio"
+    },
+    "value": 98,
+    "diff": 3
+   },
+   {
+    "id": "gallium",
+    "name": {
+     "en": "Gallium",
+     "de": "Gallium",
+     "es": "Galio"
+    },
+    "value": 30,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "vehicle-speed",
+  "th": "mint",
+  "ask": {
+   "en": "Which is faster?",
+   "de": "Was ist schneller?",
+   "es": "¿Cuál es más rápido?"
+  },
+  "how": {
+   "en": "How fast does {x} go?",
+   "de": "Wie schnell ist {x}?",
+   "es": "¿A qué velocidad va {x}?"
+  },
+  "rank": {
+   "en": "Fastest first",
+   "de": "Das Schnellste zuerst",
+   "es": "El más rápido primero"
+  },
+  "unit": {
+   "en": "km/h",
+   "de": "km/h",
+   "es": "km/h"
+  },
+  "items": [
+   {
+    "id": "parker",
+    "name": {
+     "en": "Parker Solar Probe (record)",
+     "de": "Parker Solar Probe (Rekord)",
+     "es": "Sonda solar Parker (récord)"
+    },
+    "value": 692000,
+    "diff": 3
+   },
+   {
+    "id": "iss",
+    "name": {
+     "en": "International Space Station",
+     "de": "Internationale Raumstation",
+     "es": "Estación Espacial Internacional"
+    },
+    "value": 27600,
+    "diff": 2
+   },
+   {
+    "id": "sr71",
+    "name": {
+     "en": "SR-71 Blackbird",
+     "de": "SR-71 Blackbird",
+     "es": "SR-71 Blackbird"
+    },
+    "value": 3530,
+    "diff": 3
+   },
+   {
+    "id": "concorde",
+    "name": {
+     "en": "Concorde",
+     "de": "Concorde",
+     "es": "Concorde"
+    },
+    "value": 2180,
+    "diff": 2
+   },
+   {
+    "id": "sound",
+    "name": {
+     "en": "Speed of sound (at sea level)",
+     "de": "Schallgeschwindigkeit (auf Meereshöhe)",
+     "es": "Velocidad del sonido (a nivel del mar)"
+    },
+    "value": 1235,
+    "diff": 2
+   },
+   {
+    "id": "b747",
+    "name": {
+     "en": "Boeing 747 (cruising)",
+     "de": "Boeing 747 (Reiseflug)",
+     "es": "Boeing 747 (de crucero)"
+    },
+    "value": 913,
+    "diff": 2
+   },
+   {
+    "id": "maglev",
+    "name": {
+     "en": "Shanghai Maglev train",
+     "de": "Shanghaier Transrapid",
+     "es": "Tren maglev de Shanghái"
+    },
+    "value": 431,
+    "diff": 3
+   },
+   {
+    "id": "f1",
+    "name": {
+     "en": "Formula 1 car (top speed)",
+     "de": "Formel-1-Wagen (Höchstgeschwindigkeit)",
+     "es": "Coche de Fórmula 1 (velocidad máxima)"
+    },
+    "value": 370,
+    "diff": 2
+   },
+   {
+    "id": "shinkansen",
+    "name": {
+     "en": "Shinkansen bullet train",
+     "de": "Shinkansen-Hochgeschwindigkeitszug",
+     "es": "Tren bala Shinkansen"
+    },
+    "value": 320,
+    "diff": 1
+   },
+   {
+    "id": "car",
+    "name": {
+     "en": "Car on the motorway",
+     "de": "Auto auf der Autobahn",
+     "es": "Coche en la autopista"
+    },
+    "value": 120,
+    "diff": 1
+   },
+   {
+    "id": "bolt",
+    "name": {
+     "en": "Usain Bolt",
+     "de": "Usain Bolt",
+     "es": "Usain Bolt"
+    },
+    "value": 44,
+    "diff": 1
+   },
+   {
+    "id": "bike",
+    "name": {
+     "en": "Commuter bicycle",
+     "de": "Alltagsfahrrad",
+     "es": "Bicicleta de diario"
+    },
+    "value": 18,
+    "diff": 1
+   },
+   {
+    "id": "walking",
+    "name": {
+     "en": "Walking",
+     "de": "Gehen",
+     "es": "Caminar"
+    },
+    "value": 5,
+    "diff": 1
+   }
+  ]
+ },
+ {
+  "id": "venues",
+  "th": "sport",
+  "ask": {
+   "en": "Which holds more people?",
+   "de": "Was fasst mehr Menschen?",
+   "es": "¿Cuál tiene más aforo?"
+  },
+  "how": {
+   "en": "How many people fit into {x}?",
+   "de": "Wie viele Menschen passen in {x}?",
+   "es": "¿Cuántas personas caben en {x}?"
+  },
+  "rank": {
+   "en": "Most seats first",
+   "de": "Die meisten Plätze zuerst",
+   "es": "Más aforo primero"
+  },
+  "unit": {
+   "en": "seats",
+   "de": "Plätze",
+   "es": "plazas"
+  },
+  "items": [
+   {
+    "id": "modi",
+    "name": {
+     "en": "Narendra Modi Stadium (Ahmedabad)",
+     "de": "Narendra-Modi-Stadion (Ahmedabad)",
+     "es": "Estadio Narendra Modi (Ahmedabad)"
+    },
+    "value": 132000,
+    "diff": 3
+   },
+   {
+    "id": "mcg",
+    "name": {
+     "en": "Melbourne Cricket Ground",
+     "de": "Melbourne Cricket Ground",
+     "es": "Melbourne Cricket Ground"
+    },
+    "value": 100000,
+    "diff": 2
+   },
+   {
+    "id": "gbk",
+    "name": {
+     "en": "Gelora Bung Karno Stadium (Jakarta)",
+     "de": "Gelora-Bung-Karno-Stadion (Jakarta)",
+     "es": "Estadio Gelora Bung Karno (Yakarta)"
+    },
+    "value": 77000,
+    "diff": 3
+   },
+   {
+    "id": "eden",
+    "name": {
+     "en": "Eden Gardens (Kolkata)",
+     "de": "Eden Gardens (Kalkutta)",
+     "es": "Eden Gardens (Calcuta)"
+    },
+    "value": 66000,
+    "diff": 3
+   },
+   {
+    "id": "tokyodome",
+    "name": {
+     "en": "Tokyo Dome",
+     "de": "Tokyo Dome",
+     "es": "Tokyo Dome"
+    },
+    "value": 55000,
+    "diff": 3
+   },
+   {
+    "id": "colosseum",
+    "name": {
+     "en": "Colosseum (Rome)",
+     "de": "Kolosseum (Rom)",
+     "es": "Coliseo (Roma)"
+    },
+    "value": 50000,
+    "diff": 1
+   },
+   {
+    "id": "lords",
+    "name": {
+     "en": "Lord's Cricket Ground",
+     "de": "Lord's Cricket Ground",
+     "es": "Lord's Cricket Ground"
+    },
+    "value": 31000,
+    "diff": 3
+   },
+   {
+    "id": "ashe",
+    "name": {
+     "en": "Arthur Ashe Stadium (New York)",
+     "de": "Arthur-Ashe-Stadion (New York)",
+     "es": "Estadio Arthur Ashe (Nueva York)"
+    },
+    "value": 23800,
+    "diff": 3
+   },
+   {
+    "id": "msg",
+    "name": {
+     "en": "Madison Square Garden",
+     "de": "Madison Square Garden",
+     "es": "Madison Square Garden"
+    },
+    "value": 20000,
+    "diff": 2
+   },
+   {
+    "id": "bowl",
+    "name": {
+     "en": "Hollywood Bowl",
+     "de": "Hollywood Bowl",
+     "es": "Hollywood Bowl"
+    },
+    "value": 17500,
+    "diff": 3
+   },
+   {
+    "id": "centre",
+    "name": {
+     "en": "Wimbledon Centre Court",
+     "de": "Wimbledon Centre Court",
+     "es": "Pista Central de Wimbledon"
+    },
+    "value": 15000,
+    "diff": 2
+   },
+   {
+    "id": "albert",
+    "name": {
+     "en": "Royal Albert Hall",
+     "de": "Royal Albert Hall",
+     "es": "Royal Albert Hall"
+    },
+    "value": 5270,
+    "diff": 3
+   },
+   {
+    "id": "opera",
+    "name": {
+     "en": "Sydney Opera House (concert hall)",
+     "de": "Sydney Opernhaus (Konzertsaal)",
+     "es": "Ópera de Sídney (sala de conciertos)"
+    },
+    "value": 2680,
+    "diff": 3
+   },
+   {
+    "id": "scala",
+    "name": {
+     "en": "La Scala (Milan)",
+     "de": "Mailänder Scala",
+     "es": "La Scala (Milán)"
+    },
+    "value": 2030,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "football-stadiums",
+  "th": "football",
+  "ask": {
+   "en": "Which stadium is bigger?",
+   "de": "Welches Stadion ist größer?",
+   "es": "¿Qué estadio es más grande?"
+  },
+  "how": {
+   "en": "How many people fit into {x}?",
+   "de": "Wie viele Zuschauer passen in {x}?",
+   "es": "¿Cuántos espectadores caben en {x}?"
+  },
+  "rank": {
+   "en": "Biggest first",
+   "de": "Das Größte zuerst",
+   "es": "El más grande primero"
+  },
+  "unit": {
+   "en": "seats",
+   "de": "Plätze",
+   "es": "plazas"
+  },
+  "items": [
+   {
+    "id": "rungrado",
+    "name": {
+     "en": "Rungrado May Day Stadium (Pyongyang)",
+     "de": "Rungrado-Stadion (Pjöngjang)",
+     "es": "Estadio Rungrado (Pionyang)"
+    },
+    "value": 114000,
+    "diff": 3
+   },
+   {
+    "id": "wembley",
+    "name": {
+     "en": "Wembley Stadium (London)",
+     "de": "Wembley-Stadion (London)",
+     "es": "Estadio de Wembley (Londres)"
+    },
+    "value": 90000,
+    "diff": 1
+   },
+   {
+    "id": "maracana",
+    "name": {
+     "en": "Maracanã (Rio)",
+     "de": "Maracanã (Rio)",
+     "es": "Maracaná (Río)"
+    },
+    "value": 78800,
+    "diff": 2
+   },
+   {
+    "id": "velodrome",
+    "name": {
+     "en": "Stade Vélodrome (Marseille)",
+     "de": "Stade Vélodrome (Marseille)",
+     "es": "Stade Vélodrome (Marsella)"
+    },
+    "value": 67400,
+    "diff": 3
+   },
+   {
+    "id": "anfield",
+    "name": {
+     "en": "Anfield (Liverpool)",
+     "de": "Anfield (Liverpool)",
+     "es": "Anfield (Liverpool)"
+    },
+    "value": 61000,
+    "diff": 2
+   },
+   {
+    "id": "bombonera",
+    "name": {
+     "en": "La Bombonera (Buenos Aires)",
+     "de": "La Bombonera (Buenos Aires)",
+     "es": "La Bombonera (Buenos Aires)"
+    },
+    "value": 54000,
+    "diff": 2
+   },
+   {
+    "id": "leipzig",
+    "name": {
+     "en": "Red Bull Arena (Leipzig)",
+     "de": "Red Bull Arena (Leipzig)",
+     "es": "Red Bull Arena (Leipzig)"
+    },
+    "value": 47000,
+    "diff": 3
+   },
+   {
+    "id": "stamford",
+    "name": {
+     "en": "Stamford Bridge (London)",
+     "de": "Stamford Bridge (London)",
+     "es": "Stamford Bridge (Londres)"
+    },
+    "value": 40000,
+    "diff": 2
+   },
+   {
+    "id": "millerntor",
+    "name": {
+     "en": "Millerntor-Stadion (Hamburg)",
+     "de": "Millerntor-Stadion (Hamburg)",
+     "es": "Millerntor-Stadion (Hamburgo)"
+    },
+    "value": 30000,
+    "diff": 3
+   },
+   {
+    "id": "craven",
+    "name": {
+     "en": "Craven Cottage (London)",
+     "de": "Craven Cottage (London)",
+     "es": "Craven Cottage (Londres)"
+    },
+    "value": 25000,
+    "diff": 3
+   },
+   {
+    "id": "pittodrie",
+    "name": {
+     "en": "Pittodrie (Aberdeen)",
+     "de": "Pittodrie (Aberdeen)",
+     "es": "Pittodrie (Aberdeen)"
+    },
+    "value": 21000,
+    "diff": 3
+   },
+   {
+    "id": "louis",
+    "name": {
+     "en": "Stade Louis II (Monaco)",
+     "de": "Stade Louis II (Monaco)",
+     "es": "Stade Louis II (Mónaco)"
+    },
+    "value": 18000,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "athletics-records",
+  "th": "sport",
+  "ask": {
+   "en": "Which world record takes longer?",
+   "de": "Welcher Weltrekord dauert länger?",
+   "es": "¿Qué récord mundial dura más?"
+  },
+  "how": {
+   "en": "What is the world record time for {x}?",
+   "de": "Wie lautet die Weltrekordzeit über {x}?",
+   "es": "¿Cuál es el récord mundial de {x}?"
+  },
+  "rank": {
+   "en": "Longest time first",
+   "de": "Längste Zeit zuerst",
+   "es": "Mayor tiempo primero"
+  },
+  "unit": {
+   "en": "s",
+   "de": "s",
+   "es": "s"
+  },
+  "items": [
+   {
+    "id": "m60",
+    "name": {
+     "en": "60 m",
+     "de": "60 m",
+     "es": "60 m"
+    },
+    "value": 6.34,
+    "diff": 3
+   },
+   {
+    "id": "m100",
+    "name": {
+     "en": "100 m",
+     "de": "100 m",
+     "es": "100 m"
+    },
+    "value": 9.58,
+    "diff": 1
+   },
+   {
+    "id": "h110",
+    "name": {
+     "en": "110 m hurdles",
+     "de": "110 m Hürden",
+     "es": "110 m vallas"
+    },
+    "value": 12.8,
+    "diff": 3
+   },
+   {
+    "id": "m200",
+    "name": {
+     "en": "200 m",
+     "de": "200 m",
+     "es": "200 m"
+    },
+    "value": 19.19,
+    "diff": 2
+   },
+   {
+    "id": "r400",
+    "name": {
+     "en": "4×100 m relay",
+     "de": "4×100 m Staffel",
+     "es": "Relevos 4×100 m"
+    },
+    "value": 36.84,
+    "diff": 3
+   },
+   {
+    "id": "m400",
+    "name": {
+     "en": "400 m",
+     "de": "400 m",
+     "es": "400 m"
+    },
+    "value": 43.03,
+    "diff": 2
+   },
+   {
+    "id": "m800",
+    "name": {
+     "en": "800 m",
+     "de": "800 m",
+     "es": "800 m"
+    },
+    "value": 100.91,
+    "diff": 2
+   },
+   {
+    "id": "m1500",
+    "name": {
+     "en": "1500 m",
+     "de": "1500 m",
+     "es": "1500 m"
+    },
+    "value": 206,
+    "diff": 2
+   },
+   {
+    "id": "steeple",
+    "name": {
+     "en": "3000 m steeplechase",
+     "de": "3000 m Hindernis",
+     "es": "3000 m obstáculos"
+    },
+    "value": 472.11,
+    "diff": 3
+   },
+   {
+    "id": "m5000",
+    "name": {
+     "en": "5000 m",
+     "de": "5000 m",
+     "es": "5000 m"
+    },
+    "value": 755.36,
+    "diff": 2
+   },
+   {
+    "id": "m10000",
+    "name": {
+     "en": "10,000 m",
+     "de": "10.000 m",
+     "es": "10.000 m"
+    },
+    "value": 1571,
+    "diff": 2
+   },
+   {
+    "id": "marathon",
+    "name": {
+     "en": "Marathon",
+     "de": "Marathon",
+     "es": "Maratón"
+    },
+    "value": 7235,
+    "diff": 1
+   }
+  ]
+ },
+ {
+  "id": "box-office",
+  "th": "pop",
+  "ask": {
+   "en": "Which film earned more?",
+   "de": "Welcher Film hat mehr eingespielt?",
+   "es": "¿Qué película recaudó más?"
+  },
+  "how": {
+   "en": "How much did {x} make worldwide?",
+   "de": "Wie viel hat {x} weltweit eingespielt?",
+   "es": "¿Cuánto recaudó {x} en todo el mundo?"
+  },
+  "rank": {
+   "en": "Highest earner first",
+   "de": "Der Größte zuerst",
+   "es": "La más taquillera primero"
+  },
+  "unit": {
+   "en": "billion US$",
+   "de": "Mrd. US-$",
+   "es": "mil millones US$"
+  },
+  "items": [
+   {
+    "id": "avatar",
+    "name": {
+     "en": "Avatar",
+     "de": "Avatar",
+     "es": "Avatar"
+    },
+    "value": 2.92,
+    "diff": 1
+   },
+   {
+    "id": "titanic",
+    "name": {
+     "en": "Titanic",
+     "de": "Titanic",
+     "es": "Titanic"
+    },
+    "value": 2.26,
+    "diff": 1
+   },
+   {
+    "id": "spiderman",
+    "name": {
+     "en": "Spider-Man: No Way Home",
+     "de": "Spider-Man: No Way Home",
+     "es": "Spider-Man: Sin camino a casa"
+    },
+    "value": 1.92,
+    "diff": 2
+   },
+   {
+    "id": "jurassic",
+    "name": {
+     "en": "Jurassic World",
+     "de": "Jurassic World",
+     "es": "Jurassic World"
+    },
+    "value": 1.67,
+    "diff": 2
+   },
+   {
+    "id": "hp",
+    "name": {
+     "en": "Harry Potter and the Deathly Hallows 2",
+     "de": "Harry Potter und die Heiligtümer des Todes 2",
+     "es": "Harry Potter y las Reliquias de la Muerte 2"
+    },
+    "value": 1.34,
+    "diff": 2
+   },
+   {
+    "id": "lotr",
+    "name": {
+     "en": "The Lord of the Rings: The Return of the King",
+     "de": "Der Herr der Ringe: Die Rückkehr des Königs",
+     "es": "El Señor de los Anillos: El retorno del Rey"
+    },
+    "value": 1.14,
+    "diff": 2
+   },
+   {
+    "id": "nemo",
+    "name": {
+     "en": "Finding Nemo",
+     "de": "Findet Nemo",
+     "es": "Buscando a Nemo"
+    },
+    "value": 0.94,
+    "diff": 2
+   },
+   {
+    "id": "et",
+    "name": {
+     "en": "E.T.",
+     "de": "E.T.",
+     "es": "E.T."
+    },
+    "value": 0.79,
+    "diff": 3
+   },
+   {
+    "id": "gump",
+    "name": {
+     "en": "Forrest Gump",
+     "de": "Forrest Gump",
+     "es": "Forrest Gump"
+    },
+    "value": 0.68,
+    "diff": 3
+   },
+   {
+    "id": "homealone",
+    "name": {
+     "en": "Home Alone",
+     "de": "Kevin – Allein zu Haus",
+     "es": "Solo en casa"
+    },
+    "value": 0.48,
+    "diff": 2
+   },
+   {
+    "id": "bttf",
+    "name": {
+     "en": "Back to the Future",
+     "de": "Zurück in die Zukunft",
+     "es": "Regreso al futuro"
+    },
+    "value": 0.38,
+    "diff": 3
+   },
+   {
+    "id": "pulp",
+    "name": {
+     "en": "Pulp Fiction",
+     "de": "Pulp Fiction",
+     "es": "Pulp Fiction"
+    },
+    "value": 0.21,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "game-sales",
+  "th": "gaming",
+  "ask": {
+   "en": "Which game sold more copies?",
+   "de": "Welches Spiel hat sich öfter verkauft?",
+   "es": "¿Qué juego vendió más copias?"
+  },
+  "how": {
+   "en": "How many copies did {x} sell?",
+   "de": "Wie oft hat sich {x} verkauft?",
+   "es": "¿Cuántas copias vendió {x}?"
+  },
+  "rank": {
+   "en": "Best seller first",
+   "de": "Der Bestseller zuerst",
+   "es": "El más vendido primero"
+  },
+  "unit": {
+   "en": "million copies",
+   "de": "Mio. Exemplare",
+   "es": "millones de copias"
+  },
+  "items": [
+   {
+    "id": "tetris",
+    "name": {
+     "en": "Tetris",
+     "de": "Tetris",
+     "es": "Tetris"
+    },
+    "value": 520,
+    "diff": 2
+   },
+   {
+    "id": "minecraft",
+    "name": {
+     "en": "Minecraft",
+     "de": "Minecraft",
+     "es": "Minecraft"
+    },
+    "value": 300,
+    "diff": 1
+   },
+   {
+    "id": "gta5",
+    "name": {
+     "en": "Grand Theft Auto V",
+     "de": "Grand Theft Auto V",
+     "es": "Grand Theft Auto V"
+    },
+    "value": 200,
+    "diff": 1
+   },
+   {
+    "id": "wiisports",
+    "name": {
+     "en": "Wii Sports",
+     "de": "Wii Sports",
+     "es": "Wii Sports"
+    },
+    "value": 83,
+    "diff": 2
+   },
+   {
+    "id": "mk8",
+    "name": {
+     "en": "Mario Kart 8 Deluxe",
+     "de": "Mario Kart 8 Deluxe",
+     "es": "Mario Kart 8 Deluxe"
+    },
+    "value": 70,
+    "diff": 2
+   },
+   {
+    "id": "skyrim",
+    "name": {
+     "en": "The Elder Scrolls V: Skyrim",
+     "de": "The Elder Scrolls V: Skyrim",
+     "es": "The Elder Scrolls V: Skyrim"
+    },
+    "value": 60,
+    "diff": 2
+   },
+   {
+    "id": "witcher",
+    "name": {
+     "en": "The Witcher 3",
+     "de": "The Witcher 3",
+     "es": "The Witcher 3"
+    },
+    "value": 50,
+    "diff": 2
+   },
+   {
+    "id": "smb",
+    "name": {
+     "en": "Super Mario Bros.",
+     "de": "Super Mario Bros.",
+     "es": "Super Mario Bros."
+    },
+    "value": 40,
+    "diff": 2
+   },
+   {
+    "id": "pokemon",
+    "name": {
+     "en": "Pokémon Red/Blue",
+     "de": "Pokémon Rot/Blau",
+     "es": "Pokémon Rojo/Azul"
+    },
+    "value": 31,
+    "diff": 2
+   },
+   {
+    "id": "smw",
+    "name": {
+     "en": "Super Mario World",
+     "de": "Super Mario World",
+     "es": "Super Mario World"
+    },
+    "value": 20,
+    "diff": 3
+   },
+   {
+    "id": "sonic",
+    "name": {
+     "en": "Sonic the Hedgehog",
+     "de": "Sonic the Hedgehog",
+     "es": "Sonic the Hedgehog"
+    },
+    "value": 15,
+    "diff": 3
+   },
+   {
+    "id": "ocarina",
+    "name": {
+     "en": "Zelda: Ocarina of Time",
+     "de": "Zelda: Ocarina of Time",
+     "es": "Zelda: Ocarina of Time"
+    },
+    "value": 7.6,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "parliaments",
+  "th": "politics",
+  "ask": {
+   "en": "Which parliament has more seats?",
+   "de": "Welches Parlament hat mehr Sitze?",
+   "es": "¿Qué parlamento tiene más escaños?"
+  },
+  "how": {
+   "en": "How many seats are in {x}?",
+   "de": "Wie viele Sitze hat {x}?",
+   "es": "¿Cuántos escaños tiene {x}?"
+  },
+  "rank": {
+   "en": "Most seats first",
+   "de": "Die meisten Sitze zuerst",
+   "es": "Más escaños primero"
+  },
+  "unit": {
+   "en": "seats",
+   "de": "Sitze",
+   "es": "escaños"
+  },
+  "items": [
+   {
+    "id": "npc",
+    "name": {
+     "en": "China's National People's Congress",
+     "de": "Chinas Nationaler Volkskongress",
+     "es": "Asamblea Popular Nacional de China"
+    },
+    "value": 2977,
+    "diff": 3
+   },
+   {
+    "id": "ep",
+    "name": {
+     "en": "European Parliament",
+     "de": "Europäisches Parlament",
+     "es": "Parlamento Europeo"
+    },
+    "value": 720,
+    "diff": 2
+   },
+   {
+    "id": "commons",
+    "name": {
+     "en": "UK House of Commons",
+     "de": "Britisches Unterhaus",
+     "es": "Cámara de los Comunes (Reino Unido)"
+    },
+    "value": 650,
+    "diff": 2
+   },
+   {
+    "id": "france",
+    "name": {
+     "en": "French National Assembly",
+     "de": "Französische Nationalversammlung",
+     "es": "Asamblea Nacional (Francia)"
+    },
+    "value": 577,
+    "diff": 3
+   },
+   {
+    "id": "ushouse",
+    "name": {
+     "en": "US House of Representatives",
+     "de": "US-Repräsentantenhaus",
+     "es": "Cámara de Representantes (EE. UU.)"
+    },
+    "value": 435,
+    "diff": 2
+   },
+   {
+    "id": "spain",
+    "name": {
+     "en": "Spanish Congress of Deputies",
+     "de": "Spanischer Kongress der Abgeordneten",
+     "es": "Congreso de los Diputados (España)"
+    },
+    "value": 350,
+    "diff": 3
+   },
+   {
+    "id": "swiss",
+    "name": {
+     "en": "Swiss National Council",
+     "de": "Schweizer Nationalrat",
+     "es": "Consejo Nacional (Suiza)"
+    },
+    "value": 200,
+    "diff": 3
+   },
+   {
+    "id": "dail",
+    "name": {
+     "en": "Irish Dáil",
+     "de": "Irischer Dáil",
+     "es": "Dáil irlandés"
+    },
+    "value": 174,
+    "diff": 3
+   },
+   {
+    "id": "aus",
+    "name": {
+     "en": "Australian House of Representatives",
+     "de": "Australisches Repräsentantenhaus",
+     "es": "Cámara de Representantes (Australia)"
+    },
+    "value": 151,
+    "diff": 3
+   },
+   {
+    "id": "senate",
+    "name": {
+     "en": "US Senate",
+     "de": "US-Senat",
+     "es": "Senado de EE. UU."
+    },
+    "value": 100,
+    "diff": 1
+   },
+   {
+    "id": "malta",
+    "name": {
+     "en": "Maltese Parliament",
+     "de": "Maltesisches Parlament",
+     "es": "Parlamento de Malta"
+    },
+    "value": 79,
+    "diff": 3
+   },
+   {
+    "id": "althing",
+    "name": {
+     "en": "Icelandic Althing",
+     "de": "Isländisches Althing",
+     "es": "Althing islandés"
+    },
+    "value": 63,
+    "diff": 3
+   }
+  ]
+ },
+ {
+  "id": "years-ago",
+  "th": "history",
+  "ask": {
+   "en": "Which was longer ago?",
+   "de": "Was liegt länger zurück?",
+   "es": "¿Qué ocurrió hace más tiempo?"
+  },
+  "how": {
+   "en": "How many years ago was {x}?",
+   "de": "Wie viele Jahre liegt {x} zurück?",
+   "es": "¿Hace cuántos años ocurrió {x}?"
+  },
+  "rank": {
+   "en": "Longest ago first",
+   "de": "Das Längste zuerst",
+   "es": "Lo más antiguo primero"
+  },
+  "unit": {
+   "en": "years ago",
+   "de": "Jahre her",
+   "es": "años atrás"
+  },
+  "items": [
+   {
+    "id": "pyramid",
+    "name": {
+     "en": "Building of the Great Pyramid",
+     "de": "Bau der Cheops-Pyramide",
+     "es": "Construcción de la Gran Pirámide"
+    },
+    "value": 4500,
+    "diff": 2
+   },
+   {
+    "id": "alexander",
+    "name": {
+     "en": "Death of Alexander the Great",
+     "de": "Tod Alexanders des Großen",
+     "es": "Muerte de Alejandro Magno"
+    },
+    "value": 2350,
+    "diff": 2
+   },
+   {
+    "id": "caesar",
+    "name": {
+     "en": "Assassination of Julius Caesar",
+     "de": "Ermordung Julius Caesars",
+     "es": "Asesinato de Julio César"
+    },
+    "value": 2070,
+    "diff": 1
+   },
+   {
+    "id": "rome",
+    "name": {
+     "en": "Fall of the Western Roman Empire",
+     "de": "Untergang des Weströmischen Reiches",
+     "es": "Caída del Imperio romano de Occidente"
+    },
+    "value": 1550,
+    "diff": 2
+   },
+   {
+    "id": "viking",
+    "name": {
+     "en": "First Viking raid on England",
+     "de": "Erster Wikingerangriff auf England",
+     "es": "Primera incursión vikinga en Inglaterra"
+    },
+    "value": 1230,
+    "diff": 3
+   },
+   {
+    "id": "magna",
+    "name": {
+     "en": "Magna Carta",
+     "de": "Magna Carta",
+     "es": "Carta Magna"
+    },
+    "value": 810,
+    "diff": 2
+   },
+   {
+    "id": "plague",
+    "name": {
+     "en": "Black Death reaches Europe",
+     "de": "Der Schwarze Tod erreicht Europa",
+     "es": "La peste negra llega a Europa"
+    },
+    "value": 680,
+    "diff": 2
+   },
+   {
+    "id": "columbus",
+    "name": {
+     "en": "Columbus reaches America",
+     "de": "Kolumbus erreicht Amerika",
+     "es": "Colón llega a América"
+    },
+    "value": 530,
+    "diff": 1
+   },
+   {
+    "id": "french",
+    "name": {
+     "en": "French Revolution begins",
+     "de": "Beginn der Französischen Revolution",
+     "es": "Comienza la Revolución francesa"
+    },
+    "value": 235,
+    "diff": 1
+   },
+   {
+    "id": "ww1",
+    "name": {
+     "en": "First World War begins",
+     "de": "Beginn des Ersten Weltkriegs",
+     "es": "Comienza la Primera Guerra Mundial"
+    },
+    "value": 110,
+    "diff": 1
+   },
+   {
+    "id": "ww2",
+    "name": {
+     "en": "Second World War ends",
+     "de": "Ende des Zweiten Weltkriegs",
+     "es": "Termina la Segunda Guerra Mundial"
+    },
+    "value": 80,
+    "diff": 1
+   },
+   {
+    "id": "moon",
+    "name": {
+     "en": "First Moon landing",
+     "de": "Erste Mondlandung",
+     "es": "Primer alunizaje"
+    },
+    "value": 57,
+    "diff": 1
+   },
+   {
+    "id": "wall",
+    "name": {
+     "en": "Fall of the Berlin Wall",
+     "de": "Fall der Berliner Mauer",
+     "es": "Caída del Muro de Berlín"
+    },
+    "value": 37,
+    "diff": 1
+   },
+   {
+    "id": "sept11",
+    "name": {
+     "en": "September 11 attacks",
+     "de": "Anschläge vom 11. September",
+     "es": "Atentados del 11 de septiembre"
+    },
+    "value": 25,
+    "diff": 1
+   },
+   {
+    "id": "iphone",
+    "name": {
+     "en": "First iPhone",
+     "de": "Erstes iPhone",
+     "es": "Primer iPhone"
+    },
+    "value": 19,
+    "diff": 2
+   }
+  ]
+ },
+ {
+  "id": "artwork-height",
+  "th": "arts",
+  "ask": {
+   "en": "Which is taller?",
+   "de": "Was ist höher?",
+   "es": "¿Cuál es más alto?"
+  },
+  "how": {
+   "en": "How tall is {x}?",
+   "de": "Wie hoch ist {x}?",
+   "es": "¿Qué altura tiene {x}?"
+  },
+  "rank": {
+   "en": "Tallest first",
+   "de": "Das Höchste zuerst",
+   "es": "El más alto primero"
+  },
+  "unit": {
+   "en": "cm",
+   "de": "cm",
+   "es": "cm"
+  },
+  "items": [
+   {
+    "id": "david",
+    "name": {
+     "en": "Michelangelo's David",
+     "de": "Michelangelos David",
+     "es": "David de Miguel Ángel"
+    },
+    "value": 517,
+    "diff": 2
+   },
+   {
+    "id": "supper",
+    "name": {
+     "en": "The Last Supper",
+     "de": "Das Abendmahl",
+     "es": "La Última Cena"
+    },
+    "value": 460,
+    "diff": 2
+   },
+   {
+    "id": "guernica",
+    "name": {
+     "en": "Guernica",
+     "de": "Guernica",
+     "es": "Guernica"
+    },
+    "value": 349,
+    "diff": 2
+   },
+   {
+    "id": "adam",
+    "name": {
+     "en": "The Creation of Adam",
+     "de": "Die Erschaffung Adams",
+     "es": "La creación de Adán"
+    },
+    "value": 280,
+    "diff": 3
+   },
+   {
+    "id": "grande",
+    "name": {
+     "en": "A Sunday on La Grande Jatte",
+     "de": "Ein Sonntagnachmittag auf der Insel La Grande Jatte",
+     "es": "Un domingo en La Grande Jatte"
+    },
+    "value": 207,
+    "diff": 3
+   },
+   {
+    "id": "venus",
+    "name": {
+     "en": "The Birth of Venus",
+     "de": "Die Geburt der Venus",
+     "es": "El nacimiento de Venus"
+    },
+    "value": 172,
+    "diff": 3
+   },
+   {
+    "id": "whistler",
+    "name": {
+     "en": "Whistler's Mother",
+     "de": "Whistlers Mutter",
+     "es": "La madre de Whistler"
+    },
+    "value": 144,
+    "diff": 3
+   },
+   {
+    "id": "mermaid",
+    "name": {
+     "en": "The Little Mermaid statue (Copenhagen)",
+     "de": "Kleine Meerjungfrau (Kopenhagen)",
+     "es": "La Sirenita (Copenhague)"
+    },
+    "value": 125,
+    "diff": 3
+   },
+   {
+    "id": "scream",
+    "name": {
+     "en": "The Scream",
+     "de": "Der Schrei",
+     "es": "El grito"
+    },
+    "value": 91,
+    "diff": 2
+   },
+   {
+    "id": "mona",
+    "name": {
+     "en": "Mona Lisa",
+     "de": "Mona Lisa",
+     "es": "La Gioconda"
+    },
+    "value": 77,
+    "diff": 1
+   },
+   {
+    "id": "pearl",
+    "name": {
+     "en": "Girl with a Pearl Earring",
+     "de": "Das Mädchen mit dem Perlenohrring",
+     "es": "La joven de la perla"
+    },
+    "value": 44.5,
+    "diff": 3
+   },
+   {
+    "id": "memory",
+    "name": {
+     "en": "The Persistence of Memory",
+     "de": "Die Beständigkeit der Erinnerung",
+     "es": "La persistencia de la memoria"
+    },
+    "value": 24,
+    "diff": 3
+   }
+  ]
+ }
+]

@@ -14,6 +14,7 @@ import {
   recordBoss,
   HEARTS,
   takePowerUps,
+  BOSS_SPECIAL,
 } from '../lib/journey';
 import { go } from '../lib/router';
 import { sfx } from '../lib/sound';
@@ -382,7 +383,7 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
               <p className="run-over">
                 {t('That was your last heart: run over. You reached {level}.', { level: LEVEL_NAMES[fight.level] })}
                 <br />
-                <span className="muted">{t('Your unlocked games stay. The next run starts at Bronze with 3 hearts.')}</span>
+                <span className="muted">{t('The next run starts at Bronze with 3 hearts.')}</span>
               </p>
             ) : (
               <p className="muted">{t('You lost a heart. The boss rolls its form again, and gets a little weaker.')}</p>
@@ -393,8 +394,8 @@ function BossEnd({ fight, won, myTotal, bossTotal, onRematch }: { fight: Fight; 
 
       {won && next && (
         <div className="unlock-cards">
-          <h3 className="section-title">{t('✨ New games')}</h3>
-          {next.games.map((g, k) => {
+          <h3 className="section-title">{t('Next boss’s special game')}</h3>
+          {[BOSS_SPECIAL[next.level]].map((g, k) => {
             const info = GAMES[g];
             return (
               <div key={g} className="unlock-card" style={{ animationDelay: `${0.3 + k * 0.25}s` }}>

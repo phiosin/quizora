@@ -20,11 +20,18 @@ const GAME_POWERS: Partial<Record<GameKey, PowerUp[]>> = {
   music: ['second', 'swap', 'fifty'],
   blitz: ['swap', 'fifty'],
   first: ['second', 'swap'],
+  quote: ['second', 'swap', 'fifty'],
+  flags: ['second', 'swap', 'fifty'],
+  logos: ['second', 'swap', 'fifty'],
+  zoom: ['second', 'swap', 'fifty'],
+  whoami: ['second', 'swap', 'fifty'],
+  truefalse: ['second', 'swap'],
+  hilo: ['second', 'swap'],
 };
 export function bossPowers(level: Parameters<typeof chapterOf>[0]): PowerUp[] {
-  const games = chapterOf(level).bossGames;
-  if (!games.length) return ['second', 'swap', 'fifty']; // the final boss: anything goes
-  return POWERUPS.map((p) => p.id).filter((p) => games.some((g) => GAME_POWERS[g]?.includes(p)));
+  // the special game plus a mix of others: every power-up can come in handy
+  void chapterOf(level);
+  return POWERUPS.map((p) => p.id).filter((p) => Object.values(GAME_POWERS).some((ps) => ps?.includes(p)));
 }
 
 /** Stars this trail needs before the boss will fight you; below that, a bonus round is a must. */

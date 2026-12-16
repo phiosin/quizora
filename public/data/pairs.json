@@ -1,0 +1,6530 @@
+[
+ {
+  "id": "inventors",
+  "th": "mint",
+  "diff": 1,
+  "ask": {
+   "en": "Match the inventor to the invention",
+   "de": "Ordne Erfinder und Erfindung zu",
+   "es": "Une al inventor con su invento"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Alexander Graham Bell",
+     "de": "Alexander Graham Bell",
+     "es": "Alexander Graham Bell"
+    },
+    {
+     "en": "Telephone",
+     "de": "Telefon",
+     "es": "Teléfono"
+    }
+   ],
+   [
+    {
+     "en": "Johannes Gutenberg",
+     "de": "Johannes Gutenberg",
+     "es": "Johannes Gutenberg"
+    },
+    {
+     "en": "Printing press",
+     "de": "Buchdruck",
+     "es": "Imprenta"
+    }
+   ],
+   [
+    {
+     "en": "Tim Berners-Lee",
+     "de": "Tim Berners-Lee",
+     "es": "Tim Berners-Lee"
+    },
+    {
+     "en": "World Wide Web",
+     "de": "World Wide Web",
+     "es": "World Wide Web"
+    }
+   ],
+   [
+    {
+     "en": "Thomas Edison",
+     "de": "Thomas Edison",
+     "es": "Thomas Edison"
+    },
+    {
+     "en": "Phonograph",
+     "de": "Phonograph",
+     "es": "Fonógrafo"
+    }
+   ],
+   [
+    {
+     "en": "Wright brothers",
+     "de": "Gebrüder Wright",
+     "es": "Hermanos Wright"
+    },
+    {
+     "en": "Airplane",
+     "de": "Flugzeug",
+     "es": "Avión"
+    }
+   ],
+   [
+    {
+     "en": "Alexander Fleming",
+     "de": "Alexander Fleming",
+     "es": "Alexander Fleming"
+    },
+    {
+     "en": "Penicillin",
+     "de": "Penicillin",
+     "es": "Penicilina"
+    }
+   ],
+   [
+    {
+     "en": "Karl Benz",
+     "de": "Karl Benz",
+     "es": "Karl Benz"
+    },
+    {
+     "en": "Automobile",
+     "de": "Automobil",
+     "es": "Automóvil"
+    }
+   ],
+   [
+    {
+     "en": "Alessandro Volta",
+     "de": "Alessandro Volta",
+     "es": "Alessandro Volta"
+    },
+    {
+     "en": "Electric battery",
+     "de": "Batterie",
+     "es": "Pila eléctrica"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "country-currency",
+  "th": "geography",
+  "diff": 1,
+  "ask": {
+   "en": "Match the country to its currency",
+   "de": "Ordne Land und Währung zu",
+   "es": "Une el país con su moneda"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    },
+    {
+     "en": "Yen",
+     "de": "Yen",
+     "es": "Yen"
+    }
+   ],
+   [
+    {
+     "en": "United Kingdom",
+     "de": "Vereinigtes Königreich",
+     "es": "Reino Unido"
+    },
+    {
+     "en": "Pound sterling",
+     "de": "Pfund Sterling",
+     "es": "Libra esterlina"
+    }
+   ],
+   [
+    {
+     "en": "Switzerland",
+     "de": "Schweiz",
+     "es": "Suiza"
+    },
+    {
+     "en": "Swiss franc",
+     "de": "Schweizer Franken",
+     "es": "Franco suizo"
+    }
+   ],
+   [
+    {
+     "en": "India",
+     "de": "Indien",
+     "es": "India"
+    },
+    {
+     "en": "Rupee",
+     "de": "Rupie",
+     "es": "Rupia"
+    }
+   ],
+   [
+    {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    },
+    {
+     "en": "Real",
+     "de": "Real",
+     "es": "Real"
+    }
+   ],
+   [
+    {
+     "en": "Poland",
+     "de": "Polen",
+     "es": "Polonia"
+    },
+    {
+     "en": "Zloty",
+     "de": "Złoty",
+     "es": "Esloti"
+    }
+   ],
+   [
+    {
+     "en": "Sweden",
+     "de": "Schweden",
+     "es": "Suecia"
+    },
+    {
+     "en": "Krona",
+     "de": "Krone",
+     "es": "Corona sueca"
+    }
+   ],
+   [
+    {
+     "en": "Mexico",
+     "de": "Mexiko",
+     "es": "México"
+    },
+    {
+     "en": "Peso",
+     "de": "Peso",
+     "es": "Peso mexicano"
+    }
+   ],
+   [
+    {
+     "en": "South Africa",
+     "de": "Südafrika",
+     "es": "Sudáfrica"
+    },
+    {
+     "en": "Rand",
+     "de": "Rand",
+     "es": "Rand"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "painter-painting",
+  "th": "arts",
+  "diff": 2,
+  "ask": {
+   "en": "Match the painter to the painting",
+   "de": "Ordne Maler und Gemälde zu",
+   "es": "Une al pintor con su cuadro"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Leonardo da Vinci",
+     "de": "Leonardo da Vinci",
+     "es": "Leonardo da Vinci"
+    },
+    {
+     "en": "Mona Lisa",
+     "de": "Mona Lisa",
+     "es": "La Gioconda"
+    }
+   ],
+   [
+    {
+     "en": "Vincent van Gogh",
+     "de": "Vincent van Gogh",
+     "es": "Vincent van Gogh"
+    },
+    {
+     "en": "The Starry Night",
+     "de": "Sternennacht",
+     "es": "La noche estrellada"
+    }
+   ],
+   [
+    {
+     "en": "Edvard Munch",
+     "de": "Edvard Munch",
+     "es": "Edvard Munch"
+    },
+    {
+     "en": "The Scream",
+     "de": "Der Schrei",
+     "es": "El grito"
+    }
+   ],
+   [
+    {
+     "en": "Salvador Dalí",
+     "de": "Salvador Dalí",
+     "es": "Salvador Dalí"
+    },
+    {
+     "en": "The Persistence of Memory",
+     "de": "Die Beständigkeit der Erinnerung",
+     "es": "La persistencia de la memoria"
+    }
+   ],
+   [
+    {
+     "en": "Pablo Picasso",
+     "de": "Pablo Picasso",
+     "es": "Pablo Picasso"
+    },
+    {
+     "en": "Guernica",
+     "de": "Guernica",
+     "es": "Guernica"
+    }
+   ],
+   [
+    {
+     "en": "Johannes Vermeer",
+     "de": "Johannes Vermeer",
+     "es": "Johannes Vermeer"
+    },
+    {
+     "en": "Girl with a Pearl Earring",
+     "de": "Das Mädchen mit dem Perlenohrring",
+     "es": "La joven de la perla"
+    }
+   ],
+   [
+    {
+     "en": "Claude Monet",
+     "de": "Claude Monet",
+     "es": "Claude Monet"
+    },
+    {
+     "en": "Water Lilies",
+     "de": "Seerosen",
+     "es": "Nenúfares"
+    }
+   ],
+   [
+    {
+     "en": "Sandro Botticelli",
+     "de": "Sandro Botticelli",
+     "es": "Sandro Botticelli"
+    },
+    {
+     "en": "The Birth of Venus",
+     "de": "Die Geburt der Venus",
+     "es": "El nacimiento de Venus"
+    }
+   ],
+   [
+    {
+     "en": "Gustav Klimt",
+     "de": "Gustav Klimt",
+     "es": "Gustav Klimt"
+    },
+    {
+     "en": "The Kiss",
+     "de": "Der Kuss",
+     "es": "El beso"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "author-book",
+  "th": "arts",
+  "diff": 1,
+  "ask": {
+   "en": "Match the author to the book",
+   "de": "Ordne Autor und Buch zu",
+   "es": "Une al autor con su libro"
+  },
+  "pairs": [
+   [
+    {
+     "en": "George Orwell",
+     "de": "George Orwell",
+     "es": "George Orwell"
+    },
+    {
+     "en": "1984",
+     "de": "1984",
+     "es": "1984"
+    }
+   ],
+   [
+    {
+     "en": "J.R.R. Tolkien",
+     "de": "J.R.R. Tolkien",
+     "es": "J.R.R. Tolkien"
+    },
+    {
+     "en": "The Hobbit",
+     "de": "Der Hobbit",
+     "es": "El hobbit"
+    }
+   ],
+   [
+    {
+     "en": "Jane Austen",
+     "de": "Jane Austen",
+     "es": "Jane Austen"
+    },
+    {
+     "en": "Pride and Prejudice",
+     "de": "Stolz und Vorurteil",
+     "es": "Orgullo y prejuicio"
+    }
+   ],
+   [
+    {
+     "en": "Miguel de Cervantes",
+     "de": "Miguel de Cervantes",
+     "es": "Miguel de Cervantes"
+    },
+    {
+     "en": "Don Quixote",
+     "de": "Don Quijote",
+     "es": "Don Quijote"
+    }
+   ],
+   [
+    {
+     "en": "Mary Shelley",
+     "de": "Mary Shelley",
+     "es": "Mary Shelley"
+    },
+    {
+     "en": "Frankenstein",
+     "de": "Frankenstein",
+     "es": "Frankenstein"
+    }
+   ],
+   [
+    {
+     "en": "Gabriel García Márquez",
+     "de": "Gabriel García Márquez",
+     "es": "Gabriel García Márquez"
+    },
+    {
+     "en": "One Hundred Years of Solitude",
+     "de": "Hundert Jahre Einsamkeit",
+     "es": "Cien años de soledad"
+    }
+   ],
+   [
+    {
+     "en": "Antoine de Saint-Exupéry",
+     "de": "Antoine de Saint-Exupéry",
+     "es": "Antoine de Saint-Exupéry"
+    },
+    {
+     "en": "The Little Prince",
+     "de": "Der kleine Prinz",
+     "es": "El principito"
+    }
+   ],
+   [
+    {
+     "en": "Franz Kafka",
+     "de": "Franz Kafka",
+     "es": "Franz Kafka"
+    },
+    {
+     "en": "The Trial",
+     "de": "Der Prozess",
+     "es": "El proceso"
+    }
+   ],
+   [
+    {
+     "en": "Herman Melville",
+     "de": "Herman Melville",
+     "es": "Herman Melville"
+    },
+    {
+     "en": "Moby-Dick",
+     "de": "Moby Dick",
+     "es": "Moby Dick"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "film-director",
+  "th": "pop",
+  "diff": 2,
+  "ask": {
+   "en": "Match the film to its director",
+   "de": "Ordne Film und Regisseur zu",
+   "es": "Une la película con su director"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Jaws",
+     "de": "Der weiße Hai",
+     "es": "Tiburón"
+    },
+    {
+     "en": "Steven Spielberg",
+     "de": "Steven Spielberg",
+     "es": "Steven Spielberg"
+    }
+   ],
+   [
+    {
+     "en": "Pulp Fiction",
+     "de": "Pulp Fiction",
+     "es": "Pulp Fiction"
+    },
+    {
+     "en": "Quentin Tarantino",
+     "de": "Quentin Tarantino",
+     "es": "Quentin Tarantino"
+    }
+   ],
+   [
+    {
+     "en": "Psycho",
+     "de": "Psycho",
+     "es": "Psycho"
+    },
+    {
+     "en": "Alfred Hitchcock",
+     "de": "Alfred Hitchcock",
+     "es": "Alfred Hitchcock"
+    }
+   ],
+   [
+    {
+     "en": "Titanic",
+     "de": "Titanic",
+     "es": "Titanic"
+    },
+    {
+     "en": "James Cameron",
+     "de": "James Cameron",
+     "es": "James Cameron"
+    }
+   ],
+   [
+    {
+     "en": "Inception",
+     "de": "Inception",
+     "es": "Inception"
+    },
+    {
+     "en": "Christopher Nolan",
+     "de": "Christopher Nolan",
+     "es": "Christopher Nolan"
+    }
+   ],
+   [
+    {
+     "en": "The Godfather",
+     "de": "Der Pate",
+     "es": "El padrino"
+    },
+    {
+     "en": "Francis Ford Coppola",
+     "de": "Francis Ford Coppola",
+     "es": "Francis Ford Coppola"
+    }
+   ],
+   [
+    {
+     "en": "Parasite",
+     "de": "Parasite",
+     "es": "Parasite"
+    },
+    {
+     "en": "Bong Joon-ho",
+     "de": "Bong Joon-ho",
+     "es": "Bong Joon-ho"
+    }
+   ],
+   [
+    {
+     "en": "Pan's Labyrinth",
+     "de": "Pans Labyrinth",
+     "es": "El laberinto del fauno"
+    },
+    {
+     "en": "Guillermo del Toro",
+     "de": "Guillermo del Toro",
+     "es": "Guillermo del Toro"
+    }
+   ],
+   [
+    {
+     "en": "The Shining",
+     "de": "Shining",
+     "es": "El resplandor"
+    },
+    {
+     "en": "Stanley Kubrick",
+     "de": "Stanley Kubrick",
+     "es": "Stanley Kubrick"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "footballer-club",
+  "th": "football",
+  "diff": 2,
+  "ask": {
+   "en": "Match the footballer to the club they are best known for",
+   "de": "Ordne Fußballer und den Verein zu, mit dem man ihn verbindet",
+   "es": "Une al futbolista con el club al que se le asocia"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Lionel Messi",
+     "de": "Lionel Messi",
+     "es": "Lionel Messi"
+    },
+    {
+     "en": "FC Barcelona",
+     "de": "FC Barcelona",
+     "es": "FC Barcelona"
+    }
+   ],
+   [
+    {
+     "en": "Cristiano Ronaldo",
+     "de": "Cristiano Ronaldo",
+     "es": "Cristiano Ronaldo"
+    },
+    {
+     "en": "Real Madrid",
+     "de": "Real Madrid",
+     "es": "Real Madrid"
+    }
+   ],
+   [
+    {
+     "en": "Thierry Henry",
+     "de": "Thierry Henry",
+     "es": "Thierry Henry"
+    },
+    {
+     "en": "Arsenal",
+     "de": "Arsenal",
+     "es": "Arsenal"
+    }
+   ],
+   [
+    {
+     "en": "Steven Gerrard",
+     "de": "Steven Gerrard",
+     "es": "Steven Gerrard"
+    },
+    {
+     "en": "Liverpool",
+     "de": "Liverpool",
+     "es": "Liverpool"
+    }
+   ],
+   [
+    {
+     "en": "Paolo Maldini",
+     "de": "Paolo Maldini",
+     "es": "Paolo Maldini"
+    },
+    {
+     "en": "AC Milan",
+     "de": "AC Milan",
+     "es": "AC Milan"
+    }
+   ],
+   [
+    {
+     "en": "Francesco Totti",
+     "de": "Francesco Totti",
+     "es": "Francesco Totti"
+    },
+    {
+     "en": "AS Roma",
+     "de": "AS Roma",
+     "es": "AS Roma"
+    }
+   ],
+   [
+    {
+     "en": "Gianluigi Buffon",
+     "de": "Gianluigi Buffon",
+     "es": "Gianluigi Buffon"
+    },
+    {
+     "en": "Juventus",
+     "de": "Juventus",
+     "es": "Juventus"
+    }
+   ],
+   [
+    {
+     "en": "Philipp Lahm",
+     "de": "Philipp Lahm",
+     "es": "Philipp Lahm"
+    },
+    {
+     "en": "Bayern Munich",
+     "de": "Bayern München",
+     "es": "Bayern de Múnich"
+    }
+   ],
+   [
+    {
+     "en": "Johan Cruyff",
+     "de": "Johan Cruyff",
+     "es": "Johan Cruyff"
+    },
+    {
+     "en": "Ajax",
+     "de": "Ajax",
+     "es": "Ajax"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "element-symbol",
+  "th": "mint",
+  "diff": 2,
+  "ask": {
+   "en": "Match the element to its symbol",
+   "de": "Ordne Element und Symbol zu",
+   "es": "Une el elemento con su símbolo"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Iron",
+     "de": "Eisen",
+     "es": "Hierro"
+    },
+    {
+     "en": "Fe",
+     "de": "Fe",
+     "es": "Fe"
+    }
+   ],
+   [
+    {
+     "en": "Sodium",
+     "de": "Natrium",
+     "es": "Sodio"
+    },
+    {
+     "en": "Na",
+     "de": "Na",
+     "es": "Na"
+    }
+   ],
+   [
+    {
+     "en": "Gold",
+     "de": "Gold",
+     "es": "Oro"
+    },
+    {
+     "en": "Au",
+     "de": "Au",
+     "es": "Au"
+    }
+   ],
+   [
+    {
+     "en": "Silver",
+     "de": "Silber",
+     "es": "Plata"
+    },
+    {
+     "en": "Ag",
+     "de": "Ag",
+     "es": "Ag"
+    }
+   ],
+   [
+    {
+     "en": "Lead",
+     "de": "Blei",
+     "es": "Plomo"
+    },
+    {
+     "en": "Pb",
+     "de": "Pb",
+     "es": "Pb"
+    }
+   ],
+   [
+    {
+     "en": "Potassium",
+     "de": "Kalium",
+     "es": "Potasio"
+    },
+    {
+     "en": "K",
+     "de": "K",
+     "es": "K"
+    }
+   ],
+   [
+    {
+     "en": "Tungsten",
+     "de": "Wolfram",
+     "es": "Wolframio"
+    },
+    {
+     "en": "W",
+     "de": "W",
+     "es": "W"
+    }
+   ],
+   [
+    {
+     "en": "Copper",
+     "de": "Kupfer",
+     "es": "Cobre"
+    },
+    {
+     "en": "Cu",
+     "de": "Cu",
+     "es": "Cu"
+    }
+   ],
+   [
+    {
+     "en": "Tin",
+     "de": "Zinn",
+     "es": "Estaño"
+    },
+    {
+     "en": "Sn",
+     "de": "Sn",
+     "es": "Sn"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "animal-young",
+  "th": "mint",
+  "diff": 1,
+  "ask": {
+   "en": "Match the animal to its young",
+   "de": "Ordne Tier und Jungtier zu",
+   "es": "Une el animal con su cría"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Cow",
+     "de": "Kuh",
+     "es": "Vaca"
+    },
+    {
+     "en": "Calf",
+     "de": "Kalb",
+     "es": "Ternero"
+    }
+   ],
+   [
+    {
+     "en": "Sheep",
+     "de": "Schaf",
+     "es": "Oveja"
+    },
+    {
+     "en": "Lamb",
+     "de": "Lamm",
+     "es": "Cordero"
+    }
+   ],
+   [
+    {
+     "en": "Horse",
+     "de": "Pferd",
+     "es": "Caballo"
+    },
+    {
+     "en": "Foal",
+     "de": "Fohlen",
+     "es": "Potro"
+    }
+   ],
+   [
+    {
+     "en": "Goat",
+     "de": "Ziege",
+     "es": "Cabra"
+    },
+    {
+     "en": "Kid",
+     "de": "Zicklein",
+     "es": "Cabrito"
+    }
+   ],
+   [
+    {
+     "en": "Swan",
+     "de": "Schwan",
+     "es": "Cisne"
+    },
+    {
+     "en": "Cygnet",
+     "de": "Küken",
+     "es": "Pollo de cisne"
+    }
+   ],
+   [
+    {
+     "en": "Kangaroo",
+     "de": "Känguru",
+     "es": "Canguro"
+    },
+    {
+     "en": "Joey",
+     "de": "Joey",
+     "es": "Cría de canguro"
+    }
+   ],
+   [
+    {
+     "en": "Frog",
+     "de": "Frosch",
+     "es": "Rana"
+    },
+    {
+     "en": "Tadpole",
+     "de": "Kaulquappe",
+     "es": "Renacuajo"
+    }
+   ],
+   [
+    {
+     "en": "Bear",
+     "de": "Bär",
+     "es": "Oso"
+    },
+    {
+     "en": "Cub",
+     "de": "Junges",
+     "es": "Osezno"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "band-country",
+  "th": "pop",
+  "diff": 2,
+  "ask": {
+   "en": "Match the band to its home country",
+   "de": "Ordne Band und Herkunftsland zu",
+   "es": "Une la banda con su país de origen"
+  },
+  "pairs": [
+   [
+    {
+     "en": "ABBA",
+     "de": "ABBA",
+     "es": "ABBA"
+    },
+    {
+     "en": "Sweden",
+     "de": "Schweden",
+     "es": "Suecia"
+    }
+   ],
+   [
+    {
+     "en": "U2",
+     "de": "U2",
+     "es": "U2"
+    },
+    {
+     "en": "Ireland",
+     "de": "Irland",
+     "es": "Irlanda"
+    }
+   ],
+   [
+    {
+     "en": "Rammstein",
+     "de": "Rammstein",
+     "es": "Rammstein"
+    },
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    }
+   ],
+   [
+    {
+     "en": "AC/DC",
+     "de": "AC/DC",
+     "es": "AC/DC"
+    },
+    {
+     "en": "Australia",
+     "de": "Australien",
+     "es": "Australia"
+    }
+   ],
+   [
+    {
+     "en": "Daft Punk",
+     "de": "Daft Punk",
+     "es": "Daft Punk"
+    },
+    {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    }
+   ],
+   [
+    {
+     "en": "Metallica",
+     "de": "Metallica",
+     "es": "Metallica"
+    },
+    {
+     "en": "United States",
+     "de": "USA",
+     "es": "Estados Unidos"
+    }
+   ],
+   [
+    {
+     "en": "Coldplay",
+     "de": "Coldplay",
+     "es": "Coldplay"
+    },
+    {
+     "en": "United Kingdom",
+     "de": "Vereinigtes Königreich",
+     "es": "Reino Unido"
+    }
+   ],
+   [
+    {
+     "en": "Björk",
+     "de": "Björk",
+     "es": "Björk"
+    },
+    {
+     "en": "Iceland",
+     "de": "Island",
+     "es": "Islandia"
+    }
+   ],
+   [
+    {
+     "en": "Maná",
+     "de": "Maná",
+     "es": "Maná"
+    },
+    {
+     "en": "Mexico",
+     "de": "Mexiko",
+     "es": "México"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "landmark-city",
+  "th": "geography",
+  "diff": 1,
+  "ask": {
+   "en": "Match the landmark to its city",
+   "de": "Ordne Wahrzeichen und Stadt zu",
+   "es": "Une el monumento con su ciudad"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Eiffel Tower",
+     "de": "Eiffelturm",
+     "es": "Torre Eiffel"
+    },
+    {
+     "en": "Paris",
+     "de": "Paris",
+     "es": "París"
+    }
+   ],
+   [
+    {
+     "en": "Colosseum",
+     "de": "Kolosseum",
+     "es": "Coliseo"
+    },
+    {
+     "en": "Rome",
+     "de": "Rom",
+     "es": "Roma"
+    }
+   ],
+   [
+    {
+     "en": "Big Ben",
+     "de": "Big Ben",
+     "es": "Big Ben"
+    },
+    {
+     "en": "London",
+     "de": "London",
+     "es": "Londres"
+    }
+   ],
+   [
+    {
+     "en": "Brandenburg Gate",
+     "de": "Brandenburger Tor",
+     "es": "Puerta de Brandeburgo"
+    },
+    {
+     "en": "Berlin",
+     "de": "Berlin",
+     "es": "Berlín"
+    }
+   ],
+   [
+    {
+     "en": "Sagrada Família",
+     "de": "Sagrada Família",
+     "es": "Sagrada Família"
+    },
+    {
+     "en": "Barcelona",
+     "de": "Barcelona",
+     "es": "Barcelona"
+    }
+   ],
+   [
+    {
+     "en": "Statue of Liberty",
+     "de": "Freiheitsstatue",
+     "es": "Estatua de la Libertad"
+    },
+    {
+     "en": "New York",
+     "de": "New York",
+     "es": "Nueva York"
+    }
+   ],
+   [
+    {
+     "en": "Sydney Opera House",
+     "de": "Opernhaus Sydney",
+     "es": "Ópera de Sídney"
+    },
+    {
+     "en": "Sydney",
+     "de": "Sydney",
+     "es": "Sídney"
+    }
+   ],
+   [
+    {
+     "en": "Acropolis",
+     "de": "Akropolis",
+     "es": "Acrópolis"
+    },
+    {
+     "en": "Athens",
+     "de": "Athen",
+     "es": "Atenas"
+    }
+   ],
+   [
+    {
+     "en": "Christ the Redeemer",
+     "de": "Christusstatue",
+     "es": "Cristo Redentor"
+    },
+    {
+     "en": "Rio de Janeiro",
+     "de": "Rio de Janeiro",
+     "es": "Río de Janeiro"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sport-players",
+  "th": "sport",
+  "diff": 2,
+  "ask": {
+   "en": "Match the sport to the number of players per team on court or pitch",
+   "de": "Ordne Sportart und Spielerzahl pro Team auf dem Feld zu",
+   "es": "Une el deporte con el número de jugadores por equipo en pista o campo"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Football",
+     "de": "Fußball",
+     "es": "Fútbol"
+    },
+    {
+     "en": "11",
+     "de": "11",
+     "es": "11"
+    }
+   ],
+   [
+    {
+     "en": "Basketball",
+     "de": "Basketball",
+     "es": "Baloncesto"
+    },
+    {
+     "en": "5",
+     "de": "5",
+     "es": "5"
+    }
+   ],
+   [
+    {
+     "en": "Volleyball",
+     "de": "Volleyball",
+     "es": "Voleibol"
+    },
+    {
+     "en": "6",
+     "de": "6",
+     "es": "6"
+    }
+   ],
+   [
+    {
+     "en": "Rugby union",
+     "de": "Rugby Union",
+     "es": "Rugby union"
+    },
+    {
+     "en": "15",
+     "de": "15",
+     "es": "15"
+    }
+   ],
+   [
+    {
+     "en": "Australian football",
+     "de": "Australian Football",
+     "es": "Fútbol australiano"
+    },
+    {
+     "en": "18",
+     "de": "18",
+     "es": "18"
+    }
+   ],
+   [
+    {
+     "en": "Handball",
+     "de": "Handball",
+     "es": "Balonmano"
+    },
+    {
+     "en": "7",
+     "de": "7",
+     "es": "7"
+    }
+   ],
+   [
+    {
+     "en": "Baseball",
+     "de": "Baseball",
+     "es": "Béisbol"
+    },
+    {
+     "en": "9",
+     "de": "9",
+     "es": "9"
+    }
+   ],
+   [
+    {
+     "en": "Beach volleyball",
+     "de": "Beachvolleyball",
+     "es": "Voleibol playa"
+    },
+    {
+     "en": "2",
+     "de": "2",
+     "es": "2"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "organ-function",
+  "th": "health",
+  "diff": 1,
+  "ask": {
+   "en": "Match the organ to its main function",
+   "de": "Ordne Organ und Hauptfunktion zu",
+   "es": "Une el órgano con su función principal"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Heart",
+     "de": "Herz",
+     "es": "Corazón"
+    },
+    {
+     "en": "Pumps blood",
+     "de": "Pumpt Blut",
+     "es": "Bombea sangre"
+    }
+   ],
+   [
+    {
+     "en": "Lungs",
+     "de": "Lunge",
+     "es": "Pulmones"
+    },
+    {
+     "en": "Take in oxygen",
+     "de": "Nimmt Sauerstoff auf",
+     "es": "Captan oxígeno"
+    }
+   ],
+   [
+    {
+     "en": "Kidneys",
+     "de": "Nieren",
+     "es": "Riñones"
+    },
+    {
+     "en": "Filter the blood",
+     "de": "Filtern das Blut",
+     "es": "Filtran la sangre"
+    }
+   ],
+   [
+    {
+     "en": "Liver",
+     "de": "Leber",
+     "es": "Hígado"
+    },
+    {
+     "en": "Processes nutrients and detoxifies",
+     "de": "Verarbeitet Nährstoffe und entgiftet",
+     "es": "Procesa nutrientes y desintoxica"
+    }
+   ],
+   [
+    {
+     "en": "Stomach",
+     "de": "Magen",
+     "es": "Estómago"
+    },
+    {
+     "en": "Digests food with acid",
+     "de": "Verdaut Nahrung mit Säure",
+     "es": "Digiere alimentos con ácido"
+    }
+   ],
+   [
+    {
+     "en": "Brain",
+     "de": "Gehirn",
+     "es": "Cerebro"
+    },
+    {
+     "en": "Controls the body",
+     "de": "Steuert den Körper",
+     "es": "Controla el cuerpo"
+    }
+   ],
+   [
+    {
+     "en": "Pancreas",
+     "de": "Bauchspeicheldrüse",
+     "es": "Páncreas"
+    },
+    {
+     "en": "Makes insulin",
+     "de": "Bildet Insulin",
+     "es": "Produce insulina"
+    }
+   ],
+   [
+    {
+     "en": "Skin",
+     "de": "Haut",
+     "es": "Piel"
+    },
+    {
+     "en": "Protects the body",
+     "de": "Schützt den Körper",
+     "es": "Protege el cuerpo"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "capital-country",
+  "th": "geography",
+  "diff": 1,
+  "ask": {
+   "en": "Match the capital to its country",
+   "de": "Ordne Hauptstadt und Land zu",
+   "es": "Une la capital con su país"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Canberra",
+     "de": "Canberra",
+     "es": "Canberra"
+    },
+    {
+     "en": "Australia",
+     "de": "Australien",
+     "es": "Australia"
+    }
+   ],
+   [
+    {
+     "en": "Ottawa",
+     "de": "Ottawa",
+     "es": "Ottawa"
+    },
+    {
+     "en": "Canada",
+     "de": "Kanada",
+     "es": "Canadá"
+    }
+   ],
+   [
+    {
+     "en": "Brasília",
+     "de": "Brasília",
+     "es": "Brasilia"
+    },
+    {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    }
+   ],
+   [
+    {
+     "en": "Bern",
+     "de": "Bern",
+     "es": "Berna"
+    },
+    {
+     "en": "Switzerland",
+     "de": "Schweiz",
+     "es": "Suiza"
+    }
+   ],
+   [
+    {
+     "en": "Nairobi",
+     "de": "Nairobi",
+     "es": "Nairobi"
+    },
+    {
+     "en": "Kenya",
+     "de": "Kenia",
+     "es": "Kenia"
+    }
+   ],
+   [
+    {
+     "en": "Wellington",
+     "de": "Wellington",
+     "es": "Wellington"
+    },
+    {
+     "en": "New Zealand",
+     "de": "Neuseeland",
+     "es": "Nueva Zelanda"
+    }
+   ],
+   [
+    {
+     "en": "Lisbon",
+     "de": "Lissabon",
+     "es": "Lisboa"
+    },
+    {
+     "en": "Portugal",
+     "de": "Portugal",
+     "es": "Portugal"
+    }
+   ],
+   [
+    {
+     "en": "Warsaw",
+     "de": "Warschau",
+     "es": "Varsovia"
+    },
+    {
+     "en": "Poland",
+     "de": "Polen",
+     "es": "Polonia"
+    }
+   ],
+   [
+    {
+     "en": "Ankara",
+     "de": "Ankara",
+     "es": "Ankara"
+    },
+    {
+     "en": "Turkey",
+     "de": "Türkei",
+     "es": "Turquía"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "composer-work",
+  "th": "arts",
+  "diff": 2,
+  "ask": {
+   "en": "Match the composer to the work",
+   "de": "Ordne Komponist und Werk zu",
+   "es": "Une al compositor con su obra"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Beethoven",
+     "de": "Beethoven",
+     "es": "Beethoven"
+    },
+    {
+     "en": "Symphony No. 9",
+     "de": "9. Sinfonie",
+     "es": "Sinfonía n.º 9"
+    }
+   ],
+   [
+    {
+     "en": "Mozart",
+     "de": "Mozart",
+     "es": "Mozart"
+    },
+    {
+     "en": "The Magic Flute",
+     "de": "Die Zauberflöte",
+     "es": "La flauta mágica"
+    }
+   ],
+   [
+    {
+     "en": "Vivaldi",
+     "de": "Vivaldi",
+     "es": "Vivaldi"
+    },
+    {
+     "en": "The Four Seasons",
+     "de": "Die vier Jahreszeiten",
+     "es": "Las cuatro estaciones"
+    }
+   ],
+   [
+    {
+     "en": "Tchaikovsky",
+     "de": "Tschaikowski",
+     "es": "Chaikovski"
+    },
+    {
+     "en": "Swan Lake",
+     "de": "Schwanensee",
+     "es": "El lago de los cisnes"
+    }
+   ],
+   [
+    {
+     "en": "Bizet",
+     "de": "Bizet",
+     "es": "Bizet"
+    },
+    {
+     "en": "Carmen",
+     "de": "Carmen",
+     "es": "Carmen"
+    }
+   ],
+   [
+    {
+     "en": "Verdi",
+     "de": "Verdi",
+     "es": "Verdi"
+    },
+    {
+     "en": "La traviata",
+     "de": "La traviata",
+     "es": "La traviata"
+    }
+   ],
+   [
+    {
+     "en": "Wagner",
+     "de": "Wagner",
+     "es": "Wagner"
+    },
+    {
+     "en": "The Ring of the Nibelung",
+     "de": "Der Ring des Nibelungen",
+     "es": "El anillo del nibelungo"
+    }
+   ],
+   [
+    {
+     "en": "Ravel",
+     "de": "Ravel",
+     "es": "Ravel"
+    },
+    {
+     "en": "Boléro",
+     "de": "Boléro",
+     "es": "Bolero"
+    }
+   ],
+   [
+    {
+     "en": "Johann Strauss II",
+     "de": "Johann Strauss II",
+     "es": "Johann Strauss II"
+    },
+    {
+     "en": "The Blue Danube",
+     "de": "An der schönen blauen Donau",
+     "es": "El Danubio azul"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "language-country",
+  "th": "geography",
+  "diff": 1,
+  "ask": {
+   "en": "Match the country to its main language",
+   "de": "Ordne Land und Hauptsprache zu",
+   "es": "Une el país con su idioma principal"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    },
+    {
+     "en": "Portuguese",
+     "de": "Portugiesisch",
+     "es": "Portugués"
+    }
+   ],
+   [
+    {
+     "en": "Austria",
+     "de": "Österreich",
+     "es": "Austria"
+    },
+    {
+     "en": "German",
+     "de": "Deutsch",
+     "es": "Alemán"
+    }
+   ],
+   [
+    {
+     "en": "Argentina",
+     "de": "Argentinien",
+     "es": "Argentina"
+    },
+    {
+     "en": "Spanish",
+     "de": "Spanisch",
+     "es": "Español"
+    }
+   ],
+   [
+    {
+     "en": "Netherlands",
+     "de": "Niederlande",
+     "es": "Países Bajos"
+    },
+    {
+     "en": "Dutch",
+     "de": "Niederländisch",
+     "es": "Neerlandés"
+    }
+   ],
+   [
+    {
+     "en": "Greece",
+     "de": "Griechenland",
+     "es": "Grecia"
+    },
+    {
+     "en": "Greek",
+     "de": "Griechisch",
+     "es": "Griego"
+    }
+   ],
+   [
+    {
+     "en": "Hungary",
+     "de": "Ungarn",
+     "es": "Hungría"
+    },
+    {
+     "en": "Hungarian",
+     "de": "Ungarisch",
+     "es": "Húngaro"
+    }
+   ],
+   [
+    {
+     "en": "Iran",
+     "de": "Iran",
+     "es": "Iran"
+    },
+    {
+     "en": "Persian",
+     "de": "Persisch",
+     "es": "Persa"
+    }
+   ],
+   [
+    {
+     "en": "Finland",
+     "de": "Finnland",
+     "es": "Finlandia"
+    },
+    {
+     "en": "Finnish",
+     "de": "Finnisch",
+     "es": "Finés"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "vitamin-food",
+  "th": "health",
+  "diff": 2,
+  "ask": {
+   "en": "Match the vitamin or nutrient to a rich food source",
+   "de": "Ordne Vitamin bzw. Nährstoff und eine reiche Quelle zu",
+   "es": "Une la vitamina o nutriente con un alimento rico en ella"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Vitamin C",
+     "de": "Vitamin C",
+     "es": "Vitamina C"
+    },
+    {
+     "en": "Oranges",
+     "de": "Orangen",
+     "es": "Naranjas"
+    }
+   ],
+   [
+    {
+     "en": "Calcium",
+     "de": "Calcium",
+     "es": "Calcio"
+    },
+    {
+     "en": "Milk",
+     "de": "Milch",
+     "es": "Leche"
+    }
+   ],
+   [
+    {
+     "en": "Iron",
+     "de": "Eisen",
+     "es": "Hierro"
+    },
+    {
+     "en": "Red meat",
+     "de": "Rotes Fleisch",
+     "es": "Carne roja"
+    }
+   ],
+   [
+    {
+     "en": "Vitamin A",
+     "de": "Vitamin A",
+     "es": "Vitamina A"
+    },
+    {
+     "en": "Carrots",
+     "de": "Karotten",
+     "es": "Zanahorias"
+    }
+   ],
+   [
+    {
+     "en": "Omega-3",
+     "de": "Omega-3",
+     "es": "Omega-3"
+    },
+    {
+     "en": "Salmon",
+     "de": "Lachs",
+     "es": "Salmón"
+    }
+   ],
+   [
+    {
+     "en": "Potassium",
+     "de": "Kalium",
+     "es": "Potasio"
+    },
+    {
+     "en": "Bananas",
+     "de": "Bananen",
+     "es": "Plátanos"
+    }
+   ],
+   [
+    {
+     "en": "Protein",
+     "de": "Eiweiß",
+     "es": "Proteínas"
+    },
+    {
+     "en": "Chicken breast",
+     "de": "Hähnchenbrust",
+     "es": "Pechuga de pollo"
+    }
+   ],
+   [
+    {
+     "en": "Fiber",
+     "de": "Ballaststoffe",
+     "es": "Fibra"
+    },
+    {
+     "en": "Oats",
+     "de": "Haferflocken",
+     "es": "Avena"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "scientist-discovery",
+  "th": "mint",
+  "diff": 2,
+  "ask": {
+   "en": "Match the scientist to their discovery or theory",
+   "de": "Ordne Wissenschaftler und Entdeckung bzw. Theorie zu",
+   "es": "Une al científico con su descubrimiento o teoría"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Isaac Newton",
+     "de": "Isaac Newton",
+     "es": "Isaac Newton"
+    },
+    {
+     "en": "Gravity",
+     "de": "Gravitation",
+     "es": "Gravedad"
+    }
+   ],
+   [
+    {
+     "en": "Charles Darwin",
+     "de": "Charles Darwin",
+     "es": "Charles Darwin"
+    },
+    {
+     "en": "Evolution by natural selection",
+     "de": "Evolution durch natürliche Selektion",
+     "es": "Evolución por selección natural"
+    }
+   ],
+   [
+    {
+     "en": "Marie Curie",
+     "de": "Marie Curie",
+     "es": "Marie Curie"
+    },
+    {
+     "en": "Radioactivity",
+     "de": "Radioaktivität",
+     "es": "Radiactividad"
+    }
+   ],
+   [
+    {
+     "en": "Albert Einstein",
+     "de": "Albert Einstein",
+     "es": "Albert Einstein"
+    },
+    {
+     "en": "Relativity",
+     "de": "Relativitätstheorie",
+     "es": "Relatividad"
+    }
+   ],
+   [
+    {
+     "en": "Galileo Galilei",
+     "de": "Galileo Galilei",
+     "es": "Galileo Galilei"
+    },
+    {
+     "en": "Moons of Jupiter",
+     "de": "Jupitermonde",
+     "es": "Lunas de Júpiter"
+    }
+   ],
+   [
+    {
+     "en": "Louis Pasteur",
+     "de": "Louis Pasteur",
+     "es": "Louis Pasteur"
+    },
+    {
+     "en": "Pasteurization",
+     "de": "Pasteurisierung",
+     "es": "Pasteurización"
+    }
+   ],
+   [
+    {
+     "en": "Gregor Mendel",
+     "de": "Gregor Mendel",
+     "es": "Gregor Mendel"
+    },
+    {
+     "en": "Laws of heredity",
+     "de": "Vererbungsregeln",
+     "es": "Leyes de la herencia"
+    }
+   ],
+   [
+    {
+     "en": "Dmitri Mendeleev",
+     "de": "Dmitri Mendelejew",
+     "es": "Dmitri Mendeléyev"
+    },
+    {
+     "en": "Periodic table",
+     "de": "Periodensystem",
+     "es": "Tabla periódica"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "game-company",
+  "th": "gaming",
+  "diff": 1,
+  "ask": {
+   "en": "Match the game or character to its company",
+   "de": "Ordne Spiel bzw. Figur und Hersteller zu",
+   "es": "Une el juego o personaje con su empresa"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Super Mario",
+     "de": "Super Mario",
+     "es": "Super Mario"
+    },
+    {
+     "en": "Nintendo",
+     "de": "Nintendo",
+     "es": "Nintendo"
+    }
+   ],
+   [
+    {
+     "en": "Sonic the Hedgehog",
+     "de": "Sonic the Hedgehog",
+     "es": "Sonic el erizo"
+    },
+    {
+     "en": "Sega",
+     "de": "Sega",
+     "es": "Sega"
+    }
+   ],
+   [
+    {
+     "en": "Halo",
+     "de": "Halo",
+     "es": "Halo"
+    },
+    {
+     "en": "Microsoft",
+     "de": "Microsoft",
+     "es": "Microsoft"
+    }
+   ],
+   [
+    {
+     "en": "Fortnite",
+     "de": "Fortnite",
+     "es": "Fortnite"
+    },
+    {
+     "en": "Epic Games",
+     "de": "Epic Games",
+     "es": "Epic Games"
+    }
+   ],
+   [
+    {
+     "en": "The Witcher",
+     "de": "The Witcher",
+     "es": "The Witcher"
+    },
+    {
+     "en": "CD Projekt",
+     "de": "CD Projekt",
+     "es": "CD Projekt"
+    }
+   ],
+   [
+    {
+     "en": "Assassin's Creed",
+     "de": "Assassin's Creed",
+     "es": "Assassin's Creed"
+    },
+    {
+     "en": "Ubisoft",
+     "de": "Ubisoft",
+     "es": "Ubisoft"
+    }
+   ],
+   [
+    {
+     "en": "FIFA",
+     "de": "FIFA",
+     "es": "FIFA"
+    },
+    {
+     "en": "EA Sports",
+     "de": "EA Sports",
+     "es": "EA Sports"
+    }
+   ],
+   [
+    {
+     "en": "Half-Life",
+     "de": "Half-Life",
+     "es": "Half-Life"
+    },
+    {
+     "en": "Valve",
+     "de": "Valve",
+     "es": "Valve"
+    }
+   ],
+   [
+    {
+     "en": "Pac-Man",
+     "de": "Pac-Man",
+     "es": "Pac-Man"
+    },
+    {
+     "en": "Namco",
+     "de": "Namco",
+     "es": "Namco"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "tv-country",
+  "th": "pop",
+  "diff": 2,
+  "ask": {
+   "en": "Match the TV show to its country of origin",
+   "de": "Ordne Serie und Herkunftsland zu",
+   "es": "Une la serie con su país de origen"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Money Heist",
+     "de": "Haus des Geldes",
+     "es": "La casa de papel"
+    },
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    }
+   ],
+   [
+    {
+     "en": "Dark",
+     "de": "Dark",
+     "es": "Dark"
+    },
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    }
+   ],
+   [
+    {
+     "en": "Squid Game",
+     "de": "Squid Game",
+     "es": "Squid Game"
+    },
+    {
+     "en": "South Korea",
+     "de": "Südkorea",
+     "es": "Corea del Sur"
+    }
+   ],
+   [
+    {
+     "en": "Doctor Who",
+     "de": "Doctor Who",
+     "es": "Doctor Who"
+    },
+    {
+     "en": "United Kingdom",
+     "de": "Vereinigtes Königreich",
+     "es": "Reino Unido"
+    }
+   ],
+   [
+    {
+     "en": "Borgen",
+     "de": "Borgen",
+     "es": "Borgen"
+    },
+    {
+     "en": "Denmark",
+     "de": "Dänemark",
+     "es": "Dinamarca"
+    }
+   ],
+   [
+    {
+     "en": "Breaking Bad",
+     "de": "Breaking Bad",
+     "es": "Breaking Bad"
+    },
+    {
+     "en": "United States",
+     "de": "USA",
+     "es": "Estados Unidos"
+    }
+   ],
+   [
+    {
+     "en": "Gomorrah",
+     "de": "Gomorrha",
+     "es": "Gomorra"
+    },
+    {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    }
+   ],
+   [
+    {
+     "en": "Lupin",
+     "de": "Lupin",
+     "es": "Lupin"
+    },
+    {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sport-origin",
+  "th": "sport",
+  "diff": 2,
+  "ask": {
+   "en": "Match the sport to the country where it began",
+   "de": "Ordne Sportart und Ursprungsland zu",
+   "es": "Une el deporte con el país donde nació"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Judo",
+     "de": "Judo",
+     "es": "Judo"
+    },
+    {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    }
+   ],
+   [
+    {
+     "en": "Basketball",
+     "de": "Basketball",
+     "es": "Baloncesto"
+    },
+    {
+     "en": "United States",
+     "de": "USA",
+     "es": "Estados Unidos"
+    }
+   ],
+   [
+    {
+     "en": "Cricket",
+     "de": "Cricket",
+     "es": "Críquet"
+    },
+    {
+     "en": "England",
+     "de": "England",
+     "es": "Inglaterra"
+    }
+   ],
+   [
+    {
+     "en": "Taekwondo",
+     "de": "Taekwondo",
+     "es": "Taekwondo"
+    },
+    {
+     "en": "South Korea",
+     "de": "Südkorea",
+     "es": "Corea del Sur"
+    }
+   ],
+   [
+    {
+     "en": "Curling",
+     "de": "Curling",
+     "es": "Curling"
+    },
+    {
+     "en": "Scotland",
+     "de": "Schottland",
+     "es": "Escocia"
+    }
+   ],
+   [
+    {
+     "en": "Pelota",
+     "de": "Pelota",
+     "es": "Pelota vasca"
+    },
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    }
+   ],
+   [
+    {
+     "en": "Ice hockey",
+     "de": "Eishockey",
+     "es": "Hockey sobre hielo"
+    },
+    {
+     "en": "Canada",
+     "de": "Kanada",
+     "es": "Canadá"
+    }
+   ],
+   [
+    {
+     "en": "Capoeira",
+     "de": "Capoeira",
+     "es": "Capoeira"
+    },
+    {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "colors-mix",
+  "th": "mint",
+  "diff": 1,
+  "ask": {
+   "en": "Match the color mix to the result",
+   "de": "Ordne Farbmischung und Ergebnis zu",
+   "es": "Une la mezcla de colores con el resultado"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Blue + Yellow",
+     "de": "Blau + Gelb",
+     "es": "Azul + Amarillo"
+    },
+    {
+     "en": "Green",
+     "de": "Grün",
+     "es": "Verde"
+    }
+   ],
+   [
+    {
+     "en": "Red + Yellow",
+     "de": "Rot + Gelb",
+     "es": "Rojo + Amarillo"
+    },
+    {
+     "en": "Orange",
+     "de": "Orange",
+     "es": "Naranja"
+    }
+   ],
+   [
+    {
+     "en": "Red + Blue",
+     "de": "Rot + Blau",
+     "es": "Rojo + Azul"
+    },
+    {
+     "en": "Purple",
+     "de": "Violett",
+     "es": "Morado"
+    }
+   ],
+   [
+    {
+     "en": "Red + White",
+     "de": "Rot + Weiß",
+     "es": "Rojo + Blanco"
+    },
+    {
+     "en": "Pink",
+     "de": "Rosa",
+     "es": "Rosa"
+    }
+   ],
+   [
+    {
+     "en": "Black + White",
+     "de": "Schwarz + Weiß",
+     "es": "Negro + Blanco"
+    },
+    {
+     "en": "Grey",
+     "de": "Grau",
+     "es": "Gris"
+    }
+   ],
+   [
+    {
+     "en": "Yellow + Red + Blue",
+     "de": "Gelb + Rot + Blau",
+     "es": "Amarillo + Rojo + Azul"
+    },
+    {
+     "en": "Brown",
+     "de": "Braun",
+     "es": "Marrón"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "us-state-capital",
+  "th": "geography",
+  "diff": 2,
+  "ask": {
+   "en": "Match the US state to its capital",
+   "de": "Ordne US-Bundesstaat und Hauptstadt zu",
+   "es": "Une el estado de EE. UU. con su capital"
+  },
+  "pairs": [
+   [
+    {
+     "en": "California",
+     "de": "Kalifornien",
+     "es": "California"
+    },
+    {
+     "en": "Sacramento",
+     "de": "Sacramento",
+     "es": "Sacramento"
+    }
+   ],
+   [
+    {
+     "en": "Texas",
+     "de": "Texas",
+     "es": "Texas"
+    },
+    {
+     "en": "Austin",
+     "de": "Austin",
+     "es": "Austin"
+    }
+   ],
+   [
+    {
+     "en": "Florida",
+     "de": "Florida",
+     "es": "Florida"
+    },
+    {
+     "en": "Tallahassee",
+     "de": "Tallahassee",
+     "es": "Tallahassee"
+    }
+   ],
+   [
+    {
+     "en": "New York",
+     "de": "New York",
+     "es": "Nueva York"
+    },
+    {
+     "en": "Albany",
+     "de": "Albany",
+     "es": "Albany"
+    }
+   ],
+   [
+    {
+     "en": "Washington",
+     "de": "Washington",
+     "es": "Washington"
+    },
+    {
+     "en": "Olympia",
+     "de": "Olympia",
+     "es": "Olympia"
+    }
+   ],
+   [
+    {
+     "en": "Illinois",
+     "de": "Illinois",
+     "es": "Illinois"
+    },
+    {
+     "en": "Springfield",
+     "de": "Springfield",
+     "es": "Springfield"
+    }
+   ],
+   [
+    {
+     "en": "Nevada",
+     "de": "Nevada",
+     "es": "Nevada"
+    },
+    {
+     "en": "Carson City",
+     "de": "Carson City",
+     "es": "Carson City"
+    }
+   ],
+   [
+    {
+     "en": "Pennsylvania",
+     "de": "Pennsylvania",
+     "es": "Pensilvania"
+    },
+    {
+     "en": "Harrisburg",
+     "de": "Harrisburg",
+     "es": "Harrisburg"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "german-city-river",
+  "th": "geography",
+  "diff": 2,
+  "ask": {
+   "en": "Match the city to the river it lies on",
+   "de": "Ordne Stadt und Fluss zu",
+   "es": "Une la ciudad con el río en el que se encuentra"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Cologne",
+     "de": "Köln",
+     "es": "Colonia"
+    },
+    {
+     "en": "Rhine",
+     "de": "Rhein",
+     "es": "Rin"
+    }
+   ],
+   [
+    {
+     "en": "Dresden",
+     "de": "Dresden",
+     "es": "Dresde"
+    },
+    {
+     "en": "Elbe",
+     "de": "Elbe",
+     "es": "Elba"
+    }
+   ],
+   [
+    {
+     "en": "Frankfurt",
+     "de": "Frankfurt",
+     "es": "Fráncfort"
+    },
+    {
+     "en": "Main",
+     "de": "Main",
+     "es": "Meno"
+    }
+   ],
+   [
+    {
+     "en": "Munich",
+     "de": "München",
+     "es": "Múnich"
+    },
+    {
+     "en": "Isar",
+     "de": "Isar",
+     "es": "Isar"
+    }
+   ],
+   [
+    {
+     "en": "Regensburg",
+     "de": "Regensburg",
+     "es": "Ratisbona"
+    },
+    {
+     "en": "Danube",
+     "de": "Donau",
+     "es": "Danubio"
+    }
+   ],
+   [
+    {
+     "en": "Hanover",
+     "de": "Hannover",
+     "es": "Hannover"
+    },
+    {
+     "en": "Leine",
+     "de": "Leine",
+     "es": "Leine"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "river-city",
+  "th": "geography",
+  "diff": 2,
+  "ask": {
+   "en": "Match the river to a city it flows through",
+   "de": "Ordne Fluss und eine Stadt zu, die er durchfließt",
+   "es": "Une el río con una ciudad que atraviesa"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Thames",
+     "de": "Themse",
+     "es": "Támesis"
+    },
+    {
+     "en": "London",
+     "de": "London",
+     "es": "Londres"
+    }
+   ],
+   [
+    {
+     "en": "Seine",
+     "de": "Seine",
+     "es": "Sena"
+    },
+    {
+     "en": "Paris",
+     "de": "Paris",
+     "es": "París"
+    }
+   ],
+   [
+    {
+     "en": "Tiber",
+     "de": "Tiber",
+     "es": "Tíber"
+    },
+    {
+     "en": "Rome",
+     "de": "Rom",
+     "es": "Roma"
+    }
+   ],
+   [
+    {
+     "en": "Danube",
+     "de": "Donau",
+     "es": "Danubio"
+    },
+    {
+     "en": "Vienna",
+     "de": "Wien",
+     "es": "Viena"
+    }
+   ],
+   [
+    {
+     "en": "Spree",
+     "de": "Spree",
+     "es": "Spree"
+    },
+    {
+     "en": "Berlin",
+     "de": "Berlin",
+     "es": "Berlín"
+    }
+   ],
+   [
+    {
+     "en": "Tagus",
+     "de": "Tejo",
+     "es": "Tajo"
+    },
+    {
+     "en": "Lisbon",
+     "de": "Lissabon",
+     "es": "Lisboa"
+    }
+   ],
+   [
+    {
+     "en": "Vltava",
+     "de": "Moldau",
+     "es": "Moldava"
+    },
+    {
+     "en": "Prague",
+     "de": "Prag",
+     "es": "Praga"
+    }
+   ],
+   [
+    {
+     "en": "Neva",
+     "de": "Newa",
+     "es": "Neva"
+    },
+    {
+     "en": "Saint Petersburg",
+     "de": "Sankt Petersburg",
+     "es": "San Petersburgo"
+    }
+   ],
+   [
+    {
+     "en": "Hudson",
+     "de": "Hudson",
+     "es": "Hudson"
+    },
+    {
+     "en": "New York",
+     "de": "New York",
+     "es": "Nueva York"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "mountain-country",
+  "th": "geography",
+  "diff": 2,
+  "ask": {
+   "en": "Match the mountain to its country",
+   "de": "Ordne Berg und Land zu",
+   "es": "Une la montaña con su país"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Mount Fuji",
+     "de": "Fuji",
+     "es": "Monte Fuji"
+    },
+    {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    }
+   ],
+   [
+    {
+     "en": "Matterhorn",
+     "de": "Matterhorn",
+     "es": "Cervino"
+    },
+    {
+     "en": "Switzerland",
+     "de": "Schweiz",
+     "es": "Suiza"
+    }
+   ],
+   [
+    {
+     "en": "Kilimanjaro",
+     "de": "Kilimandscharo",
+     "es": "Kilimanjaro"
+    },
+    {
+     "en": "Tanzania",
+     "de": "Tansania",
+     "es": "Tanzania"
+    }
+   ],
+   [
+    {
+     "en": "Mount Everest",
+     "de": "Mount Everest",
+     "es": "Monte Everest"
+    },
+    {
+     "en": "Nepal",
+     "de": "Nepal",
+     "es": "Nepal"
+    }
+   ],
+   [
+    {
+     "en": "Aconcagua",
+     "de": "Aconcagua",
+     "es": "Aconcagua"
+    },
+    {
+     "en": "Argentina",
+     "de": "Argentinien",
+     "es": "Argentina"
+    }
+   ],
+   [
+    {
+     "en": "Mont Blanc",
+     "de": "Mont Blanc",
+     "es": "Mont Blanc"
+    },
+    {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    }
+   ],
+   [
+    {
+     "en": "Mount Olympus",
+     "de": "Olymp",
+     "es": "Monte Olimpo"
+    },
+    {
+     "en": "Greece",
+     "de": "Griechenland",
+     "es": "Grecia"
+    }
+   ],
+   [
+    {
+     "en": "Zugspitze",
+     "de": "Zugspitze",
+     "es": "Zugspitze"
+    },
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    }
+   ],
+   [
+    {
+     "en": "Mount Etna",
+     "de": "Ätna",
+     "es": "Etna"
+    },
+    {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "flag-colors",
+  "th": "geography",
+  "diff": 2,
+  "ask": {
+   "en": "Match the country to the colors of its flag",
+   "de": "Ordne Land und Flaggenfarben zu",
+   "es": "Une el país con los colores de su bandera"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    },
+    {
+     "en": "Green, white, red",
+     "de": "Grün, Weiß, Rot",
+     "es": "Verde, blanco, rojo"
+    }
+   ],
+   [
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    },
+    {
+     "en": "Black, red, gold",
+     "de": "Schwarz, Rot, Gold",
+     "es": "Negro, rojo, oro"
+    }
+   ],
+   [
+    {
+     "en": "Netherlands",
+     "de": "Niederlande",
+     "es": "Países Bajos"
+    },
+    {
+     "en": "Red, white, blue",
+     "de": "Rot, Weiß, Blau",
+     "es": "Rojo, blanco, azul"
+    }
+   ],
+   [
+    {
+     "en": "Sweden",
+     "de": "Schweden",
+     "es": "Suecia"
+    },
+    {
+     "en": "Blue and yellow",
+     "de": "Blau und Gelb",
+     "es": "Azul y amarillo"
+    }
+   ],
+   [
+    {
+     "en": "Ireland",
+     "de": "Irland",
+     "es": "Irlanda"
+    },
+    {
+     "en": "Green, white, orange",
+     "de": "Grün, Weiß, Orange",
+     "es": "Verde, blanco, naranja"
+    }
+   ],
+   [
+    {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    },
+    {
+     "en": "Red circle on white",
+     "de": "Roter Kreis auf Weiß",
+     "es": "Círculo rojo sobre blanco"
+    }
+   ],
+   [
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    },
+    {
+     "en": "Red and yellow",
+     "de": "Rot und Gelb",
+     "es": "Rojo y amarillo"
+    }
+   ],
+   [
+    {
+     "en": "Ukraine",
+     "de": "Ukraine",
+     "es": "Ucrania"
+    },
+    {
+     "en": "Blue and yellow stripes, blue on top",
+     "de": "Blau-gelbe Streifen, Blau oben",
+     "es": "Franjas azul y amarilla, azul arriba"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "greek-gods",
+  "th": "history",
+  "diff": 2,
+  "ask": {
+   "en": "Match the Greek god to their domain",
+   "de": "Ordne griechischen Gott und Bereich zu",
+   "es": "Une al dios griego con su dominio"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Zeus",
+     "de": "Zeus",
+     "es": "Zeus"
+    },
+    {
+     "en": "Sky and thunder",
+     "de": "Himmel und Donner",
+     "es": "Cielo y trueno"
+    }
+   ],
+   [
+    {
+     "en": "Poseidon",
+     "de": "Poseidon",
+     "es": "Poseidon"
+    },
+    {
+     "en": "Sea",
+     "de": "Meer",
+     "es": "Mar"
+    }
+   ],
+   [
+    {
+     "en": "Hades",
+     "de": "Hades",
+     "es": "Hades"
+    },
+    {
+     "en": "Underworld",
+     "de": "Unterwelt",
+     "es": "Inframundo"
+    }
+   ],
+   [
+    {
+     "en": "Athena",
+     "de": "Athena",
+     "es": "Athena"
+    },
+    {
+     "en": "Wisdom",
+     "de": "Weisheit",
+     "es": "Sabiduría"
+    }
+   ],
+   [
+    {
+     "en": "Ares",
+     "de": "Ares",
+     "es": "Ares"
+    },
+    {
+     "en": "War",
+     "de": "Krieg",
+     "es": "Guerra"
+    }
+   ],
+   [
+    {
+     "en": "Apollo",
+     "de": "Apollo",
+     "es": "Apollo"
+    },
+    {
+     "en": "Sun and music",
+     "de": "Sonne und Musik",
+     "es": "Sol y música"
+    }
+   ],
+   [
+    {
+     "en": "Aphrodite",
+     "de": "Aphrodite",
+     "es": "Aphrodite"
+    },
+    {
+     "en": "Love",
+     "de": "Liebe",
+     "es": "Amor"
+    }
+   ],
+   [
+    {
+     "en": "Hermes",
+     "de": "Hermes",
+     "es": "Hermes"
+    },
+    {
+     "en": "Messenger",
+     "de": "Götterbote",
+     "es": "Mensajero"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "roman-greek",
+  "th": "history",
+  "diff": 3,
+  "ask": {
+   "en": "Match the Roman god to the Greek counterpart",
+   "de": "Ordne römischen Gott und griechisches Gegenstück zu",
+   "es": "Une al dios romano con su equivalente griego"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Jupiter",
+     "de": "Jupiter",
+     "es": "Júpiter"
+    },
+    {
+     "en": "Zeus",
+     "de": "Zeus",
+     "es": "Zeus"
+    }
+   ],
+   [
+    {
+     "en": "Neptune",
+     "de": "Neptun",
+     "es": "Neptuno"
+    },
+    {
+     "en": "Poseidon",
+     "de": "Poseidon",
+     "es": "Poseidon"
+    }
+   ],
+   [
+    {
+     "en": "Venus",
+     "de": "Venus",
+     "es": "Venus"
+    },
+    {
+     "en": "Aphrodite",
+     "de": "Aphrodite",
+     "es": "Aphrodite"
+    }
+   ],
+   [
+    {
+     "en": "Mars",
+     "de": "Mars",
+     "es": "Marte"
+    },
+    {
+     "en": "Ares",
+     "de": "Ares",
+     "es": "Ares"
+    }
+   ],
+   [
+    {
+     "en": "Minerva",
+     "de": "Minerva",
+     "es": "Minerva"
+    },
+    {
+     "en": "Athena",
+     "de": "Athena",
+     "es": "Athena"
+    }
+   ],
+   [
+    {
+     "en": "Mercury",
+     "de": "Merkur",
+     "es": "Mercurio"
+    },
+    {
+     "en": "Hermes",
+     "de": "Hermes",
+     "es": "Hermes"
+    }
+   ],
+   [
+    {
+     "en": "Pluto",
+     "de": "Pluto",
+     "es": "Plutón"
+    },
+    {
+     "en": "Hades",
+     "de": "Hades",
+     "es": "Hades"
+    }
+   ],
+   [
+    {
+     "en": "Vulcan",
+     "de": "Vulkan",
+     "es": "Vulcano"
+    },
+    {
+     "en": "Hephaestus",
+     "de": "Hephaistos",
+     "es": "Hefesto"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "war-year",
+  "th": "history",
+  "diff": 2,
+  "ask": {
+   "en": "Match the event to its year",
+   "de": "Ordne Ereignis und Jahr zu",
+   "es": "Une el suceso con su año"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Fall of the Berlin Wall",
+     "de": "Fall der Berliner Mauer",
+     "es": "Caída del Muro de Berlín"
+    },
+    {
+     "en": "1989",
+     "de": "1989",
+     "es": "1989"
+    }
+   ],
+   [
+    {
+     "en": "First Moon landing",
+     "de": "Erste Mondlandung",
+     "es": "Primer alunizaje"
+    },
+    {
+     "en": "1969",
+     "de": "1969",
+     "es": "1969"
+    }
+   ],
+   [
+    {
+     "en": "French Revolution begins",
+     "de": "Beginn der Französischen Revolution",
+     "es": "Comienzo de la Revolución francesa"
+    },
+    {
+     "en": "1789",
+     "de": "1789",
+     "es": "1789"
+    }
+   ],
+   [
+    {
+     "en": "Columbus reaches the Americas",
+     "de": "Kolumbus erreicht Amerika",
+     "es": "Colón llega a América"
+    },
+    {
+     "en": "1492",
+     "de": "1492",
+     "es": "1492"
+    }
+   ],
+   [
+    {
+     "en": "Start of World War I",
+     "de": "Beginn des Ersten Weltkriegs",
+     "es": "Comienzo de la Primera Guerra Mundial"
+    },
+    {
+     "en": "1914",
+     "de": "1914",
+     "es": "1914"
+    }
+   ],
+   [
+    {
+     "en": "End of World War II",
+     "de": "Ende des Zweiten Weltkriegs",
+     "es": "Fin de la Segunda Guerra Mundial"
+    },
+    {
+     "en": "1945",
+     "de": "1945",
+     "es": "1945"
+    }
+   ],
+   [
+    {
+     "en": "Titanic sinks",
+     "de": "Untergang der Titanic",
+     "es": "Hundimiento del Titanic"
+    },
+    {
+     "en": "1912",
+     "de": "1912",
+     "es": "1912"
+    }
+   ],
+   [
+    {
+     "en": "Euro banknotes introduced",
+     "de": "Einführung der Euro-Banknoten",
+     "es": "Llegada de los billetes de euro"
+    },
+    {
+     "en": "2002",
+     "de": "2002",
+     "es": "2002"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "ruler-country",
+  "th": "history",
+  "diff": 2,
+  "ask": {
+   "en": "Match the historical ruler to the realm they led",
+   "de": "Ordne historischen Herrscher und Reich zu",
+   "es": "Une al gobernante histórico con su reino"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Napoleon Bonaparte",
+     "de": "Napoleon Bonaparte",
+     "es": "Napoleon Bonaparte"
+    },
+    {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    }
+   ],
+   [
+    {
+     "en": "Cleopatra",
+     "de": "Cleopatra",
+     "es": "Cleopatra"
+    },
+    {
+     "en": "Egypt",
+     "de": "Ägypten",
+     "es": "Egipto"
+    }
+   ],
+   [
+    {
+     "en": "Genghis Khan",
+     "de": "Dschingis Khan",
+     "es": "Genghis Khan"
+    },
+    {
+     "en": "Mongol Empire",
+     "de": "Mongolisches Reich",
+     "es": "Imperio mongol"
+    }
+   ],
+   [
+    {
+     "en": "Julius Caesar",
+     "de": "Julius Cäsar",
+     "es": "Julio César"
+    },
+    {
+     "en": "Rome",
+     "de": "Rom",
+     "es": "Roma"
+    }
+   ],
+   [
+    {
+     "en": "Queen Victoria",
+     "de": "Königin Victoria",
+     "es": "Reina Victoria"
+    },
+    {
+     "en": "British Empire",
+     "de": "Britisches Weltreich",
+     "es": "Imperio británico"
+    }
+   ],
+   [
+    {
+     "en": "Isabella I",
+     "de": "Isabella I.",
+     "es": "Isabel I"
+    },
+    {
+     "en": "Castile",
+     "de": "Kastilien",
+     "es": "Castilla"
+    }
+   ],
+   [
+    {
+     "en": "Catherine the Great",
+     "de": "Katharina die Große",
+     "es": "Catalina la Grande"
+    },
+    {
+     "en": "Russia",
+     "de": "Russland",
+     "es": "Rusia"
+    }
+   ],
+   [
+    {
+     "en": "Suleiman the Magnificent",
+     "de": "Süleyman der Prächtige",
+     "es": "Solimán el Magnífico"
+    },
+    {
+     "en": "Ottoman Empire",
+     "de": "Osmanisches Reich",
+     "es": "Imperio otomano"
+    }
+   ],
+   [
+    {
+     "en": "Montezuma II",
+     "de": "Moctezuma II.",
+     "es": "Moctezuma II"
+    },
+    {
+     "en": "Aztec Empire",
+     "de": "Aztekenreich",
+     "es": "Imperio azteca"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "company-hq",
+  "th": "pop",
+  "diff": 2,
+  "ask": {
+   "en": "Match the company to its home country",
+   "de": "Ordne Unternehmen und Heimatland zu",
+   "es": "Une la empresa con su país de origen"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Toyota",
+     "de": "Toyota",
+     "es": "Toyota"
+    },
+    {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    }
+   ],
+   [
+    {
+     "en": "Volkswagen",
+     "de": "Volkswagen",
+     "es": "Volkswagen"
+    },
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    }
+   ],
+   [
+    {
+     "en": "Samsung",
+     "de": "Samsung",
+     "es": "Samsung"
+    },
+    {
+     "en": "South Korea",
+     "de": "Südkorea",
+     "es": "Corea del Sur"
+    }
+   ],
+   [
+    {
+     "en": "Nokia",
+     "de": "Nokia",
+     "es": "Nokia"
+    },
+    {
+     "en": "Finland",
+     "de": "Finnland",
+     "es": "Finlandia"
+    }
+   ],
+   [
+    {
+     "en": "IKEA",
+     "de": "IKEA",
+     "es": "IKEA"
+    },
+    {
+     "en": "Sweden",
+     "de": "Schweden",
+     "es": "Suecia"
+    }
+   ],
+   [
+    {
+     "en": "Nestlé",
+     "de": "Nestlé",
+     "es": "Nestlé"
+    },
+    {
+     "en": "Switzerland",
+     "de": "Schweiz",
+     "es": "Suiza"
+    }
+   ],
+   [
+    {
+     "en": "Zara",
+     "de": "Zara",
+     "es": "Zara"
+    },
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    }
+   ],
+   [
+    {
+     "en": "Ferrari",
+     "de": "Ferrari",
+     "es": "Ferrari"
+    },
+    {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    }
+   ],
+   [
+    {
+     "en": "Lego",
+     "de": "Lego",
+     "es": "Lego"
+    },
+    {
+     "en": "Denmark",
+     "de": "Dänemark",
+     "es": "Dinamarca"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "tech-founder",
+  "th": "mint",
+  "diff": 2,
+  "ask": {
+   "en": "Match the company to its founder",
+   "de": "Ordne Unternehmen und Gründer zu",
+   "es": "Une la empresa con su fundador"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Apple",
+     "de": "Apple",
+     "es": "Apple"
+    },
+    {
+     "en": "Steve Jobs",
+     "de": "Steve Jobs",
+     "es": "Steve Jobs"
+    }
+   ],
+   [
+    {
+     "en": "Microsoft",
+     "de": "Microsoft",
+     "es": "Microsoft"
+    },
+    {
+     "en": "Bill Gates",
+     "de": "Bill Gates",
+     "es": "Bill Gates"
+    }
+   ],
+   [
+    {
+     "en": "Amazon",
+     "de": "Amazon",
+     "es": "Amazon"
+    },
+    {
+     "en": "Jeff Bezos",
+     "de": "Jeff Bezos",
+     "es": "Jeff Bezos"
+    }
+   ],
+   [
+    {
+     "en": "Tesla",
+     "de": "Tesla",
+     "es": "Tesla"
+    },
+    {
+     "en": "Elon Musk",
+     "de": "Elon Musk",
+     "es": "Elon Musk"
+    }
+   ],
+   [
+    {
+     "en": "Facebook",
+     "de": "Facebook",
+     "es": "Facebook"
+    },
+    {
+     "en": "Mark Zuckerberg",
+     "de": "Mark Zuckerberg",
+     "es": "Mark Zuckerberg"
+    }
+   ],
+   [
+    {
+     "en": "Alibaba",
+     "de": "Alibaba",
+     "es": "Alibaba"
+    },
+    {
+     "en": "Jack Ma",
+     "de": "Jack Ma",
+     "es": "Jack Ma"
+    }
+   ],
+   [
+    {
+     "en": "Spotify",
+     "de": "Spotify",
+     "es": "Spotify"
+    },
+    {
+     "en": "Daniel Ek",
+     "de": "Daniel Ek",
+     "es": "Daniel Ek"
+    }
+   ],
+   [
+    {
+     "en": "Oracle",
+     "de": "Oracle",
+     "es": "Oracle"
+    },
+    {
+     "en": "Larry Ellison",
+     "de": "Larry Ellison",
+     "es": "Larry Ellison"
+    }
+   ],
+   [
+    {
+     "en": "Netflix",
+     "de": "Netflix",
+     "es": "Netflix"
+    },
+    {
+     "en": "Reed Hastings",
+     "de": "Reed Hastings",
+     "es": "Reed Hastings"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "planet-fact",
+  "th": "mint",
+  "diff": 1,
+  "ask": {
+   "en": "Match the planet to its description",
+   "de": "Ordne Planet und Beschreibung zu",
+   "es": "Une el planeta con su descripción"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Mars",
+     "de": "Mars",
+     "es": "Marte"
+    },
+    {
+     "en": "The Red Planet",
+     "de": "Der Rote Planet",
+     "es": "El planeta rojo"
+    }
+   ],
+   [
+    {
+     "en": "Saturn",
+     "de": "Saturn",
+     "es": "Saturno"
+    },
+    {
+     "en": "Famous rings",
+     "de": "Berühmte Ringe",
+     "es": "Anillos famosos"
+    }
+   ],
+   [
+    {
+     "en": "Jupiter",
+     "de": "Jupiter",
+     "es": "Júpiter"
+    },
+    {
+     "en": "Largest planet",
+     "de": "Größter Planet",
+     "es": "Planeta más grande"
+    }
+   ],
+   [
+    {
+     "en": "Mercury",
+     "de": "Merkur",
+     "es": "Mercurio"
+    },
+    {
+     "en": "Closest to the Sun",
+     "de": "Der Sonne am nächsten",
+     "es": "El más cercano al Sol"
+    }
+   ],
+   [
+    {
+     "en": "Venus",
+     "de": "Venus",
+     "es": "Venus"
+    },
+    {
+     "en": "Hottest planet",
+     "de": "Heißester Planet",
+     "es": "Planeta más caliente"
+    }
+   ],
+   [
+    {
+     "en": "Neptune",
+     "de": "Neptun",
+     "es": "Neptuno"
+    },
+    {
+     "en": "Farthest planet",
+     "de": "Äußerster Planet",
+     "es": "Planeta más lejano"
+    }
+   ],
+   [
+    {
+     "en": "Earth",
+     "de": "Erde",
+     "es": "Tierra"
+    },
+    {
+     "en": "Only known planet with life",
+     "de": "Einziger bekannter Planet mit Leben",
+     "es": "Único planeta con vida conocido"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "bone-body",
+  "th": "health",
+  "diff": 2,
+  "ask": {
+   "en": "Match the bone to its body part",
+   "de": "Ordne Knochen und Körperteil zu",
+   "es": "Une el hueso con su parte del cuerpo"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Femur",
+     "de": "Oberschenkelknochen",
+     "es": "Fémur"
+    },
+    {
+     "en": "Thigh",
+     "de": "Oberschenkel",
+     "es": "Muslo"
+    }
+   ],
+   [
+    {
+     "en": "Humerus",
+     "de": "Oberarmknochen",
+     "es": "Húmero"
+    },
+    {
+     "en": "Upper arm",
+     "de": "Oberarm",
+     "es": "Brazo"
+    }
+   ],
+   [
+    {
+     "en": "Tibia",
+     "de": "Schienbein",
+     "es": "Tibia"
+    },
+    {
+     "en": "Lower leg",
+     "de": "Unterschenkel",
+     "es": "Pierna"
+    }
+   ],
+   [
+    {
+     "en": "Scapula",
+     "de": "Schulterblatt",
+     "es": "Omóplato"
+    },
+    {
+     "en": "Shoulder",
+     "de": "Schulter",
+     "es": "Hombro"
+    }
+   ],
+   [
+    {
+     "en": "Patella",
+     "de": "Kniescheibe",
+     "es": "Rótula"
+    },
+    {
+     "en": "Knee",
+     "de": "Knie",
+     "es": "Rodilla"
+    }
+   ],
+   [
+    {
+     "en": "Mandible",
+     "de": "Unterkiefer",
+     "es": "Mandíbula"
+    },
+    {
+     "en": "Jaw",
+     "de": "Kiefer",
+     "es": "Mandíbula inferior"
+    }
+   ],
+   [
+    {
+     "en": "Sternum",
+     "de": "Brustbein",
+     "es": "Esternón"
+    },
+    {
+     "en": "Chest",
+     "de": "Brust",
+     "es": "Pecho"
+    }
+   ],
+   [
+    {
+     "en": "Cranium",
+     "de": "Schädel",
+     "es": "Cráneo"
+    },
+    {
+     "en": "Head",
+     "de": "Kopf",
+     "es": "Cabeza"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "olympic-host",
+  "th": "sport",
+  "diff": 2,
+  "ask": {
+   "en": "Match the Olympic host city to its year",
+   "de": "Ordne Olympia-Gastgeberstadt und Jahr zu",
+   "es": "Une la ciudad olímpica con su año"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Barcelona",
+     "de": "Barcelona",
+     "es": "Barcelona"
+    },
+    {
+     "en": "1992",
+     "de": "1992",
+     "es": "1992"
+    }
+   ],
+   [
+    {
+     "en": "Atlanta",
+     "de": "Atlanta",
+     "es": "Atlanta"
+    },
+    {
+     "en": "1996",
+     "de": "1996",
+     "es": "1996"
+    }
+   ],
+   [
+    {
+     "en": "Sydney",
+     "de": "Sydney",
+     "es": "Sídney"
+    },
+    {
+     "en": "2000",
+     "de": "2000",
+     "es": "2000"
+    }
+   ],
+   [
+    {
+     "en": "Athens",
+     "de": "Athen",
+     "es": "Atenas"
+    },
+    {
+     "en": "2004",
+     "de": "2004",
+     "es": "2004"
+    }
+   ],
+   [
+    {
+     "en": "Beijing",
+     "de": "Peking",
+     "es": "Pekín"
+    },
+    {
+     "en": "2008",
+     "de": "2008",
+     "es": "2008"
+    }
+   ],
+   [
+    {
+     "en": "London",
+     "de": "London",
+     "es": "Londres"
+    },
+    {
+     "en": "2012",
+     "de": "2012",
+     "es": "2012"
+    }
+   ],
+   [
+    {
+     "en": "Rio de Janeiro",
+     "de": "Rio de Janeiro",
+     "es": "Río de Janeiro"
+    },
+    {
+     "en": "2016",
+     "de": "2016",
+     "es": "2016"
+    }
+   ],
+   [
+    {
+     "en": "Tokyo",
+     "de": "Tokio",
+     "es": "Tokio"
+    },
+    {
+     "en": "2021",
+     "de": "2021",
+     "es": "2021"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "world-cup-winner",
+  "th": "football",
+  "diff": 2,
+  "ask": {
+   "en": "Match the World Cup year to the winner",
+   "de": "Ordne WM-Jahr und Weltmeister zu",
+   "es": "Une el año del Mundial con el campeón"
+  },
+  "pairs": [
+   [
+    {
+     "en": "1998",
+     "de": "1998",
+     "es": "1998"
+    },
+    {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    }
+   ],
+   [
+    {
+     "en": "2002",
+     "de": "2002",
+     "es": "2002"
+    },
+    {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    }
+   ],
+   [
+    {
+     "en": "2006",
+     "de": "2006",
+     "es": "2006"
+    },
+    {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    }
+   ],
+   [
+    {
+     "en": "2010",
+     "de": "2010",
+     "es": "2010"
+    },
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    }
+   ],
+   [
+    {
+     "en": "1966",
+     "de": "1966",
+     "es": "1966"
+    },
+    {
+     "en": "England",
+     "de": "England",
+     "es": "Inglaterra"
+    }
+   ],
+   [
+    {
+     "en": "1930",
+     "de": "1930",
+     "es": "1930"
+    },
+    {
+     "en": "Uruguay",
+     "de": "Uruguay",
+     "es": "Uruguay"
+    }
+   ],
+   [
+    {
+     "en": "2014",
+     "de": "2014",
+     "es": "2014"
+    },
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    }
+   ],
+   [
+    {
+     "en": "2022",
+     "de": "2022",
+     "es": "2022"
+    },
+    {
+     "en": "Argentina",
+     "de": "Argentinien",
+     "es": "Argentina"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "instrument-family",
+  "th": "arts",
+  "diff": 2,
+  "ask": {
+   "en": "Match the instrument to its family",
+   "de": "Ordne Instrument und Familie zu",
+   "es": "Une el instrumento con su familia"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Violin",
+     "de": "Geige",
+     "es": "Violín"
+    },
+    {
+     "en": "Strings",
+     "de": "Streicher",
+     "es": "Cuerdas"
+    }
+   ],
+   [
+    {
+     "en": "Flute",
+     "de": "Flöte",
+     "es": "Flauta"
+    },
+    {
+     "en": "Woodwind",
+     "de": "Holzbläser",
+     "es": "Viento madera"
+    }
+   ],
+   [
+    {
+     "en": "Trumpet",
+     "de": "Trompete",
+     "es": "Trompeta"
+    },
+    {
+     "en": "Brass",
+     "de": "Blechbläser",
+     "es": "Viento metal"
+    }
+   ],
+   [
+    {
+     "en": "Timpani",
+     "de": "Pauke",
+     "es": "Timbal"
+    },
+    {
+     "en": "Percussion",
+     "de": "Schlagwerk",
+     "es": "Percusión"
+    }
+   ],
+   [
+    {
+     "en": "Piano",
+     "de": "Klavier",
+     "es": "Piano"
+    },
+    {
+     "en": "Keyboard",
+     "de": "Tasteninstrument",
+     "es": "Teclado"
+    }
+   ],
+   [
+    {
+     "en": "Harp",
+     "de": "Harfe",
+     "es": "Arpa"
+    },
+    {
+     "en": "Plucked strings",
+     "de": "Zupfinstrument",
+     "es": "Cuerda pulsada"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "famous-duo",
+  "th": "pop",
+  "diff": 2,
+  "ask": {
+   "en": "Match the famous duo partner",
+   "de": "Ordne die Duo-Partner zu",
+   "es": "Une las parejas famosas"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Romeo",
+     "de": "Romeo",
+     "es": "Romeo"
+    },
+    {
+     "en": "Juliet",
+     "de": "Julia",
+     "es": "Julieta"
+    }
+   ],
+   [
+    {
+     "en": "Sherlock Holmes",
+     "de": "Sherlock Holmes",
+     "es": "Sherlock Holmes"
+    },
+    {
+     "en": "Dr. Watson",
+     "de": "Dr. Watson",
+     "es": "Dr. Watson"
+    }
+   ],
+   [
+    {
+     "en": "Tom",
+     "de": "Tom",
+     "es": "Tom"
+    },
+    {
+     "en": "Jerry",
+     "de": "Jerry",
+     "es": "Jerry"
+    }
+   ],
+   [
+    {
+     "en": "Batman",
+     "de": "Batman",
+     "es": "Batman"
+    },
+    {
+     "en": "Robin",
+     "de": "Robin",
+     "es": "Robin"
+    }
+   ],
+   [
+    {
+     "en": "Bonnie",
+     "de": "Bonnie",
+     "es": "Bonnie"
+    },
+    {
+     "en": "Clyde",
+     "de": "Clyde",
+     "es": "Clyde"
+    }
+   ],
+   [
+    {
+     "en": "Laurel",
+     "de": "Laurel",
+     "es": "Laurel"
+    },
+    {
+     "en": "Hardy",
+     "de": "Hardy",
+     "es": "Hardy"
+    }
+   ],
+   [
+    {
+     "en": "Asterix",
+     "de": "Asterix",
+     "es": "Astérix"
+    },
+    {
+     "en": "Obelix",
+     "de": "Obelix",
+     "es": "Obélix"
+    }
+   ],
+   [
+    {
+     "en": "Simon",
+     "de": "Simon",
+     "es": "Simon"
+    },
+    {
+     "en": "Garfunkel",
+     "de": "Garfunkel",
+     "es": "Garfunkel"
+    }
+   ],
+   [
+    {
+     "en": "Don Quixote",
+     "de": "Don Quijote",
+     "es": "Don Quijote"
+    },
+    {
+     "en": "Sancho Panza",
+     "de": "Sancho Panza",
+     "es": "Sancho Panza"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "disney-film",
+  "th": "pop",
+  "diff": 1,
+  "ask": {
+   "en": "Match the Disney character to the film",
+   "de": "Ordne Disney-Figur und Film zu",
+   "es": "Une el personaje de Disney con su película"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Simba",
+     "de": "Simba",
+     "es": "Simba"
+    },
+    {
+     "en": "The Lion King",
+     "de": "Der König der Löwen",
+     "es": "El rey león"
+    }
+   ],
+   [
+    {
+     "en": "Elsa",
+     "de": "Elsa",
+     "es": "Elsa"
+    },
+    {
+     "en": "Frozen",
+     "de": "Die Eiskönigin",
+     "es": "Frozen"
+    }
+   ],
+   [
+    {
+     "en": "Ariel",
+     "de": "Ariel",
+     "es": "Ariel"
+    },
+    {
+     "en": "The Little Mermaid",
+     "de": "Arielle, die Meerjungfrau",
+     "es": "La sirenita"
+    }
+   ],
+   [
+    {
+     "en": "Woody",
+     "de": "Woody",
+     "es": "Woody"
+    },
+    {
+     "en": "Toy Story",
+     "de": "Toy Story",
+     "es": "Toy Story"
+    }
+   ],
+   [
+    {
+     "en": "Nemo",
+     "de": "Nemo",
+     "es": "Nemo"
+    },
+    {
+     "en": "Finding Nemo",
+     "de": "Findet Nemo",
+     "es": "Buscando a Nemo"
+    }
+   ],
+   [
+    {
+     "en": "Belle",
+     "de": "Belle",
+     "es": "Belle"
+    },
+    {
+     "en": "Beauty and the Beast",
+     "de": "Die Schöne und das Biest",
+     "es": "La bella y la bestia"
+    }
+   ],
+   [
+    {
+     "en": "Aladdin",
+     "de": "Aladdin",
+     "es": "Aladdin"
+    },
+    {
+     "en": "Aladdin",
+     "de": "Aladdin",
+     "es": "Aladdin"
+    }
+   ],
+   [
+    {
+     "en": "Mowgli",
+     "de": "Mowgli",
+     "es": "Mowgli"
+    },
+    {
+     "en": "The Jungle Book",
+     "de": "Das Dschungelbuch",
+     "es": "El libro de la selva"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pokemon-type",
+  "th": "gaming",
+  "diff": 1,
+  "ask": {
+   "en": "Match the Pokémon to its main type",
+   "de": "Ordne Pokémon und Haupttyp zu",
+   "es": "Une el Pokémon con su tipo principal"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Pikachu",
+     "de": "Pikachu",
+     "es": "Pikachu"
+    },
+    {
+     "en": "Electric",
+     "de": "Elektro",
+     "es": "Eléctrico"
+    }
+   ],
+   [
+    {
+     "en": "Charmander",
+     "de": "Glumanda",
+     "es": "Charmander"
+    },
+    {
+     "en": "Fire",
+     "de": "Feuer",
+     "es": "Fuego"
+    }
+   ],
+   [
+    {
+     "en": "Squirtle",
+     "de": "Schiggy",
+     "es": "Squirtle"
+    },
+    {
+     "en": "Water",
+     "de": "Wasser",
+     "es": "Agua"
+    }
+   ],
+   [
+    {
+     "en": "Bulbasaur",
+     "de": "Bisasam",
+     "es": "Bulbasaur"
+    },
+    {
+     "en": "Grass",
+     "de": "Pflanze",
+     "es": "Planta"
+    }
+   ],
+   [
+    {
+     "en": "Gengar",
+     "de": "Gengar",
+     "es": "Gengar"
+    },
+    {
+     "en": "Ghost",
+     "de": "Geist",
+     "es": "Fantasma"
+    }
+   ],
+   [
+    {
+     "en": "Onix",
+     "de": "Onix",
+     "es": "Onix"
+    },
+    {
+     "en": "Rock",
+     "de": "Gestein",
+     "es": "Roca"
+    }
+   ],
+   [
+    {
+     "en": "Alakazam",
+     "de": "Simsala",
+     "es": "Alakazam"
+    },
+    {
+     "en": "Psychic",
+     "de": "Psycho",
+     "es": "Psíquico"
+    }
+   ],
+   [
+    {
+     "en": "Snorlax",
+     "de": "Relaxo",
+     "es": "Snorlax"
+    },
+    {
+     "en": "Normal",
+     "de": "Normal",
+     "es": "Normal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "game-mechanic",
+  "th": "gaming",
+  "diff": 2,
+  "ask": {
+   "en": "Match the video game to its genre",
+   "de": "Ordne Videospiel und Genre zu",
+   "es": "Une el videojuego con su género"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Tetris",
+     "de": "Tetris",
+     "es": "Tetris"
+    },
+    {
+     "en": "Puzzle",
+     "de": "Puzzle",
+     "es": "Puzles"
+    }
+   ],
+   [
+    {
+     "en": "Minecraft",
+     "de": "Minecraft",
+     "es": "Minecraft"
+    },
+    {
+     "en": "Sandbox",
+     "de": "Sandbox",
+     "es": "Sandbox"
+    }
+   ],
+   [
+    {
+     "en": "Call of Duty",
+     "de": "Call of Duty",
+     "es": "Call of Duty"
+    },
+    {
+     "en": "First-person shooter",
+     "de": "Ego-Shooter",
+     "es": "Shooter en primera persona"
+    }
+   ],
+   [
+    {
+     "en": "FIFA",
+     "de": "FIFA",
+     "es": "FIFA"
+    },
+    {
+     "en": "Sports simulation",
+     "de": "Sportsimulation",
+     "es": "Simulación deportiva"
+    }
+   ],
+   [
+    {
+     "en": "Civilization",
+     "de": "Civilization",
+     "es": "Civilization"
+    },
+    {
+     "en": "Turn-based strategy",
+     "de": "Rundenstrategie",
+     "es": "Estrategia por turnos"
+    }
+   ],
+   [
+    {
+     "en": "Mario Kart",
+     "de": "Mario Kart",
+     "es": "Mario Kart"
+    },
+    {
+     "en": "Kart racing",
+     "de": "Kart-Rennspiel",
+     "es": "Carreras de karts"
+    }
+   ],
+   [
+    {
+     "en": "The Sims",
+     "de": "Die Sims",
+     "es": "Los Sims"
+    },
+    {
+     "en": "Life simulation",
+     "de": "Lebenssimulation",
+     "es": "Simulación de vida"
+    }
+   ],
+   [
+    {
+     "en": "Dark Souls",
+     "de": "Dark Souls",
+     "es": "Dark Souls"
+    },
+    {
+     "en": "Action RPG",
+     "de": "Action-Rollenspiel",
+     "es": "RPG de acción"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sports-venue",
+  "th": "sport",
+  "diff": 3,
+  "ask": {
+   "en": "Match the stadium or venue to its sport",
+   "de": "Ordne Stadion bzw. Austragungsort und Sportart zu",
+   "es": "Une el estadio o recinto con su deporte"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Wimbledon",
+     "de": "Wimbledon",
+     "es": "Wimbledon"
+    },
+    {
+     "en": "Tennis",
+     "de": "Tennis",
+     "es": "Tennis"
+    }
+   ],
+   [
+    {
+     "en": "Augusta National",
+     "de": "Augusta National",
+     "es": "Augusta National"
+    },
+    {
+     "en": "Golf",
+     "de": "Golf",
+     "es": "Golf"
+    }
+   ],
+   [
+    {
+     "en": "Monza",
+     "de": "Monza",
+     "es": "Monza"
+    },
+    {
+     "en": "Motor racing",
+     "de": "Motorsport",
+     "es": "Automovilismo"
+    }
+   ],
+   [
+    {
+     "en": "Madison Square Garden",
+     "de": "Madison Square Garden",
+     "es": "Madison Square Garden"
+    },
+    {
+     "en": "Basketball and ice hockey",
+     "de": "Basketball und Eishockey",
+     "es": "Baloncesto y hockey sobre hielo"
+    }
+   ],
+   [
+    {
+     "en": "Twickenham",
+     "de": "Twickenham",
+     "es": "Twickenham"
+    },
+    {
+     "en": "Rugby",
+     "de": "Rugby",
+     "es": "Rugby"
+    }
+   ],
+   [
+    {
+     "en": "Lord's",
+     "de": "Lord's",
+     "es": "Lord's"
+    },
+    {
+     "en": "Cricket",
+     "de": "Cricket",
+     "es": "Críquet"
+    }
+   ],
+   [
+    {
+     "en": "Churchill Downs",
+     "de": "Churchill Downs",
+     "es": "Churchill Downs"
+    },
+    {
+     "en": "Horse racing",
+     "de": "Pferderennen",
+     "es": "Carreras de caballos"
+    }
+   ],
+   [
+    {
+     "en": "Camp Nou",
+     "de": "Camp Nou",
+     "es": "Camp Nou"
+    },
+    {
+     "en": "Football",
+     "de": "Fußball",
+     "es": "Fútbol"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "flag-continent",
+  "th": "geography",
+  "diff": 2,
+  "ask": {
+   "en": "Match the country to its continent",
+   "de": "Ordne Land und Kontinent zu",
+   "es": "Une el país con su continente"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Egypt",
+     "de": "Ägypten",
+     "es": "Egipto"
+    },
+    {
+     "en": "Africa",
+     "de": "Afrika",
+     "es": "África"
+    }
+   ],
+   [
+    {
+     "en": "Thailand",
+     "de": "Thailand",
+     "es": "Tailandia"
+    },
+    {
+     "en": "Asia",
+     "de": "Asien",
+     "es": "Asia"
+    }
+   ],
+   [
+    {
+     "en": "Peru",
+     "de": "Peru",
+     "es": "Perú"
+    },
+    {
+     "en": "South America",
+     "de": "Südamerika",
+     "es": "Sudamérica"
+    }
+   ],
+   [
+    {
+     "en": "Norway",
+     "de": "Norwegen",
+     "es": "Noruega"
+    },
+    {
+     "en": "Europe",
+     "de": "Europa",
+     "es": "Europa"
+    }
+   ],
+   [
+    {
+     "en": "Canada",
+     "de": "Kanada",
+     "es": "Canadá"
+    },
+    {
+     "en": "North America",
+     "de": "Nordamerika",
+     "es": "Norteamérica"
+    }
+   ],
+   [
+    {
+     "en": "New Zealand",
+     "de": "Neuseeland",
+     "es": "Nueva Zelanda"
+    },
+    {
+     "en": "Oceania",
+     "de": "Ozeanien",
+     "es": "Oceanía"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "physics-unit",
+  "th": "mint",
+  "diff": 2,
+  "ask": {
+   "en": "Match the unit to what it measures",
+   "de": "Ordne Einheit und Messgröße zu",
+   "es": "Une la unidad con lo que mide"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Watt",
+     "de": "Watt",
+     "es": "Vatio"
+    },
+    {
+     "en": "Power",
+     "de": "Leistung",
+     "es": "Potencia"
+    }
+   ],
+   [
+    {
+     "en": "Volt",
+     "de": "Volt",
+     "es": "Voltio"
+    },
+    {
+     "en": "Electric potential",
+     "de": "Elektrische Spannung",
+     "es": "Tensión eléctrica"
+    }
+   ],
+   [
+    {
+     "en": "Hertz",
+     "de": "Hertz",
+     "es": "Hercio"
+    },
+    {
+     "en": "Frequency",
+     "de": "Frequenz",
+     "es": "Frecuencia"
+    }
+   ],
+   [
+    {
+     "en": "Newton",
+     "de": "Newton",
+     "es": "Newton"
+    },
+    {
+     "en": "Force",
+     "de": "Kraft",
+     "es": "Fuerza"
+    }
+   ],
+   [
+    {
+     "en": "Joule",
+     "de": "Joule",
+     "es": "Julio"
+    },
+    {
+     "en": "Energy",
+     "de": "Energie",
+     "es": "Energía"
+    }
+   ],
+   [
+    {
+     "en": "Pascal",
+     "de": "Pascal",
+     "es": "Pascal"
+    },
+    {
+     "en": "Pressure",
+     "de": "Druck",
+     "es": "Presión"
+    }
+   ],
+   [
+    {
+     "en": "Ohm",
+     "de": "Ohm",
+     "es": "Ohmio"
+    },
+    {
+     "en": "Electrical resistance",
+     "de": "Elektrischer Widerstand",
+     "es": "Resistencia eléctrica"
+    }
+   ],
+   [
+    {
+     "en": "Kelvin",
+     "de": "Kelvin",
+     "es": "Kelvin"
+    },
+    {
+     "en": "Temperature",
+     "de": "Temperatur",
+     "es": "Temperatura"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "prefix-number",
+  "th": "mint",
+  "diff": 2,
+  "ask": {
+   "en": "Match the prefix to its meaning",
+   "de": "Ordne Vorsilbe und Bedeutung zu",
+   "es": "Une el prefijo con su significado"
+  },
+  "pairs": [
+   [
+    {
+     "en": "kilo",
+     "de": "kilo",
+     "es": "kilo"
+    },
+    {
+     "en": "Thousand",
+     "de": "Tausend",
+     "es": "Mil"
+    }
+   ],
+   [
+    {
+     "en": "mega",
+     "de": "mega",
+     "es": "mega"
+    },
+    {
+     "en": "Million",
+     "de": "Million",
+     "es": "Millón"
+    }
+   ],
+   [
+    {
+     "en": "giga",
+     "de": "giga",
+     "es": "giga"
+    },
+    {
+     "en": "Billion (10^9)",
+     "de": "Milliarde (10^9)",
+     "es": "Mil millones (10^9)"
+    }
+   ],
+   [
+    {
+     "en": "milli",
+     "de": "milli",
+     "es": "milli"
+    },
+    {
+     "en": "One thousandth",
+     "de": "Ein Tausendstel",
+     "es": "Una milésima"
+    }
+   ],
+   [
+    {
+     "en": "centi",
+     "de": "centi",
+     "es": "centi"
+    },
+    {
+     "en": "One hundredth",
+     "de": "Ein Hundertstel",
+     "es": "Una centésima"
+    }
+   ],
+   [
+    {
+     "en": "micro",
+     "de": "micro",
+     "es": "micro"
+    },
+    {
+     "en": "One millionth",
+     "de": "Ein Millionstel",
+     "es": "Una millonésima"
+    }
+   ],
+   [
+    {
+     "en": "tera",
+     "de": "tera",
+     "es": "tera"
+    },
+    {
+     "en": "Trillion (10^12)",
+     "de": "Billion (10^12)",
+     "es": "Billón (10^12)"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "parliament-country",
+  "th": "politics",
+  "diff": 2,
+  "ask": {
+   "en": "Match the parliament to its country",
+   "de": "Ordne Parlament und Land zu",
+   "es": "Une el parlamento con su país"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Bundestag",
+     "de": "Bundestag",
+     "es": "Bundestag"
+    },
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    }
+   ],
+   [
+    {
+     "en": "Congress of the Deputies",
+     "de": "Abgeordnetenkongress",
+     "es": "Congreso de los Diputados"
+    },
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    }
+   ],
+   [
+    {
+     "en": "Duma",
+     "de": "Duma",
+     "es": "Duma"
+    },
+    {
+     "en": "Russia",
+     "de": "Russland",
+     "es": "Rusia"
+    }
+   ],
+   [
+    {
+     "en": "Knesset",
+     "de": "Knesset",
+     "es": "Knesset"
+    },
+    {
+     "en": "Israel",
+     "de": "Israel",
+     "es": "Israel"
+    }
+   ],
+   [
+    {
+     "en": "Diet",
+     "de": "Diet",
+     "es": "Dieta"
+    },
+    {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    }
+   ],
+   [
+    {
+     "en": "Storting",
+     "de": "Storting",
+     "es": "Storting"
+    },
+    {
+     "en": "Norway",
+     "de": "Norwegen",
+     "es": "Noruega"
+    }
+   ],
+   [
+    {
+     "en": "Riksdag",
+     "de": "Riksdag",
+     "es": "Riksdag"
+    },
+    {
+     "en": "Sweden",
+     "de": "Schweden",
+     "es": "Suecia"
+    }
+   ],
+   [
+    {
+     "en": "Sejm",
+     "de": "Sejm",
+     "es": "Sejm"
+    },
+    {
+     "en": "Poland",
+     "de": "Polen",
+     "es": "Polonia"
+    }
+   ],
+   [
+    {
+     "en": "National Assembly",
+     "de": "Nationalversammlung",
+     "es": "Asamblea Nacional"
+    },
+    {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "eu-capitals",
+  "th": "politics",
+  "diff": 1,
+  "ask": {
+   "en": "Match the EU country to its capital",
+   "de": "Ordne EU-Land und Hauptstadt zu",
+   "es": "Une el país de la UE con su capital"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Austria",
+     "de": "Österreich",
+     "es": "Austria"
+    },
+    {
+     "en": "Vienna",
+     "de": "Wien",
+     "es": "Viena"
+    }
+   ],
+   [
+    {
+     "en": "Belgium",
+     "de": "Belgien",
+     "es": "Bélgica"
+    },
+    {
+     "en": "Brussels",
+     "de": "Brüssel",
+     "es": "Bruselas"
+    }
+   ],
+   [
+    {
+     "en": "Portugal",
+     "de": "Portugal",
+     "es": "Portugal"
+    },
+    {
+     "en": "Lisbon",
+     "de": "Lissabon",
+     "es": "Lisboa"
+    }
+   ],
+   [
+    {
+     "en": "Ireland",
+     "de": "Irland",
+     "es": "Irlanda"
+    },
+    {
+     "en": "Dublin",
+     "de": "Dublin",
+     "es": "Dublín"
+    }
+   ],
+   [
+    {
+     "en": "Greece",
+     "de": "Griechenland",
+     "es": "Grecia"
+    },
+    {
+     "en": "Athens",
+     "de": "Athen",
+     "es": "Atenas"
+    }
+   ],
+   [
+    {
+     "en": "Czechia",
+     "de": "Tschechien",
+     "es": "Chequia"
+    },
+    {
+     "en": "Prague",
+     "de": "Prag",
+     "es": "Praga"
+    }
+   ],
+   [
+    {
+     "en": "Hungary",
+     "de": "Ungarn",
+     "es": "Hungría"
+    },
+    {
+     "en": "Budapest",
+     "de": "Budapest",
+     "es": "Budapest"
+    }
+   ],
+   [
+    {
+     "en": "Denmark",
+     "de": "Dänemark",
+     "es": "Dinamarca"
+    },
+    {
+     "en": "Copenhagen",
+     "de": "Kopenhagen",
+     "es": "Copenhague"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "animal-habitat",
+  "th": "mint",
+  "diff": 1,
+  "ask": {
+   "en": "Match the animal to its natural habitat",
+   "de": "Ordne Tier und Lebensraum zu",
+   "es": "Une el animal con su hábitat natural"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Polar bear",
+     "de": "Eisbär",
+     "es": "Oso polar"
+    },
+    {
+     "en": "Arctic",
+     "de": "Arktis",
+     "es": "Ártico"
+    }
+   ],
+   [
+    {
+     "en": "Penguin",
+     "de": "Pinguin",
+     "es": "Pingüino"
+    },
+    {
+     "en": "Antarctica",
+     "de": "Antarktis",
+     "es": "Antártida"
+    }
+   ],
+   [
+    {
+     "en": "Camel",
+     "de": "Kamel",
+     "es": "Camello"
+    },
+    {
+     "en": "Desert",
+     "de": "Wüste",
+     "es": "Desierto"
+    }
+   ],
+   [
+    {
+     "en": "Orangutan",
+     "de": "Orang-Utan",
+     "es": "Orangután"
+    },
+    {
+     "en": "Rainforest of Borneo",
+     "de": "Regenwald Borneos",
+     "es": "Selva de Borneo"
+    }
+   ],
+   [
+    {
+     "en": "Llama",
+     "de": "Lama",
+     "es": "Llama"
+    },
+    {
+     "en": "Andes",
+     "de": "Anden",
+     "es": "Andes"
+    }
+   ],
+   [
+    {
+     "en": "Koala",
+     "de": "Koala",
+     "es": "Koala"
+    },
+    {
+     "en": "Eucalyptus forests",
+     "de": "Eukalyptuswälder",
+     "es": "Bosques de eucalipto"
+    }
+   ],
+   [
+    {
+     "en": "Giraffe",
+     "de": "Giraffe",
+     "es": "Jirafa"
+    },
+    {
+     "en": "African savanna",
+     "de": "Afrikanische Savanne",
+     "es": "Sabana africana"
+    }
+   ],
+   [
+    {
+     "en": "Beaver",
+     "de": "Biber",
+     "es": "Castor"
+    },
+    {
+     "en": "Rivers and ponds",
+     "de": "Flüsse und Teiche",
+     "es": "Ríos y estanques"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "mythical-origin",
+  "th": "history",
+  "diff": 2,
+  "ask": {
+   "en": "Match the mythical creature to its culture",
+   "de": "Ordne Fabelwesen und Kultur zu",
+   "es": "Une la criatura mítica con su cultura"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Minotaur",
+     "de": "Minotaurus",
+     "es": "Minotauro"
+    },
+    {
+     "en": "Greek",
+     "de": "Griechisch",
+     "es": "Griega"
+    }
+   ],
+   [
+    {
+     "en": "Kraken",
+     "de": "Kraken",
+     "es": "Kraken"
+    },
+    {
+     "en": "Norse",
+     "de": "Nordisch",
+     "es": "Nórdica"
+    }
+   ],
+   [
+    {
+     "en": "Golem",
+     "de": "Golem",
+     "es": "Golem"
+    },
+    {
+     "en": "Jewish folklore",
+     "de": "Jüdische Folklore",
+     "es": "Folclore judío"
+    }
+   ],
+   [
+    {
+     "en": "Kitsune",
+     "de": "Kitsune",
+     "es": "Kitsune"
+    },
+    {
+     "en": "Japanese",
+     "de": "Japanisch",
+     "es": "Japonesa"
+    }
+   ],
+   [
+    {
+     "en": "Banshee",
+     "de": "Banshee",
+     "es": "Banshee"
+    },
+    {
+     "en": "Irish",
+     "de": "Irisch",
+     "es": "Irlandesa"
+    }
+   ],
+   [
+    {
+     "en": "Chupacabra",
+     "de": "Chupacabra",
+     "es": "Chupacabras"
+    },
+    {
+     "en": "Latin American",
+     "de": "Lateinamerikanisch",
+     "es": "Latinoamericana"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "shakespeare-play",
+  "th": "arts",
+  "diff": 2,
+  "ask": {
+   "en": "Match the Shakespeare character to the play",
+   "de": "Ordne Shakespeare-Figur und Stück zu",
+   "es": "Une el personaje de Shakespeare con la obra"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Juliet",
+     "de": "Julia",
+     "es": "Julieta"
+    },
+    {
+     "en": "Romeo and Juliet",
+     "de": "Romeo und Julia",
+     "es": "Romeo y Julieta"
+    }
+   ],
+   [
+    {
+     "en": "Shylock",
+     "de": "Shylock",
+     "es": "Shylock"
+    },
+    {
+     "en": "The Merchant of Venice",
+     "de": "Der Kaufmann von Venedig",
+     "es": "El mercader de Venecia"
+    }
+   ],
+   [
+    {
+     "en": "Prospero",
+     "de": "Prospero",
+     "es": "Prospero"
+    },
+    {
+     "en": "The Tempest",
+     "de": "Der Sturm",
+     "es": "La tempestad"
+    }
+   ],
+   [
+    {
+     "en": "Puck",
+     "de": "Puck",
+     "es": "Puck"
+    },
+    {
+     "en": "A Midsummer Night's Dream",
+     "de": "Ein Sommernachtstraum",
+     "es": "El sueño de una noche de verano"
+    }
+   ],
+   [
+    {
+     "en": "Iago",
+     "de": "Iago",
+     "es": "Iago"
+    },
+    {
+     "en": "Othello",
+     "de": "Othello",
+     "es": "Othello"
+    }
+   ],
+   [
+    {
+     "en": "Lady Macbeth",
+     "de": "Lady Macbeth",
+     "es": "Lady Macbeth"
+    },
+    {
+     "en": "Macbeth",
+     "de": "Macbeth",
+     "es": "Macbeth"
+    }
+   ],
+   [
+    {
+     "en": "Ophelia",
+     "de": "Ophelia",
+     "es": "Ofelia"
+    },
+    {
+     "en": "Hamlet",
+     "de": "Hamlet",
+     "es": "Hamlet"
+    }
+   ],
+   [
+    {
+     "en": "Cordelia",
+     "de": "Cordelia",
+     "es": "Cordelia"
+    },
+    {
+     "en": "King Lear",
+     "de": "König Lear",
+     "es": "El rey Lear"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "decade-music",
+  "th": "pop",
+  "diff": 2,
+  "ask": {
+   "en": "Match the music trend to its decade",
+   "de": "Ordne Musiktrend und Jahrzehnt zu",
+   "es": "Une la tendencia musical con su década"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Rock 'n' roll",
+     "de": "Rock 'n' Roll",
+     "es": "Rock and roll"
+    },
+    {
+     "en": "1950s",
+     "de": "1950er",
+     "es": "Años 50"
+    }
+   ],
+   [
+    {
+     "en": "Beatlemania",
+     "de": "Beatlemania",
+     "es": "Beatlemanía"
+    },
+    {
+     "en": "1960s",
+     "de": "1960er",
+     "es": "Años 60"
+    }
+   ],
+   [
+    {
+     "en": "Disco",
+     "de": "Disco",
+     "es": "Disco"
+    },
+    {
+     "en": "1970s",
+     "de": "1970er",
+     "es": "Años 70"
+    }
+   ],
+   [
+    {
+     "en": "MTV launches",
+     "de": "Start von MTV",
+     "es": "Nace MTV"
+    },
+    {
+     "en": "1980s",
+     "de": "1980er",
+     "es": "Años 80"
+    }
+   ],
+   [
+    {
+     "en": "Grunge",
+     "de": "Grunge",
+     "es": "Grunge"
+    },
+    {
+     "en": "1990s",
+     "de": "1990er",
+     "es": "Años 90"
+    }
+   ],
+   [
+    {
+     "en": "Streaming takes over",
+     "de": "Streaming setzt sich durch",
+     "es": "El streaming se impone"
+    },
+    {
+     "en": "2010s",
+     "de": "2010er",
+     "es": "Años 2010"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "dish-country",
+  "th": "geography",
+  "diff": 1,
+  "ask": {
+   "en": "Match the dish to its country",
+   "de": "Ordne Gericht und Land zu",
+   "es": "Une el plato con su país"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Paella",
+     "de": "Paella",
+     "es": "Paella"
+    },
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    }
+   ],
+   [
+    {
+     "en": "Sushi",
+     "de": "Sushi",
+     "es": "Sushi"
+    },
+    {
+     "en": "Japan",
+     "de": "Japan",
+     "es": "Japón"
+    }
+   ],
+   [
+    {
+     "en": "Pizza",
+     "de": "Pizza",
+     "es": "Pizza"
+    },
+    {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    }
+   ],
+   [
+    {
+     "en": "Goulash",
+     "de": "Gulasch",
+     "es": "Gulash"
+    },
+    {
+     "en": "Hungary",
+     "de": "Ungarn",
+     "es": "Hungría"
+    }
+   ],
+   [
+    {
+     "en": "Pierogi",
+     "de": "Pierogi",
+     "es": "Pierogi"
+    },
+    {
+     "en": "Poland",
+     "de": "Polen",
+     "es": "Polonia"
+    }
+   ],
+   [
+    {
+     "en": "Poutine",
+     "de": "Poutine",
+     "es": "Poutine"
+    },
+    {
+     "en": "Canada",
+     "de": "Kanada",
+     "es": "Canadá"
+    }
+   ],
+   [
+    {
+     "en": "Haggis",
+     "de": "Haggis",
+     "es": "Haggis"
+    },
+    {
+     "en": "Scotland",
+     "de": "Schottland",
+     "es": "Escocia"
+    }
+   ],
+   [
+    {
+     "en": "Moussaka",
+     "de": "Moussaka",
+     "es": "Musaka"
+    },
+    {
+     "en": "Greece",
+     "de": "Griechenland",
+     "es": "Grecia"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "stadium-club",
+  "th": "football",
+  "diff": 2,
+  "ask": {
+   "en": "Match the stadium to its club",
+   "de": "Ordne Stadion und Verein zu",
+   "es": "Une el estadio con su club"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Old Trafford",
+     "de": "Old Trafford",
+     "es": "Old Trafford"
+    },
+    {
+     "en": "Manchester United",
+     "de": "Manchester United",
+     "es": "Manchester United"
+    }
+   ],
+   [
+    {
+     "en": "Anfield",
+     "de": "Anfield",
+     "es": "Anfield"
+    },
+    {
+     "en": "Liverpool",
+     "de": "Liverpool",
+     "es": "Liverpool"
+    }
+   ],
+   [
+    {
+     "en": "Allianz Arena",
+     "de": "Allianz Arena",
+     "es": "Allianz Arena"
+    },
+    {
+     "en": "Bayern Munich",
+     "de": "Bayern München",
+     "es": "Bayern de Múnich"
+    }
+   ],
+   [
+    {
+     "en": "Santiago Bernabéu",
+     "de": "Santiago Bernabéu",
+     "es": "Santiago Bernabéu"
+    },
+    {
+     "en": "Real Madrid",
+     "de": "Real Madrid",
+     "es": "Real Madrid"
+    }
+   ],
+   [
+    {
+     "en": "Camp Nou",
+     "de": "Camp Nou",
+     "es": "Camp Nou"
+    },
+    {
+     "en": "FC Barcelona",
+     "de": "FC Barcelona",
+     "es": "FC Barcelona"
+    }
+   ],
+   [
+    {
+     "en": "Signal Iduna Park",
+     "de": "Signal Iduna Park",
+     "es": "Signal Iduna Park"
+    },
+    {
+     "en": "Borussia Dortmund",
+     "de": "Borussia Dortmund",
+     "es": "Borussia Dortmund"
+    }
+   ],
+   [
+    {
+     "en": "Emirates Stadium",
+     "de": "Emirates Stadium",
+     "es": "Emirates Stadium"
+    },
+    {
+     "en": "Arsenal",
+     "de": "Arsenal",
+     "es": "Arsenal"
+    }
+   ],
+   [
+    {
+     "en": "Stamford Bridge",
+     "de": "Stamford Bridge",
+     "es": "Stamford Bridge"
+    },
+    {
+     "en": "Chelsea",
+     "de": "Chelsea",
+     "es": "Chelsea"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "team-nickname",
+  "th": "football",
+  "diff": 2,
+  "ask": {
+   "en": "Match the national team to its nickname",
+   "de": "Ordne Nationalmannschaft und Spitznamen zu",
+   "es": "Une la selección con su apodo"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Spain",
+     "de": "Spanien",
+     "es": "España"
+    },
+    {
+     "en": "La Roja",
+     "de": "La Roja",
+     "es": "La Roja"
+    }
+   ],
+   [
+    {
+     "en": "France",
+     "de": "Frankreich",
+     "es": "Francia"
+    },
+    {
+     "en": "Les Bleus",
+     "de": "Les Bleus",
+     "es": "Les Bleus"
+    }
+   ],
+   [
+    {
+     "en": "Germany",
+     "de": "Deutschland",
+     "es": "Alemania"
+    },
+    {
+     "en": "Die Mannschaft",
+     "de": "Die Mannschaft",
+     "es": "Die Mannschaft"
+    }
+   ],
+   [
+    {
+     "en": "Italy",
+     "de": "Italien",
+     "es": "Italia"
+    },
+    {
+     "en": "Azzurri",
+     "de": "Azzurri",
+     "es": "Azzurri"
+    }
+   ],
+   [
+    {
+     "en": "Brazil",
+     "de": "Brasilien",
+     "es": "Brasil"
+    },
+    {
+     "en": "Seleção",
+     "de": "Seleção",
+     "es": "Canarinha"
+    }
+   ],
+   [
+    {
+     "en": "Argentina",
+     "de": "Argentinien",
+     "es": "Argentina"
+    },
+    {
+     "en": "La Albiceleste",
+     "de": "La Albiceleste",
+     "es": "La Albiceleste"
+    }
+   ],
+   [
+    {
+     "en": "Netherlands",
+     "de": "Niederlande",
+     "es": "Países Bajos"
+    },
+    {
+     "en": "Oranje",
+     "de": "Oranje",
+     "es": "Oranje"
+    }
+   ],
+   [
+    {
+     "en": "England",
+     "de": "England",
+     "es": "Inglaterra"
+    },
+    {
+     "en": "Three Lions",
+     "de": "Three Lions",
+     "es": "Three Lions"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "greetings",
+  "th": "geography",
+  "diff": 1,
+  "ask": {
+   "en": "Match the greeting to its language",
+   "de": "Ordne Begrüßung und Sprache zu",
+   "es": "Une el saludo con su idioma"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Bonjour",
+     "de": "Bonjour",
+     "es": "Bonjour"
+    },
+    {
+     "en": "French",
+     "de": "Französisch",
+     "es": "Francés"
+    }
+   ],
+   [
+    {
+     "en": "Ciao",
+     "de": "Ciao",
+     "es": "Ciao"
+    },
+    {
+     "en": "Italian",
+     "de": "Italienisch",
+     "es": "Italiano"
+    }
+   ],
+   [
+    {
+     "en": "Konnichiwa",
+     "de": "Konnichiwa",
+     "es": "Konnichiwa"
+    },
+    {
+     "en": "Japanese",
+     "de": "Japanisch",
+     "es": "Japonés"
+    }
+   ],
+   [
+    {
+     "en": "Namaste",
+     "de": "Namaste",
+     "es": "Namaste"
+    },
+    {
+     "en": "Hindi",
+     "de": "Hindi",
+     "es": "Hindi"
+    }
+   ],
+   [
+    {
+     "en": "Merhaba",
+     "de": "Merhaba",
+     "es": "Merhaba"
+    },
+    {
+     "en": "Turkish",
+     "de": "Türkisch",
+     "es": "Turco"
+    }
+   ],
+   [
+    {
+     "en": "Olá",
+     "de": "Olá",
+     "es": "Olá"
+    },
+    {
+     "en": "Portuguese",
+     "de": "Portugiesisch",
+     "es": "Portugués"
+    }
+   ],
+   [
+    {
+     "en": "Hola",
+     "de": "Hola",
+     "es": "Hola"
+    },
+    {
+     "en": "Spanish",
+     "de": "Spanisch",
+     "es": "Español"
+    }
+   ],
+   [
+    {
+     "en": "Privet",
+     "de": "Privet",
+     "es": "Privet"
+    },
+    {
+     "en": "Russian",
+     "de": "Russisch",
+     "es": "Ruso"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "polygon-sides",
+  "th": "mint",
+  "diff": 1,
+  "ask": {
+   "en": "Match the shape to its number of sides",
+   "de": "Ordne Form und Seitenzahl zu",
+   "es": "Une la figura con su número de lados"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Triangle",
+     "de": "Dreieck",
+     "es": "Triángulo"
+    },
+    {
+     "en": "3",
+     "de": "3",
+     "es": "3"
+    }
+   ],
+   [
+    {
+     "en": "Pentagon",
+     "de": "Fünfeck",
+     "es": "Pentágono"
+    },
+    {
+     "en": "5",
+     "de": "5",
+     "es": "5"
+    }
+   ],
+   [
+    {
+     "en": "Hexagon",
+     "de": "Sechseck",
+     "es": "Hexágono"
+    },
+    {
+     "en": "6",
+     "de": "6",
+     "es": "6"
+    }
+   ],
+   [
+    {
+     "en": "Heptagon",
+     "de": "Siebeneck",
+     "es": "Heptágono"
+    },
+    {
+     "en": "7",
+     "de": "7",
+     "es": "7"
+    }
+   ],
+   [
+    {
+     "en": "Octagon",
+     "de": "Achteck",
+     "es": "Octágono"
+    },
+    {
+     "en": "8",
+     "de": "8",
+     "es": "8"
+    }
+   ],
+   [
+    {
+     "en": "Nonagon",
+     "de": "Neuneck",
+     "es": "Eneágono"
+    },
+    {
+     "en": "9",
+     "de": "9",
+     "es": "9"
+    }
+   ],
+   [
+    {
+     "en": "Decagon",
+     "de": "Zehneck",
+     "es": "Decágono"
+    },
+    {
+     "en": "10",
+     "de": "10",
+     "es": "10"
+    }
+   ],
+   [
+    {
+     "en": "Dodecagon",
+     "de": "Zwölfeck",
+     "es": "Dodecágono"
+    },
+    {
+     "en": "12",
+     "de": "12",
+     "es": "12"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "roman-numerals",
+  "th": "history",
+  "diff": 2,
+  "ask": {
+   "en": "Match the Roman numeral to its value",
+   "de": "Ordne römische Zahl und Wert zu",
+   "es": "Une el número romano con su valor"
+  },
+  "pairs": [
+   [
+    {
+     "en": "IV",
+     "de": "IV",
+     "es": "IV"
+    },
+    {
+     "en": "4",
+     "de": "4",
+     "es": "4"
+    }
+   ],
+   [
+    {
+     "en": "IX",
+     "de": "IX",
+     "es": "IX"
+    },
+    {
+     "en": "9",
+     "de": "9",
+     "es": "9"
+    }
+   ],
+   [
+    {
+     "en": "XIV",
+     "de": "XIV",
+     "es": "XIV"
+    },
+    {
+     "en": "14",
+     "de": "14",
+     "es": "14"
+    }
+   ],
+   [
+    {
+     "en": "XL",
+     "de": "XL",
+     "es": "XL"
+    },
+    {
+     "en": "40",
+     "de": "40",
+     "es": "40"
+    }
+   ],
+   [
+    {
+     "en": "L",
+     "de": "L",
+     "es": "L"
+    },
+    {
+     "en": "50",
+     "de": "50",
+     "es": "50"
+    }
+   ],
+   [
+    {
+     "en": "XC",
+     "de": "XC",
+     "es": "XC"
+    },
+    {
+     "en": "90",
+     "de": "90",
+     "es": "90"
+    }
+   ],
+   [
+    {
+     "en": "C",
+     "de": "C",
+     "es": "C"
+    },
+    {
+     "en": "100",
+     "de": "100",
+     "es": "100"
+    }
+   ],
+   [
+    {
+     "en": "D",
+     "de": "D",
+     "es": "D"
+    },
+    {
+     "en": "500",
+     "de": "500",
+     "es": "500"
+    }
+   ],
+   [
+    {
+     "en": "M",
+     "de": "M",
+     "es": "M"
+    },
+    {
+     "en": "1000",
+     "de": "1000",
+     "es": "1000"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "chem-formula",
+  "th": "mint",
+  "diff": 2,
+  "ask": {
+   "en": "Match the substance to its chemical formula",
+   "de": "Ordne Stoff und chemische Formel zu",
+   "es": "Une la sustancia con su fórmula química"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Water",
+     "de": "Wasser",
+     "es": "Agua"
+    },
+    {
+     "en": "H2O",
+     "de": "H2O",
+     "es": "H2O"
+    }
+   ],
+   [
+    {
+     "en": "Carbon dioxide",
+     "de": "Kohlendioxid",
+     "es": "Dióxido de carbono"
+    },
+    {
+     "en": "CO2",
+     "de": "CO2",
+     "es": "CO2"
+    }
+   ],
+   [
+    {
+     "en": "Table salt",
+     "de": "Kochsalz",
+     "es": "Sal común"
+    },
+    {
+     "en": "NaCl",
+     "de": "NaCl",
+     "es": "NaCl"
+    }
+   ],
+   [
+    {
+     "en": "Methane",
+     "de": "Methan",
+     "es": "Metano"
+    },
+    {
+     "en": "CH4",
+     "de": "CH4",
+     "es": "CH4"
+    }
+   ],
+   [
+    {
+     "en": "Ammonia",
+     "de": "Ammoniak",
+     "es": "Amoníaco"
+    },
+    {
+     "en": "NH3",
+     "de": "NH3",
+     "es": "NH3"
+    }
+   ],
+   [
+    {
+     "en": "Ozone",
+     "de": "Ozon",
+     "es": "Ozono"
+    },
+    {
+     "en": "O3",
+     "de": "O3",
+     "es": "O3"
+    }
+   ],
+   [
+    {
+     "en": "Glucose",
+     "de": "Glukose",
+     "es": "Glucosa"
+    },
+    {
+     "en": "C6H12O6",
+     "de": "C6H12O6",
+     "es": "C6H12O6"
+    }
+   ],
+   [
+    {
+     "en": "Hydrogen peroxide",
+     "de": "Wasserstoffperoxid",
+     "es": "Peróxido de hidrógeno"
+    },
+    {
+     "en": "H2O2",
+     "de": "H2O2",
+     "es": "H2O2"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "game-character",
+  "th": "gaming",
+  "diff": 2,
+  "ask": {
+   "en": "Match the character to their game",
+   "de": "Ordne Figur und Spiel zu",
+   "es": "Une el personaje con su juego"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Master Chief",
+     "de": "Master Chief",
+     "es": "Jefe Maestro"
+    },
+    {
+     "en": "Halo",
+     "de": "Halo",
+     "es": "Halo"
+    }
+   ],
+   [
+    {
+     "en": "Lara Croft",
+     "de": "Lara Croft",
+     "es": "Lara Croft"
+    },
+    {
+     "en": "Tomb Raider",
+     "de": "Tomb Raider",
+     "es": "Tomb Raider"
+    }
+   ],
+   [
+    {
+     "en": "Kratos",
+     "de": "Kratos",
+     "es": "Kratos"
+    },
+    {
+     "en": "God of War",
+     "de": "God of War",
+     "es": "God of War"
+    }
+   ],
+   [
+    {
+     "en": "Geralt of Rivia",
+     "de": "Geralt von Riva",
+     "es": "Geralt de Rivia"
+    },
+    {
+     "en": "The Witcher",
+     "de": "The Witcher",
+     "es": "The Witcher"
+    }
+   ],
+   [
+    {
+     "en": "Samus Aran",
+     "de": "Samus Aran",
+     "es": "Samus Aran"
+    },
+    {
+     "en": "Metroid",
+     "de": "Metroid",
+     "es": "Metroid"
+    }
+   ],
+   [
+    {
+     "en": "Link",
+     "de": "Link",
+     "es": "Link"
+    },
+    {
+     "en": "The Legend of Zelda",
+     "de": "The Legend of Zelda",
+     "es": "The Legend of Zelda"
+    }
+   ],
+   [
+    {
+     "en": "Cloud Strife",
+     "de": "Cloud Strife",
+     "es": "Cloud Strife"
+    },
+    {
+     "en": "Final Fantasy VII",
+     "de": "Final Fantasy VII",
+     "es": "Final Fantasy VII"
+    }
+   ],
+   [
+    {
+     "en": "Gordon Freeman",
+     "de": "Gordon Freeman",
+     "es": "Gordon Freeman"
+    },
+    {
+     "en": "Half-Life",
+     "de": "Half-Life",
+     "es": "Half-Life"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "bridge-city",
+  "th": "geography",
+  "diff": 2,
+  "ask": {
+   "en": "Match the bridge to its city",
+   "de": "Ordne Brücke und Stadt zu",
+   "es": "Une el puente con su ciudad"
+  },
+  "pairs": [
+   [
+    {
+     "en": "Golden Gate Bridge",
+     "de": "Golden Gate Bridge",
+     "es": "Puente Golden Gate"
+    },
+    {
+     "en": "San Francisco",
+     "de": "San Francisco",
+     "es": "San Francisco"
+    }
+   ],
+   [
+    {
+     "en": "Tower Bridge",
+     "de": "Tower Bridge",
+     "es": "Tower Bridge"
+    },
+    {
+     "en": "London",
+     "de": "London",
+     "es": "Londres"
+    }
+   ],
+   [
+    {
+     "en": "Rialto Bridge",
+     "de": "Rialtobrücke",
+     "es": "Puente de Rialto"
+    },
+    {
+     "en": "Venice",
+     "de": "Venedig",
+     "es": "Venecia"
+    }
+   ],
+   [
+    {
+     "en": "Brooklyn Bridge",
+     "de": "Brooklyn Bridge",
+     "es": "Puente de Brooklyn"
+    },
+    {
+     "en": "New York",
+     "de": "New York",
+     "es": "Nueva York"
+    }
+   ],
+   [
+    {
+     "en": "Charles Bridge",
+     "de": "Karlsbrücke",
+     "es": "Puente de Carlos"
+    },
+    {
+     "en": "Prague",
+     "de": "Prag",
+     "es": "Praga"
+    }
+   ],
+   [
+    {
+     "en": "Ponte Vecchio",
+     "de": "Ponte Vecchio",
+     "es": "Ponte Vecchio"
+    },
+    {
+     "en": "Florence",
+     "de": "Florenz",
+     "es": "Florencia"
+    }
+   ],
+   [
+    {
+     "en": "Stari Most",
+     "de": "Stari Most",
+     "es": "Stari Most"
+    },
+    {
+     "en": "Mostar",
+     "de": "Mostar",
+     "es": "Mostar"
+    }
+   ]
+  ]
+ }
+]
