@@ -1,3 +1,4 @@
+import BossRace from '../components/rigs/BossRace';
 import { useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import BossSays from '../components/rigs/BossSays';
@@ -127,12 +128,49 @@ export default function Lab() {
       </div>
       <Lairs />
       <Bosses />
+      <RaceDemo />
       <Soundboard />
     </div>
   );
 }
 
 // ---------------------------------------------------------------- the bosses
+/** The race after each boss round, per lair. */
+function RaceDemo() {
+  const [lv, setLv] = useState<1 | 2 | 3 | 4 | 5 | 6 | null>(null);
+  const [ahead, setAhead] = useState(true);
+  const ids = ['owl', 'fox', 'maestro', 'octopus', 'bear', 'dragon'] as const;
+  return (
+    <section className="card lab-sec">
+      <h2>Boss race</h2>
+      <p className="muted">After each boss round (the boats stay in duels): you and the boss race through the lair, then the boss gloats or winces.</p>
+      <div className="lab-row">
+        <button className={`btn ${ahead ? 'primary' : ''}`} onClick={() => setAhead(true)}>You ahead</button>
+        <button className={`btn ${!ahead ? 'primary' : ''}`} onClick={() => setAhead(false)}>Boss ahead</button>
+      </div>
+      <div className="lab-row">
+        {([1, 2, 3, 4, 5, 6] as const).map((l) => (
+          <button key={l} className="btn" onClick={() => setLv(l)}>
+            {bossDef(ids[l - 1]).name}
+          </button>
+        ))}
+      </div>
+      {lv && (
+        <BossRace
+          level={lv}
+          boss={ids[lv - 1]}
+          avatar="panda"
+          round={0}
+          total={3}
+          me={ahead ? { before: 0, after: 640 } : { before: 0, after: 410 }}
+          them={ahead ? { before: 0, after: 480 } : { before: 0, after: 590 }}
+          onClose={() => setLv(null)}
+        />
+      )}
+    </section>
+  );
+}
+
 function Bosses() {
   const [id, setId] = useState<BossId>('owl');
   const [mood, setMood] = useState<BossMood>('appear');

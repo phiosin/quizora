@@ -3998,3 +3998,25 @@ h2 {
 .lair-pct { font-size: 18px; color: #fff; }
 @keyframes lair-pop { 0% { opacity: 0; transform: translate(-50%, 20px) scale(0.6); } 15% { opacity: 1; transform: translate(-50%, 0) scale(1.1); } 25% { transform: translate(-50%, 0) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -24px); } }
 .screen-fade { animation: fade-in 0.35s ease-out both; }
+
+/* ---------- the boss race (after each boss round) ---------- */
+.br { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 20px 14px;
+  background: radial-gradient(ellipse at 50% 30%, var(--bg), #07050d 75%); animation: fade-in 0.3s ease-out both; }
+.br-head { text-align: center; }
+.br-head h2 { margin: 2px 0 0; font-family: var(--display); }
+.br-track { position: relative; border-radius: 16px; padding: 10px 0; background: linear-gradient(var(--bg), var(--ground)); box-shadow: inset 0 0 0 1px #ffffff14; transition: opacity 0.4s, transform 0.4s; }
+.br-finish { position: absolute; right: 10px; top: 0; bottom: 0; width: 10px;
+  background: repeating-conic-gradient(#fff 0 25%, #111 0 50%) 0 0 / 10px 10px; opacity: 0.8; }
+.br-lane { position: relative; height: 96px; border-bottom: 2px dashed #ffffff1a; }
+.br-lane:last-child { border-bottom: 0; }
+.br-racer { position: absolute; bottom: 6px; width: 84px; transform: translateX(-10%); transition-property: left; transition-timing-function: cubic-bezier(0.3, 0, 0.25, 1); display: flex; flex-direction: column; align-items: center; }
+.at-race .br-racer .br-ride { animation: br-bump 0.22s ease-in-out infinite alternate; }
+@keyframes br-bump { to { transform: translateY(-2px) rotate(-1deg); } }
+.br-rider { height: 44px; display: flex; align-items: flex-end; margin-bottom: -10px; position: relative; z-index: 1; }
+.br-rider .boss-rig, .br-rider svg { max-height: 56px; }
+.br-ride { width: 78px; height: 48px; display: block; }
+.br-score { font-weight: 900; font-size: 13px; color: #fff; text-shadow: 0 1px 4px #000; }
+.at-talk .br-track { opacity: 0.35; transform: scale(0.92); }
+.br-talk { display: flex; flex-direction: column; align-items: center; gap: 10px; animation: says-in 0.35s ease-out both; }
+.br-bubble { max-width: 320px; text-align: center; font-style: italic; font-size: 16px; padding: 10px 14px; border-radius: 14px;
+  background: #0b0816; border: 1.5px solid var(--boss); box-shadow: 0 0 16px color-mix(in srgb, var(--boss) 35%, transparent); }

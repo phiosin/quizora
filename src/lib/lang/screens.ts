@@ -1,5 +1,13 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Hrrk! A lucky guess…": "Hrrk! Glück gehabt…",
+  "Hmph. Beginner’s luck, chéri.": "Hmpf. Anfängerglück, chéri.",
+  "A wrong note… in MY opera?": "Ein falscher Ton… in MEINER Oper?",
+  "Fascinating. And annoying.": "Faszinierend. Und lästig.",
+  "Arrgh! A cannonball to the pride!": "Arrgh! Eine Kanonenkugel in meinen Stolz!",
+  "You… DARE?": "Du… WAGST es?",
+  "Next round →": "Nächste Runde →",
+  "See how it ends": "Zum Ergebnis",
   "Ready!": "Bereit!",
   "Boss": "Boss",
   "No stars this time": "Diesmal keine Sterne",
@@ -402,6 +410,14 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Hrrk! A lucky guess…": "¡Hrrk! Pura suerte…",
+  "Hmph. Beginner’s luck, chéri.": "Hmpf. Suerte de principiante, chéri.",
+  "A wrong note… in MY opera?": "¿Una nota falsa… en MI ópera?",
+  "Fascinating. And annoying.": "Fascinante. Y molesto.",
+  "Arrgh! A cannonball to the pride!": "¡Arrgh! ¡Un cañonazo a mi orgullo!",
+  "You… DARE?": "¿Tú… te ATREVES?",
+  "Next round →": "Siguiente ronda →",
+  "See how it ends": "Ver cómo acaba",
   "Ready!": "¡Listo!",
   "Boss": "Jefe",
   "No stars this time": "Esta vez sin estrellas",

@@ -1,6 +1,5 @@
 import { CatIcon, GAME_ICON, gameIconOf, Icon, levelIcon } from '../components/Icon';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import BoatRace from '../components/BoatRace';
 import { catById, LEVEL_NAMES } from '../lib/categories';
 import { t } from '../lib/i18n';
 import {
@@ -21,6 +20,7 @@ import { sfx } from '../lib/sound';
 import type { Level, RoundResult, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
 import BossEncounter from '../components/rigs/BossEncounter';
+import BossRace from '../components/rigs/BossRace';
 import MedalWin from '../components/rigs/MedalWin';
 import { BossRig, bossDef } from '../components/rigs/bosses';
 import type { AvatarId } from '../components/rigs/avatars';
@@ -173,13 +173,19 @@ export default function BossScreen() {
     const bossBefore = sum(fight.boss.slice(0, i));
     const bossAfter = bossBefore + fight.boss[i];
     const quips = mineAfter >= bossAfter ? boss.ahead : boss.behind;
+    // first round: the boss's own hurt / gloat line; after that its other quips, so it never repeats itself
+    const line = i === 0 ? undefined : quips[(i + fight.startedAt) % quips.length];
     return (
-      <BoatRace
+      <BossRace
         key={i}
-        title={t('After round {n} of {total}', { n: i + 1, total: fight.rounds.length })}
-        me={{ name: t('You'), before: mineBefore, after: mineAfter, color: 'var(--teal)' }}
-        them={{ name: boss.name, before: bossBefore, after: bossAfter, color: 'var(--pink)' }}
-        note={`“${quips[(i + fight.startedAt) % quips.length]}”`}
+        level={fight.level}
+        boss={rigId}
+        avatar={(j.avatar ?? 'wolf') as AvatarId}
+        round={i}
+        total={fight.rounds.length}
+        me={{ before: mineBefore, after: mineAfter }}
+        them={{ before: bossBefore, after: bossAfter }}
+        line={line}
         onClose={() => {
           setRace(null);
           if (i + 1 < fight.rounds.length) setPlaying(i + 1);
