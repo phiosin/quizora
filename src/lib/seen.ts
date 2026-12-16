@@ -51,6 +51,9 @@ function themeBias(x: unknown): number {
   return typeof th === 'string' && SPORTY.has(th) && Math.random() < 0.5 ? 3 : 0;
 }
 
+/** Questions about women and their achievements (ids w-…) get a small head start. */
+const WOMEN = /(^|:)w-/;
+
 /**
  * Picks `n` items, preferring ones not seen lately. `weight` adds a preference
  * (lower is better, e.g. for the right difficulty); randomness keeps it varied.
@@ -58,7 +61,7 @@ function themeBias(x: unknown): number {
 export function pickFresh<T>(items: T[], n: number, idOf: (x: T) => string, k: SeenKind, weight: (x: T) => number = () => 0): T[] {
   const rec = recency(k);
   return items
-    .map((x) => ({ x, s: rec(idOf(x)) * 6 + weight(x) + themeBias(x) + eraCost(x) + Math.random() * 1.5 }))
+    .map((x) => ({ x, s: rec(idOf(x)) * 6 + weight(x) + themeBias(x) + eraCost(x) + (WOMEN.test(idOf(x)) ? -0.4 : 0) + Math.random() * 1.5 }))
     .sort((a, b) => a.s - b.s)
     .slice(0, n)
     .map((e) => e.x);

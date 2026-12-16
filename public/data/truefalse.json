@@ -4876,5 +4876,674 @@
    "de": "Es ein unabhängiges Land, rund 2000 km östlich.",
    "es": "Es un país independiente a unos 2000 km al este."
   }
+ },
+ {
+  "id": "w-curie-physics-chem",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Marie Curie won Nobel Prizes in both physics and chemistry.",
+   "de": "Marie Curie gewann Nobelpreise in Physik und in Chemie.",
+   "es": "Marie Curie ganó premios Nobel de Física y de Química."
+  },
+  "true": true,
+  "why": {
+   "en": "Physics in 1903, chemistry in 1911.",
+   "de": "Physik 1903, Chemie 1911.",
+   "es": "Física en 1903 y Química en 1911."
+  }
+ },
+ {
+  "id": "w-earhart-first-atlantic",
+  "th": "mint",
+  "diff": 2,
+  "era": "old",
+  "s": {
+   "en": "Amelia Earhart was the first person ever to fly across the Atlantic.",
+   "de": "Amelia Earhart war die erste Person überhaupt, die den Atlantik überflog.",
+   "es": "Amelia Earhart fue la primera persona que cruzó el Atlántico en avión."
+  },
+  "true": false,
+  "why": {
+   "en": "Alcock and Brown flew it in 1919; Earhart was the first woman to do it solo, in 1932.",
+   "de": "Alcock und Brown schafften es 1919; Earhart war 1932 die erste Frau, die allein flog.",
+   "es": "Alcock y Brown lo lograron en 1919; Earhart fue en 1932 la primera mujer en hacerlo sola."
+  }
+ },
+ {
+  "id": "w-tereshkova-before-ride",
+  "th": "mint",
+  "diff": 2,
+  "era": "old",
+  "s": {
+   "en": "A woman flew in space before any American woman did.",
+   "de": "Eine Frau flog ins All, bevor es eine Amerikanerin tat.",
+   "es": "Una mujer viajó al espacio antes que cualquier estadounidense."
+  },
+  "true": true,
+  "why": {
+   "en": "Valentina Tereshkova flew in 1963; Sally Ride followed in 1983.",
+   "de": "Walentina Tereschkowa flog 1963, Sally Ride folgte 1983.",
+   "es": "Valentina Tereshkova voló en 1963; Sally Ride lo hizo en 1983."
+  }
+ },
+ {
+  "id": "w-lovelace-20th",
+  "th": "mint",
+  "diff": 1,
+  "s": {
+   "en": "Ada Lovelace lived in the 20th century.",
+   "de": "Ada Lovelace lebte im 20. Jahrhundert.",
+   "es": "Ada Lovelace vivió en el siglo XX."
+  },
+  "true": false,
+  "why": {
+   "en": "She lived from 1815 to 1852.",
+   "de": "Sie lebte von 1815 bis 1852.",
+   "es": "Vivió de 1815 a 1852."
+  }
+ },
+ {
+  "id": "w-fenty-40-shades",
+  "th": "pop",
+  "diff": 2,
+  "era": "10s",
+  "s": {
+   "en": "Rihanna's Fenty Beauty launched with 40 foundation shades.",
+   "de": "Rihannas Fenty Beauty startete mit 40 Foundation-Farbtönen.",
+   "es": "Fenty Beauty, de Rihanna, salió al mercado con 40 tonos de base."
+  },
+  "true": true,
+  "why": {
+   "en": "The wide range of shades shook up the make-up industry in 2017.",
+   "de": "Die große Farbauswahl mischte 2017 die Kosmetikbranche auf.",
+   "es": "La amplia gama de tonos revolucionó la industria del maquillaje en 2017."
+  }
+ },
+ {
+  "id": "w-swift-uk",
+  "th": "pop",
+  "diff": 1,
+  "era": "10s",
+  "s": {
+   "en": "Taylor Swift was born in the United Kingdom.",
+   "de": "Taylor Swift wurde im Vereinigten Königreich geboren.",
+   "es": "Taylor Swift nació en el Reino Unido."
+  },
+  "true": false,
+  "why": {
+   "en": "She was born in Pennsylvania, USA.",
+   "de": "Sie wurde in Pennsylvania, USA, geboren.",
+   "es": "Nació en Pensilvania, Estados Unidos."
+  }
+ },
+ {
+  "id": "w-malala-youngest",
+  "th": "politics",
+  "diff": 1,
+  "era": "10s",
+  "s": {
+   "en": "Malala Yousafzai is the youngest person ever to receive a Nobel Prize.",
+   "de": "Malala Yousafzai ist die jüngste Nobelpreisträgerin aller Zeiten.",
+   "es": "Malala Yousafzai es la persona más joven en recibir un premio Nobel."
+  },
+  "true": true,
+  "why": {
+   "en": "She was 17 when she won the Peace Prize in 2014.",
+   "de": "Sie war 17, als sie 2014 den Friedensnobelpreis erhielt.",
+   "es": "Tenía 17 años cuando ganó el Nobel de la Paz en 2014."
+  }
+ },
+ {
+  "id": "w-greta-norway",
+  "th": "politics",
+  "diff": 1,
+  "era": "10s",
+  "s": {
+   "en": "Greta Thunberg is Norwegian.",
+   "de": "Greta Thunberg kommt aus Norwegen.",
+   "es": "Greta Thunberg es noruega."
+  },
+  "true": false,
+  "why": {
+   "en": "She is Swedish and started her school strike in Stockholm.",
+   "de": "Sie ist Schwedin und begann ihren Schulstreik in Stockholm.",
+   "es": "Es sueca y empezó su huelga escolar en Estocolmo."
+  }
+ },
+ {
+  "id": "w-ardern-baby",
+  "th": "politics",
+  "diff": 2,
+  "era": "10s",
+  "s": {
+   "en": "Jacinda Ardern gave birth to her daughter while serving as prime minister.",
+   "de": "Jacinda Ardern bekam ihre Tochter während ihrer Amtszeit als Premierministerin.",
+   "es": "Jacinda Ardern dio a luz a su hija mientras era primera ministra."
+  },
+  "true": true,
+  "why": {
+   "en": "She was only the second elected leader to do so, after Benazir Bhutto.",
+   "de": "Sie war nach Benazir Bhutto erst die zweite gewählte Regierungschefin, der das gelang.",
+   "es": "Fue solo la segunda líder electa en hacerlo, tras Benazir Bhutto."
+  }
+ },
+ {
+  "id": "w-parks-new-york",
+  "th": "history",
+  "diff": 1,
+  "s": {
+   "en": "Rosa Parks' famous bus protest happened in New York.",
+   "de": "Rosa Parks' berühmter Busprotest fand in New York statt.",
+   "es": "La famosa protesta de Rosa Parks en el autobús ocurrió en Nueva York."
+  },
+  "true": false,
+  "why": {
+   "en": "It happened in Montgomery, Alabama, in 1955.",
+   "de": "Er fand 1955 in Montgomery, Alabama, statt.",
+   "es": "Ocurrió en Montgomery, Alabama, en 1955."
+  }
+ },
+ {
+  "id": "w-bigelow-director",
+  "th": "pop",
+  "diff": 3,
+  "era": "10s",
+  "s": {
+   "en": "Kathryn Bigelow was the first woman to win the Best Director Oscar.",
+   "de": "Kathryn Bigelow war die erste Frau, die den Regie-Oscar gewann.",
+   "es": "Kathryn Bigelow fue la primera mujer en ganar el Oscar a la mejor dirección."
+  },
+  "true": true,
+  "why": {
+   "en": "She won in 2010 for The Hurt Locker.",
+   "de": "Sie gewann 2010 für Tödliches Kommando – The Hurt Locker.",
+   "es": "Lo ganó en 2010 por En tierra hostil."
+  }
+ },
+ {
+  "id": "w-serena-olympic",
+  "th": "sport",
+  "diff": 2,
+  "era": "10s",
+  "s": {
+   "en": "Serena Williams won Olympic gold in singles.",
+   "de": "Serena Williams gewann olympisches Gold im Einzel.",
+   "es": "Serena Williams ganó el oro olímpico en individuales."
+  },
+  "true": true,
+  "why": {
+   "en": "She won singles gold at London 2012.",
+   "de": "Sie gewann 2012 in London Gold im Einzel.",
+   "es": "Ganó el oro en individuales en Londres 2012."
+  }
+ },
+ {
+  "id": "w-graf-austrian",
+  "th": "sport",
+  "diff": 1,
+  "era": "70s",
+  "s": {
+   "en": "Tennis legend Steffi Graf is Austrian.",
+   "de": "Tennislegende Steffi Graf ist Österreicherin.",
+   "es": "La leyenda del tenis Steffi Graf es austriaca."
+  },
+  "true": false,
+  "why": {
+   "en": "She is German and was born in Mannheim.",
+   "de": "Sie ist Deutsche und wurde in Mannheim geboren.",
+   "es": "Es alemana y nació en Mannheim."
+  }
+ },
+ {
+  "id": "w-spain-wwc",
+  "th": "football",
+  "diff": 1,
+  "era": "10s",
+  "s": {
+   "en": "Spain won the Women's World Cup in 2023.",
+   "de": "Spanien gewann 2023 die Frauen-Weltmeisterschaft.",
+   "es": "España ganó el Mundial femenino en 2023."
+  },
+  "true": true,
+  "why": {
+   "en": "They beat England 1-0 in the final.",
+   "de": "Im Finale schlugen sie England 1:0.",
+   "es": "Venció a Inglaterra por 1-0 en la final."
+  }
+ },
+ {
+  "id": "w-hatshepsut-queen-only",
+  "th": "history",
+  "diff": 3,
+  "s": {
+   "en": "Hatshepsut was only ever a queen consort and never ruled Egypt herself.",
+   "de": "Hatschepsut war immer nur Königsgemahlin und regierte Ägypten nie selbst.",
+   "es": "Hatshepsut solo fue reina consorte y nunca gobernó Egipto por sí misma."
+  },
+  "true": false,
+  "why": {
+   "en": "She took the throne as pharaoh around 1479 BC.",
+   "de": "Sie bestieg um 1479 v. Chr. als Pharao den Thron.",
+   "es": "Asumió el trono como faraón hacia 1479 a. C."
+  }
+ },
+ {
+  "id": "w-biles-skills",
+  "th": "sport",
+  "diff": 2,
+  "era": "10s",
+  "s": {
+   "en": "Gymnastics moves are named after Simone Biles.",
+   "de": "Mehrere Turnelemente sind nach Simone Biles benannt.",
+   "es": "Varios elementos de gimnasia llevan el nombre de Simone Biles."
+  },
+  "true": true,
+  "why": {
+   "en": "Skills on floor and vault carry her name in the official code of points.",
+   "de": "Elemente am Boden und am Sprung tragen ihren Namen im offiziellen Wertungsreglement.",
+   "es": "Elementos de suelo y salto llevan su nombre en el código de puntuación oficial."
+  }
+ },
+ {
+  "id": "w-pankhurst-slavery",
+  "th": "history",
+  "diff": 2,
+  "era": "old",
+  "s": {
+   "en": "Emmeline Pankhurst campaigned to abolish slavery.",
+   "de": "Emmeline Pankhurst kämpfte für die Abschaffung der Sklaverei.",
+   "es": "Emmeline Pankhurst luchó por abolir la esclavitud."
+  },
+  "true": false,
+  "why": {
+   "en": "She campaigned for women's right to vote.",
+   "de": "Sie kämpfte für das Frauenwahlrecht.",
+   "es": "Luchó por el derecho al voto de las mujeres."
+  }
+ },
+ {
+  "id": "w-cleopatra-moon",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "de": "Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Cheops-Pyramide.",
+   "es": "Cleopatra vivió más cerca en el tiempo de la llegada a la Luna que de la construcción de la Gran Pirámide."
+  },
+  "true": true,
+  "why": {
+   "en": "The pyramid is about 2,500 years older than her; the landing came about 2,000 years after her.",
+   "de": "Die Pyramide ist rund 2.500 Jahre älter als sie, die Mondlandung kam etwa 2.000 Jahre nach ihr.",
+   "es": "La pirámide es unos 2.500 años anterior a ella; el alunizaje llegó unos 2.000 años después."
+  }
+ },
+ {
+  "id": "w-shelley-man",
+  "th": "arts",
+  "diff": 1,
+  "s": {
+   "en": "The novel Frankenstein was written by a man.",
+   "de": "Der Roman Frankenstein wurde von einem Mann geschrieben.",
+   "es": "La novela Frankenstein fue escrita por un hombre."
+  },
+  "true": false,
+  "why": {
+   "en": "Mary Shelley wrote it as a teenager.",
+   "de": "Mary Shelley schrieb ihn als Teenagerin.",
+   "es": "Mary Shelley la escribió siendo adolescente."
+  }
+ },
+ {
+  "id": "w-christie-bestseller",
+  "th": "arts",
+  "diff": 1,
+  "era": "old",
+  "s": {
+   "en": "Agatha Christie is among the best-selling authors of all time.",
+   "de": "Agatha Christie gehört zu den meistverkauften Autorinnen aller Zeiten.",
+   "es": "Agatha Christie es una de las autoras más vendidas de todos los tiempos."
+  },
+  "true": true,
+  "why": {
+   "en": "Her novels have sold billions of copies in total.",
+   "de": "Ihre Romane verkauften sich insgesamt milliardenfach.",
+   "es": "Sus novelas han vendido miles de millones de ejemplares en total."
+  }
+ },
+ {
+  "id": "w-lamarr-only-actress",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Hedy Lamarr was only an actress and never invented anything.",
+   "de": "Hedy Lamarr war nur Schauspielerin und erfand nie etwas.",
+   "es": "Hedy Lamarr solo fue actriz y nunca inventó nada."
+  },
+  "true": false,
+  "why": {
+   "en": "She co-patented a frequency-hopping radio system in 1942.",
+   "de": "Sie meldete 1942 mit einem Partner ein Frequenzsprungverfahren zum Patent an.",
+   "es": "En 1942 patentó, junto a un socio, un sistema de salto de frecuencia por radio."
+  }
+ },
+ {
+  "id": "w-irene-curie-nobel",
+  "th": "mint",
+  "diff": 2,
+  "era": "old",
+  "s": {
+   "en": "Marie Curie's daughter Irène also won a Nobel Prize.",
+   "de": "Auch Marie Curies Tochter Irène gewann einen Nobelpreis.",
+   "es": "La hija de Marie Curie, Irène, también ganó un premio Nobel."
+  },
+  "true": true,
+  "why": {
+   "en": "Irène Joliot-Curie won the Chemistry prize in 1935.",
+   "de": "Irène Joliot-Curie erhielt 1935 den Chemie-Nobelpreis.",
+   "es": "Irène Joliot-Curie ganó el Nobel de Química en 1935."
+  }
+ },
+ {
+  "id": "w-goodall-gorillas",
+  "th": "mint",
+  "diff": 1,
+  "era": "70s",
+  "s": {
+   "en": "Jane Goodall became famous for studying gorillas.",
+   "de": "Jane Goodall wurde durch die Erforschung von Gorillas berühmt.",
+   "es": "Jane Goodall se hizo famosa por estudiar gorilas."
+  },
+  "true": false,
+  "why": {
+   "en": "She studied chimpanzees; Dian Fossey studied gorillas.",
+   "de": "Sie erforschte Schimpansen; Gorillas erforschte Dian Fossey.",
+   "es": "Estudió chimpancés; los gorilas los estudió Dian Fossey."
+  }
+ },
+ {
+  "id": "w-kariko-nobel",
+  "th": "health",
+  "diff": 2,
+  "era": "10s",
+  "s": {
+   "en": "Katalin Karikó won the Nobel Prize in Physiology or Medicine in 2023.",
+   "de": "Katalin Karikó erhielt 2023 den Nobelpreis für Physiologie oder Medizin.",
+   "es": "Katalin Karikó ganó en 2023 el Nobel de Fisiología o Medicina."
+  },
+  "true": true,
+  "why": {
+   "en": "She shared it with Drew Weissman for work on mRNA vaccines.",
+   "de": "Sie teilte ihn sich mit Drew Weissman für die Arbeit an mRNA-Impfstoffen.",
+   "es": "Lo compartió con Drew Weissman por su trabajo sobre las vacunas de ARNm."
+  }
+ },
+ {
+  "id": "w-merkel-law",
+  "th": "politics",
+  "diff": 1,
+  "era": "10s",
+  "s": {
+   "en": "Angela Merkel studied law.",
+   "de": "Angela Merkel hat Jura studiert.",
+   "es": "Angela Merkel estudió Derecho."
+  },
+  "true": false,
+  "why": {
+   "en": "She studied physics and earned a doctorate in it.",
+   "de": "Sie studierte Physik und promovierte darin.",
+   "es": "Estudió Física y se doctoró en esa materia."
+  }
+ },
+ {
+  "id": "w-may-first-pm",
+  "th": "politics",
+  "diff": 1,
+  "era": "70s",
+  "s": {
+   "en": "Theresa May was the first woman to be British prime minister.",
+   "de": "Theresa May war die erste Frau als britische Premierministerin.",
+   "es": "Theresa May fue la primera mujer primera ministra británica."
+  },
+  "true": false,
+  "why": {
+   "en": "Margaret Thatcher was first, from 1979.",
+   "de": "Margaret Thatcher war ab 1979 die erste.",
+   "es": "Margaret Thatcher fue la primera, desde 1979."
+  }
+ },
+ {
+  "id": "w-victoria-reign",
+  "th": "history",
+  "diff": 2,
+  "s": {
+   "en": "Queen Victoria reigned for more than 60 years.",
+   "de": "Königin Victoria regierte mehr als 60 Jahre.",
+   "es": "La reina Victoria reinó durante más de 60 años."
+  },
+  "true": true,
+  "why": {
+   "en": "She was queen from 1837 to 1901, about 63 years.",
+   "de": "Sie war von 1837 bis 1901 Königin, etwa 63 Jahre.",
+   "es": "Fue reina de 1837 a 1901, unos 63 años."
+  }
+ },
+ {
+  "id": "w-croft-first-game",
+  "th": "gaming",
+  "diff": 1,
+  "era": "90s",
+  "s": {
+   "en": "Lara Croft first appeared in the game Resident Evil.",
+   "de": "Lara Croft trat erstmals im Spiel Resident Evil auf.",
+   "es": "Lara Croft apareció por primera vez en el juego Resident Evil."
+  },
+  "true": false,
+  "why": {
+   "en": "She debuted in Tomb Raider in 1996.",
+   "de": "Ihr Debüt hatte sie 1996 in Tomb Raider.",
+   "es": "Debutó en Tomb Raider en 1996."
+  }
+ },
+ {
+  "id": "w-samus-twist",
+  "th": "gaming",
+  "diff": 2,
+  "era": "70s",
+  "s": {
+   "en": "At the end of the first Metroid game, players learned that Samus is a woman.",
+   "de": "Am Ende des ersten Metroid-Spiels erfuhren die Spieler, dass Samus eine Frau ist.",
+   "es": "Al final del primer Metroid, los jugadores descubrían que Samus es una mujer."
+  },
+  "true": true,
+  "why": {
+   "en": "The 1986 reveal surprised many players.",
+   "de": "Die Enthüllung 1986 überraschte viele Spieler.",
+   "es": "La revelación de 1986 sorprendió a muchos jugadores."
+  }
+ },
+ {
+  "id": "w-donkey-kong-peach",
+  "th": "gaming",
+  "diff": 3,
+  "era": "70s",
+  "s": {
+   "en": "In the original Donkey Kong, Mario rescues Princess Peach.",
+   "de": "Im ersten Donkey Kong rettet Mario Prinzessin Peach.",
+   "es": "En el Donkey Kong original, Mario rescata a la princesa Peach."
+  },
+  "true": false,
+  "why": {
+   "en": "The captive was Pauline; Peach arrived later.",
+   "de": "Die Gefangene war Pauline; Peach kam erst später.",
+   "es": "La cautiva era Pauline; Peach llegó más tarde."
+  }
+ },
+ {
+  "id": "w-eilish-teen",
+  "th": "pop",
+  "diff": 1,
+  "era": "10s",
+  "s": {
+   "en": "Billie Eilish won the top four Grammy awards as a teenager.",
+   "de": "Billie Eilish gewann als Teenagerin die vier wichtigsten Grammys.",
+   "es": "Billie Eilish ganó los cuatro Grammy más importantes siendo adolescente."
+  },
+  "true": true,
+  "why": {
+   "en": "She was 18 at the 2020 ceremony.",
+   "de": "Sie war bei der Verleihung 2020 18 Jahre alt.",
+   "es": "Tenía 18 años en la ceremonia de 2020."
+  }
+ },
+ {
+  "id": "w-nightingale-florence",
+  "th": "health",
+  "diff": 2,
+  "era": "old",
+  "s": {
+   "en": "Florence Nightingale was born in Florence, Italy.",
+   "de": "Florence Nightingale wurde in Florenz, Italien, geboren.",
+   "es": "Florence Nightingale nació en Florencia, Italia."
+  },
+  "true": true,
+  "why": {
+   "en": "Her British parents named her after her birthplace.",
+   "de": "Ihre britischen Eltern benannten sie nach ihrem Geburtsort.",
+   "es": "Sus padres británicos le pusieron el nombre de su ciudad natal."
+  }
+ },
+ {
+  "id": "w-maathai-africa-nobel",
+  "th": "politics",
+  "diff": 3,
+  "era": "00s",
+  "s": {
+   "en": "Wangari Maathai was the first African woman to win the Nobel Peace Prize.",
+   "de": "Wangari Maathai war die erste afrikanische Frau mit dem Friedensnobelpreis.",
+   "es": "Wangari Maathai fue la primera mujer africana en ganar el Nobel de la Paz."
+  },
+  "true": true,
+  "why": {
+   "en": "She won it in 2004 for her Green Belt Movement in Kenya.",
+   "de": "Sie erhielt ihn 2004 für ihre Green-Belt-Bewegung in Kenia.",
+   "es": "Lo ganó en 2004 por su Movimiento del Cinturón Verde en Kenia."
+  }
+ },
+ {
+  "id": "w-teresa-india-born",
+  "th": "geography",
+  "diff": 2,
+  "era": "70s",
+  "s": {
+   "en": "Mother Teresa was born in India.",
+   "de": "Mutter Teresa wurde in Indien geboren.",
+   "es": "La Madre Teresa nació en la India."
+  },
+  "true": false,
+  "why": {
+   "en": "She was born in Skopje, now in North Macedonia.",
+   "de": "Sie wurde in Skopje geboren, heute Nordmazedonien.",
+   "es": "Nació en Skopie, hoy en Macedonia del Norte."
+  }
+ },
+ {
+  "id": "w-kahlo-spain",
+  "th": "arts",
+  "diff": 1,
+  "s": {
+   "en": "Frida Kahlo was born in Spain.",
+   "de": "Frida Kahlo wurde in Spanien geboren.",
+   "es": "Frida Kahlo nació en España."
+  },
+  "true": false,
+  "why": {
+   "en": "She was born in Coyoacán, Mexico.",
+   "de": "Sie wurde in Coyoacán, Mexiko, geboren.",
+   "es": "Nació en Coyoacán, México."
+  }
+ },
+ {
+  "id": "w-callas-pianist",
+  "th": "arts",
+  "diff": 2,
+  "era": "old",
+  "s": {
+   "en": "Maria Callas was a famous concert pianist.",
+   "de": "Maria Callas war eine berühmte Konzertpianistin.",
+   "es": "Maria Callas fue una famosa pianista de conciertos."
+  },
+  "true": false,
+  "why": {
+   "en": "She was a world-famous opera soprano.",
+   "de": "Sie war eine weltberühmte Opernsopranistin.",
+   "es": "Fue una soprano de ópera de fama mundial."
+  }
+ },
+ {
+  "id": "w-uk-equal-vote",
+  "th": "politics",
+  "diff": 3,
+  "era": "old",
+  "s": {
+   "en": "British women won the vote on equal terms with men in 1918.",
+   "de": "Britinnen erhielten 1918 das Wahlrecht zu gleichen Bedingungen wie Männer.",
+   "es": "Las británicas obtuvieron el voto en igualdad con los hombres en 1918."
+  },
+  "true": false,
+  "why": {
+   "en": "In 1918 only women over 30 could vote; equal terms came in 1928.",
+   "de": "1918 durften nur Frauen über 30 wählen; gleiche Bedingungen gab es erst 1928.",
+   "es": "En 1918 solo votaban las mayores de 30; la igualdad llegó en 1928."
+  }
+ },
+ {
+  "id": "w-ride-first-woman",
+  "th": "mint",
+  "diff": 2,
+  "era": "70s",
+  "s": {
+   "en": "Sally Ride was the first woman in space.",
+   "de": "Sally Ride war die erste Frau im All.",
+   "es": "Sally Ride fue la primera mujer en el espacio."
+  },
+  "true": false,
+  "why": {
+   "en": "Valentina Tereshkova was first, in 1963; Ride was the first American woman, in 1983.",
+   "de": "Walentina Tereschkowa war 1963 die erste; Ride war 1983 die erste Amerikanerin.",
+   "es": "Valentina Tereshkova fue la primera, en 1963; Ride fue la primera estadounidense, en 1983."
+  }
+ },
+ {
+  "id": "w-franklin-photo51",
+  "th": "mint",
+  "diff": 2,
+  "s": {
+   "en": "Rosalind Franklin's Photo 51 helped reveal the double-helix structure of DNA.",
+   "de": "Rosalind Franklins Foto 51 half, die Doppelhelix-Struktur der DNA zu enthüllen.",
+   "es": "La Fotografía 51 de Rosalind Franklin ayudó a revelar la estructura de doble hélice del ADN."
+  },
+  "true": true,
+  "why": {
+   "en": "Watson and Crick used her X-ray image in 1953.",
+   "de": "Watson und Crick nutzten ihr Röntgenbild 1953.",
+   "es": "Watson y Crick usaron su imagen de rayos X en 1953."
+  }
+ },
+ {
+  "id": "w-victoria-falls-named",
+  "th": "geography",
+  "diff": 2,
+  "s": {
+   "en": "Victoria Falls was named after a British queen.",
+   "de": "Die Victoriafälle wurden nach einer britischen Königin benannt.",
+   "es": "Las cataratas Victoria recibieron el nombre de una reina británica."
+  },
+  "true": true,
+  "why": {
+   "en": "Explorer David Livingstone named them after Queen Victoria in 1855.",
+   "de": "Der Entdecker David Livingstone benannte sie 1855 nach Königin Victoria.",
+   "es": "El explorador David Livingstone las bautizó en 1855 en honor a la reina Victoria."
+  }
  }
 ]

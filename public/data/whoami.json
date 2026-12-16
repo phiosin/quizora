@@ -7414,5 +7414,1498 @@
    }
   ],
   "era": "00s"
+ },
+ {
+  "id": "w-rosa-parks",
+  "th": "history",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in Alabama in 1913.",
+    "de": "Ich wurde 1913 in Alabama geboren.",
+    "es": "Nací en Alabama en 1913."
+   },
+   {
+    "en": "I worked as a seamstress and as a secretary for a civil rights group.",
+    "de": "Ich arbeitete als Näherin und als Sekretärin für eine Bürgerrechtsorganisation.",
+    "es": "Trabajé como costurera y como secretaria de un grupo por los derechos civiles."
+   },
+   {
+    "en": "My action in 1955 led to a year-long bus boycott in Montgomery.",
+    "de": "Meine Tat von 1955 führte in Montgomery zu einem einjährigen Busboykott.",
+    "es": "Mi acto de 1955 provocó un boicot de autobuses de un año en Montgomery."
+   },
+   {
+    "en": "I refused to give up my bus seat to a white passenger.",
+    "de": "Ich weigerte mich, meinen Busplatz für einen weißen Fahrgast zu räumen.",
+    "es": "Me negué a ceder mi asiento en el autobús a un pasajero blanco."
+   }
+  ],
+  "answer": {
+   "en": "Rosa Parks",
+   "de": "Rosa Parks",
+   "es": "Rosa Parks"
+  },
+  "wrong": [
+   {
+    "en": "Harriet Tubman",
+    "de": "Harriet Tubman",
+    "es": "Harriet Tubman"
+   },
+   {
+    "en": "Coretta Scott King",
+    "de": "Coretta Scott King",
+    "es": "Coretta Scott King"
+   },
+   {
+    "en": "Ruby Bridges",
+    "de": "Ruby Bridges",
+    "es": "Ruby Bridges"
+   }
+  ]
+ },
+ {
+  "id": "w-amelia-earhart",
+  "th": "mint",
+  "diff": 1,
+  "era": "old",
+  "clues": [
+   {
+    "en": "I was born in Kansas in 1897.",
+    "de": "Ich wurde 1897 in Kansas geboren.",
+    "es": "Nací en Kansas en 1897."
+   },
+   {
+    "en": "I wrote bestselling books about my flights.",
+    "de": "Ich schrieb Bestseller über meine Flüge.",
+    "es": "Escribí libros de gran éxito sobre mis vuelos."
+   },
+   {
+    "en": "In 1932 I was the first woman to fly solo across the Atlantic.",
+    "de": "1932 flog ich als erste Frau allein über den Atlantik.",
+    "es": "En 1932 fui la primera mujer en cruzar sola el Atlántico en avión."
+   },
+   {
+    "en": "I disappeared over the Pacific in 1937 while trying to fly around the world.",
+    "de": "1937 verschwand ich über dem Pazifik bei dem Versuch, die Welt zu umfliegen.",
+    "es": "Desaparecí sobre el Pacífico en 1937 cuando intentaba dar la vuelta al mundo en avión."
+   }
+  ],
+  "answer": {
+   "en": "Amelia Earhart",
+   "de": "Amelia Earhart",
+   "es": "Amelia Earhart"
+  },
+  "wrong": [
+   {
+    "en": "Bessie Coleman",
+    "de": "Bessie Coleman",
+    "es": "Bessie Coleman"
+   },
+   {
+    "en": "Amy Johnson",
+    "de": "Amy Johnson",
+    "es": "Amy Johnson"
+   },
+   {
+    "en": "Jacqueline Cochran",
+    "de": "Jacqueline Cochran",
+    "es": "Jacqueline Cochran"
+   }
+  ]
+ },
+ {
+  "id": "w-malala",
+  "th": "politics",
+  "diff": 1,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 1997 in the Swat Valley in Pakistan.",
+    "de": "Ich wurde 1997 im Swat-Tal in Pakistan geboren.",
+    "es": "Nací en 1997 en el valle del Swat, en Pakistán."
+   },
+   {
+    "en": "As a schoolgirl I wrote a blog for the BBC under a pen name.",
+    "de": "Als Schülerin schrieb ich unter Pseudonym einen Blog für die BBC.",
+    "es": "Siendo colegiala escribí un blog para la BBC con seudónimo."
+   },
+   {
+    "en": "In 2012 the Taliban shot me on my school bus.",
+    "de": "2012 schossen die Taliban auf mich in meinem Schulbus.",
+    "es": "En 2012 los talibanes me dispararon en el autobús escolar."
+   },
+   {
+    "en": "At 17 I became the youngest Nobel Peace Prize winner, fighting for girls' education.",
+    "de": "Mit 17 wurde ich die jüngste Friedensnobelpreisträgerin und kämpfe für Mädchenbildung.",
+    "es": "A los 17 años fui la ganadora más joven del Nobel de la Paz; lucho por la educación de las niñas."
+   }
+  ],
+  "answer": {
+   "en": "Malala Yousafzai",
+   "de": "Malala Yousafzai",
+   "es": "Malala Yousafzai"
+  },
+  "wrong": [
+   {
+    "en": "Benazir Bhutto",
+    "de": "Benazir Bhutto",
+    "es": "Benazir Bhutto"
+   },
+   {
+    "en": "Wangari Maathai",
+    "de": "Wangari Maathai",
+    "es": "Wangari Maathai"
+   },
+   {
+    "en": "Vanessa Nakate",
+    "de": "Vanessa Nakate",
+    "es": "Vanessa Nakate"
+   }
+  ]
+ },
+ {
+  "id": "w-greta-thunberg",
+  "th": "politics",
+  "diff": 1,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in Stockholm in 2003.",
+    "de": "Ich wurde 2003 in Stockholm geboren.",
+    "es": "Nací en Estocolmo en 2003."
+   },
+   {
+    "en": "In 2019 I crossed the Atlantic on a racing yacht to avoid flying.",
+    "de": "2019 überquerte ich den Atlantik auf einer Rennyacht, um nicht zu fliegen.",
+    "es": "En 2019 crucé el Atlántico en un velero de regatas para no volar."
+   },
+   {
+    "en": "My protest inspired the Fridays for Future movement.",
+    "de": "Mein Protest inspirierte die Bewegung Fridays for Future.",
+    "es": "Mi protesta inspiró el movimiento Fridays for Future."
+   },
+   {
+    "en": "In 2018 I sat outside the Swedish parliament with a sign: School strike for climate.",
+    "de": "2018 saß ich vor dem schwedischen Parlament mit einem Schild: Schulstreik fürs Klima.",
+    "es": "En 2018 me senté ante el parlamento sueco con un cartel: Huelga escolar por el clima."
+   }
+  ],
+  "answer": {
+   "en": "Greta Thunberg",
+   "de": "Greta Thunberg",
+   "es": "Greta Thunberg"
+  },
+  "wrong": [
+   {
+    "en": "Malala Yousafzai",
+    "de": "Malala Yousafzai",
+    "es": "Malala Yousafzai"
+   },
+   {
+    "en": "Vanessa Nakate",
+    "de": "Vanessa Nakate",
+    "es": "Vanessa Nakate"
+   },
+   {
+    "en": "Luisa Neubauer",
+    "de": "Luisa Neubauer",
+    "es": "Luisa Neubauer"
+   }
+  ]
+ },
+ {
+  "id": "w-jacinda-ardern",
+  "th": "politics",
+  "diff": 2,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 1980 in Hamilton.",
+    "de": "Ich wurde 1980 in Hamilton geboren.",
+    "es": "Nací en 1980 en Hamilton."
+   },
+   {
+    "en": "I became leader of my country's Labour Party in 2017.",
+    "de": "2017 wurde ich Vorsitzende der Labour-Partei meines Landes.",
+    "es": "En 2017 llegué a la dirección del Partido Laborista de mi país."
+   },
+   {
+    "en": "I gave birth to my daughter while in office and took her to the UN.",
+    "de": "Ich bekam meine Tochter im Amt und nahm sie mit zur UNO.",
+    "es": "Di a luz a mi hija en el cargo y la llevé a la ONU."
+   },
+   {
+    "en": "I was prime minister of New Zealand from 2017 to 2023.",
+    "de": "Ich war von 2017 bis 2023 Premierministerin von Neuseeland.",
+    "es": "Fui primera ministra de Nueva Zelanda de 2017 a 2023."
+   }
+  ],
+  "answer": {
+   "en": "Jacinda Ardern",
+   "de": "Jacinda Ardern",
+   "es": "Jacinda Ardern"
+  },
+  "wrong": [
+   {
+    "en": "Helen Clark",
+    "de": "Helen Clark",
+    "es": "Helen Clark"
+   },
+   {
+    "en": "Julia Gillard",
+    "de": "Julia Gillard",
+    "es": "Julia Gillard"
+   },
+   {
+    "en": "Sanna Marin",
+    "de": "Sanna Marin",
+    "es": "Sanna Marin"
+   }
+  ]
+ },
+ {
+  "id": "w-katalin-kariko",
+  "th": "health",
+  "diff": 2,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 1955 in Szolnok, Hungary.",
+    "de": "Ich wurde 1955 in Szolnok in Ungarn geboren.",
+    "es": "Nací en 1955 en Szolnok, Hungría."
+   },
+   {
+    "en": "For years few believed in my research and I was demoted at my university.",
+    "de": "Jahrelang glaubten nur wenige an meine Forschung und ich wurde an meiner Universität herabgestuft.",
+    "es": "Durante años pocos creyeron en mi investigación y me degradaron en mi universidad."
+   },
+   {
+    "en": "With Drew Weissman I found how to use modified RNA without inflammation.",
+    "de": "Mit Drew Weissman fand ich heraus, wie man veränderte RNA ohne Entzündung einsetzt.",
+    "es": "Con Drew Weissman descubrí cómo usar ARN modificado sin provocar inflamación."
+   },
+   {
+    "en": "My work led to the mRNA COVID vaccines and the 2023 Nobel Prize in Medicine.",
+    "de": "Meine Arbeit führte zu den mRNA-Corona-Impfstoffen und 2023 zum Medizin-Nobelpreis.",
+    "es": "Mi trabajo condujo a las vacunas de ARNm contra la COVID y al Nobel de Medicina de 2023."
+   }
+  ],
+  "answer": {
+   "en": "Katalin Karikó",
+   "de": "Katalin Karikó",
+   "es": "Katalin Karikó"
+  },
+  "wrong": [
+   {
+    "en": "Özlem Türeci",
+    "de": "Özlem Türeci",
+    "es": "Özlem Türeci"
+   },
+   {
+    "en": "Jennifer Doudna",
+    "de": "Jennifer Doudna",
+    "es": "Jennifer Doudna"
+   },
+   {
+    "en": "Emmanuelle Charpentier",
+    "de": "Emmanuelle Charpentier",
+    "es": "Emmanuelle Charpentier"
+   }
+  ]
+ },
+ {
+  "id": "w-rihanna",
+  "th": "pop",
+  "diff": 1,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 1988 in Barbados.",
+    "de": "Ich wurde 1988 auf Barbados geboren.",
+    "es": "Nací en 1988 en Barbados."
+   },
+   {
+    "en": "My full name is Robyn Rihanna Fenty.",
+    "de": "Mein voller Name ist Robyn Rihanna Fenty.",
+    "es": "Mi nombre completo es Robyn Rihanna Fenty."
+   },
+   {
+    "en": "Umbrella and Diamonds are among my biggest hits.",
+    "de": "Umbrella und Diamonds gehören zu meinen größten Hits.",
+    "es": "Umbrella y Diamonds están entre mis mayores éxitos."
+   },
+   {
+    "en": "I founded the beauty brand Fenty Beauty and the lingerie label Savage X Fenty.",
+    "de": "Ich gründete die Beauty-Marke Fenty Beauty und das Dessous-Label Savage X Fenty.",
+    "es": "Fundé la marca de belleza Fenty Beauty y la de lencería Savage X Fenty."
+   }
+  ],
+  "answer": {
+   "en": "Rihanna",
+   "de": "Rihanna",
+   "es": "Rihanna"
+  },
+  "wrong": [
+   {
+    "en": "Nicki Minaj",
+    "de": "Nicki Minaj",
+    "es": "Nicki Minaj"
+   },
+   {
+    "en": "Ciara",
+    "de": "Ciara",
+    "es": "Ciara"
+   },
+   {
+    "en": "Alicia Keys",
+    "de": "Alicia Keys",
+    "es": "Alicia Keys"
+   }
+  ]
+ },
+ {
+  "id": "w-billie-eilish",
+  "th": "pop",
+  "diff": 1,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 2001 in Los Angeles.",
+    "de": "Ich wurde 2001 in Los Angeles geboren.",
+    "es": "Nací en 2001 en Los Ángeles."
+   },
+   {
+    "en": "I write and produce my songs with my brother Finneas.",
+    "de": "Ich schreibe und produziere meine Songs mit meinem Bruder Finneas.",
+    "es": "Escribo y produzco mis canciones con mi hermano Finneas."
+   },
+   {
+    "en": "Ocean Eyes and bad guy are among my songs.",
+    "de": "Ocean Eyes und bad guy gehören zu meinen Songs.",
+    "es": "Ocean Eyes y bad guy están entre mis canciones."
+   },
+   {
+    "en": "At 18 I won the four biggest Grammys in one night.",
+    "de": "Mit 18 gewann ich die vier wichtigsten Grammys in einer Nacht.",
+    "es": "A los 18 años gané los cuatro Grammy más importantes en una sola noche."
+   }
+  ],
+  "answer": {
+   "en": "Billie Eilish",
+   "de": "Billie Eilish",
+   "es": "Billie Eilish"
+  },
+  "wrong": [
+   {
+    "en": "Olivia Rodrigo",
+    "de": "Olivia Rodrigo",
+    "es": "Olivia Rodrigo"
+   },
+   {
+    "en": "Dua Lipa",
+    "de": "Dua Lipa",
+    "es": "Dua Lipa"
+   },
+   {
+    "en": "Ariana Grande",
+    "de": "Ariana Grande",
+    "es": "Ariana Grande"
+   }
+  ]
+ },
+ {
+  "id": "w-megan-rapinoe",
+  "th": "football",
+  "diff": 1,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 1985 in California and have a twin sister.",
+    "de": "Ich wurde 1985 in Kalifornien geboren und habe eine Zwillingsschwester.",
+    "es": "Nací en 1985 en California y tengo una hermana gemela."
+   },
+   {
+    "en": "In 2016 I knelt during the national anthem in protest.",
+    "de": "2016 kniete ich aus Protest während der Nationalhymne nieder.",
+    "es": "En 2016 me arrodillé durante el himno nacional en señal de protesta."
+   },
+   {
+    "en": "I campaigned for equal pay for women footballers.",
+    "de": "Ich setzte mich für gleiche Bezahlung von Fußballerinnen ein.",
+    "es": "Luché por la igualdad salarial de las futbolistas."
+   },
+   {
+    "en": "I won the Women's World Cup with the USA in 2015 and 2019.",
+    "de": "Ich wurde 2015 und 2019 mit den USA Frauen-Weltmeisterin.",
+    "es": "Gané el Mundial femenino con Estados Unidos en 2015 y 2019."
+   }
+  ],
+  "answer": {
+   "en": "Megan Rapinoe",
+   "de": "Megan Rapinoe",
+   "es": "Megan Rapinoe"
+  },
+  "wrong": [
+   {
+    "en": "Alex Morgan",
+    "de": "Alex Morgan",
+    "es": "Alex Morgan"
+   },
+   {
+    "en": "Marta",
+    "de": "Marta",
+    "es": "Marta"
+   },
+   {
+    "en": "Carli Lloyd",
+    "de": "Carli Lloyd",
+    "es": "Carli Lloyd"
+   }
+  ]
+ },
+ {
+  "id": "w-alexia-putellas",
+  "th": "football",
+  "diff": 2,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 1994 in Mollet del Vallès, near Barcelona.",
+    "de": "Ich wurde 1994 in Mollet del Vallès bei Barcelona geboren.",
+    "es": "Nací en 1994 en Mollet del Vallès, cerca de Barcelona."
+   },
+   {
+    "en": "I am a midfielder and have played for Barcelona since 2012.",
+    "de": "Ich bin Mittelfeldspielerin und spiele seit 2012 für Barcelona.",
+    "es": "Soy centrocampista y juego en el Barcelona desde 2012."
+   },
+   {
+    "en": "In 2022 I tore my cruciate ligament just before the Euros.",
+    "de": "2022 riss ich mir kurz vor der EM das Kreuzband.",
+    "es": "En 2022 me rompí el ligamento cruzado justo antes de la Eurocopa."
+   },
+   {
+    "en": "I won the Ballon d'Or Féminin in 2021 and 2022.",
+    "de": "Ich gewann 2021 und 2022 den Ballon d'Or Féminin.",
+    "es": "Gané el Balón de Oro femenino en 2021 y 2022."
+   }
+  ],
+  "answer": {
+   "en": "Alexia Putellas",
+   "de": "Alexia Putellas",
+   "es": "Alexia Putellas"
+  },
+  "wrong": [
+   {
+    "en": "Aitana Bonmatí",
+    "de": "Aitana Bonmatí",
+    "es": "Aitana Bonmatí"
+   },
+   {
+    "en": "Marta",
+    "de": "Marta",
+    "es": "Marta"
+   },
+   {
+    "en": "Ada Hegerberg",
+    "de": "Ada Hegerberg",
+    "es": "Ada Hegerberg"
+   }
+  ]
+ },
+ {
+  "id": "w-rosalind-franklin",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in London in 1920.",
+    "de": "Ich wurde 1920 in London geboren.",
+    "es": "Nací en Londres en 1920."
+   },
+   {
+    "en": "I studied the structure of coal and later worked in Paris.",
+    "de": "Ich erforschte die Struktur von Kohle und arbeitete später in Paris.",
+    "es": "Estudié la estructura del carbón y más tarde trabajé en París."
+   },
+   {
+    "en": "At King's College London I took X-ray images of DNA.",
+    "de": "Am King's College London machte ich Röntgenbilder der DNA.",
+    "es": "En el King's College de Londres tomé imágenes de rayos X del ADN."
+   },
+   {
+    "en": "My Photo 51 showed the double helix, but I died at 37, before the Nobel Prize for it.",
+    "de": "Mein Foto 51 zeigte die Doppelhelix, doch ich starb mit 37, vor dem Nobelpreis dafür.",
+    "es": "Mi Fotografía 51 mostró la doble hélice, pero morí a los 37, antes del Nobel por ello."
+   }
+  ],
+  "answer": {
+   "en": "Rosalind Franklin",
+   "de": "Rosalind Franklin",
+   "es": "Rosalind Franklin"
+  },
+  "wrong": [
+   {
+    "en": "Dorothy Hodgkin",
+    "de": "Dorothy Hodgkin",
+    "es": "Dorothy Hodgkin"
+   },
+   {
+    "en": "Barbara McClintock",
+    "de": "Barbara McClintock",
+    "es": "Barbara McClintock"
+   },
+   {
+    "en": "Lise Meitner",
+    "de": "Lise Meitner",
+    "es": "Lise Meitner"
+   }
+  ]
+ },
+ {
+  "id": "w-valentina-tereshkova",
+  "th": "mint",
+  "diff": 2,
+  "era": "old",
+  "clues": [
+   {
+    "en": "I was born in 1937 in a village in Russia.",
+    "de": "Ich wurde 1937 in einem russischen Dorf geboren.",
+    "es": "Nací en 1937 en un pueblo de Rusia."
+   },
+   {
+    "en": "I worked in a textile factory and loved parachute jumping.",
+    "de": "Ich arbeitete in einer Textilfabrik und liebte das Fallschirmspringen.",
+    "es": "Trabajé en una fábrica textil y me apasionaba el paracaidismo."
+   },
+   {
+    "en": "In 1963 I orbited the Earth 48 times aboard Vostok 6.",
+    "de": "1963 umkreiste ich die Erde in Wostok 6 achtundvierzigmal.",
+    "es": "En 1963 di 48 vueltas a la Tierra a bordo del Vostok 6."
+   },
+   {
+    "en": "I was the first woman in space.",
+    "de": "Ich war die erste Frau im Weltall.",
+    "es": "Fui la primera mujer en el espacio."
+   }
+  ],
+  "answer": {
+   "en": "Valentina Tereshkova",
+   "de": "Walentina Tereschkowa",
+   "es": "Valentina Tereshkova"
+  },
+  "wrong": [
+   {
+    "en": "Sally Ride",
+    "de": "Sally Ride",
+    "es": "Sally Ride"
+   },
+   {
+    "en": "Svetlana Savitskaya",
+    "de": "Switlana Sawizkaja",
+    "es": "Svetlana Savítskaya"
+   },
+   {
+    "en": "Mae Jemison",
+    "de": "Mae Jemison",
+    "es": "Mae Jemison"
+   }
+  ]
+ },
+ {
+  "id": "w-jane-austen",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1775 in Hampshire, England.",
+    "de": "Ich wurde 1775 in Hampshire in England geboren.",
+    "es": "Nací en 1775 en Hampshire, Inglaterra."
+   },
+   {
+    "en": "My first novels appeared anonymously, signed By a Lady.",
+    "de": "Meine ersten Romane erschienen anonym, unterzeichnet mit Von einer Dame.",
+    "es": "Mis primeras novelas aparecieron de forma anónima, firmadas Por una dama."
+   },
+   {
+    "en": "My heroines include Elizabeth Bennet and Emma Woodhouse.",
+    "de": "Zu meinen Heldinnen zählen Elizabeth Bennet und Emma Woodhouse.",
+    "es": "Entre mis heroínas están Elizabeth Bennet y Emma Woodhouse."
+   },
+   {
+    "en": "I wrote Pride and Prejudice.",
+    "de": "Ich schrieb Stolz und Vorurteil.",
+    "es": "Escribí Orgullo y prejuicio."
+   }
+  ],
+  "answer": {
+   "en": "Jane Austen",
+   "de": "Jane Austen",
+   "es": "Jane Austen"
+  },
+  "wrong": [
+   {
+    "en": "Charlotte Brontë",
+    "de": "Charlotte Brontë",
+    "es": "Charlotte Brontë"
+   },
+   {
+    "en": "George Eliot",
+    "de": "George Eliot",
+    "es": "George Eliot"
+   },
+   {
+    "en": "Mary Shelley",
+    "de": "Mary Shelley",
+    "es": "Mary Shelley"
+   }
+  ]
+ },
+ {
+  "id": "w-jk-rowling",
+  "th": "arts",
+  "diff": 1,
+  "era": "90s",
+  "clues": [
+   {
+    "en": "I was born in 1965 in England, near Bristol.",
+    "de": "Ich wurde 1965 in England bei Bristol geboren.",
+    "es": "Nací en 1965 en Inglaterra, cerca de Bristol."
+   },
+   {
+    "en": "I got the idea for my main story on a delayed train to London.",
+    "de": "Die Idee für meine Hauptgeschichte kam mir in einem verspäteten Zug nach London.",
+    "es": "La idea de mi historia principal se me ocurrió en un tren con retraso hacia Londres."
+   },
+   {
+    "en": "I also write crime novels under the name Robert Galbraith.",
+    "de": "Ich schreibe auch Kriminalromane unter dem Namen Robert Galbraith.",
+    "es": "También escribo novelas policiacas con el nombre de Robert Galbraith."
+   },
+   {
+    "en": "I invented Harry Potter.",
+    "de": "Ich habe Harry Potter erfunden.",
+    "es": "Inventé a Harry Potter."
+   }
+  ],
+  "answer": {
+   "en": "J. K. Rowling",
+   "de": "J. K. Rowling",
+   "es": "J. K. Rowling"
+  },
+  "wrong": [
+   {
+    "en": "Suzanne Collins",
+    "de": "Suzanne Collins",
+    "es": "Suzanne Collins"
+   },
+   {
+    "en": "Stephenie Meyer",
+    "de": "Stephenie Meyer",
+    "es": "Stephenie Meyer"
+   },
+   {
+    "en": "Cornelia Funke",
+    "de": "Cornelia Funke",
+    "es": "Cornelia Funke"
+   }
+  ]
+ },
+ {
+  "id": "w-agatha-christie",
+  "th": "arts",
+  "diff": 2,
+  "era": "old",
+  "clues": [
+   {
+    "en": "I was born in 1890 in Torquay, England.",
+    "de": "Ich wurde 1890 in Torquay in England geboren.",
+    "es": "Nací en 1890 en Torquay, Inglaterra."
+   },
+   {
+    "en": "In the First World War I worked in a hospital pharmacy and learned about poisons.",
+    "de": "Im Ersten Weltkrieg arbeitete ich in einer Krankenhausapotheke und lernte Gifte kennen.",
+    "es": "En la Primera Guerra Mundial trabajé en una farmacia de hospital y aprendí sobre venenos."
+   },
+   {
+    "en": "My play The Mousetrap has run in London since 1952.",
+    "de": "Mein Theaterstück Die Mausefalle läuft seit 1952 in London.",
+    "es": "Mi obra La ratonera se representa en Londres desde 1952."
+   },
+   {
+    "en": "I created Hercule Poirot and Miss Marple.",
+    "de": "Ich erfand Hercule Poirot und Miss Marple.",
+    "es": "Creé a Hércules Poirot y a Miss Marple."
+   }
+  ],
+  "answer": {
+   "en": "Agatha Christie",
+   "de": "Agatha Christie",
+   "es": "Agatha Christie"
+  },
+  "wrong": [
+   {
+    "en": "Dorothy L. Sayers",
+    "de": "Dorothy L. Sayers",
+    "es": "Dorothy L. Sayers"
+   },
+   {
+    "en": "Patricia Highsmith",
+    "de": "Patricia Highsmith",
+    "es": "Patricia Highsmith"
+   },
+   {
+    "en": "Ruth Rendell",
+    "de": "Ruth Rendell",
+    "es": "Ruth Rendell"
+   }
+  ]
+ },
+ {
+  "id": "w-astrid-lindgren",
+  "th": "arts",
+  "diff": 1,
+  "clues": [
+   {
+    "en": "I was born in 1907 on a farm in Småland, Sweden.",
+    "de": "Ich wurde 1907 auf einem Bauernhof in Småland in Schweden geboren.",
+    "es": "Nací en 1907 en una granja de Småland, Suecia."
+   },
+   {
+    "en": "I first told my stories to my sick daughter at bedtime.",
+    "de": "Meine Geschichten erzählte ich zuerst meiner kranken Tochter vor dem Einschlafen.",
+    "es": "Mis historias se las conté primero a mi hija enferma a la hora de dormir."
+   },
+   {
+    "en": "Emil of Lönneberga and Karlsson-on-the-Roof are my characters too.",
+    "de": "Auch Michel aus Lönneberga und Karlsson vom Dach sind meine Figuren.",
+    "es": "Emil de Lönneberga y Karlsson en el tejado también son personajes míos."
+   },
+   {
+    "en": "I invented Pippi Longstocking.",
+    "de": "Ich habe Pippi Langstrumpf erfunden.",
+    "es": "Inventé a Pippi Calzaslargas."
+   }
+  ],
+  "answer": {
+   "en": "Astrid Lindgren",
+   "de": "Astrid Lindgren",
+   "es": "Astrid Lindgren"
+  },
+  "wrong": [
+   {
+    "en": "Tove Jansson",
+    "de": "Tove Jansson",
+    "es": "Tove Jansson"
+   },
+   {
+    "en": "Selma Lagerlöf",
+    "de": "Selma Lagerlöf",
+    "es": "Selma Lagerlöf"
+   },
+   {
+    "en": "Enid Blyton",
+    "de": "Enid Blyton",
+    "es": "Enid Blyton"
+   }
+  ]
+ },
+ {
+  "id": "w-madonna",
+  "th": "pop",
+  "diff": 1,
+  "era": "70s",
+  "clues": [
+   {
+    "en": "I was born in 1958 in Michigan.",
+    "de": "Ich wurde 1958 in Michigan geboren.",
+    "es": "Nací en 1958 en Míchigan."
+   },
+   {
+    "en": "I started out as a dancer in New York.",
+    "de": "Ich begann als Tänzerin in New York.",
+    "es": "Empecé como bailarina en Nueva York."
+   },
+   {
+    "en": "Like a Virgin and Vogue are among my hits.",
+    "de": "Like a Virgin und Vogue gehören zu meinen Hits.",
+    "es": "Like a Virgin y Vogue están entre mis éxitos."
+   },
+   {
+    "en": "People call me the Queen of Pop.",
+    "de": "Man nennt mich die Queen of Pop.",
+    "es": "Me llaman la Reina del Pop."
+   }
+  ],
+  "answer": {
+   "en": "Madonna",
+   "de": "Madonna",
+   "es": "Madonna"
+  },
+  "wrong": [
+   {
+    "en": "Cher",
+    "de": "Cher",
+    "es": "Cher"
+   },
+   {
+    "en": "Whitney Houston",
+    "de": "Whitney Houston",
+    "es": "Whitney Houston"
+   },
+   {
+    "en": "Cyndi Lauper",
+    "de": "Cyndi Lauper",
+    "es": "Cyndi Lauper"
+   }
+  ]
+ },
+ {
+  "id": "w-audrey-hepburn",
+  "th": "pop",
+  "diff": 2,
+  "era": "old",
+  "clues": [
+   {
+    "en": "I was born in Brussels in 1929 and spent the war years in the Netherlands.",
+    "de": "Ich wurde 1929 in Brüssel geboren und verbrachte die Kriegsjahre in den Niederlanden.",
+    "es": "Nací en Bruselas en 1929 y pasé los años de guerra en los Países Bajos."
+   },
+   {
+    "en": "I trained as a ballet dancer.",
+    "de": "Ich wurde als Balletttänzerin ausgebildet.",
+    "es": "Me formé como bailarina de ballet."
+   },
+   {
+    "en": "I won an Oscar for Roman Holiday and later worked for UNICEF.",
+    "de": "Ich gewann einen Oscar für Ein Herz und eine Krone und arbeitete später für UNICEF.",
+    "es": "Gané un Oscar por Vacaciones en Roma y más tarde trabajé para UNICEF."
+   },
+   {
+    "en": "In a black dress I had breakfast in front of Tiffany's.",
+    "de": "In einem schwarzen Kleid frühstückte ich vor Tiffany.",
+    "es": "Con un vestido negro desayuné frente a Tiffany's."
+   }
+  ],
+  "answer": {
+   "en": "Audrey Hepburn",
+   "de": "Audrey Hepburn",
+   "es": "Audrey Hepburn"
+  },
+  "wrong": [
+   {
+    "en": "Grace Kelly",
+    "de": "Grace Kelly",
+    "es": "Grace Kelly"
+   },
+   {
+    "en": "Elizabeth Taylor",
+    "de": "Elizabeth Taylor",
+    "es": "Elizabeth Taylor"
+   },
+   {
+    "en": "Ingrid Bergman",
+    "de": "Ingrid Bergman",
+    "es": "Ingrid Bergman"
+   }
+  ]
+ },
+ {
+  "id": "w-marilyn-monroe",
+  "th": "pop",
+  "diff": 1,
+  "era": "old",
+  "clues": [
+   {
+    "en": "I was born in Los Angeles in 1926 as Norma Jeane.",
+    "de": "Ich wurde 1926 in Los Angeles als Norma Jeane geboren.",
+    "es": "Nací en Los Ángeles en 1926 con el nombre de Norma Jeane."
+   },
+   {
+    "en": "I was married to baseball star Joe DiMaggio and to the playwright Arthur Miller.",
+    "de": "Ich war mit Baseballstar Joe DiMaggio und mit dem Dramatiker Arthur Miller verheiratet.",
+    "es": "Estuve casada con la estrella del béisbol Joe DiMaggio y con el dramaturgo Arthur Miller."
+   },
+   {
+    "en": "I starred in Some Like It Hot and Gentlemen Prefer Blondes.",
+    "de": "Ich spielte in Manche mögen's heiß und Blondinen bevorzugt.",
+    "es": "Protagonicé Con faldas y a lo loco y Los caballeros las prefieren rubias."
+   },
+   {
+    "en": "My white dress blowing up over a subway grate is world-famous.",
+    "de": "Mein weißes Kleid, das über einem U-Bahn-Schacht hochweht, ist weltberühmt.",
+    "es": "Mi vestido blanco levantado sobre una rejilla del metro es famosísimo."
+   }
+  ],
+  "answer": {
+   "en": "Marilyn Monroe",
+   "de": "Marilyn Monroe",
+   "es": "Marilyn Monroe"
+  },
+  "wrong": [
+   {
+    "en": "Jayne Mansfield",
+    "de": "Jayne Mansfield",
+    "es": "Jayne Mansfield"
+   },
+   {
+    "en": "Brigitte Bardot",
+    "de": "Brigitte Bardot",
+    "es": "Brigitte Bardot"
+   },
+   {
+    "en": "Elizabeth Taylor",
+    "de": "Elizabeth Taylor",
+    "es": "Elizabeth Taylor"
+   }
+  ]
+ },
+ {
+  "id": "w-steffi-graf",
+  "th": "sport",
+  "diff": 1,
+  "era": "70s",
+  "clues": [
+   {
+    "en": "I was born in 1969 in Mannheim, Germany.",
+    "de": "Ich wurde 1969 in Mannheim geboren.",
+    "es": "Nací en 1969 en Mannheim, Alemania."
+   },
+   {
+    "en": "My forehand was one of the most feared in the world.",
+    "de": "Meine Vorhand gehörte zu den gefürchtetsten der Welt.",
+    "es": "Mi derecha era de las más temidas del mundo."
+   },
+   {
+    "en": "In 1988 I won all four Grand Slams and Olympic gold in one year.",
+    "de": "1988 gewann ich alle vier Grand Slams und Olympiagold in einem Jahr.",
+    "es": "En 1988 gané los cuatro Grand Slams y el oro olímpico en un solo año."
+   },
+   {
+    "en": "I won 22 Grand Slam singles titles and married Andre Agassi.",
+    "de": "Ich gewann 22 Grand-Slam-Einzeltitel und heiratete Andre Agassi.",
+    "es": "Gané 22 títulos individuales de Grand Slam y me casé con Andre Agassi."
+   }
+  ],
+  "answer": {
+   "en": "Steffi Graf",
+   "de": "Steffi Graf",
+   "es": "Steffi Graf"
+  },
+  "wrong": [
+   {
+    "en": "Martina Navratilova",
+    "de": "Martina Navratilova",
+    "es": "Martina Navratilova"
+   },
+   {
+    "en": "Monica Seles",
+    "de": "Monica Seles",
+    "es": "Monica Seles"
+   },
+   {
+    "en": "Chris Evert",
+    "de": "Chris Evert",
+    "es": "Chris Evert"
+   }
+  ]
+ },
+ {
+  "id": "w-sophie-scholl",
+  "th": "history",
+  "diff": 2,
+  "era": "old",
+  "clues": [
+   {
+    "en": "I was born in 1921 in Forchtenberg, Germany.",
+    "de": "Ich wurde 1921 in Forchtenberg geboren.",
+    "es": "Nací en 1921 en Forchtenberg, Alemania."
+   },
+   {
+    "en": "I studied biology and philosophy in Munich.",
+    "de": "Ich studierte Biologie und Philosophie in München.",
+    "es": "Estudié biología y filosofía en Múnich."
+   },
+   {
+    "en": "With my brother Hans I belonged to the White Rose resistance group.",
+    "de": "Mit meinem Bruder Hans gehörte ich der Widerstandsgruppe Weiße Rose an.",
+    "es": "Con mi hermano Hans pertenecí al grupo de resistencia La Rosa Blanca."
+   },
+   {
+    "en": "In 1943 I handed out leaflets against Hitler at Munich University and was executed.",
+    "de": "1943 verteilte ich an der Münchner Universität Flugblätter gegen Hitler und wurde hingerichtet.",
+    "es": "En 1943 repartí panfletos contra Hitler en la Universidad de Múnich y fui ejecutada."
+   }
+  ],
+  "answer": {
+   "en": "Sophie Scholl",
+   "de": "Sophie Scholl",
+   "es": "Sophie Scholl"
+  },
+  "wrong": [
+   {
+    "en": "Hannah Arendt",
+    "de": "Hannah Arendt",
+    "es": "Hannah Arendt"
+   },
+   {
+    "en": "Käthe Kollwitz",
+    "de": "Käthe Kollwitz",
+    "es": "Käthe Kollwitz"
+   },
+   {
+    "en": "Clara Zetkin",
+    "de": "Clara Zetkin",
+    "es": "Clara Zetkin"
+   }
+  ]
+ },
+ {
+  "id": "w-catherine-the-great",
+  "th": "history",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1729 in Stettin as a German princess.",
+    "de": "Ich wurde 1729 in Stettin als deutsche Prinzessin geboren.",
+    "es": "Nací en 1729 en Stettin como princesa alemana."
+   },
+   {
+    "en": "I took the throne in 1762 after my husband Peter III was overthrown.",
+    "de": "1762 bestieg ich den Thron, nachdem mein Mann Peter III. gestürzt worden war.",
+    "es": "En 1762 subí al trono tras el derrocamiento de mi marido, Pedro III."
+   },
+   {
+    "en": "I wrote letters to Voltaire and built up the art collection of the Hermitage.",
+    "de": "Ich schrieb Briefe an Voltaire und baute die Kunstsammlung der Eremitage auf.",
+    "es": "Escribí cartas a Voltaire y formé la colección de arte del Hermitage."
+   },
+   {
+    "en": "I ruled Russia for 34 years as its empress.",
+    "de": "Ich regierte Russland 34 Jahre lang als Kaiserin.",
+    "es": "Goberné Rusia durante 34 años como emperatriz."
+   }
+  ],
+  "answer": {
+   "en": "Catherine the Great",
+   "de": "Katharina die Große",
+   "es": "Catalina la Grande"
+  },
+  "wrong": [
+   {
+    "en": "Maria Theresa",
+    "de": "Maria Theresia",
+    "es": "María Teresa"
+   },
+   {
+    "en": "Elizabeth I",
+    "de": "Elisabeth I.",
+    "es": "Isabel I"
+   },
+   {
+    "en": "Isabella I",
+    "de": "Isabella I.",
+    "es": "Isabel la Católica"
+   }
+  ]
+ },
+ {
+  "id": "w-indira-gandhi",
+  "th": "politics",
+  "diff": 2,
+  "era": "70s",
+  "clues": [
+   {
+    "en": "I was born in 1917 in Allahabad.",
+    "de": "Ich wurde 1917 in Allahabad geboren.",
+    "es": "Nací en 1917 en Allahabad."
+   },
+   {
+    "en": "My father, Jawaharlal Nehru, was my country's first prime minister.",
+    "de": "Mein Vater Jawaharlal Nehru war der erste Premierminister meines Landes.",
+    "es": "Mi padre, Jawaharlal Nehru, fue el primer primer ministro de mi país."
+   },
+   {
+    "en": "I led my country from 1966 to 1977 and again from 1980.",
+    "de": "Ich führte mein Land von 1966 bis 1977 und erneut ab 1980.",
+    "es": "Goberné mi país de 1966 a 1977 y de nuevo desde 1980."
+   },
+   {
+    "en": "I was India's first and so far only female prime minister.",
+    "de": "Ich war Indiens erste und bisher einzige Premierministerin.",
+    "es": "Fui la primera y hasta hoy única mujer primera ministra de la India."
+   }
+  ],
+  "answer": {
+   "en": "Indira Gandhi",
+   "de": "Indira Gandhi",
+   "es": "Indira Gandhi"
+  },
+  "wrong": [
+   {
+    "en": "Benazir Bhutto",
+    "de": "Benazir Bhutto",
+    "es": "Benazir Bhutto"
+   },
+   {
+    "en": "Golda Meir",
+    "de": "Golda Meir",
+    "es": "Golda Meir"
+   },
+   {
+    "en": "Sirimavo Bandaranaike",
+    "de": "Sirimavo Bandaranaike",
+    "es": "Sirimavo Bandaranaike"
+   }
+  ]
+ },
+ {
+  "id": "w-kamala-harris",
+  "th": "politics",
+  "diff": 1,
+  "era": "10s",
+  "clues": [
+   {
+    "en": "I was born in 1964 in Oakland, California.",
+    "de": "Ich wurde 1964 in Oakland, Kalifornien, geboren.",
+    "es": "Nací en 1964 en Oakland, California."
+   },
+   {
+    "en": "My mother came from India and my father from Jamaica.",
+    "de": "Meine Mutter stammte aus Indien und mein Vater aus Jamaika.",
+    "es": "Mi madre era de la India y mi padre de Jamaica."
+   },
+   {
+    "en": "I was Attorney General and then Senator for California.",
+    "de": "Ich war Generalstaatsanwältin und dann Senatorin für Kalifornien.",
+    "es": "Fui fiscal general y luego senadora por California."
+   },
+   {
+    "en": "In 2021 I became the first woman Vice President of the United States.",
+    "de": "2021 wurde ich die erste Vizepräsidentin der USA.",
+    "es": "En 2021 me convertí en la primera mujer vicepresidenta de Estados Unidos."
+   }
+  ],
+  "answer": {
+   "en": "Kamala Harris",
+   "de": "Kamala Harris",
+   "es": "Kamala Harris"
+  },
+  "wrong": [
+   {
+    "en": "Hillary Clinton",
+    "de": "Hillary Clinton",
+    "es": "Hillary Clinton"
+   },
+   {
+    "en": "Nancy Pelosi",
+    "de": "Nancy Pelosi",
+    "es": "Nancy Pelosi"
+   },
+   {
+    "en": "Condoleezza Rice",
+    "de": "Condoleezza Rice",
+    "es": "Condoleezza Rice"
+   }
+  ]
+ },
+ {
+  "id": "w-junko-tabei",
+  "th": "geography",
+  "diff": 3,
+  "era": "70s",
+  "clues": [
+   {
+    "en": "I was born in 1939 in Miharu, Japan.",
+    "de": "Ich wurde 1939 in Miharu in Japan geboren.",
+    "es": "Nací en 1939 en Miharu, Japón."
+   },
+   {
+    "en": "In 1969 I founded a women's climbing club in Tokyo.",
+    "de": "1969 gründete ich in Tokio einen Frauenkletterclub.",
+    "es": "En 1969 fundé un club de escalada femenino en Tokio."
+   },
+   {
+    "en": "I was the first woman to climb the highest peak on every continent.",
+    "de": "Ich war die erste Frau auf dem höchsten Gipfel jedes Kontinents.",
+    "es": "Fui la primera mujer en escalar la cima más alta de cada continente."
+   },
+   {
+    "en": "In 1975 I became the first woman on top of Mount Everest.",
+    "de": "1975 stand ich als erste Frau auf dem Gipfel des Mount Everest.",
+    "es": "En 1975 fui la primera mujer en la cima del Everest."
+   }
+  ],
+  "answer": {
+   "en": "Junko Tabei",
+   "de": "Junko Tabei",
+   "es": "Junko Tabei"
+  },
+  "wrong": [
+   {
+    "en": "Wanda Rutkiewicz",
+    "de": "Wanda Rutkiewicz",
+    "es": "Wanda Rutkiewicz"
+   },
+   {
+    "en": "Arlene Blum",
+    "de": "Arlene Blum",
+    "es": "Arlene Blum"
+   },
+   {
+    "en": "Gerlinde Kaltenbrunner",
+    "de": "Gerlinde Kaltenbrunner",
+    "es": "Gerlinde Kaltenbrunner"
+   }
+  ]
+ },
+ {
+  "id": "w-mother-teresa",
+  "th": "health",
+  "diff": 2,
+  "era": "70s",
+  "clues": [
+   {
+    "en": "I was born in 1910 in Skopje.",
+    "de": "Ich wurde 1910 in Skopje geboren.",
+    "es": "Nací en 1910 en Skopie."
+   },
+   {
+    "en": "I joined an order of nuns in Ireland and went to India in 1929.",
+    "de": "Ich trat in Irland einem Nonnenorden bei und ging 1929 nach Indien.",
+    "es": "Ingresé en una orden de monjas en Irlanda y fui a la India en 1929."
+   },
+   {
+    "en": "In 1950 I founded the Missionaries of Charity in Kolkata.",
+    "de": "1950 gründete ich in Kolkata die Missionarinnen der Nächstenliebe.",
+    "es": "En 1950 fundé en Calcuta las Misioneras de la Caridad."
+   },
+   {
+    "en": "I received the Nobel Peace Prize in 1979 for helping the poor and the dying.",
+    "de": "1979 erhielt ich den Friedensnobelpreis für meine Hilfe für Arme und Sterbende.",
+    "es": "En 1979 recibí el Nobel de la Paz por ayudar a los pobres y a los moribundos."
+   }
+  ],
+  "answer": {
+   "en": "Mother Teresa",
+   "de": "Mutter Teresa",
+   "es": "Madre Teresa"
+  },
+  "wrong": [
+   {
+    "en": "Princess Diana",
+    "de": "Prinzessin Diana",
+    "es": "La princesa Diana"
+   },
+   {
+    "en": "Corrie ten Boom",
+    "de": "Corrie ten Boom",
+    "es": "Corrie ten Boom"
+   },
+   {
+    "en": "Hildegard of Bingen",
+    "de": "Hildegard von Bingen",
+    "es": "Hildegarda de Bingen"
+   }
+  ]
+ },
+ {
+  "id": "w-hedy-lamarr",
+  "th": "mint",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1914 in Vienna as Hedwig Kiesler.",
+    "de": "Ich wurde 1914 in Wien als Hedwig Kiesler geboren.",
+    "es": "Nací en 1914 en Viena con el nombre de Hedwig Kiesler."
+   },
+   {
+    "en": "I became a Hollywood star in the 1940s.",
+    "de": "In den 1940ern wurde ich ein Hollywoodstar.",
+    "es": "En los años cuarenta me convertí en una estrella de Hollywood."
+   },
+   {
+    "en": "With a composer I invented a radio method to guide torpedoes.",
+    "de": "Mit einem Komponisten erfand ich ein Funkverfahren zur Steuerung von Torpedos.",
+    "es": "Con un compositor inventé un método de radio para guiar torpedos."
+   },
+   {
+    "en": "My frequency-hopping idea is behind Wi-Fi and Bluetooth.",
+    "de": "Meine Frequenzsprung-Idee steckt hinter WLAN und Bluetooth.",
+    "es": "Mi idea del salto de frecuencia está detrás del wifi y el Bluetooth."
+   }
+  ],
+  "answer": {
+   "en": "Hedy Lamarr",
+   "de": "Hedy Lamarr",
+   "es": "Hedy Lamarr"
+  },
+  "wrong": [
+   {
+    "en": "Greta Garbo",
+    "de": "Greta Garbo",
+    "es": "Greta Garbo"
+   },
+   {
+    "en": "Marlene Dietrich",
+    "de": "Marlene Dietrich",
+    "es": "Marlene Dietrich"
+   },
+   {
+    "en": "Ingrid Bergman",
+    "de": "Ingrid Bergman",
+    "es": "Ingrid Bergman"
+   }
+  ]
+ },
+ {
+  "id": "w-mary-shelley",
+  "th": "arts",
+  "diff": 2,
+  "clues": [
+   {
+    "en": "I was born in 1797 in London; my mother was the writer Mary Wollstonecraft.",
+    "de": "Ich wurde 1797 in London geboren; meine Mutter war die Autorin Mary Wollstonecraft.",
+    "es": "Nací en 1797 en Londres; mi madre era la escritora Mary Wollstonecraft."
+   },
+   {
+    "en": "In 1816 I spent a stormy summer by Lake Geneva with Lord Byron.",
+    "de": "1816 verbrachte ich einen stürmischen Sommer am Genfer See mit Lord Byron.",
+    "es": "En 1816 pasé un verano de tormentas junto al lago Lemán con Lord Byron."
+   },
+   {
+    "en": "I married the poet Percy Bysshe Shelley.",
+    "de": "Ich heiratete den Dichter Percy Bysshe Shelley.",
+    "es": "Me casé con el poeta Percy Bysshe Shelley."
+   },
+   {
+    "en": "As a teenager I began writing Frankenstein.",
+    "de": "Als Teenagerin begann ich, Frankenstein zu schreiben.",
+    "es": "Siendo adolescente empecé a escribir Frankenstein."
+   }
+  ],
+  "answer": {
+   "en": "Mary Shelley",
+   "de": "Mary Shelley",
+   "es": "Mary Shelley"
+  },
+  "wrong": [
+   {
+    "en": "Jane Austen",
+    "de": "Jane Austen",
+    "es": "Jane Austen"
+   },
+   {
+    "en": "Emily Brontë",
+    "de": "Emily Brontë",
+    "es": "Emily Brontë"
+   },
+   {
+    "en": "Virginia Woolf",
+    "de": "Virginia Woolf",
+    "es": "Virginia Woolf"
+   }
+  ]
+ },
+ {
+  "id": "w-shakira",
+  "th": "pop",
+  "diff": 1,
+  "era": "00s",
+  "clues": [
+   {
+    "en": "I was born in 1977 in Barranquilla, Colombia.",
+    "de": "Ich wurde 1977 in Barranquilla in Kolumbien geboren.",
+    "es": "Nací en 1977 en Barranquilla, Colombia."
+   },
+   {
+    "en": "My full name is Shakira Isabel Mebarak Ripoll.",
+    "de": "Mein voller Name ist Shakira Isabel Mebarak Ripoll.",
+    "es": "Mi nombre completo es Shakira Isabel Mebarak Ripoll."
+   },
+   {
+    "en": "Hips Don't Lie is one of my biggest hits.",
+    "de": "Hips Don't Lie ist einer meiner größten Hits.",
+    "es": "Hips Don't Lie es uno de mis mayores éxitos."
+   },
+   {
+    "en": "I sang Waka Waka for the 2010 World Cup.",
+    "de": "Ich sang Waka Waka zur Weltmeisterschaft 2010.",
+    "es": "Canté Waka Waka para el Mundial de 2010."
+   }
+  ],
+  "answer": {
+   "en": "Shakira",
+   "de": "Shakira",
+   "es": "Shakira"
+  },
+  "wrong": [
+   {
+    "en": "Jennifer Lopez",
+    "de": "Jennifer Lopez",
+    "es": "Jennifer Lopez"
+   },
+   {
+    "en": "Gloria Estefan",
+    "de": "Gloria Estefan",
+    "es": "Gloria Estefan"
+   },
+   {
+    "en": "Paulina Rubio",
+    "de": "Paulina Rubio",
+    "es": "Paulina Rubio"
+   }
+  ]
+ },
+ {
+  "id": "w-samus-aran",
+  "th": "gaming",
+  "diff": 2,
+  "era": "70s",
+  "clues": [
+   {
+    "en": "I was raised by the Chozo, a bird-like alien people.",
+    "de": "Ich wurde von den Chozo aufgezogen, einem vogelähnlichen Alien-Volk.",
+    "es": "Me criaron los chozo, un pueblo alienígena parecido a las aves."
+   },
+   {
+    "en": "I wear a power suit with an arm cannon.",
+    "de": "Ich trage einen Kampfanzug mit einer Armkanone.",
+    "es": "Llevo un traje de combate con un cañón en el brazo."
+   },
+   {
+    "en": "When I debuted in 1986, many players were surprised that I am a woman.",
+    "de": "Als ich 1986 debütierte, waren viele Spieler überrascht, dass ich eine Frau bin.",
+    "es": "Cuando debuté en 1986, a muchos jugadores les sorprendió que fuera una mujer."
+   },
+   {
+    "en": "I hunt Space Pirates and Metroids.",
+    "de": "Ich jage Weltraumpiraten und Metroids.",
+    "es": "Cazo piratas espaciales y metroides."
+   }
+  ],
+  "answer": {
+   "en": "Samus Aran",
+   "de": "Samus Aran",
+   "es": "Samus Aran"
+  },
+  "wrong": [
+   {
+    "en": "Lara Croft",
+    "de": "Lara Croft",
+    "es": "Lara Croft"
+   },
+   {
+    "en": "Chun-Li",
+    "de": "Chun-Li",
+    "es": "Chun-Li"
+   },
+   {
+    "en": "Princess Zelda",
+    "de": "Prinzessin Zelda",
+    "es": "La princesa Zelda"
+   }
+  ]
  }
 ]
