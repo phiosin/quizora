@@ -1,23 +1,10 @@
 import { useEffect, useState } from 'react';
 import { t } from '../../lib/i18n';
-import {
-  allBeaten,
-  bossReady,
-  CAMPS,
-  campOf,
-  chapterOf,
-  currentLevel,
-  loadJourney,
-  saveJourney,
-  STAR_GOAL,
-  type GameKey,
-  type JourneyState,
-} from '../../lib/journey';
-import { POWERUPS, powerUpsEarned, type PowerUp } from '../../lib/powerups';
+import { chapterOf, currentLevel, loadJourney, saveJourney, STEPS, stepsAt, BONUS_PCT, type GameKey, type JourneyState } from '../../lib/journey';
+import { POWERUPS, type PowerUp } from '../../lib/powerups';
 import { go } from '../../lib/router';
 import { sfx } from '../../lib/sound';
 import { Hearts } from '../../screens/Boss';
-import JourneyPath from '../JourneyPath';
 import type { AvatarId } from '../rigs/avatars';
 import { bossDef, MedalBadge } from '../rigs/bosses';
 import AvatarPick from './AvatarPick';
@@ -40,166 +27,206 @@ export function bossPowers(level: Parameters<typeof chapterOf>[0]): PowerUp[] {
   return POWERUPS.map((p) => p.id).filter((p) => games.some((g) => GAME_POWERS[g]?.includes(p)));
 }
 
+/** Stars this trail needs before the boss will fight you; below that, a bonus round is a must. */
+export const DOOR_STARS = 4;
+
+export interface Hop {
+  /** The stop the climber stood on before this round. */
+  from: number;
+  /** Stars the round earned. */
+  stars: number;
+  /** A bonus round: share of the best possible score. */
+  bonusPct?: number;
+}
+
 /**
- * The Journey as a place: this level's lair, your climber at the camp your stars have reached (every 2 stars is a
- * camp, 8 reach the boss), hearts and stars. After a game it jumps from the old camp to the new one. At the boss's
- * door: face it now, or play on for power-ups.
+ * The Arcade at a lair level, on one phone screen: the place, your climber, hearts and stops. After a round the
+ * screen fades in, the climber hops one stop and the stars pop; "Ready" starts the next round. At the boss's door:
+ * face the boss, or a bonus round (a must when the trail's rounds were too weak; 80 % earns a power-up).
  */
-export default function LairPanel({ j: j0, gained = 0, onPlayOn }: { j: JourneyState; gained?: number; onPlayOn?: () => void }) {
+export default function LairScreen({
+  j: j0,
+  hop,
+  nextGame,
+  busy,
+  onReady,
+  onBonus,
+  onBack,
+}: {
+  j: JourneyState;
+  hop?: Hop | null;
+  /** Name of the next round's game, if one is built. */
+  nextGame?: string;
+  busy?: boolean;
+  onReady: () => void;
+  onBonus: () => void;
+  onBack: () => void;
+}) {
   const [j, setJ] = useState(j0);
+  useEffect(() => setJ(j0), [j0]);
   const level = currentLevel(j);
-  const lair = LAIRS[level];
-  const stars = j.stars[level] ?? 0;
-  const camp = campOf(stars);
-  const shown = j.camp?.[level];
-  // where the climber stands when the panel opens: the camp shown last time (or before this game's stars)
-  const [start] = useState(() => Math.min(camp, shown ?? campOf(Math.max(0, stars - gained))));
-  const [reached, setReached] = useState(start);
-  const [where, setWhere] = useState<number | null>(shown === undefined ? null : start);
-  const ready = bossReady(j);
+  const lair = LAIRS[level]!;
+  const steps = stepsAt(j, level);
+  const seen = j.camp?.[level] !== undefined;
+  const [reached, setReached] = useState(() => (hop ? hop.from : steps));
+  const [where, setWhere] = useState<number | null>(seen ? reached : null);
+  const [pop, setPop] = useState(false);
+  const atDoor = steps >= STEPS;
 
   useEffect(() => {
-    if (!lair || !j.avatar) return;
-    // remember what was shown, then jump to where the stars say
-    const k = loadJourney();
-    k.camp = { ...k.camp, [level]: camp };
-    saveJourney(k);
-    if (camp !== start) {
-      const id = window.setTimeout(() => setReached(camp), 700);
-      return () => window.clearTimeout(id);
+    if (!j.avatar) return;
+    if (!seen) {
+      const k = loadJourney();
+      k.camp = { ...k.camp, [level]: steps };
+      saveJourney(k);
     }
+    if (!hop) return;
+    const a = window.setTimeout(() => {
+      setPop(true);
+      if (hop.stars > 0) sfx.star();
+    }, 350);
+    const b = window.setTimeout(() => setReached(steps), 900);
+    const c = window.setTimeout(() => setPop(false), 2600);
+    return () => [a, b, c].forEach((x) => window.clearTimeout(x));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [j.avatar]);
 
-  if (!lair || allBeaten(j)) return <JourneyPath j={j} />;
-
   if (!j.avatar)
     return (
-      <AvatarPick
-        onPick={(a) => {
-          const k = loadJourney();
-          k.avatar = a;
-          saveJourney(k);
-          setJ(k);
-        }}
-      />
+      <div className="screen">
+        <AvatarPick
+          onPick={(a) => {
+            const k = loadJourney();
+            k.avatar = a;
+            saveJourney(k);
+            setJ(k);
+          }}
+        />
+      </div>
     );
 
   const boss = bossDef(lair.boss);
   const stop = where === null ? null : lair.stops[where];
-  const extra = Math.max(0, stars - STAR_GOAL);
+  const stars = j.stars[level] ?? 0;
   return (
-    <div className="card lair-panel" style={{ '--boss': boss.glow } as React.CSSProperties}>
+    <div className="lair-screen" style={{ '--boss': boss.glow } as React.CSSProperties}>
       <div className="lair-head">
-        <MedalBadge level={level} size={46} spin={shown === undefined} />
+        <button className="lair-back" onClick={onBack} aria-label={t('← Back')}>
+          ←
+        </button>
+        <MedalBadge level={level} size={38} spin={!seen} />
         <div className="lair-name">
           <strong>{t(lair.title)}</strong>
-          <span className="muted small">{t('Run {n}', { n: j.run })}</span>
+          <span className="lair-steps">
+            {Array.from({ length: STEPS }, (_, i) => (
+              <i key={i} className={i < Math.min(reached, steps) ? 'on' : ''} />
+            ))}
+            <b className={atDoor ? 'on' : ''}>{t('Boss')}</b>
+            <em>★ {stars}</em>
+          </span>
         </div>
         <Hearts n={j.hearts} />
       </div>
-      <div className="trail-stars" title={t('Every 2 stars move you one camp; {goal} reach the boss', { goal: STAR_GOAL })}>
-        {Array.from({ length: STAR_GOAL }, (_, i) => (
-          <span key={i} className={i < stars ? 'on' : ''}>
-            ★
-          </span>
-        ))}
-        {extra > 0 && <em>+{extra}</em>}
-      </div>
       <div className="trail-wrap">
-        <lair.Trail reached={reached} avatar={j.avatar as AvatarId} bossHere={ready} skipIntro={shown !== undefined} onArrive={(s) => setWhere(s)} />
+        <lair.Trail reached={reached} avatar={j.avatar as AvatarId} bossHere={atDoor} skipIntro={seen} onArrive={(s) => setWhere(s)} />
+        {pop && hop && (
+          <div className="lair-pop">
+            {hop.bonusPct !== undefined ? <span className="lair-pct">{hop.bonusPct}%</span> : null}
+            {hop.stars > 0 ? `+${hop.stars} ★` : t('No stars this time')}
+          </div>
+        )}
       </div>
       <div className="trail-caption" key={where ?? -1}>
         {stop && <span className="trail-where">{t(stop.name)}</span>}
         {stop ? t(stop.line) : t(lair.start)}
       </div>
-      {!ready && camp < CAMPS && (
-        <p className="muted small center">
-          {stars % 2 ? t('One more star to the next camp.') : t('Every 2 stars move you one camp. {n} more to reach {boss}.', { n: STAR_GOAL - stars, boss: boss.name })}
-        </p>
-      )}
-      {ready && <BossDoor j={j} onChange={setJ} onPlayOn={onPlayOn} />}
-    </div>
-  );
-}
-
-/** At the boss's door: face it now, or play on. Every 2 stars beyond the goal earn a power-up (max 2). */
-export function BossDoor({ j, onChange, onPlayOn }: { j: JourneyState; onChange?: (j: JourneyState) => void; onPlayOn?: () => void }) {
-  const level = currentLevel(j);
-  const boss = bossDef(LAIRS[level]?.boss ?? 'owl');
-  const stars = j.stars[level] ?? 0;
-  const earned = powerUpsEarned(stars, STAR_GOAL);
-  const allowed = bossPowers(level);
-  const picked = (j.powerups ?? []).filter((p) => allowed.includes(p)).slice(0, earned);
-  const games = chapterOf(level).bossGames;
-  const toggle = (p: PowerUp) => {
-    sfx.toggle();
-    const k = loadJourney();
-    const on = picked.includes(p);
-    k.powerups = on ? picked.filter((x) => x !== p) : [...picked, p];
-    saveJourney(k);
-    onChange?.(k);
-  };
-  return (
-    <div className="boss-door" style={{ '--boss': boss.glow } as React.CSSProperties}>
-      <strong>{t('{boss} is waiting.', { boss: boss.name })}</strong>
-      <span className="muted">{allowed.length ? t('Face the boss now, or play on: every 2 extra stars earn a power-up (up to 2). Unused power-ups are gone after this fight.') : t('Face the boss now, or play on first.')}</span>
-      {allowed.length === 0 ? (
-        <span className="muted small">
-          {t('Power-ups work on questions, and {boss}’s games ({games}) have none. Just you and your wits.', {
-            boss: boss.name,
-            games: games.map((g) => t(GAME_NAMES[g] ?? g)).join(', '),
-          })}
-        </span>
-      ) : (
-        <>
-          <div className="powerups">
-            {POWERUPS.map((p) => {
-              const on = picked.includes(p.id);
-              const usable = allowed.includes(p.id);
-              const full = picked.length >= earned && !on;
-              return (
-                <button key={p.id} className={`powerup ${on ? 'on' : ''}`} disabled={!usable || full} data-sfx="off" onClick={() => toggle(p.id)}>
-                  <span className="pu-icon">{p.icon}</span>
-                  <b>{p.name}</b>
-                  <small>{usable ? p.what : t('Not in this fight')}</small>
-                </button>
-              );
-            })}
-          </div>
-          <div className="muted pu-count">
-            {earned === 0
-              ? t('No power-ups yet: 2 extra stars earn one.')
-              : earned === 1
-                ? t('1 power-up earned: pick one.')
-                : t('{n} power-ups earned: pick them.', { n: earned })}
-          </div>
-        </>
-      )}
-      <div className="door-choice">
-        <button className="btn primary" onClick={() => go('/boss')}>
-          {!allowed.length
-            ? t('Face {boss} now', { boss: boss.name })
-            : picked.length === 0
-              ? t('Face {boss} now, without power-ups', { boss: boss.name })
-              : picked.length === 1
-                ? t('Face {boss} now, with 1 power-up', { boss: boss.name })
-                : t('Face {boss} now, with {n} power-ups', { boss: boss.name, n: picked.length })}
-        </button>
-        {onPlayOn && (
-          <button className="btn" onClick={onPlayOn}>
-            {allowed.length && earned < 2 ? t('Play on for power-ups') : t('Play another game first')}
-          </button>
+      <div className="lair-actions">
+        {atDoor ? (
+          <Door j={j} onChange={setJ} onBonus={onBonus} busy={busy} />
+        ) : (
+          <>
+            <span className="muted small">
+              {t('Round {n} of {total}', { n: steps + 1, total: STEPS })}
+              {nextGame ? ` · ${nextGame}` : ''}
+            </span>
+            <button className="btn primary wide big" disabled={busy} data-sfx="off" onClick={onReady}>
+              {busy ? t('Building your game…') : t('Ready!')}
+            </button>
+          </>
         )}
       </div>
     </div>
   );
 }
 
-const GAME_NAMES: Partial<Record<GameKey, string>> = {
-  timeline: 'Timeline',
-  hop: 'Border Hop',
-  year: 'Year guess',
-  first: 'Which came first?',
-  cascade: 'Cascade',
-};
+/** The boss's door: face it, or a bonus round. */
+function Door({ j, onChange, onBonus, busy }: { j: JourneyState; onChange: (j: JourneyState) => void; onBonus: () => void; busy?: boolean }) {
+  const level = currentLevel(j);
+  const boss = bossDef(LAIRS[level]!.boss);
+  const stars = j.stars[level] ?? 0;
+  const allowed = bossPowers(level);
+  const must = stars < DOOR_STARS;
+  const picked = (j.powerups ?? []).find((p) => allowed.includes(p));
+  const pick = (p: PowerUp) => {
+    sfx.toggle();
+    const k = loadJourney();
+    k.powerups = [p];
+    saveJourney(k);
+    onChange(k);
+  };
+  const bonusBtn = (primary: boolean, label: string) => (
+    <button className={`btn wide ${primary ? 'primary big' : ''}`} disabled={busy} data-sfx="off" onClick={onBonus}>
+      {busy ? t('Building your game…') : label}
+    </button>
+  );
+  const face = (
+    <button className="btn primary wide big" onClick={() => go('/boss')}>
+      {picked
+        ? t('Face {boss} with {power}', { boss: boss.name, power: POWERUPS.find((p) => p.id === picked)!.name })
+        : t('Face {boss} now', { boss: boss.name })}
+    </button>
+  );
+  if (must)
+    return (
+      <div className="boss-door">
+        <strong>{t('{boss} laughs at you.', { boss: boss.name })}</strong>
+        <span className="muted small">{t('Only {n} of {need} stars on this trail. Earn them in a bonus round, then come back.', { n: stars, need: DOOR_STARS })}</span>
+        {bonusBtn(true, t('Bonus round'))}
+      </div>
+    );
+  return (
+    <div className="boss-door">
+      <strong>{t('{boss} is waiting.', { boss: boss.name })}</strong>
+      {j.bonus === 'won' && allowed.length > 0 ? (
+        <>
+          <span className="muted small">{t('Bonus round won! Pick a power-up for the fight.')}</span>
+          <div className="powerups">
+            {POWERUPS.map((p) => (
+              <button key={p.id} className={`powerup ${picked === p.id ? 'on' : ''}`} disabled={!allowed.includes(p.id)} data-sfx="off" onClick={() => pick(p.id)}>
+                <span className="pu-icon">{p.icon}</span>
+                <b>{p.name}</b>
+                <small>{allowed.includes(p.id) ? p.what : t('Not in this fight')}</small>
+              </button>
+            ))}
+          </div>
+          {face}
+        </>
+      ) : j.bonus === 'lost' ? (
+        <>
+          <span className="muted small">{t('Not quite {pct} % in the bonus round: no power-up this time.', { pct: BONUS_PCT })}</span>
+          {face}
+        </>
+      ) : allowed.length ? (
+        <>
+          {face}
+          {bonusBtn(false, t('Bonus round first: {pct} % earns a power-up', { pct: BONUS_PCT }))}
+        </>
+      ) : (
+        <>
+          <span className="muted small">{t('Power-ups work on questions, and {boss} has none. Just you and your wits.', { boss: boss.name })}</span>
+          {face}
+        </>
+      )}
+    </div>
+  );
+}

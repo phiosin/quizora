@@ -3970,3 +3970,31 @@ h2 {
 .boss-intro .boss-rig, .boss-end .boss-rig { margin: 0 auto; }
 .door-choice { display: flex; flex-direction: column; gap: 8px; width: 100%; }
 .door-choice .btn { width: 100%; }
+
+/* ---------- the Arcade on one screen: the lair ---------- */
+.lair-screen {
+  height: 100dvh; max-width: 520px; margin: 0 auto; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  display: flex; flex-direction: column; gap: 8px; box-sizing: border-box; animation: fade-in 0.45s ease-out both;
+}
+.lair-screen .lair-head { flex: none; }
+.lair-back { background: none; border: 0; color: inherit; font-size: 22px; padding: 4px 6px; cursor: pointer; }
+.lair-steps { display: flex; align-items: center; gap: 4px; font-size: 11px; }
+.lair-steps i { width: 10px; height: 10px; border-radius: 50%; background: #ffffff22; transition: background 0.4s; }
+.lair-steps i.on { background: #ffd76a; box-shadow: 0 0 6px #ffd76a88; }
+.lair-steps b { font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; opacity: 0.45; margin-left: 2px; }
+.lair-steps b.on { opacity: 1; color: var(--boss); }
+.lair-steps em { font-style: normal; color: #ffd76a; margin-left: 8px; font-weight: 800; }
+.lair-screen .trail-wrap { flex: 1; min-height: 0; position: relative; display: flex; }
+.lair-screen .trail-svg { width: 100%; height: 100%; }
+.lair-screen .trail-caption { flex: none; margin-top: 0; min-height: 52px; }
+.lair-actions { flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.lair-actions .boss-door { width: 100%; padding: 10px; gap: 6px; }
+.lair-actions .powerup small { display: none; }
+.lair-pop {
+  position: absolute; left: 50%; top: 14%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center;
+  font-family: var(--display); font-size: 34px; color: #ffd76a; text-shadow: 0 2px 12px #000, 0 0 18px #ffd76a88;
+  animation: lair-pop 2.2s ease-out both; pointer-events: none;
+}
+.lair-pct { font-size: 18px; color: #fff; }
+@keyframes lair-pop { 0% { opacity: 0; transform: translate(-50%, 20px) scale(0.6); } 15% { opacity: 1; transform: translate(-50%, 0) scale(1.1); } 25% { transform: translate(-50%, 0) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -24px); } }
+.screen-fade { animation: fade-in 0.35s ease-out both; }

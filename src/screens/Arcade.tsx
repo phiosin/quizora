@@ -10,9 +10,10 @@ import RoundPlayer from '../rounds/RoundPlayer';
 import FinishScreen from '../components/FinishScreen';
 import { addSoloScore } from '../lib/finish';
 import { BossCard, BossProgress } from '../components/JourneyPath';
-import LairPanel from '../components/lair/LairPanel';
+import JourneyPath from '../components/JourneyPath';
 import { LAIRS } from '../components/lair/lairs';
-import { addGameStars, allBeaten, bossReady, maxScore, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
+import LairArcade from './LairArcade';
+import { addRoundResult, addGameStars, allBeaten, bossReady, maxScore, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
 import { Logo } from './Home';
 
 export const LEVEL_BLURB: Record<Level, string> = {
@@ -180,7 +181,13 @@ function ScoreShare({ score, best }: { score: number; best?: number }) {
   );
 }
 
+/** Lair levels play one round at a time on their trail; the others keep the classic 4-round game. */
 export default function Arcade() {
+  const [j] = useState(loadJourney);
+  return LAIRS[currentLevel(j)] && !allBeaten(j) ? <LairArcade /> : <ClassicArcade />;
+}
+
+function ClassicArcade() {
   const [run, setRun] = useState<SoloRun | null>(() => loadRun());
   const [journey, setJourney] = useState(loadJourney);
   const [step, setStep] = useState<'setup' | 'sound' | 'theme' | 'veto' | 'hub'>(() => (run ? 'hub' : 'setup'));
@@ -249,7 +256,10 @@ export default function Arcade() {
         spec={run.rounds[playing]}
         title={t('Arcade · Round {n} of {total}', { n: playing + 1, total: run.rounds.length })}
         onStart={() => setResult(playing, { status: 'started', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0 })}
-        onEnd={(r) => setResult(playing, r)}
+        onEnd={(r) => {
+          setResult(playing, r);
+          if (r.status === 'done') addRoundResult(run.level, r);
+        }}
         onContinue={() => setPlaying(null)}
         onBack={() => setPlaying(null)}
       />
@@ -315,24 +325,19 @@ export default function Arcade() {
           {done && <MaxShare pct={pctOfMax(total, run.rounds)} />}
           {done && <ScoreShare score={total} best={best[run.level]} />}
         </div>
-        {done && run.stars && !allBeaten(journey) && (LAIRS[run.level] && run.level === currentLevel(journey) ? (
-          <LairPanel j={journey} onPlayOn={busy ? undefined : nextGame} />
-        ) : (
+        {done && run.stars && !allBeaten(journey) && (
           <>
             <div className="card">
               <BossProgress j={journey} level={run.level} gained={0} />
             </div>
             {bossReady(journey) && run.level === currentLevel(journey) && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
           </>
-        ))}
+        )}
         <RoundList rounds={run.rounds} results={run.results} next={next} onPlay={setPlaying} />
         {done ? (
           <div className="row-gap">
             <button className="btn primary wide big" disabled={busy} data-sfx="off" onClick={nextGame}>
               {busy ? t('Building your game…') : t('▶ Next game')}
-            </button>
-            <button className="link center" onClick={again}>
-              {t('Change theme or veto')}
             </button>
             <button className="link center" onClick={() => setFinish(true)}>
               {t('🏁 Show the summary')}
@@ -363,9 +368,10 @@ export default function Arcade() {
   }
 
   if (step === 'sound') {
+    // No theme or veto in the Arcade (those are for duels): straight into the game
     const answer = (ok: boolean) => {
       setSound(ok);
-      setStep('theme');
+      void start({ theme: null, veto: null, sound: ok });
     };
     return (
       <div className="screen">
@@ -444,7 +450,7 @@ export default function Arcade() {
       <p className="muted">
         {t('{n} rounds from the games you’ve unlocked. Good rounds earn stars: collect {goal} to summon the boss.', { n: ARCADE_ROUNDS, goal: STAR_GOAL })}
       </p>
-      <LairPanel j={journey} onPlayOn={() => setStep('sound')} />
+      <JourneyPath j={journey} />
       <div className={`card arcade-level l${level}`}>
         <span className="level-icon"><Icon name={levelIcon(level)} size={34} /></span>
         <div>
@@ -456,11 +462,9 @@ export default function Arcade() {
           <small>{t('Beat the boss to move up a level.')}</small>
         </div>
       </div>
-      {!(LAIRS[level] && bossReady(journey)) && (
-        <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
-          {t('Next →')}
-        </button>
-      )}
+      <button className="btn primary wide big sticky-cta" onClick={() => setStep('sound')}>
+        {t('Next →')}
+      </button>
     </div>
   );
 }
@@ -473,14 +477,8 @@ function JourneyGain({ run, ready }: { run: SoloRun; ready: boolean }) {
   return (
     <>
       <div className="journey-gain">{gained > 0 ? t('+{n} ⭐ for your Journey', { n: gained }) : t('No stars this time. Next game!')}</div>
-      {LAIRS[run.level] && run.level === currentLevel(j) ? (
-        <LairPanel j={j} gained={gained} />
-      ) : (
-        <>
-          <BossProgress j={j} level={run.level} gained={gained} />
-          {ready && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
-        </>
-      )}
+      <BossProgress j={j} level={run.level} gained={gained} />
+      {ready && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
     </>
   );
 }

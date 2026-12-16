@@ -1,5 +1,16 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Ready!": "Bereit!",
+  "Boss": "Boss",
+  "No stars this time": "Diesmal keine Sterne",
+  "Bonus round": "Bonusrunde",
+  "{boss} laughs at you.": "{boss} lacht dich aus.",
+  "Only {n} of {need} stars on this trail. Earn them in a bonus round, then come back.": "Erst {n} von {need} Sternen auf diesem Weg. Hol sie dir in einer Bonusrunde und komm wieder.",
+  "Bonus round won! Pick a power-up for the fight.": "Bonusrunde geschafft! Such dir ein Power-up für den Kampf aus.",
+  "Not quite {pct} % in the bonus round: no power-up this time.": "Knapp unter {pct} % in der Bonusrunde: diesmal kein Power-up.",
+  "Bonus round first: {pct} % earns a power-up": "Erst Bonusrunde: ab {pct} % gibt’s ein Power-up",
+  "Power-ups work on questions, and {boss} has none. Just you and your wits.": "Power-ups wirken auf Fragen, und {boss} hat keine. Nur du und dein Köpfchen.",
+  "Face {boss} with {power}": "Gegen {boss} mit {power}",
   "Face the boss now, or play on: every 2 extra stars earn a power-up (up to 2). Unused power-ups are gone after this fight.": "Stell dich jetzt dem Boss oder spiel weiter: Alle 2 Extrasterne bringen ein Power-up (höchstens 2). Nicht genutzte Power-ups verfallen nach diesem Kampf.",
   "Face the boss now, or play on first.": "Stell dich jetzt dem Boss oder spiel vorher noch weiter.",
   "Face {boss} now, without power-ups": "Jetzt gegen {boss}, ohne Power-ups",
@@ -391,6 +402,17 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Ready!": "¡Listo!",
+  "Boss": "Jefe",
+  "No stars this time": "Esta vez sin estrellas",
+  "Bonus round": "Ronda extra",
+  "{boss} laughs at you.": "{boss} se ríe de ti.",
+  "Only {n} of {need} stars on this trail. Earn them in a bonus round, then come back.": "Solo {n} de {need} estrellas en este camino. Consíguelas en una ronda extra y vuelve.",
+  "Bonus round won! Pick a power-up for the fight.": "¡Ronda extra superada! Elige un potenciador para el combate.",
+  "Not quite {pct} % in the bonus round: no power-up this time.": "No llegaste al {pct} % en la ronda extra: esta vez sin potenciador.",
+  "Bonus round first: {pct} % earns a power-up": "Antes, ronda extra: con {pct} % ganas un potenciador",
+  "Power-ups work on questions, and {boss} has none. Just you and your wits.": "Los potenciadores funcionan con preguntas, y {boss} no tiene. Solo tú y tu ingenio.",
+  "Face {boss} with {power}": "Enfrentarse a {boss} con {power}",
   "Face the boss now, or play on: every 2 extra stars earn a power-up (up to 2). Unused power-ups are gone after this fight.": "Enfréntate al jefe ahora o sigue jugando: cada 2 estrellas extra dan un potenciador (máx. 2). Los que no uses se pierden tras este combate.",
   "Face the boss now, or play on first.": "Enfréntate al jefe ahora o juega antes un poco más.",
   "Face {boss} now, without power-ups": "Enfrentarse a {boss} ya, sin potenciadores",

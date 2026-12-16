@@ -78,6 +78,8 @@ export interface SoloRun {
   recorded?: boolean;
   /** Journey stars earned per round (set when the game is recorded). */
   stars?: number[];
+  /** A single bonus round at the boss's door (no stop, can earn a power-up). */
+  bonus?: boolean;
 }
 
 const RUN_KEY = 'quizora:arcade-run';

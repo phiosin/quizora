@@ -101,7 +101,7 @@ export default function BossScreen() {
     try {
       const rounds = await buildBossRounds(level, sound);
       // power-ups picked at the door are spent now; Swap needs spare questions of the same kinds
-      const powers = takePowerUps(level);
+      const powers = takePowerUps();
       let spares: (RoundSpec | null)[] | undefined;
       if (powers.includes('swap')) {
         const more = await buildBossRounds(level, sound).catch(() => [] as RoundSpec[]);

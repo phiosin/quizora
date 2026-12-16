@@ -191,8 +191,12 @@ export interface JourneyState {
   avatar?: string;
   /** Power-ups picked at the boss's door for the next fight. */
   powerups?: PowerUp[];
-  /** The camp last shown on each level's trail (to animate the jump after a game; absent = intro not seen). */
+  /** Set once a level's trail has been shown (its walk-in plays only the first time). */
   camp?: Partial<Record<Level, number>>;
+  /** Rounds played on each level's trail: every round is one stop, STEPS reach the boss's door. */
+  steps?: Partial<Record<Level, number>>;
+  /** The bonus round at the current door: won (80 % or more) earns one power-up. Cleared after a fight. */
+  bonus?: 'won' | 'lost';
 }
 export interface RunRecord {
   run: number;
@@ -245,7 +249,7 @@ export function saveJourney(j: JourneyState) {
 export const currentLevel = (j: JourneyState): Level => Math.min(6, 1 + j.beaten.length) as Level;
 export const isOpen = (j: JourneyState, level: Level) => level <= currentLevel(j);
 export const allBeaten = (j: JourneyState) => j.beaten.includes(6);
-export const bossReady = (j: JourneyState) => !allBeaten(j) && (j.stars[currentLevel(j)] ?? 0) >= STAR_GOAL;
+export const bossReady = (j: JourneyState) => !allBeaten(j) && stepsAt(j, currentLevel(j)) >= STEPS;
 
 /** Level at which a game opens. */
 export const unlockLevel = (g: GameKey): Level => CHAPTERS.find((c) => c.games.includes(g))!.level;
@@ -298,13 +302,12 @@ export function starsFor(r: RoundResult | null | undefined, level: Level): numbe
   return q >= 0.95 ? 3 : q >= 0.7 ? 2 : q >= 0.4 ? 1 : 0;
 }
 
-/** Adds a finished game's stars (only at your current level). Returns stars gained per round. */
+/** A finished game (its rounds' stars were already added one by one). Returns the stars per round. */
 export function addGameStars(level: Level, results: (RoundResult | null)[]): number[] {
   const j = loadJourney();
   const counts = level === currentLevel(j) && !allBeaten(j);
   const per = results.map((r) => (counts ? starsFor(r, level) : 0));
   if (counts) {
-    j.stars[level] = (j.stars[level] ?? 0) + per.reduce((s, x) => s + x, 0);
     j.played[level] = (j.played[level] ?? 0) + 1;
     j.log = { ...j.log, [level]: [...(j.log?.[level] ?? []), per.reduce((s, x) => s + x, 0)] };
     saveJourney(j);
@@ -505,8 +508,9 @@ export function bossScore(spec: RoundSpec, level: Level, losses: number): number
 export function recordBoss(level: Level, won: boolean): { runOver: boolean; hearts: number } {
   const j = loadJourney();
   let runOver = false;
-  // power-ups are for one boss only: whatever wasn't used is gone after the fight
+  // power-ups are for one boss only: whatever wasn't used is gone after the fight, and so is the bonus round
   j.powerups = [];
+  j.bonus = undefined;
   if (won) {
     if (!j.beaten.includes(level)) j.beaten.push(level);
     j.best = Math.max(j.best, Math.min(6, level + 1)) as Level;
@@ -516,7 +520,7 @@ export function recordBoss(level: Level, won: boolean): { runOver: boolean; hear
     if (j.hearts <= 0) {
       runOver = true;
       j.bestRun = bestRun(j);
-      Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, log: {}, last: undefined, hearts: HEARTS, run: j.run + 1, powerups: [], camp: {} });
+      Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, log: {}, last: undefined, hearts: HEARTS, run: j.run + 1, powerups: [], camp: {}, steps: {}, bonus: undefined });
     }
   }
   saveJourney(j);
@@ -526,19 +530,37 @@ export function recordBoss(level: Level, won: boolean): { runOver: boolean; hear
 export const levelName = (l: Level) => LEVEL_NAMES[l];
 
 // ---------- the lair trail ----------
-/** Every 2 stars is a camp; STAR_GOAL stars put you at the boss's door. */
-export const STARS_PER_CAMP = 2;
-export const CAMPS = STAR_GOAL / STARS_PER_CAMP;
-export const campOf = (stars: number) => Math.min(CAMPS, Math.floor(stars / STARS_PER_CAMP));
+/** Every round played is one stop on the trail; after STEPS rounds you're at the boss's door. */
+export const STEPS = 4;
+/** Where you are on a level's trail (older saves counted stars: every 2 was a camp). */
+export const stepsAt = (j: JourneyState, level: Level) => j.steps?.[level] ?? Math.min(STEPS, Math.floor((j.stars[level] ?? 0) / 2));
+/** A bonus round needs this share of the best possible score to earn a power-up. */
+export const BONUS_PCT = 80;
 
-/** Spend the stars of the power-ups taken into a fight (2 each); they're used up whether you win or lose. */
-export function takePowerUps(level: Level): PowerUp[] {
+/** A finished round: its stars count, and on the trail you move one stop (not in the bonus round). */
+export function addRoundResult(level: Level, r: RoundResult, bonus = false): { stars: number; steps: number } {
   const j = loadJourney();
-  const taken = j.powerups ?? [];
-  if (taken.length) {
-    j.stars[level] = Math.max(STAR_GOAL, (j.stars[level] ?? 0) - 2 * taken.length);
-    j.powerups = [];
-    saveJourney(j);
-  }
+  if (level !== currentLevel(j) || allBeaten(j)) return { stars: 0, steps: stepsAt(j, level) };
+  const stars = starsFor(r, level);
+  j.stars[level] = (j.stars[level] ?? 0) + stars;
+  const steps = bonus ? stepsAt(j, level) : Math.min(STEPS, stepsAt(j, level) + 1);
+  j.steps = { ...j.steps, [level]: steps };
+  saveJourney(j);
+  return { stars, steps };
+}
+
+/** The bonus round's verdict at the door. */
+export function recordBonus(won: boolean) {
+  const j = loadJourney();
+  j.bonus = won ? 'won' : 'lost';
+  saveJourney(j);
+}
+
+/** The power-up picked at the door goes into the fight (and is gone afterwards). */
+export function takePowerUps(): PowerUp[] {
+  const j = loadJourney();
+  const taken = j.bonus === 'won' ? (j.powerups ?? []).slice(0, 1) : [];
+  j.powerups = [];
+  saveJourney(j);
   return taken;
 }

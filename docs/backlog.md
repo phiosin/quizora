@@ -2,7 +2,30 @@
 
 Sorted from the owner's notes (16 Dec 2026). "Now" is being worked on; "Next" and "Later" wait.
 
-## Now
+## Now (owner's play-test notes, 16 Dec 2026, worked through in this order)
+1. **One round = one stop.** Each round moves you exactly one stop (never two). After 4 rounds you're at the boss's door.
+   - If the 4 rounds were too weak (under 4 stars on this trail), a **bonus round is mandatory** before the boss.
+   - Otherwise one optional bonus round: 80 % or more of its best score earns **one power-up** you pick for the boss.
+     Or face the boss straight away.
+2. **One phone screen, no scrolling** in the Arcade. After each round: the round's summary, fade to the lair, the hop,
+   then a **Ready** button for the next round. Screens take over with fades, no long scroll pages.
+3. **Boss fight without the boat race.** The boats stay for duels only. Against a boss: a short lair-themed race
+   (e.g. a tractor against the owl) with the points, then the boss reacts: **gloats** when ahead, **hurt** when
+   behind, **defeated** at the end. The boss talks after every round.
+4. **Category flash bug** in the classic quiz: space is added above the question while the category shows, then
+   everything jumps back (mis-taps). The flash covers the screen, is slightly faster, and nothing underneath moves.
+   Movement on screen happens one thing after another, never while you could tap.
+5. **Rename the classic quiz** to something with character (not "Trivia").
+6. **Remove theme and veto from the Arcade**; they stay in duels (PvP).
+7. **More variety**: duplicate questions (again), too much Timeline and Which came first?. List the game types,
+   propose new ones, rethink unlocking (each boss unlocks one new type? one big pool?). Rarely play the same type twice.
+8. **Co-op mode**: two players get the same questions and play together against a boss; a question counts if
+   either of you gets it right. At the same time.
+9. **Duels in sync**: each question at the same time; you wait for the other player before the next one, and a
+   small sound tells you the other player has answered (so the next question never surprises you).
+   Items 8 and 9 need a change in the shared database: ask the owner before touching it.
+
+## Earlier notes
 ### 1. Concept first, then details
 - A detailed **UX concept**, **animation concept** and **sound concept**, talked through in diagrams and
   rules (style, patterns), not screen by screen. Per-item details only at the very end.
