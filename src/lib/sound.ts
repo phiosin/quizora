@@ -73,7 +73,7 @@ const NOTE = (n: string) => {
 type Pitch = number | string;
 const hz = (p: Pitch) => (typeof p === 'number' ? p : NOTE(p));
 
-interface Voice {
+interface NoteOpts {
   /** Waveform; 'marimba' and 'bell' are made of two partials. */
   wave?: OscillatorType | 'marimba' | 'bell' | 'brass';
   at?: number;
@@ -89,7 +89,7 @@ interface Voice {
 }
 
 /** One note through an envelope. */
-function note(p: Pitch, v: Voice = {}) {
+function note(p: Pitch, v: NoteOpts = {}) {
   const c = ac();
   if (!c || !master) return;
   const { wave = 'sine', at = 0, dur = 0.2, vol = 1, to, attack = 0.008, lp = 6000, wet = 0.3 } = v;
@@ -163,8 +163,8 @@ function noise(v: { at?: number; dur?: number; vol?: number; from?: number; to?:
   src.stop(t + dur + 0.05);
 }
 
-const arp = (notes: Pitch[], step: number, v: Voice = {}) => notes.forEach((n, i) => note(n, { ...v, at: (v.at ?? 0) + i * step }));
-const chord = (notes: Pitch[], v: Voice = {}) => notes.forEach((n) => note(n, { ...v, vol: (v.vol ?? 1) / Math.sqrt(notes.length) }));
+const arp = (notes: Pitch[], step: number, v: NoteOpts = {}) => notes.forEach((n, i) => note(n, { ...v, at: (v.at ?? 0) + i * step }));
+const chord = (notes: Pitch[], v: NoteOpts = {}) => notes.forEach((n) => note(n, { ...v, vol: (v.vol ?? 1) / Math.sqrt(notes.length) }));
 /** A soft drum: a falling sine plus a little noise. */
 const drum = (at = 0, pitch = 110, vol = 0.9) => {
   note(pitch, { at, dur: 0.35, to: pitch * 0.5, vol, wet: 0.2 });
@@ -289,6 +289,27 @@ export const sfx = {
   },
 };
 
+/** How a boss sounds when it speaks: a babble of short notes, one per syllable. */
+export interface Voice {
+  base: number;
+  wave: OscillatorType;
+  lp: number;
+  /** How much the pitch jumps between syllables (0–1). */
+  step: number;
+  /** Bubbly vibrato (underwater). */
+  wobble?: boolean;
+  /** A growl of noise under the voice. */
+  rumble?: boolean;
+}
+
+/** One syllable of a boss's voice. Louder letters (vowels, '!') get a little more. */
+export function voiceBlip(v: Voice, ch = 'a') {
+  const up = /[!?]/.test(ch) ? 1.25 : /[aeiou]/i.test(ch) ? 1.05 : 1;
+  const f = v.base * up * (1 + (Math.random() - 0.5) * v.step);
+  note(f, { wave: v.wave, dur: 0.085, vol: 0.38, lp: v.lp, wet: 0.12, to: v.wobble ? f * 1.12 : f * (0.94 + Math.random() * 0.1) });
+  if (v.rumble) noise({ dur: 0.09, from: 260, type: 'lowpass', vol: 0.35, wet: 0 });
+}
+
 export const isMuted = () => muted;
 export function setMuted(m: boolean) {
   muted = m;
@@ -304,6 +325,13 @@ export function setMuted(m: boolean) {
  * Resume the audio engine and play a silent sound on those to unlock it.
  */
 function unlock() {
+  // iPhone: play even when the ring/silent switch is on silent (Safari 17+)
+  try {
+    const nav = navigator as Navigator & { audioSession?: { type: string } };
+    if (nav.audioSession && nav.audioSession.type !== 'playback') nav.audioSession.type = 'playback';
+  } catch {
+    /* ignore */
+  }
   const c = ac();
   if (!c) return;
   if (c.state !== 'running') void c.resume();

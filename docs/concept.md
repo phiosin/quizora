@@ -166,3 +166,46 @@ result list, new-best bells, Perfect fanfare in Border Hop, victory and heart-lo
 3. **Losing a boss fight:** slide back down a camp (visible) or just lose a heart?
 4. **Music:** yes (soft loop per mountain) or only sound effects?
 5. **Sounds:** which ones feel wrong when you listen in the Studio?
+
+---
+
+## 7. Bosses and their lairs (round 2, after feedback)
+
+**Bosses are villains, not mascots.** Each one hoards a kind of knowledge and wants to stop you.
+Rules for every boss: narrowed glowing eyes in one signature colour, brows pointing down to the nose, a mouth that
+sneers and shows teeth, dark rich colours, and a short, nasty line when you arrive, when it wins, when it's hurt
+and when it falls. Each has its own babbling voice (no recordings, generated).
+
+| Level | Boss | Lair (the trail) | Hoards | Glow |
+|---|---|---|---|---|
+| Bronze | **Grimhoot**, barn owl | The Old Barn | maps and dates | amber |
+| Silver | **Madame Renard**, fox thief | The Clocktower | every date in history | poison green |
+| Gold | **The Maestro**, phantom conductor | The Haunted Opera | pictures and songs | blood red |
+| Platinum | **Dr. Octavia**, mad scientist octopus | The Sunken Lab (the trail goes *down*) | patterns | teal |
+| Diamond | **Captain Atlas**, pirate bear | The Pirate Ship (up the mast) | coasts and capitals | red |
+| Final | **The Grandmaster**, dragon | The Volcano | everything | gold |
+
+**One skeleton, six bodies.** All bosses share the same named parts, so the same moves work for all:
+appear (rises out of the dark, aura flares), idle (breathes, glares, glow flickers), talk, taunt (anticipation,
+leans in, points), hit (recoil, eyes flicker), gloat (cackles, smug lids), defeated (wobbles, sinks, eyes go out,
+hat/crown falls off).
+
+## 8. Trails: every game is a move in a plan
+
+Not a generic path with camps: each lair has a **plan of attack**, and every game you win is one concrete move.
+
+Bronze, the Old Barn: **farm gate → hay bales (the scarecrow watches) → chicken coop roof (don't wake the hens)
+→ apple tree branch → barn roof (the weathervane screeches) → hayloft window: Grimhoot.**
+
+Rules:
+- Each stop is a real place with its own one-line story, shown when you land there.
+- The boss is visible from the start (eyes glowing in the window), so you always know where you're going.
+- Your **avatar** (picked once at the start: Pip the mouse, Bristle the hedgehog, Hops the frog, Bandit the raccoon)
+  jumps from stop to stop: crouch, arc, land with a squash.
+- **Losing is clear:** the boss gloats, a heart breaks, and you're knocked back one stop. Win one more game to climb
+  back. Last heart gone: you tumble all the way back to the gate (run over).
+- **Winning leads on:** the boss falls, and a segue introduces the next boss and lair (a note from Madame Renard).
+- No "back to the start" button: the only way is up.
+
+Next lairs to design in the same way: Clocktower (gears, pendulum, clock face), Opera (orchestra pit, balcony,
+chandelier), Sunken Lab (shipwreck, kelp, cave mouth), Pirate Ship (cannons, rigging, crow's nest), Volcano.
