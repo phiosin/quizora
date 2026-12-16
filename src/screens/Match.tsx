@@ -1,4 +1,6 @@
 import { getGen, withGens } from '../lib/era';
+import { isCoop } from '../lib/coop';
+import { AdventureBuild, CoopBoard } from './Coop';
 import { useLive } from '../lib/live';
 import { CatIcon, catIcon, Icon } from '../components/Icon';
 import { useEffect, useRef, useState } from 'react';
@@ -22,7 +24,7 @@ import { matchStatus, total } from './matchStatus';
 import { CategoryChip } from './NewMatch';
 import { t, tn } from '../lib/i18n';
 
-const TYPE_LABEL: Record<string, string> = {
+export const TYPE_LABEL: Record<string, string> = {
   'map-type': t('name it'),
   'map-locate': t('find it'),
   choice: t('quiz'),
@@ -32,6 +34,9 @@ const TYPE_LABEL: Record<string, string> = {
   music: t('music'),
   year: t('year guess'),
   first: t('which first'),
+  number: t('close call'),
+  rank: t('rank it'),
+  pairs: t('pairs'),
 };
 
 /** Seconds each player gets to pick a category. */
@@ -106,13 +111,14 @@ export default function Match({ code }: { code: string }) {
         </Shell>
       );
     if (!bothReady) return <RulesScreen g={g} refresh={refresh} />;
+    if (g.settings.mode === 'adventure') return <AdventureBuild g={g} refresh={refresh} />;
     if (isArcade(g)) return <ArcadeVeto g={g} refresh={refresh} />;
     return <PickPhase g={g} refresh={refresh} />;
   }
-  return <Scoreboard g={g} />;
+  return isCoop(g) ? <CoopBoard g={g} /> : <Scoreboard g={g} />;
 }
 
-function Shell({ children }: { children: React.ReactNode }) {
+export function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="screen">
       <Logo />
@@ -327,12 +333,31 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
           <div className={`lp ${hostReady ? 'on' : ''}`}>
             {g.host_name} {tick(hostReady)}
           </div>
-          <div className="vs">{t('VS')}</div>
+          <div className="vs">{g.settings.coop ? '&' : t('VS')}</div>
           <div className={`lp ${guestReady ? 'on' : ''}`}>
             {g.guest_name} {tick(guestReady)}
           </div>
         </div>
       </div>
+      {g.settings.coop ? (
+        <div className="card rules">
+          <h3>{t('How co-op works')}</h3>
+          <ol>
+            {g.settings.adv ? (
+              <li>{tn(roundCount(g), 'You play {n} lair round from {host}’s Adventure together.', 'You play {n} lair rounds from {host}’s Adventure together.', { host: g.host_name })}</li>
+            ) : isArcade(g) ? (
+              <li>{t('A random mix of games. First you each strike one trivia topic you don’t want.')}</li>
+            ) : (
+              <li>{t('You take turns picking the categories.')}</li>
+            )}
+            <li>{t('You both get the same questions. If you’re both online, you answer each one at the same time.')}</li>
+            <li>
+              <strong>{t('Team score:')}</strong> {t('one of you right: 100 points. Both right: 25 more. Nobody: nothing.')}
+            </li>
+            <li>{t('Play whenever you like, but each round only once: as soon as you press Start, it counts.')}</li>
+          </ol>
+        </div>
+      ) : (
       <div className="card rules">
         <h3>{t('How this duel works')}</h3>
         <ol>
@@ -384,6 +409,7 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
           <li>{t("You only see your opponent's score for a round after playing it yourself. Most points wins!")}</li>
         </ol>
       </div>
+      )}
       <div className="card" style={{ display: g.offered.length ? undefined : 'none' }}>
         <h3>{t('Starting with')}</h3>
         <div className="cat-list">

@@ -4093,3 +4093,10 @@ h2 {
 .gen-btn small { opacity: 0.7; font-size: 14px; }
 .gen-btn.on { border-color: #ffd76a; background: #ffd76a18; }
 .gen-link { margin-left: 6px; opacity: 0.8; }
+
+/* ---------- co-op ---------- */
+.live-pill.right { background: #3ad1c455; color: #e6fffb; }
+.live-pill.wrong { background: #ff6b6b44; color: #ffe3e3; }
+.coop-head .coop-names { font-weight: 800; font-size: 18px; margin: 4px 0; }
+.round-scores.coop { display: grid; grid-template-columns: repeat(3, 40px); gap: 4px; text-align: center; }
+.round-scores.coop .lead { color: #ffd76a; font-weight: 900; }

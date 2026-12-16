@@ -19,8 +19,8 @@ export default function Duo() {
             <strong>{t('Adventure')}</strong>
             <small>{t('Together against the bosses')}</small>
             <span className="duo-picks">
-              <button className="btn small" disabled>
-                {t('Co-op · soon')}
+              <button className="btn small primary" onClick={() => go('/new/adventure/coop')}>
+                {t('Co-op')}
               </button>
             </span>
           </span>
@@ -34,8 +34,8 @@ export default function Duo() {
               <button className="btn small primary" onClick={() => go('/new/arcade')}>
                 {t('Duel')}
               </button>
-              <button className="btn small" disabled>
-                {t('Co-op · soon')}
+              <button className="btn small primary" onClick={() => go('/new/arcade/coop')}>
+                {t('Co-op')}
               </button>
             </span>
           </span>
@@ -49,8 +49,8 @@ export default function Duo() {
               <button className="btn small primary" onClick={() => go('/new/custom')}>
                 {t('Duel')}
               </button>
-              <button className="btn small" disabled>
-                {t('Co-op · soon')}
+              <button className="btn small primary" onClick={() => go('/new/custom/coop')}>
+                {t('Co-op')}
               </button>
             </span>
           </span>

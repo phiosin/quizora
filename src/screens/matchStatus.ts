@@ -17,12 +17,16 @@ export function matchStatus(g: GameRow, me: string) {
   const theirDone = doneCount(theirs) >= count;
   let label = '';
   let tone = '';
+  const coop = !!g.settings.coop;
   if (!g.guest_id) {
-    label = role === 'host' ? t('Waiting for opponent') : t('Open');
+    label = role === 'host' ? (coop ? t('Waiting for a partner') : t('Waiting for opponent')) : coop ? t('Co-op · open') : t('Open');
     tone = 'wait';
   } else if (!g.rounds) {
     label = t('Picking…');
     tone = 'turn';
+  } else if (myDone && theirDone && coop) {
+    label = t('Done together');
+    tone = 'win';
   } else if (myDone && theirDone) {
     const a = total(mine),
       b = total(theirs);

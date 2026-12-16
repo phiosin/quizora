@@ -1,3 +1,6 @@
+import { coopAdventureRounds } from './Coop';
+import { LAIRS } from '../components/lair/lairs';
+import type { GameRow } from '../lib/types';
 import { CatIcon, Icon } from '../components/Icon';
 import { useState } from 'react';
 import { backend } from '../lib/backend';
@@ -32,8 +35,9 @@ export function CategoryChip({ id, vetoed, onClick, note, locked }: { id: string
   );
 }
 
-export default function NewMatch({ mode: mode0 = 'arcade' }: { mode?: 'arcade' | 'custom' }) {
-  const [mode, setMode] = useState<'arcade' | 'custom'>(mode0);
+export default function NewMatch({ mode: mode0 = 'arcade', coop = false }: { mode?: 'arcade' | 'custom' | 'adventure'; coop?: boolean }) {
+  const [mode, setMode] = useState<'arcade' | 'custom' | 'adventure'>(mode0);
+  const adv = mode === 'adventure' ? coopAdventureRounds() : null;
   const [level, setLevel] = useState<Level>(1);
   const [diff, setDiff] = useState(0);
   const [format, setFormat] = useState(FORMATS[0]);
@@ -61,11 +65,15 @@ export default function NewMatch({ mode: mode0 = 'arcade' }: { mode?: 'arcade' |
           host_name: p.name || t('Player'),
           guest_id: null,
           guest_name: null,
-          settings:
-            mode === 'arcade'
-              ? { mode, difficulty: { kind: 'fixed', level }, seenAt: Date.now(), presets: ARCADE_ROUNDS, picks: 0 }
-              : { mode, difficulty: DIFFICULTY_OPTIONS[diff].value, seenAt: Date.now(), presets: format.presets, picks: format.picks },
-          offered: mode === 'arcade' ? [] : offer,
+          settings: {
+            ...(adv
+              ? { mode, difficulty: { kind: 'fixed', level: adv.level }, seenAt: Date.now(), presets: adv.rounds, picks: 0, adv: { level: adv.level } }
+              : mode === 'arcade'
+                ? { mode, difficulty: { kind: 'fixed', level }, seenAt: Date.now(), presets: ARCADE_ROUNDS, picks: 0 }
+                : { mode, difficulty: DIFFICULTY_OPTIONS[diff].value, seenAt: Date.now(), presets: format.presets, picks: format.picks }),
+            ...(coop || adv ? { coop: true } : {}),
+          } as GameRow['settings'],
+          offered: mode === 'custom' ? offer : [],
           host_veto: null,
           guest_veto: null,
           rounds: null,
@@ -88,8 +96,24 @@ export default function NewMatch({ mode: mode0 = 'arcade' }: { mode?: 'arcade' |
       <button className="back" onClick={() => go('/')}>
         {t('← Back')}
       </button>
-      <h2>{t('Online game')}</h2>
-      <p className="muted small">{t('Your game shows up under Open games for everyone. The first to join plays you.')}</p>
+      <h2>{coop || adv ? t('Co-op game') : t('Online game')}</h2>
+      <p className="muted small">
+        {coop || adv ? t('Play as a team: share the code with a friend. One of you right scores, both right scores a bonus.') : t('Your game shows up under Open games for everyone. The first to join plays you.')}
+      </p>
+      {adv ? (
+        <>
+          <div className="card center">
+            <h3>{LAIRS[adv.level] ? t(LAIRS[adv.level]!.title) : LEVEL_NAMES[adv.level]}</h3>
+            <p>{tn(adv.rounds, 'Your next {n} lair round, together.', 'Your next {n} lair rounds, together.')}</p>
+            <p className="muted small">{t('They count for your journey. If your friend is in the same lair, for theirs too.')}</p>
+          </div>
+          {err && <p className="error">{err}</p>}
+          <button className="btn primary wide big" disabled={busy} onClick={create}>
+            {t('Open the co-op game')}
+          </button>
+        </>
+      ) : (
+      <>
 
       <div className="mode-pick">
         <button className={`mode-tile ${mode === 'arcade' ? 'on' : ''}`} onClick={() => setMode('arcade')}>
@@ -179,6 +203,8 @@ export default function NewMatch({ mode: mode0 = 'arcade' }: { mode?: 'arcade' |
       <button className="btn primary wide big" disabled={busy} onClick={create}>
         {busy ? t('Creating…') : t('Open game')}
       </button>
+      </>
+      )}
     </div>
   );
 }

@@ -192,6 +192,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
       total: spec.target ?? qs.length,
       errors: ans.filter((a) => !a).length,
       timeUsed: Math.round(used),
+      per: ans,
     };
     setResult(r);
     sfx.finish();
@@ -281,8 +282,15 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         )}
         <span className="pill">{t('{n} pts', { n: score })}</span>
         {live?.them && theirs >= 0 && (
-          <span className={`pill live-pill ${theirs > i ? 'done' : ''}`}>
-            {live.them.name}: {theirs > i ? t('answered') : t('thinking…')}
+          <span className={`pill live-pill ${theirs > i ? 'done' : ''} ${live.coop && picked !== null && theirs > i ? (live.them.picks[i] === q.answer ? 'right' : 'wrong') : ''}`}>
+            {live.them.name}:{' '}
+            {theirs > i
+              ? live.coop && picked !== null
+                ? live.them.picks[i] === q.answer
+                  ? t('right')
+                  : t('wrong')
+                : t('answered')
+              : t('thinking…')}
           </span>
         )}
       </div>

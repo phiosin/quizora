@@ -140,7 +140,7 @@ export default function Play({ code, round }: { code: string; round: number }) {
     />
   );
   if (stage !== 'live') return player;
-  return <LiveCtx.Provider value={{ round, them, report: (answered, picks, score) => live.update({ answered, picks, score }) }}>{player}</LiveCtx.Provider>;
+  return <LiveCtx.Provider value={{ round, coop: !!g?.settings.coop, them, report: (answered, picks, score) => live.update({ answered, picks, score }) }}>{player}</LiveCtx.Provider>;
 }
 
 /** Done first in a live round: follow the other player's answers until they finish too. */

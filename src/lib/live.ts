@@ -59,6 +59,8 @@ export function useLive(code: string, role: 'host' | 'guest' | 'none', name: str
 /** Given to a round while both players play it live. */
 export interface LiveCtxValue {
   round: number;
+  /** Teammates, not opponents: show their answers once both have answered. */
+  coop?: boolean;
   /** The other player's state in this round, or null once they left. */
   them: LiveState | null;
   report: (answered: number, picks: number[], score: number) => void;

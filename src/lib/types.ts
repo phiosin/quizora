@@ -194,6 +194,8 @@ export interface RoundResult {
   errors: number;
   timeUsed: number;
   gaveUp?: boolean;
+  /** Multiple choice: right or wrong per question (co-op adds these up as a team). */
+  per?: boolean[];
   /** Under the "ready" key: the player's generation, so duel questions fit both. */
   gen?: import('./era').Gen;
 }
@@ -219,7 +221,17 @@ export interface GameRow {
   /** presets: how many random categories the match starts with (each player then adds one). */
   /** picks: categories each player adds (stored comma-separated in host_veto / guest_veto). */
   /** mode: 'arcade' = fixed mix of games with a trivia veto; otherwise the classic pick-your-categories duel. */
-  settings: { difficulty: DifficultySetting; seenAt?: number; presets?: number; picks?: number; mode?: 'arcade' | 'custom' };
+  settings: {
+    difficulty: DifficultySetting;
+    seenAt?: number;
+    presets?: number;
+    picks?: number;
+    mode?: 'arcade' | 'custom' | 'adventure';
+    /** Played as a team: one score for both. */
+    coop?: boolean;
+    /** Co-op Adventure: the lair it's played in. */
+    adv?: { level: Level };
+  };
   offered: string[];
   host_veto: string | null;
   guest_veto: string | null;

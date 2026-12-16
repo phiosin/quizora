@@ -30,7 +30,7 @@ function Screen() {
   if (a === 'lab') return <Lab />;
   if (!hasLang() || a === 'lang') return <Language />;
   if (!hasGen() || a === 'gen') return <Generation key={String(hasGen())} />;
-  if (a === 'new') return <NewMatch mode={b === 'custom' ? 'custom' : 'arcade'} />;
+  if (a === 'new') return <NewMatch key={`${b}-${c}`} mode={b === 'custom' ? 'custom' : b === 'adventure' ? 'adventure' : 'arcade'} coop={c === 'coop'} />;
   if (a === 'join') return <Join />;
   if (a === 'practice') return <Practice />;
   if (a === 'review') return <Practice key="review" review />;
