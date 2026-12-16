@@ -3931,3 +3931,25 @@ h2 {
 .powerup.small .pu-icon { font-size: 14px; }
 .pu-taken { display: flex; gap: 6px; justify-content: center; width: 100%; }
 .pu-count { font-size: 12px; }
+/* The Sunken Lab */
+.lab-rays { animation: lab-rays 7s ease-in-out infinite alternate; }
+@keyframes lab-rays { from { opacity: 0.6; transform: translateX(-6px); } to { opacity: 1; transform: translateX(6px); } }
+.lab-school { animation: lab-school 30s linear infinite; }
+.lab-school.slow { animation: lab-school-back 42s linear infinite; }
+@keyframes lab-school { from { transform: translate(-80px, 0); } 50% { transform: translate(200px, 20px); } to { transform: translate(440px, 0); } }
+@keyframes lab-school-back { from { transform: translate(80px, 0) scaleX(-1); transform-origin: 330px 0; } to { transform: translate(-440px, -20px) scaleX(-1); transform-origin: 330px 0; } }
+.lab-jelly { animation: lab-jelly 3.2s ease-in-out infinite; }
+@keyframes lab-jelly { 50% { transform: translateY(-5px); } }
+.lab-tendrils { animation: lab-tendrils 2s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 0; }
+@keyframes lab-tendrils { to { transform: skewX(8deg); } }
+.lab-kelp { animation: lab-kelp 4.5s ease-in-out infinite alternate; }
+@keyframes lab-kelp { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+.lab-bubble { animation: lab-bubble 7s linear infinite; }
+@keyframes lab-bubble { from { transform: translateY(0); opacity: 0; } 10% { opacity: 1; } to { transform: translateY(-590px) translateX(10px); opacity: 0; } }
+.lab-blink { animation: lab-blink 1.6s steps(2) infinite; }
+@keyframes lab-blink { 50% { opacity: 0.2; } }
+.lab-angler { animation: lab-angler 5s ease-in-out infinite; }
+@keyframes lab-angler { 0%, 100% { opacity: 0.4; } 40% { opacity: 1; } }
+.lab-tentacles { animation: lab-tentacles 2.4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 0; }
+@keyframes lab-tentacles { to { transform: scaleX(1.12) translateY(2px); } }
+@media (prefers-reduced-motion: reduce) { .lab-rays, .lab-school, .lab-jelly, .lab-tendrils, .lab-kelp, .lab-bubble, .lab-blink, .lab-angler, .lab-tentacles { animation: none; } }

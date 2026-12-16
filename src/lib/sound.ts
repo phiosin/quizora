@@ -290,6 +290,11 @@ export const sfx = {
   tinkle: () => ['E6', 'B6', 'G#6', 'E7', 'C#7'].forEach((n, i) => note(n, { at: i * 0.07 + Math.random() * 0.03, wave: 'bell', dur: 0.6, vol: 0.18, lp: 7000, wet: 0.6 })),
   pipe: (n = 0) => note(['D4', 'F#4', 'A4', 'D5', 'F#5'][Math.min(n, 4)], { wave: 'square', dur: 0.4, vol: 0.28, lp: 1600, attack: 0.03, wet: 0.6 }),
   thud: () => { drum(0, 55, 1); noise({ dur: 0.2, from: 600, to: 150, type: 'lowpass', vol: 0.6 }); },
+  /** Sunken Lab: bubbles, a sonar ping, a clam snapping shut, the airlock's hiss. */
+  bubbles: () => [0, 0.07, 0.15, 0.2, 0.31].forEach((at, i) => note(500 + i * 140 + Math.random() * 80, { at, wave: 'sine', dur: 0.08, to: 900 + i * 180, vol: 0.22, lp: 3000, wet: 0.35 })),
+  sonar: () => { note(1240, { wave: 'sine', dur: 0.9, vol: 0.3, wet: 0.9 }); note(1240, { at: 0.5, wave: 'sine', dur: 0.6, vol: 0.12, wet: 0.9 }); },
+  snap: () => { drum(0, 140, 0.9); noise({ dur: 0.12, from: 2600, to: 900, vol: 0.5, wet: 0.2 }); },
+  hiss: () => noise({ dur: 0.9, from: 6000, to: 2500, type: 'highpass', vol: 0.4, wet: 0.3 }),
   /** A fight is on: a spiralling-down deedle-doodle run, then a rising sweep into the slash. */
   battle: () => {
     const top = 88; // E6 in midi

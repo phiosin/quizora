@@ -8,9 +8,10 @@ import { BOSS_DEFS, BossRig, bossDef, Medal, type BossId, type BossMood } from '
 import BarnTrail, { BARN_STOPS } from '../components/trails/BarnTrail';
 import ClockTrail, { CLOCK_STOPS } from '../components/trails/ClockTrail';
 import OperaTrail, { OPERA_STOPS } from '../components/trails/OperaTrail';
+import LabTrail, { LAB_STOPS } from '../components/trails/LabTrail';
 import type { Stop } from '../components/trails/Trail';
 
-type LairId = 'barn' | 'clock' | 'opera';
+type LairId = 'barn' | 'clock' | 'opera' | 'lab';
 interface Lair {
   title: string;
   level: number;
@@ -34,7 +35,7 @@ const LAIRS: Record<LairId, Lair> = {
     start: 'You sneak up to the old farm gate. It is locked with nothing but rust…',
     Trail: BarnTrail,
     won: 'Grimhoot is beaten. Bronze is yours!',
-    lost: 'You lost the fight and a heart. Grimhoot knocks you back onto the barn roof: win one more game to climb back up.',
+    lost: 'You lost the fight and a heart. Grimhoot knocks you back onto the barn roof. Your stars are still there: face the boss again, or play on for power-ups.',
     back: 'Back again, little one? Hoo. This time you stay down.',
     next: {
       boss: 'fox',
@@ -52,7 +53,7 @@ const LAIRS: Record<LairId, Lair> = {
     start: 'Almost midnight in the old town. Not a soul in the square… except you.',
     Trail: ClockTrail,
     won: 'Madame Renard is beaten. Silver is yours!',
-    lost: 'You lost the fight and a heart. Renard shoves you back down onto the minute hand: win one more game to climb back up.',
+    lost: 'You lost the fight and a heart. Renard shoves you back down onto the minute hand. Your stars are still there: face the boss again, or play on for power-ups.',
     back: 'Back so soon, chéri? Time is not on your side.',
     next: {
       boss: 'maestro',
@@ -70,13 +71,31 @@ const LAIRS: Record<LairId, Lair> = {
     start: 'The doors of the old opera house swing open. Empty seats. Dust. Someone is playing the organ…',
     Trail: OperaTrail,
     won: 'The Maestro is beaten. Gold is yours!',
-    lost: 'You lost the fight and a heart. The Maestro sweeps you off the loft and back into the opera box: win one more game to climb back up.',
+    lost: 'You lost the fight and a heart. The Maestro sweeps you off the loft and back into the opera box. Your stars are still there: face the boss again, or play on for power-ups.',
     back: 'An encore? How delightful. Take your bow, little one.',
     next: {
       boss: 'octopus',
       note: 'A soggy envelope slides under the organ, smelling of the sea…',
       text: '"Impressive. For a land creature. Come down to my lab, specimen. I have tests for you." — Dr. Octavia',
       label: 'Next: Platinum · The Sunken Lab',
+    },
+  },
+  lab: {
+    title: 'The Sunken Lab',
+    level: 4,
+    blurb: 'Each game is one move across the sea floor, up to Dr. Octavia’s glass dome.',
+    boss: 'octopus',
+    stops: LAB_STOPS,
+    start: 'Deep down. Cold, dark water. Far above, a glass dome glows green…',
+    Trail: LabTrail,
+    won: 'Dr. Octavia is beaten. Platinum is yours!',
+    lost: 'You lost the fight and a heart. Octavia flushes you back out through the airlock. Your stars are still there: face the boss again, or play on for power-ups.',
+    back: 'Back for more tests, specimen? Excellent. Hold still.',
+    next: {
+      boss: 'bear',
+      note: 'A bottle floats down past the dome, a map rolled up inside…',
+      text: '"Ahoy, little crab. Ye beat the squid? Then come aboard my ship. We\'ll see how ye swim." — Captain Atlas',
+      label: 'Next: Diamond · The Pirate Ship',
     },
   },
 };
