@@ -80,6 +80,7 @@ const CLOCK_MOVES: Record<number, (k: MoveKit) => Promise<void>> = {
     k.q('.ev-minute')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(90deg)' }], { duration: 1500, easing: 'steps(15, end)', fill: 'forwards' });
     k.q('.ev-hour')?.animate([{ transform: 'rotate(-30deg)' }, { transform: 'rotate(0)' }], { duration: 1500, easing: 'steps(15, end)', fill: 'forwards' });
     const t = window.setInterval(sfx.tick, 100);
+    window.setTimeout(() => window.clearInterval(t), 1600);
     await k.along('M266 210 A22 22 0 0 1 288 188', 1500);
     window.clearInterval(t);
     sfx.bell();

@@ -102,7 +102,9 @@ export default function Trail({
         await new Promise((r) => setTimeout(r, 350));
         // walk in, bobbing
         const bob = squash.current?.animate([{ transform: 'translateY(0) rotate(-3deg)' }, { transform: 'translateY(-4px) rotate(0)' }, { transform: 'translateY(0) rotate(3deg)' }], { duration: 300, iterations: Infinity, direction: 'alternate' });
-        const steps = window.setInterval(() => sfx.step(), 600);
+        // footsteps while walking; stop by themselves if the trail is gone (switched lair, left the page)
+        const steps = window.setInterval(() => (svg.current?.isConnected ? sfx.step() : window.clearInterval(steps)), 600);
+        window.setTimeout(() => window.clearInterval(steps), 2000);
         await alongPath(who.current!, walkP.current!, 0, 1, 1700);
         window.clearInterval(steps);
         bob?.cancel();

@@ -677,7 +677,7 @@ export function BossRig({ id, mood = 'idle', size = 220, replay = 0 }: { id: Bos
       <def.Draw glow={glow} />
       {/* The level medal, pinned on the chest: moves with the body (same pivot as the body). */}
       <g data-part="body" style={{ transformBox: 'view-box', transformOrigin: '120px 246px' }}>
-        <Medal level={def.level} x={def.medalAt[0]} y={def.medalAt[1] + 6} r={16} />
+        <g data-medal><Medal level={def.level} x={def.medalAt[0]} y={def.medalAt[1] + 6} r={16} /></g>
       </g>
     </svg>
   );

@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import BossSays from '../components/rigs/BossSays';
 import BossEncounter from '../components/rigs/BossEncounter';
+import MedalWin from '../components/rigs/MedalWin';
 import { AVATARS, AvatarIcon, type AvatarId } from '../components/rigs/avatars';
 import { BOSS_DEFS, BossRig, bossDef, Medal, type BossId, type BossMood } from '../components/rigs/bosses';
 import BarnTrail, { BARN_STOPS } from '../components/trails/BarnTrail';
@@ -188,6 +189,8 @@ function MedalBadge({ level, size, spin }: { level: number; size: number; spin?:
 function Lairs() {
   const [lair, setLair] = useState<LairId>('barn');
   const [avatar, setAvatar] = useState<AvatarId | null>(null);
+  /** Medals won in this Studio session: the trophy case fills up as you beat lairs. */
+  const [have, setHave] = useState<number[]>([]);
   return (
     <>
       <div className="lab-tabs">
@@ -197,14 +200,28 @@ function Lairs() {
           </button>
         ))}
       </div>
-      <LairDemo key={lair} lair={LAIRS[lair]} avatar={avatar} setAvatar={setAvatar} />
+      <LairDemo key={lair} lair={LAIRS[lair]} avatar={avatar} setAvatar={setAvatar} have={have} onMedal={(lv) => setHave((h) => (h.includes(lv) ? h : [...h, lv]))} />
     </>
   );
 }
 
 type Phase = 'pick' | 'climb' | 'fight' | 'won' | 'over';
 
-function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: AvatarId | null; setAvatar: (a: AvatarId) => void }) {
+function LairDemo({
+  lair: L,
+  avatar: chosen,
+  setAvatar,
+  have,
+  onMedal,
+}: {
+  lair: Lair;
+  avatar: AvatarId | null;
+  setAvatar: (a: AvatarId) => void;
+  have: number[];
+  onMedal: (level: number) => void;
+}) {
+  const [medal, setMedal] = useState<'show' | 'done' | null>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const LAST = L.stops.length - 1;
   const owl = bossDef(L.boss);
   const fox = bossDef(L.next.boss);
@@ -257,6 +274,7 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
       setPhase('won');
       setCaption({ text: L.won });
       busy.current = false;
+      window.setTimeout(() => setMedal('show'), 2200);
     }, 800);
   };
 
@@ -363,7 +381,7 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
         />
       )}
       {(phase === 'fight' || phase === 'won') && (
-        <div className="lab-boss-stage fight" style={{ '--boss': owl.glow } as React.CSSProperties}>
+        <div ref={stage} className="lab-boss-stage fight" style={{ '--boss': owl.glow } as React.CSSProperties}>
           <BossRig id={L.boss} mood={mood} replay={replay} size={200} />
           {line && <BossSays key={line.n} text={line.text} voice={owl.voice} color={owl.glow} onDone={() => mood === 'talk' && boss('idle')} />}
         </div>
@@ -395,7 +413,19 @@ function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: 
         )}
       </div>
 
-      {phase === 'won' && (
+      {medal === 'show' && (
+        <MedalWin
+          level={L.level}
+          lair={L.title}
+          have={have}
+          from={stage.current?.querySelector('[data-medal]')?.getBoundingClientRect() ?? null}
+          onDone={() => {
+            onMedal(L.level);
+            setMedal('done');
+          }}
+        />
+      )}
+      {phase === 'won' && medal === 'done' && (
         <div className="segue" style={{ '--boss': fox.glow } as React.CSSProperties}>
           <div className="segue-note">{L.next.note}</div>
           <BossRig id={L.next.boss} mood="appear" size={120} />
