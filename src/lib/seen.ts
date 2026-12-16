@@ -42,6 +42,14 @@ export function markSeen(k: SeenKind, ids: string[]) {
   }
 }
 
+/** Sport and football are two of ten themes but felt like more: they come up about half as often. */
+export const SPORTY = new Set(['sport', 'football']);
+function themeBias(x: unknown): number {
+  const th = Array.isArray(x) ? x[1] : x && typeof x === 'object' && 'th' in x ? (x as { th?: unknown }).th : undefined;
+  // half of them sit out each pick (a fixed penalty would push them out almost completely)
+  return typeof th === 'string' && SPORTY.has(th) && Math.random() < 0.5 ? 3 : 0;
+}
+
 /**
  * Picks `n` items, preferring ones not seen lately. `weight` adds a preference
  * (lower is better, e.g. for the right difficulty); randomness keeps it varied.
@@ -49,7 +57,7 @@ export function markSeen(k: SeenKind, ids: string[]) {
 export function pickFresh<T>(items: T[], n: number, idOf: (x: T) => string, k: SeenKind, weight: (x: T) => number = () => 0): T[] {
   const rec = recency(k);
   return items
-    .map((x) => ({ x, s: rec(idOf(x)) * 6 + weight(x) + Math.random() * 1.5 }))
+    .map((x) => ({ x, s: rec(idOf(x)) * 6 + weight(x) + themeBias(x) + Math.random() * 1.5 }))
     .sort((a, b) => a.s - b.s)
     .slice(0, n)
     .map((e) => e.x);

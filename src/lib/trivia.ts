@@ -1,5 +1,5 @@
 import { lang } from './i18n';
-import { pickFresh } from './seen';
+import { pickFresh, SPORTY } from './seen';
 import type { ChoiceQuestion, Level } from './types';
 import { REGIONAL, REGIONAL_FROM } from './regional';
 
@@ -68,7 +68,9 @@ export async function pickTrivia(themes: string[], level: Level, count: number):
     for (const m of ranked) byTheme.set(m[1], [...(byTheme.get(m[1]) ?? []), m]);
     const order = [...byTheme.keys()];
     for (const size of blockSizes(count)) {
-      const th = order.find((x) => (byTheme.get(x)?.length ?? 0) >= size && !out.some((m) => m[1] === x));
+      // one block per theme, and sport and football share one block between them
+      const fam = (x: string) => (SPORTY.has(x) ? 'sport' : x);
+      const th = order.find((x) => (byTheme.get(x)?.length ?? 0) >= size && !out.some((m) => fam(m[1]) === fam(x)));
       if (!th) break;
       out.push(...byTheme.get(th)!.slice(0, size));
     }
