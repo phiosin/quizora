@@ -1,276 +1,272 @@
-import { useEffect, useRef } from 'react';
-import { alongPath, EASE } from '../../lib/anim';
+import { EASE } from '../../lib/anim';
 import { sfx } from '../../lib/sound';
-import { AVATARS, type AvatarId } from '../rigs/avatars';
+import type { AvatarId } from '../rigs/avatars';
+import Trail, { Cloud, fb, Stars, type Stop } from './Trail';
 
 /**
- * Bronze: the Old Barn. Every game is one real move in a plan to reach Grimhoot's hayloft:
- * through the farm gate, up the hay bales, onto the chicken coop, along the apple tree, across the barn roof,
- * and in through the hayloft window.
+ * Bronze: the Old Barn. Every game is one real move in a plan to reach Grimhoot's hayloft, and every move takes
+ * you further back into the picture: through the open farm gate (front), up the round hay bales, onto the side of
+ * the chicken coop roof, along the apple tree's branch, onto the barn roof (far back) and in through the hayloft
+ * window. Layers, back to front: sky, clouds, mountains, forest, fields, barn and silo, tree, coop, bales, fence.
  */
-export const BARN_STOPS = [
-  { x: 316, y: 534, name: 'Farm gate', line: 'The farm gate creaks open. Somewhere above, something is watching.', lx: 316, ly: 556 },
-  { x: 156, y: 452, name: 'Hay bales', line: 'Up the hay bales. The scarecrow’s head turns… or did it?', lx: 196, ly: 444 },
-  { x: 64, y: 371, name: 'Chicken coop', line: 'Onto the coop roof. Quiet. Don’t wake the hens.', lx: 64, ly: 352 },
-  { x: 160, y: 300, name: 'Apple tree', line: 'Along the old apple branch. It bends under you…', lx: 116, ly: 240 },
-  { x: 208, y: 186, name: 'Barn roof', line: 'Across the barn roof. The weathervane screeches in the wind.', lx: 178, ly: 166 },
-  { x: 254, y: 244, name: 'Hayloft', line: 'The hayloft window. Two yellow eyes open in the dark.', lx: 300, ly: 262 },
+export const BARN_STOPS: Stop[] = [
+  { x: 310, y: 560, s: 1, name: 'Farm gate', line: 'The farm gate creaks open. Somewhere above, something is watching.', lx: 252, ly: 586 },
+  { x: 141, y: 457, s: 0.92, name: 'Hay bales', line: 'Up the hay bales. The scarecrow’s head turns… or did it?', lx: 76, ly: 470 },
+  { x: 93, y: 398, s: 0.85, name: 'Chicken coop', line: 'Onto the side of the coop roof. Quiet. Don’t wake the hens.', lx: 40, ly: 372 },
+  { x: 166, y: 341, s: 0.78, name: 'Apple tree', line: 'Along the old apple branch. It bends under you…', lx: 124, ly: 240 },
+  { x: 178, y: 218, s: 0.72, name: 'Barn roof', line: 'Across the barn roof. The weathervane screeches in the wind.', lx: 150, ly: 200 },
+  { x: 219, y: 260, s: 0.72, name: 'Hayloft', line: 'The hayloft window. Two yellow eyes open in the dark.', lx: 288, ly: 270 },
 ];
-export const BARN_GAMES = BARN_STOPS.length - 2; // camps between the gate and the hayloft
-
-const arc = (a: (typeof BARN_STOPS)[number], b: (typeof BARN_STOPS)[number]) => {
-  const cx = (a.x + b.x) / 2;
-  const cy = Math.min(a.y, b.y) - 46;
-  return `M${a.x} ${a.y} Q${cx} ${cy} ${b.x} ${b.y}`;
-};
+export const BARN_GAMES = BARN_STOPS.length - 2; // moves between the gate and the hayloft
 
 const INK = '#120d1f';
 
-export default function BarnTrail({
-  reached,
-  avatar,
-  bossHere,
-  onArrive,
-}: {
-  /** 0 = at the gate, BARN_STOPS.length − 1 = at the hayloft. Moves (one hop at a time) when it changes. */
-  reached: number;
-  avatar: AvatarId;
-  /** The boss is at the window (eyes lit brighter). */
-  bossHere?: boolean;
-  onArrive?: (stop: number) => void;
-}) {
-  const segs = useRef<(SVGPathElement | null)[]>([]);
-  const who = useRef<SVGGElement>(null);
-  const squash = useRef<SVGGElement>(null);
-  const at = useRef(reached);
-  const busy = useRef(Promise.resolve());
+/** A round hay bale lying on its side: the round face towards you, a little depth behind it. */
+function Bale({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
+  const dx = 10,
+    dy = -6;
+  return (
+    <g>
+      <path d={`M${x} ${y - r} L${x + dx} ${y + dy - r} A ${r} ${r} 0 0 1 ${x + dx} ${y + dy + r} L${x} ${y + r}Z`} fill="#9c6f24" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
+      <path d={`M${x + 3} ${y - r + 1} L${x + dx + 3} ${y + dy - r + 1} M${x + 6} ${y + r - 2} L${x + dx + 6} ${y + dy + r - 2}`} stroke="#7a5418" strokeWidth="1.2" />
+      <circle cx={x} cy={y} r={r} fill="#d9a845" stroke={INK} strokeWidth="2" />
+      <path
+        d={`M${x} ${y} m-${r * 0.15} 0 a ${r * 0.15} ${r * 0.15} 0 1 1 ${r * 0.3} 0 a ${r * 0.35} ${r * 0.35} 0 1 1 -${r * 0.7} 0 a ${r * 0.55} ${r * 0.55} 0 1 1 ${r * 1.1} 0 a ${r * 0.75} ${r * 0.75} 0 1 1 -${r * 1.5} 0`}
+        fill="none"
+        stroke="#a87a2a"
+        strokeWidth="1.4"
+      />
+      <path d={`M${x - r * 0.6} ${y - r * 0.55} A ${r * 0.85} ${r * 0.85} 0 0 1 ${x + r * 0.2} ${y - r * 0.82}`} stroke="#f2d27a" strokeWidth="2" fill="none" opacity="0.8" />
+    </g>
+  );
+}
 
-  useEffect(() => {
-    const s = BARN_STOPS[reached];
-    who.current?.setAttribute('transform', `translate(${s.x} ${s.y})`);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+/** A treeline of pines, deterministic. */
+const PINES = Array.from({ length: 34 }, (_, i) => ({ x: i * 11 - 4, h: 16 + ((i * 37) % 13) + ((i * 11) % 5) }));
 
-  useEffect(() => {
-    const target = reached;
-    const up0 = target > at.current;
-    busy.current = busy.current.then(async () => {
-      while (at.current !== target && who.current) {
-        const up = target > at.current;
-        const seg = up ? at.current : at.current - 1;
-        const path = segs.current[seg];
-        if (!path) break;
-        const falling = !up;
-        // crouch, jump, land
-        squash.current?.animate([{ transform: 'scale(1,1)' }, { transform: 'scale(1.25,0.75)' }, { transform: 'scale(0.85,1.2)' }], { duration: 180, easing: EASE.out });
-        if (falling) sfx.wrong();
-        else sfx.step();
-        await alongPath(who.current, path, up ? 0 : 1, up ? 1 : 0, falling ? 650 : 800);
-        squash.current?.animate([{ transform: 'scale(1.3,0.7)' }, { transform: 'scale(0.95,1.08)' }, { transform: 'scale(1,1)' }], { duration: 260, easing: EASE.back });
-        at.current += up ? 1 : -1;
-      }
-      if (at.current === target) {
-        if (up0) stopEvent(target);
-        onArrive?.(target);
-      }
-    });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [reached]);
-
-  const svg = useRef<SVGSVGElement>(null);
-  /** Something happens at every stop: the scarecrow turns, the hens burst out, an apple drops, the vane spins. */
-  const stopEvent = (i: number) => {
-    const q = (c: string) => svg.current?.querySelector<SVGElement>(c);
-    const o = { duration: 900, easing: EASE.out };
+/** Something happens at every stop: the scarecrow turns, the hens burst out, an apple drops, the vane spins. */
+function barnEvent(i: number, q: (sel: string) => SVGElement | null | undefined) {
     if (i === 1) {
       sfx.rustle();
-      q('.ev-scarecrow-head')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(-28deg) translateX(-3px)', offset: 0.3 }, { transform: 'rotate(-28deg) translateX(-3px)', offset: 0.75 }, { transform: 'rotate(0)' }], { duration: 1800, easing: EASE.inOut });
+      q('.ev-scarecrow-head')?.animate(
+        [{ transform: 'rotate(0)' }, { transform: 'rotate(-28deg) translateX(-3px)', offset: 0.3 }, { transform: 'rotate(-28deg) translateX(-3px)', offset: 0.75 }, { transform: 'rotate(0)' }],
+        { duration: 1800, easing: EASE.inOut },
+      );
     } else if (i === 2) {
       sfx.cluck();
-      q('.ev-hens')?.animate([{ transform: 'scale(1)' }, { transform: 'scale(2.2)' }, { transform: 'scale(1)' }], o);
-      q('.ev-feathers')?.animate(
-        [{ opacity: 1, transform: 'translate(0,0) rotate(0)' }, { opacity: 0, transform: 'translate(10px,-40px) rotate(120deg)' }],
-        { duration: 1200, easing: EASE.out },
-      );
+      q('.ev-hens')?.animate([{ transform: 'scale(1)' }, { transform: 'scale(2.2)' }, { transform: 'scale(1)' }], { duration: 900, easing: EASE.out });
+      q('.ev-feathers')?.animate([{ opacity: 1, transform: 'translate(0,0) rotate(0)' }, { opacity: 0, transform: 'translate(10px,-40px) rotate(120deg)' }], { duration: 1200, easing: EASE.out });
     } else if (i === 3) {
       sfx.rustle();
-      q('.ev-branch')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(5deg)' }, { transform: 'rotate(-2deg)' }, { transform: 'rotate(0)' }], { duration: 900, easing: EASE.out });
-      q('.ev-apple')?.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(0)', offset: 0.2 }, { transform: 'translateY(182px)', easing: 'cubic-bezier(0.5,0,1,0.6)', offset: 0.75 }, { transform: 'translateY(176px)', offset: 0.87 }, { transform: 'translateY(182px)' }], { duration: 1400, fill: 'forwards' });
+      q('.ev-branch')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(6deg)' }, { transform: 'rotate(-2deg)' }, { transform: 'rotate(0)' }], { duration: 900, easing: EASE.out });
+      q('.ev-apple')?.animate(
+        [
+          { transform: 'translateY(0)' },
+          { transform: 'translateY(0)', offset: 0.2 },
+          { transform: 'translateY(128px)', easing: 'cubic-bezier(0.5,0,1,0.6)', offset: 0.75 },
+          { transform: 'translateY(122px)', offset: 0.87 },
+          { transform: 'translateY(128px)' },
+        ],
+        { duration: 1400, fill: 'forwards' },
+      );
     } else if (i === 4) {
       sfx.creak();
       q('.ev-vane')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(380deg)' }, { transform: 'rotate(340deg)' }, { transform: 'rotate(360deg)' }], { duration: 1600, easing: EASE.out });
     }
-  };
+  }
 
-  const A = AVATARS.find((a) => a.id === avatar)!.Draw;
-
+export default function BarnTrail({ reached, avatar, bossHere, onArrive }: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) {
+  const gateOpen = true;
   return (
-    <svg ref={svg} viewBox="0 0 360 570" className="trail-svg" aria-label="The Old Barn">
-      <defs>
+    <Trail
+      stops={BARN_STOPS}
+      reached={reached}
+      avatar={avatar}
+      label="The Old Barn"
+      onEvent={barnEvent}
+      onArrive={onArrive}
+      scene={
+        <>
+          <defs>
         <radialGradient id="barn-moon" cx="0.5" cy="0.5" r="0.5">
           <stop offset="0" stopColor="#f5e7c4" stopOpacity="0.35" />
           <stop offset="1" stopColor="#f5e7c4" stopOpacity="0" />
         </radialGradient>
         <radialGradient id="barn-window" cx="0.5" cy="0.5" r="0.5">
-          <stop offset="0" stopColor="#ffb020" stopOpacity="0.5" />
+          <stop offset="0" stopColor="#ffb020" stopOpacity="0.55" />
           <stop offset="1" stopColor="#ffb020" stopOpacity="0" />
         </radialGradient>
+        <linearGradient id="barn-mist" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#2a2a4a" stopOpacity="0" />
+          <stop offset="0.6" stopColor="#2a2a4a" stopOpacity="0.45" />
+          <stop offset="1" stopColor="#2a2a4a" stopOpacity="0" />
+        </linearGradient>
+        <linearGradient id="barn-field" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#1a2824" />
+          <stop offset="1" stopColor="#223a2c" />
+        </linearGradient>
         <filter id="barn-glow" x="-100%" y="-100%" width="300%" height="300%">
-          <feGaussianBlur stdDeviation="2.2" result="b" />
+          <feGaussianBlur stdDeviation="1.6" result="b" />
           <feMerge>
             <feMergeNode in="b" />
             <feMergeNode in="SourceGraphic" />
           </feMerge>
         </filter>
+        <clipPath id="barn-front">
+          <path d="M158 334 L158 262 L172 232 L235 198 L298 232 L312 262 L312 334Z" />
+        </clipPath>
       </defs>
-
-      {/* sky */}
-      <circle cx="60" cy="70" r="60" fill="url(#barn-moon)" />
-      <circle cx="60" cy="70" r="24" fill="#f2e3bd" />
-      <circle cx="52" cy="64" r="4" fill="#d9c898" />
-      <circle cx="68" cy="78" r="3" fill="#d9c898" />
-      <path d="M20 96 Q40 84 64 94 Q84 86 104 96 Q80 104 20 96Z" fill="#2b2550" opacity="0.9" />
-      {/* bats */}
+      {/* ---------- sky ---------- */}
+      <Stars pts={[[120, 40], [180, 24], [240, 60], [300, 30], [330, 110], [20, 140], [200, 110], [150, 150], [270, 140], [96, 116]]} />
+      <circle cx="62" cy="68" r="60" fill="url(#barn-moon)" />
+      <circle cx="62" cy="68" r="22" fill="#f2e3bd" />
+      <circle cx="54" cy="62" r="4" fill="#d9c898" />
+      <circle cx="69" cy="76" r="3" fill="#d9c898" />
+      <Cloud x={40} y={96} s={1.2} cls="trail-cloud c1" />
+      <Cloud x={200} y={70} s={0.9} o={0.7} cls="trail-cloud c2" />
+      <Cloud x={310} y={150} s={1.1} o={0.75} cls="trail-cloud c3" />
+      <Cloud x={130} y={170} s={0.7} o={0.6} cls="trail-cloud c4" />
       <g className="trail-bats" fill={INK}>
-        <path d="M130 60 q6 -6 10 0 q4 -6 10 0 q-6 -2 -10 4 q-4 -6 -10 -4z" />
-        <path d="M300 84 q5 -5 8 0 q3 -5 8 0 q-5 -2 -8 3 q-3 -5 -8 -3z" />
+        <path d="M150 104 q5 -5 8 0 q3 -5 8 0 q-5 -2 -8 3 q-3 -5 -8 -3z" />
+        <path d="M282 92 q4 -4 7 0 q3 -4 7 0 q-4 -2 -7 3 q-3 -5 -7 -3z" />
       </g>
 
-      {/* far fields */}
-      <path d="M0 470 Q120 440 220 462 Q300 476 360 456 L360 570 L0 570Z" fill="#17231f" />
-
-      {/* the barn */}
-      <path d="M176 512 L176 262 L190 206 L254 168 L318 206 L332 262 L332 512Z" fill="#5c1d24" {...{ stroke: INK, strokeWidth: 3, strokeLinejoin: 'round' }} />
-      <g stroke="#3e1218" strokeWidth="2">
-        {[196, 216, 236, 256, 276, 296, 316].map((x) => (
-          <path key={x} d={`M${x} ${x < 254 ? 262 - ((x - 190) * 56) / 64 + 8 : 262 - ((318 - x) * 56) / 64 + 8} L${x} 512`} />
+      {/* ---------- far back: mountains, forest, fields ---------- */}
+      <path d="M0 262 L40 232 L76 248 L130 196 L170 224 L214 190 L262 230 L300 204 L360 236 L360 340 L0 340Z" fill="#2a2452" opacity="0.8" />
+      <path d="M130 196 L120 208 L128 210 L136 203 L144 209Z M214 190 L203 202 L211 204 L219 197 L226 203Z M300 204 L291 214 L299 216 L306 210 L312 214Z" fill="#6a6496" opacity="0.8" />
+      <path d="M0 292 L34 258 L66 276 L118 214 L160 256 L196 236 L240 268 L292 222 L330 252 L360 238 L360 340 L0 340Z" fill="#322a5e" />
+      <path d="M0 292 L34 258 L66 276 L118 214 L160 256 L196 236 L240 268 L292 222 L330 252 L360 238" fill="none" stroke="#5c5494" strokeWidth="1.5" strokeLinejoin="round" />
+      <path d="M118 214 L102 232 L112 235 L121 226 L130 235 L138 230Z M292 222 L278 238 L289 240 L298 232 L307 239 L313 236Z M34 258 L26 266 L33 268 L38 263 L44 266Z" fill="#c9c3ea" />
+      <path d="M118 214 L150 252 M292 222 L322 250 M196 236 L226 262" stroke="#261f48" strokeWidth="6" opacity="0.6" />
+      <g fill="#18212e">
+        {PINES.map((p, i) => (
+          <path key={i} d={`M${p.x} 322 L${p.x + 6} ${322 - p.h} L${p.x + 12} 322Z`} />
         ))}
+        <rect x="0" y="320" width="360" height="12" />
       </g>
-      <path d="M168 268 L186 200 L254 158 L322 200 L340 268" fill="none" stroke="#2a1a22" strokeWidth="10" strokeLinejoin="round" strokeLinecap="round" />
-      <path d="M168 268 L186 200 L254 158 L322 200 L340 268" fill="none" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
-      {/* doors */}
-      <path d="M208 512 L208 418 L300 418 L300 512" fill="#4a161c" stroke={INK} strokeWidth="3" />
-      <path d="M208 418 L254 512 M254 418 L208 512 M254 418 L300 512 M300 418 L254 512 M254 418 L254 512" stroke="#e9dcc4" strokeWidth="3" opacity="0.8" />
-      <path d="M200 414 L308 414" stroke="#e9dcc4" strokeWidth="4" opacity="0.8" />
-      {/* hayloft window: where the boss lives */}
-      <circle cx="254" cy="222" r="46" fill="url(#barn-window)" className={bossHere ? 'trail-window hot' : 'trail-window'} />
-      <path d="M232 244 L232 200 L276 200 L276 244Z" fill="#0c0810" stroke={INK} strokeWidth="3" />
-      <path d="M232 200 L276 200 L276 244" fill="none" stroke="#e9dcc4" strokeWidth="2.5" opacity="0.8" />
-      <path d="M276 200 L292 206 L292 250 L276 244Z" fill="#4a161c" stroke={INK} strokeWidth="2" />
-      <path d="M234 244 l4 -6 l3 6 l4 -7 l3 7 l4 -5 l3 5 l5 -6 l3 6 l5 -5 l3 5" fill="none" stroke="#c9a24a" strokeWidth="2" />
-      <g className={`trail-eyes ${bossHere ? 'hot' : ''}`} filter="url(#barn-glow)">
-        <path d="M242 220 Q248 214 253 222 Q247 224 242 220Z" fill="#ffb020" />
-        <path d="M266 220 Q260 214 255 222 Q261 224 266 220Z" fill="#ffb020" />
-      </g>
-      {/* weathervane */}
-      <path d="M254 158 L254 120" stroke={INK} strokeWidth="2.5" />
-      <path d="M240 132 L268 132 M254 120 L254 144" stroke={INK} strokeWidth="1.5" />
- <path className="trail-vane ev-vane" d="M246 118 q4 -10 12 -8 l2 -4 l2 5 q6 2 4 7 l-6 0 l-2 4 l-2 -4z" fill={INK} />
-
-      {/* apple tree */}
-      <path d="M126 470 C130 420 122 380 132 330 L140 330 C134 380 142 420 140 470Z" fill="#3a2618" stroke={INK} strokeWidth="2.5" />
-      <g className="ev-branch" style={{ transformBox: 'fill-box', transformOrigin: '0% 100%' }}>
-        <path d="M136 342 C150 326 164 312 186 300" fill="none" stroke={INK} strokeWidth="8" strokeLinecap="round" />
-        <path d="M136 342 C150 326 164 312 186 300" fill="none" stroke="#3a2618" strokeWidth="5" strokeLinecap="round" />
-      </g>
-      <g fill="#1d3a2a" stroke={INK} strokeWidth="2.5">
-        <circle cx="98" cy="282" r="36" />
-        <circle cx="140" cy="262" r="40" />
-        <circle cx="116" cy="230" r="34" />
-      </g>
-      <g fill="#b8323a">
-        <circle cx="94" cy="270" r="4" />
-        <circle cx="146" cy="244" r="4" />
-        <circle className="ev-apple" cx="122" cy="286" r="4" />
-        <circle cx="112" cy="222" r="3.5" />
+      <path d="M0 330 Q90 318 180 328 Q270 338 360 324 L360 592 L0 592Z" fill="url(#barn-field)" />
+      <g stroke="#2a4436" strokeWidth="1.2" fill="none" opacity="0.8">
+        <path d="M0 350 Q120 340 240 352 T360 346" />
+        <path d="M0 372 Q130 360 250 376 T360 368" />
+        <path d="M0 398 Q140 386 260 402 T360 394" />
       </g>
 
-      {/* chicken coop */}
-      <path d="M24 466 L24 410 L104 410 L104 466" fill="#6e5a3a" stroke={INK} strokeWidth="2.5" />
-      <path d="M24 424 L104 424 M24 438 L104 438 M24 452 L104 452" stroke="#4e3e26" strokeWidth="1.5" />
-      <path d="M12 414 L64 372 L116 414Z" fill="#3a2c3e" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
-      <path d="M52 466 L52 440 Q64 428 76 440 L76 466Z" fill="#0c0810" stroke={INK} strokeWidth="2" />
+      {/* ---------- the barn and silo, far back ---------- */}
+      <g className="barn-far" transform="translate(-16 26) translate(235 334) scale(1.2) translate(-235 -334)">
+        <path d="M318 334 L318 238 Q331 222 344 238 L344 334Z" fill="#4a4560" stroke={INK} strokeWidth="2" />
+        <path d="M318 262 L344 262 M318 290 L344 290 M318 316 L344 316" stroke="#38334c" strokeWidth="1.5" />
+        <path d="M158 334 L158 262 L172 232 L235 198 L298 232 L312 262 L312 334Z" fill="#5c1f27" />
+        <g clipPath="url(#barn-front)" stroke="#43141b" strokeWidth="1.5">
+          {Array.from({ length: 12 }, (_, i) => 166 + i * 13).map((x) => (
+            <path key={x} d={`M${x} 196 L${x} 334`} />
+          ))}
+        </g>
+        <path d="M158 334 L158 262 L172 232 L235 198 L298 232 L312 262 L312 334Z" fill="none" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
+        <path d="M150 266 L168 229 L235 192 L302 229 L320 266" fill="none" stroke="#2a1a22" strokeWidth="8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M150 266 L168 229 L235 192 L302 229 L320 266" fill="none" stroke={INK} strokeWidth="1.5" strokeLinejoin="round" />
+        {/* doors */}
+        <path d="M206 334 L206 290 L264 290 L264 334" fill="#4a161c" stroke={INK} strokeWidth="2" />
+        <path d="M206 290 L235 334 M235 290 L206 334 M235 290 L264 334 M264 290 L235 334 M235 290 L235 334" stroke="#e9dcc4" strokeWidth="2" opacity="0.75" />
+        <path d="M201 287 L269 287" stroke="#e9dcc4" strokeWidth="2.5" opacity="0.75" />
+        {/* hayloft: where the boss lives */}
+        <circle cx="235" cy="236" r="34" fill="url(#barn-window)" className={bossHere ? 'trail-window hot' : 'trail-window'} />
+        <path d="M222 251 L222 222 L248 222 L248 251Z" fill="#0c0810" stroke={INK} strokeWidth="2" />
+        <path d="M222 222 L248 222 L248 251" fill="none" stroke="#e9dcc4" strokeWidth="1.8" opacity="0.8" />
+        <path d="M248 222 L258 226 L258 255 L248 251Z" fill="#4a161c" stroke={INK} strokeWidth="1.5" />
+        <path d="M223 251 l3 -4 l2 4 l3 -5 l2 5 l3 -4 l2 4 l3 -5 l2 5 l3 -4 l2 4" fill="none" stroke="#c9a24a" strokeWidth="1.5" />
+        <g className={`trail-eyes ${bossHere ? 'hot' : ''}`} filter="url(#barn-glow)">
+          <path d="M227 235 Q231 231 234 236 Q230 238 227 235Z" fill="#ffb020" />
+          <path d="M243 235 Q239 231 236 236 Q240 238 243 235Z" fill="#ffb020" />
+        </g>
+        {/* weathervane */}
+        <path d="M235 192 L235 166" stroke={INK} strokeWidth="2" />
+        <path d="M226 174 L244 174" stroke={INK} strokeWidth="1.2" />
+        <path className="trail-vane ev-vane" d="M229 164 q3 -7 8 -6 l1 -3 l1 4 q4 1 3 5 l-4 0 l-1 3 l-1 -3z" fill={INK} />
+      </g>
+      <rect x="0" y="300" width="360" height="60" fill="url(#barn-mist)" className="trail-mist" />
+
+      {/* ---------- the apple tree ---------- */}
+      <path d="M114 454 C118 420 116 384 120 348 L131 348 C130 384 134 420 138 454Z" fill="#3a2618" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M122 400 L114 392 M128 420 L136 414" stroke="#2a1a10" strokeWidth="1.5" />
+      <g className="ev-branch" style={fb('0% 100%')}>
+        <path d="M128 356 C142 350 156 346 176 338" fill="none" stroke={INK} strokeWidth="7" strokeLinecap="round" />
+        <path d="M128 356 C142 350 156 346 176 338" fill="none" stroke="#3a2618" strokeWidth="4" strokeLinecap="round" />
+        <ellipse cx="178" cy="334" rx="6" ry="4" fill="#1f3d2c" stroke={INK} strokeWidth="1.5" />
+      </g>
+      <g className="trail-crown" style={fb('50% 100%')}>
+        <g fill="#1f3d2c" stroke={INK} strokeWidth="2.5">
+          <circle cx="100" cy="314" r="30" />
+          <circle cx="150" cy="314" r="30" />
+          <circle cx="125" cy="284" r="34" />
+          <circle cx="125" cy="320" r="28" />
+        </g>
+        <path d="M104 300 Q112 292 122 296 M134 270 Q144 266 150 274 M140 318 Q148 312 158 316" stroke="#2c5a3e" strokeWidth="2" fill="none" strokeLinecap="round" />
+        <g fill="#b8323a" stroke={INK} strokeWidth="1">
+          <circle cx="96" cy="306" r="4" />
+          <circle cx="150" cy="292" r="4" />
+          <circle cx="120" cy="268" r="3.5" />
+          <circle cx="112" cy="330" r="3.5" />
+        </g>
+      </g>
+      <circle className="ev-apple" cx="142" cy="326" r="4" fill="#b8323a" stroke={INK} strokeWidth="1" />
+
+      {/* ---------- chicken coop (behind the fence) ---------- */}
+      <path d="M22 454 L22 414 L108 414 L108 454" fill="#6e5a3a" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M22 426 L108 426 M22 440 L108 440" stroke="#4e3e26" strokeWidth="1.5" />
+      <path d="M12 418 L65 378 L118 418Z" fill="#3a2c3e" stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M30 412 L65 386 M100 412 L65 386" stroke="#2a1f2e" strokeWidth="1.5" />
+      <path d="M50 454 L50 432 Q62 420 74 432 L74 454Z" fill="#0c0810" stroke={INK} strokeWidth="2" />
       <g className="ev-feathers" fill="#f4efe6" stroke={INK} strokeWidth="0.8" opacity="0">
-        <ellipse cx="56" cy="444" rx="4" ry="2" />
-        <ellipse cx="66" cy="440" rx="4" ry="2" />
-        <ellipse cx="74" cy="446" rx="4" ry="2" />
+        <ellipse cx="54" cy="436" rx="4" ry="2" />
+        <ellipse cx="64" cy="432" rx="4" ry="2" />
+        <ellipse cx="72" cy="438" rx="4" ry="2" />
       </g>
-      <g className="ev-hens" fill="#ffe9a8" style={{ transformBox: 'fill-box', transformOrigin: '50% 50%' }}>
-        <circle cx="59" cy="450" r="1.5" />
-        <circle cx="64" cy="450" r="1.5" />
-        <circle cx="68" cy="456" r="1.3" />
-        <circle cx="72" cy="456" r="1.3" />
+      <g className="ev-hens" fill="#ffe9a8" style={fb('50% 50%')}>
+        <circle cx="57" cy="442" r="1.5" />
+        <circle cx="62" cy="442" r="1.5" />
+        <circle cx="66" cy="448" r="1.3" />
+        <circle cx="70" cy="448" r="1.3" />
       </g>
-      <path d="M76 466 L96 488" stroke="#6e5a3a" strokeWidth="5" />
+      <path d="M74 454 L94 474" stroke="#6e5a3a" strokeWidth="5" />
+      <path d="M77 458 l3 -3 M83 464 l3 -3 M89 470 l3 -3" stroke="#4e3e26" strokeWidth="1.5" />
 
-      {/* hay bales + scarecrow */}
-      <g fill="#c99a3a" stroke={INK} strokeWidth="2.5">
-        <rect x="118" y="474" width="40" height="38" rx="5" />
-        <rect x="158" y="474" width="40" height="38" rx="5" />
-        <rect x="136" y="452" width="42" height="24" rx="5" />
-      </g>
-      <path d="M124 486 L152 486 M164 486 L192 486 M142 464 L172 464" stroke="#8a6620" strokeWidth="2" />
-      <g className="trail-scarecrow">
-        <path d="M220 520 L220 462 M200 478 L240 478" stroke="#5a3a22" strokeWidth="4" />
-        <path d="M206 476 L234 476 L230 500 L210 500Z" fill="#6a3a5a" stroke={INK} strokeWidth="2" />
-        <g className="ev-scarecrow-head" style={{ transformBox: 'fill-box', transformOrigin: '50% 100%' }}>
-          <circle cx="220" cy="458" r="10" fill="#d9c28a" stroke={INK} strokeWidth="2" />
-          <path d="M206 452 L234 452 L226 438 L214 438Z" fill="#2a1a22" stroke={INK} strokeWidth="2" />
-          <path d="M215 457 l3 2 M225 457 l-3 2 M215 463 q5 3 10 0" stroke={INK} strokeWidth="1.5" fill="none" />
+      {/* ---------- scarecrow and round hay bales ---------- */}
+      <g className="trail-scarecrow" style={fb('50% 100%')}>
+        <path d="M206 528 L206 470 M186 486 L226 486" stroke="#5a3a22" strokeWidth="4" />
+        <path d="M192 484 L220 484 L216 508 L196 508Z" fill="#6a3a5a" stroke={INK} strokeWidth="2" />
+        <path d="M186 486 l-4 4 M226 486 l4 4" stroke="#d9a845" strokeWidth="2" />
+        <g className="ev-scarecrow-head" style={fb('50% 100%')}>
+          <circle cx="206" cy="466" r="10" fill="#d9c28a" stroke={INK} strokeWidth="2" />
+          <path d="M192 460 L220 460 L212 446 L200 446Z" fill="#2a1a22" stroke={INK} strokeWidth="2" />
+          <path d="M201 465 l3 2 M211 465 l-3 2 M201 471 q5 3 10 0" stroke={INK} strokeWidth="1.5" fill="none" />
         </g>
       </g>
+      <Bale x={120} y={512} />
+      <Bale x={162} y={512} />
+      <Bale x={141} y={477} />
 
-      {/* fence + gate */}
+      {/* ---------- fence and the open gate (front) ---------- */}
       <g stroke={INK} strokeWidth="2" fill="#6b5236">
-        {[8, 60, 112, 164, 216, 268].map((x) => (
-          <rect key={x} x={x} y="514" width="8" height="38" />
+        {[6, 58, 110, 162, 214, 266].map((x) => (
+          <rect key={x} x={x} y="530" width="8" height="40" />
         ))}
-        <rect x="0" y="522" width="290" height="6" />
-        <rect x="0" y="538" width="290" height="6" />
-        <rect x="340" y="510" width="9" height="44" />
+        <rect x="0" y="538" width="276" height="6" />
+        <rect x="0" y="554" width="276" height="6" />
+        <rect x="272" y="524" width="9" height="48" />
+        <rect x="340" y="524" width="9" height="48" />
+        <rect x="349" y="538" width="11" height="6" />
+        <rect x="349" y="554" width="11" height="6" />
       </g>
-      <g className="trail-gate">
-        <path d="M296 516 L334 512 L334 550 L296 550Z M296 550 L334 512" fill="none" stroke="#8a6c48" strokeWidth="5" />
+      {/* the gate, swung open towards you */}
+      <g className={gateOpen ? 'trail-gate open' : 'trail-gate'}>
+        <path d="M341 530 L318 548 L318 590 L341 568Z" fill="none" stroke="#8a6c48" strokeWidth="5" strokeLinejoin="round" />
+        <path d="M341 530 L318 548 L318 590 L341 568Z" fill="none" stroke={INK} strokeWidth="1.2" strokeLinejoin="round" />
+        <path d="M341 549 L318 569 M341 568 L318 548" stroke="#8a6c48" strokeWidth="4" />
       </g>
-      <path d="M0 552 Q180 546 360 554 L360 570 L0 570Z" fill="#101a16" />
+      <path d="M0 574 Q180 566 360 576 L360 592 L0 592Z" fill="#132219" />
 
-      {/* route: dotted jumps, the walked ones in gold */}
-      {BARN_STOPS.slice(1).map((b, i) => (
-        <path
-          key={i}
-          ref={(el) => {
-            segs.current[i] = el;
-          }}
-          d={arc(BARN_STOPS[i], b)}
-          fill="none"
-          stroke={i < reached ? '#e8b64c' : '#ffffff40'}
-          strokeWidth="2.5"
-          strokeDasharray="1 7"
-          strokeLinecap="round"
-          className="trail-route"
-        />
-      ))}
-      {/* stops */}
-      {BARN_STOPS.map((s, i) => {
-        const state = i < reached ? 'done' : i === reached ? 'here' : 'next';
-        const last = i === BARN_STOPS.length - 1;
-        return (
-          <g key={i} className={`trail-stop ${state} ${last ? 'boss' : ''}`}>
-            <ellipse cx={s.x} cy={s.y + 2} rx="13" ry="4.5" fill={state === 'done' ? '#e8b64c' : last ? '#ffb02055' : '#ffffff30'} stroke={INK} strokeWidth="1.5" />
-            <text x={s.lx} y={s.ly} textAnchor="middle" className="trail-label">
-              {i > 0 && !last ? `${i}. ` : ''}
-              {s.name}
-            </text>
-          </g>
-        );
-      })}
-
-      {/* the climber */}
-      <g ref={who}>
-        <g ref={squash} style={{ transformBox: 'fill-box', transformOrigin: '50% 100%' }}>
-          <A />
-        </g>
-      </g>
-    </svg>
+        </>
+      }
+    />
   );
 }

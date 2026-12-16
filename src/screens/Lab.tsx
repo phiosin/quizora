@@ -5,6 +5,55 @@ import BossEncounter from '../components/rigs/BossEncounter';
 import { AVATARS, AvatarIcon, type AvatarId } from '../components/rigs/avatars';
 import { BOSS_DEFS, BossRig, bossDef, type BossId, type BossMood } from '../components/rigs/bosses';
 import BarnTrail, { BARN_STOPS } from '../components/trails/BarnTrail';
+import ClockTrail, { CLOCK_STOPS } from '../components/trails/ClockTrail';
+import type { Stop } from '../components/trails/Trail';
+
+type LairId = 'barn' | 'clock';
+interface Lair {
+  title: string;
+  blurb: string;
+  boss: BossId;
+  stops: Stop[];
+  Trail: (p: { reached: number; avatar: AvatarId; bossHere?: boolean; onArrive?: (stop: number) => void }) => React.ReactElement;
+  won: string;
+  lost: string;
+  back: string;
+  next: { boss: BossId; note: string; text: string; label: string };
+}
+const LAIRS: Record<LairId, Lair> = {
+  barn: {
+    title: 'Bronze: the Old Barn',
+    blurb: "Each game is one move on the way up to Grimhoot's hayloft. Win a game, make the next move.",
+    boss: 'owl',
+    stops: BARN_STOPS,
+    Trail: BarnTrail,
+    won: 'Grimhoot is beaten. Bronze is yours!',
+    lost: 'You lost the fight and a heart. Grimhoot knocks you back onto the barn roof: win one more game to climb back up.',
+    back: 'Back again, little one? Hoo. This time you stay down.',
+    next: {
+      boss: 'fox',
+      note: 'A note flutters down from the hayloft, sealed in green wax…',
+      text: '"So, you beat the old owl. Cute. Come to my Clocktower, darling, if you dare." — Madame Renard',
+      label: 'Next: Silver · The Clocktower',
+    },
+  },
+  clock: {
+    title: 'Silver: the Clocktower',
+    blurb: "Each game is one move up the old town's clocktower, to Madame Renard's den under the spire.",
+    boss: 'fox',
+    stops: CLOCK_STOPS,
+    Trail: ClockTrail,
+    won: 'Madame Renard is beaten. Silver is yours!',
+    lost: 'You lost the fight and a heart. Renard shoves you back down onto the great bell: win one more game to climb back up.',
+    back: 'Back so soon, chéri? Time is not on your side.',
+    next: {
+      boss: 'maestro',
+      note: 'A black envelope slides out of the clock, smelling of old velvet…',
+      text: '"Bravo, little climber. Now come to my opera. Your final act awaits." — The Maestro',
+      label: 'Next: Gold · The Haunted Opera',
+    },
+  },
+};
 import { go } from '../lib/router';
 import { SOUNDS, isMuted, setMuted, sfx, type SoundInfo } from '../lib/sound';
 
@@ -31,8 +80,8 @@ export default function Lab() {
           {isMuted() ? 'Sound off' : 'Sound on'}
         </button>
       </div>
+      <Lairs />
       <Bosses />
-      <BronzeDemo />
       <Soundboard />
     </div>
   );
@@ -120,20 +169,37 @@ function Bosses() {
   );
 }
 
-// ---------------------------------------------------------------- the Bronze trail, played through
+// ---------------------------------------------------------------- the lairs, played through
+function Lairs() {
+  const [lair, setLair] = useState<LairId>('barn');
+  const [avatar, setAvatar] = useState<AvatarId | null>(null);
+  return (
+    <>
+      <div className="lab-tabs">
+        {(Object.keys(LAIRS) as LairId[]).map((k) => (
+          <button key={k} className={`btn small ${lair === k ? 'primary' : ''}`} onClick={() => setLair(k)}>
+            {LAIRS[k].title.split(':')[0]}
+          </button>
+        ))}
+      </div>
+      <LairDemo key={lair} lair={LAIRS[lair]} avatar={avatar} setAvatar={setAvatar} />
+    </>
+  );
+}
+
 type Phase = 'pick' | 'climb' | 'fight' | 'won' | 'over';
 
-function BronzeDemo() {
-  const LAST = BARN_STOPS.length - 1;
-  const owl = bossDef('owl');
-  const fox = bossDef('fox');
-  const [avatar, setAvatar] = useState<AvatarId>('wolf');
-  const [phase, setPhase] = useState<Phase>('pick');
+function LairDemo({ lair: L, avatar: chosen, setAvatar }: { lair: Lair; avatar: AvatarId | null; setAvatar: (a: AvatarId) => void }) {
+  const LAST = L.stops.length - 1;
+  const owl = bossDef(L.boss);
+  const fox = bossDef(L.next.boss);
+  const avatar = chosen ?? 'wolf';
+  const [phase, setPhase] = useState<Phase>(chosen ? 'climb' : 'pick');
   const [picking, setPicking] = useState<AvatarId | null>(null);
   const [reached, setReached] = useState(0);
   const [hearts, setHearts] = useState(3);
   const [broken, setBroken] = useState(-1);
-  const [caption, setCaption] = useState(BARN_STOPS[0].line);
+  const [caption, setCaption] = useState(L.stops[0].line);
   const [mood, setMood] = useState<BossMood>('appear');
   const [replay, setReplay] = useState(0);
   const [line, setLine] = useState<{ text: string; n: number } | null>(null);
@@ -157,7 +223,7 @@ function BronzeDemo() {
       fell.current = false;
       return;
     }
-    setCaption(BARN_STOPS[stop].line);
+    setCaption(L.stops[stop].line);
     if (stop === LAST) {
       setEncounter((n) => n + 1);
       setShowEnc(true);
@@ -174,7 +240,7 @@ function BronzeDemo() {
       say(owl.lines.defeated);
       sfx.victory();
       setPhase('won');
-      setCaption('Grimhoot is beaten. Bronze is yours!');
+      setCaption(L.won);
       busy.current = false;
     }, 800);
   };
@@ -200,7 +266,7 @@ function BronzeDemo() {
         } else {
           setPhase('climb');
           setReached(LAST - 1);
-          setCaption(`You lost the fight and a heart. Grimhoot knocks you back onto the barn roof: win one more game to climb back up.`);
+          setCaption(L.lost);
         }
       }, 900);
     }, 1500);
@@ -214,7 +280,7 @@ function BronzeDemo() {
     setBroken(-1);
     setLine(null);
     setPhase('climb');
-    setCaption(BARN_STOPS[0].line);
+    setCaption(L.stops[0].line);
   };
 
   if (phase === 'pick')
@@ -245,8 +311,8 @@ function BronzeDemo() {
 
   return (
     <section className="card lab-sec">
-      <h2>Bronze: the Old Barn</h2>
-      <p className="muted">Each game is one move on the way up to Grimhoot's hayloft. Win a game, make the next move.</p>
+      <h2>{L.title}</h2>
+      <p className="muted">{L.blurb}</p>
       <div className="trail-head">
         <div className="trail-hearts">
           {[0, 1, 2].map((i) => (
@@ -260,7 +326,7 @@ function BronzeDemo() {
         </span>
       </div>
       <div className="trail-wrap">
-        <BarnTrail key={run} reached={reached} avatar={avatar} bossHere={phase === 'fight'} onArrive={arrive} />
+        <L.Trail key={run} reached={reached} avatar={avatar} bossHere={phase === 'fight'} onArrive={arrive} />
       </div>
       <div className="trail-caption" key={caption}>
         {caption}
@@ -268,9 +334,9 @@ function BronzeDemo() {
 
       {showEnc && (
         <BossEncounter
-          boss="owl"
+          boss={L.boss}
           avatar={avatar}
-          line={encounter > 1 ? 'Back again, little one? Hoo. This time you stay down.' : undefined}
+          line={encounter > 1 ? L.back : undefined}
           onFight={() => {
             setShowEnc(false);
             setLine(null);
@@ -281,7 +347,7 @@ function BronzeDemo() {
       )}
       {(phase === 'fight' || phase === 'won') && (
         <div className="lab-boss-stage fight" style={{ '--boss': owl.glow } as React.CSSProperties}>
-          <BossRig id="owl" mood={mood} replay={replay} size={200} />
+          <BossRig id={L.boss} mood={mood} replay={replay} size={200} />
           {line && <BossSays key={line.n} text={line.text} voice={owl.voice} color={owl.glow} onDone={() => mood === 'talk' && boss('idle')} />}
         </div>
       )}
@@ -314,10 +380,10 @@ function BronzeDemo() {
 
       {phase === 'won' && (
         <div className="segue" style={{ '--boss': fox.glow } as React.CSSProperties}>
-          <div className="segue-note">A note flutters down from the hayloft, sealed in green wax…</div>
-          <BossRig id="fox" mood="appear" size={120} />
-          <BossSays text={'"So, you beat the old owl. Cute. Come to my Clocktower, darling, if you dare." — Madame Renard'} voice={fox.voice} color={fox.glow} />
-          <div className="segue-next">Next: Silver · The Clocktower</div>
+          <div className="segue-note">{L.next.note}</div>
+          <BossRig id={L.next.boss} mood="appear" size={120} />
+          <BossSays text={L.next.text} voice={fox.voice} color={fox.glow} />
+          <div className="segue-next">{L.next.label}</div>
         </div>
       )}
       {(phase === 'won' || phase === 'over') && (

@@ -252,6 +252,10 @@ export const sfx = {
   cluck: () => [0, 0.11, 0.2].forEach((at, i) => { note(i === 2 ? 'E5' : 'C5', { at, wave: 'triangle', dur: 0.07, to: 'G4', vol: 0.4, lp: 2200, wet: 0.05 }); noise({ at, dur: 0.04, from: 1800, vol: 0.2, wet: 0 }); }),
   creak: () => note(180, { wave: 'sawtooth', dur: 0.7, to: 240, vol: 0.18, lp: 900, attack: 0.1, wet: 0.3 }),
   rustle: () => noise({ dur: 0.5, from: 4000, to: 2000, vol: 0.3, q: 0.5, wet: 0.2 }),
+  /** Clocktower stops: a springy awning, a puff of chimney smoke, the great bell. */
+  boing: () => note('D4', { wave: 'triangle', dur: 0.4, to: 'A4', vol: 0.5, lp: 1800, wet: 0.2 }),
+  puff: () => noise({ dur: 0.45, from: 700, to: 250, type: 'lowpass', vol: 0.5, wet: 0.3 }),
+  bell: () => { note('G2', { wave: 'bell', dur: 2.6, vol: 0.8, lp: 3000, wet: 0.8 }); note('G3', { wave: 'bell', dur: 2, vol: 0.3, lp: 3000, wet: 0.8 }); },
   /** A boss's signature call when it spots you. */
   bossCall: (id: string) => {
     if (id === 'owl') {

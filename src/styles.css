@@ -3824,3 +3824,27 @@ h2 {
 .av-confirm-q { position: relative; font-family: var(--display); font-size: 30px; animation: says-in 0.4s 0.35s ease-out both; }
 .av-confirm .lab-row { position: relative; animation: says-in 0.4s 0.5s ease-out both; }
 .lab-avatar:active { transform: scale(0.94); }
+
+/* Trails: a living background */
+.trail-cloud { animation: cloud-drift 38s ease-in-out infinite alternate; }
+.trail-cloud.c2 { animation-duration: 52s; animation-delay: -12s; }
+.trail-cloud.c3 { animation-duration: 46s; animation-delay: -30s; }
+.trail-cloud.c4 { animation-duration: 60s; animation-delay: -5s; }
+@keyframes cloud-drift { from { transform: translateX(-24px); } to { transform: translateX(28px); } }
+.trail-crown { animation: crown-sway 5.5s ease-in-out infinite; }
+@keyframes crown-sway { 0%, 100% { transform: rotate(-1.4deg); } 50% { transform: rotate(1.6deg); } }
+.trail-star { animation: star-twinkle 4s ease-in-out infinite; }
+@keyframes star-twinkle { 50% { opacity: 0.25; } }
+.trail-mist { animation: mist 14s ease-in-out infinite alternate; }
+@keyframes mist { to { transform: translateX(-14px); opacity: 0.7; } }
+@media (prefers-reduced-motion: reduce) { .trail-cloud, .trail-crown, .trail-star, .trail-mist { animation: none; } }
+.lab-tabs { display: flex; gap: 6px; justify-content: center; }
+.ct-second { animation: ct-second 60s steps(60) infinite; }
+@keyframes ct-second { to { transform: rotate(360deg); } }
+.ct-window { animation: ct-flicker 6s ease-in-out infinite; }
+@keyframes ct-flicker { 0%, 100% { opacity: 1; } 47% { opacity: 1; } 50% { opacity: 0.7; } 53% { opacity: 1; } }
+.ct-smoke { animation: ct-smoke 3s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes ct-smoke { from { transform: translate(0, 0) scale(0.6); opacity: 0.5; } to { transform: translate(8px, -36px) scale(2); opacity: 0; } }
+.ct-water { animation: ct-water 1.2s ease-in-out infinite; }
+@keyframes ct-water { 50% { opacity: 0.5; } }
+@media (prefers-reduced-motion: reduce) { .ct-second, .ct-window, .ct-smoke, .ct-water { animation: none; } }
