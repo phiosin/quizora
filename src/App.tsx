@@ -1,3 +1,5 @@
+import Generation from './screens/Generation';
+import { hasGen } from './lib/era';
 import { useRoute } from './lib/router';
 import Home from './screens/Home';
 import Join from './screens/Join';
@@ -27,6 +29,7 @@ function Screen() {
   const [a, b, c, d] = useRoute();
   if (a === 'lab') return <Lab />;
   if (!hasLang() || a === 'lang') return <Language />;
+  if (!hasGen() || a === 'gen') return <Generation key={String(hasGen())} />;
   if (a === 'new') return <NewMatch mode={b === 'custom' ? 'custom' : 'arcade'} />;
   if (a === 'join') return <Join />;
   if (a === 'practice') return <Practice />;

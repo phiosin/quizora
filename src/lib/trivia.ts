@@ -4,7 +4,7 @@ import type { ChoiceQuestion, Level } from './types';
 import { REGIONAL, REGIONAL_FROM } from './regional';
 
 /** Our own trivia bank: [id, theme, difficulty 1–3]. Texts per language live in separate files. */
-type Meta = [string, string, 1 | 2 | 3];
+type Meta = [string, string, 1 | 2 | 3, string?];
 /** [question, right answer, wrong, wrong, wrong] */
 type Texts = Record<string, [string, string, string, string, string]>;
 

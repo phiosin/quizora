@@ -194,6 +194,8 @@ export interface RoundResult {
   errors: number;
   timeUsed: number;
   gaveUp?: boolean;
+  /** Under the "ready" key: the player's generation, so duel questions fit both. */
+  gen?: import('./era').Gen;
 }
 
 export type Results = Record<string, RoundResult>;

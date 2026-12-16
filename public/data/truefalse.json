@@ -189,7 +189,8 @@
    "en": "He set it at the 2009 World Championships in Berlin.",
    "de": "Er stellte ihn 2009 bei der WM in Berlin auf.",
    "es": "Lo logró en el Mundial de Berlín de 2009."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "tomato-fruit",
@@ -269,7 +270,8 @@
    "en": "His eighth came in 2023, extending his own record.",
    "de": "Den achten gewann er 2023 und baute seinen Rekord aus.",
    "es": "El octavo llegó en 2023, ampliando su propio récord."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "brazil-wc-5",
@@ -317,7 +319,8 @@
    "en": "Alexey Pajitnov made it in Moscow in 1984.",
    "de": "Alexei Paschitnow entwickelte es 1984 in Moskau.",
    "es": "Alexey Pázhitnov lo creó en Moscú en 1984."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "mario-plumber-first",
@@ -333,7 +336,8 @@
    "en": "He debuted as a carpenter named Jumpman in Donkey Kong.",
    "de": "Er debütierte als Zimmermann namens Jumpman in Donkey Kong.",
    "es": "Debutó como carpintero llamado Jumpman en Donkey Kong."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "zelda-link",
@@ -349,7 +353,8 @@
    "en": "The hero is Link; Zelda is the princess.",
    "de": "Der Held heißt Link; Zelda ist die Prinzessin.",
    "es": "El héroe es Link; Zelda es la princesa."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "minecraft-best",
@@ -365,7 +370,8 @@
    "en": "It has sold over 300 million copies.",
    "de": "Es hat sich über 300 Millionen Mal verkauft.",
    "es": "Ha vendido más de 300 millones de copias."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "mona-lisa-louvre",
@@ -1293,7 +1299,8 @@
    "en": "The web is a service running on top of the internet.",
    "de": "Das Web ist ein Dienst, der auf dem Internet läuft.",
    "es": "La web es un servicio que funciona sobre internet."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "first-programmer",
@@ -1341,7 +1348,8 @@
    "en": "A googol is 1 followed by 100 zeros.",
    "de": "Ein Googol ist eine 1 mit 100 Nullen.",
    "es": "Un googol es un 1 seguido de 100 ceros."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "sharks-teeth",
@@ -1517,7 +1525,8 @@
    "en": "Appenzell Innerrhoden allowed it locally only in 1990.",
    "de": "Appenzell Innerrhoden erlaubte es lokal erst 1990.",
    "es": "Appenzell Rodas Interiores lo permitió a nivel local solo en 1990."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "new-zealand-women",
@@ -1549,7 +1558,8 @@
    "en": "She served from 2005 to 2021.",
    "de": "Sie amtierte von 2005 bis 2021.",
    "es": "Ejerció de 2005 a 2021."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "australia-vote",
@@ -1981,7 +1991,8 @@
    "en": "The series ends with the Deathly Hallows.",
    "de": "Die Reihe endet mit den Heiligtümern des Todes.",
    "es": "La serie termina con Las Reliquias de la Muerte."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "sherlock-quote",
@@ -2029,7 +2040,8 @@
    "en": "It tied the record with Ben-Hur and later The Return of the King.",
    "de": "Er egalisierte den Rekord von Ben Hur und später Die Rückkehr des Königs.",
    "es": "Igualó el récord de Ben-Hur y más tarde El retorno del rey."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "star-wars-luke",
@@ -2045,7 +2057,8 @@
    "en": "He actually says \"No, I am your father.\"",
    "de": "Er sagt tatsächlich \"Nein, ich bin dein Vater\".",
    "es": "En realidad dice \"No, yo soy tu padre\"."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "beatles-members",
@@ -2061,7 +2074,8 @@
    "en": "John, Paul, George and Ringo.",
    "de": "John, Paul, George und Ringo.",
    "es": "John, Paul, George y Ringo."
-  }
+  },
+  "era": "old"
  },
  {
   "id": "queen-mercury",
@@ -2077,7 +2091,8 @@
    "en": "His birth name was Farrokh Bulsara.",
    "de": "Sein Geburtsname war Farrokh Bulsara.",
    "es": "Su nombre de nacimiento era Farrokh Bulsara."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "thriller-best",
@@ -2093,7 +2108,8 @@
    "en": "It has sold an estimated 70 million copies.",
    "de": "Es hat sich schätzungsweise 70 Millionen Mal verkauft.",
    "es": "Ha vendido unos 70 millones de copias."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "swift-eras",
@@ -2109,7 +2125,8 @@
    "en": "It earned more than a billion dollars.",
    "de": "Sie spielte über eine Milliarde Dollar ein.",
    "es": "Recaudó más de mil millones de dólares."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "friends-seasons",
@@ -2125,7 +2142,8 @@
    "en": "It aired from 1994 to 2004.",
    "de": "Sie lief von 1994 bis 2004.",
    "es": "Se emitió de 1994 a 2004."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "simpsons-springfield",
@@ -2141,7 +2159,8 @@
    "en": "It is the longest-running US animated series.",
    "de": "Sie ist die am längsten laufende US-Zeichentrickserie.",
    "es": "Es la serie de animación estadounidense más longeva."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "got-hbo",
@@ -2157,7 +2176,8 @@
    "en": "It ran from 2011 to 2019 for eight seasons.",
    "de": "Sie lief von 2011 bis 2019 über acht Staffeln.",
    "es": "Se emitió de 2011 a 2019 durante ocho temporadas."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "avatar-top",
@@ -2173,7 +2193,8 @@
    "en": "It became the highest-grossing film at the time.",
    "de": "Er wurde damals der erfolgreichste Film.",
    "es": "Se convirtió entonces en la película más taquillera."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "disney-first",
@@ -2189,7 +2210,8 @@
    "en": "It was the first full-length cel-animated feature, in 1937.",
    "de": "Es war der erste abendfüllende Zeichentrickfilm, 1937.",
    "es": "Fue el primer largometraje de animación tradicional, en 1937."
-  }
+  },
+  "era": "old"
  },
  {
   "id": "pikachu-name",
@@ -2205,7 +2227,8 @@
    "en": "It evolves from Pichu and into Raichu.",
    "de": "Es entwickelt sich aus Pichu zu Raichu.",
    "es": "Evoluciona de Pichu a Raichu."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "shrek-first",
@@ -2221,7 +2244,8 @@
    "en": "It won the first-ever Oscar for Best Animated Feature.",
    "de": "Er gewann den ersten Oscar für den besten Animationsfilm.",
    "es": "Ganó el primer Óscar a la mejor película de animación."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "lotr-films",
@@ -2237,7 +2261,8 @@
    "en": "Director Peter Jackson is a New Zealander.",
    "de": "Regisseur Peter Jackson stammt aus Neuseeland.",
    "es": "El director Peter Jackson es neozelandés."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "oscar-statue",
@@ -2269,7 +2294,8 @@
    "en": "It was \"Me at the zoo\".",
    "de": "Es hieß \"Me at the zoo\".",
    "es": "Se titulaba \"Me at the zoo\"."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "twitter-x",
@@ -2285,7 +2311,8 @@
    "en": "Elon Musk announced the rebrand in July.",
    "de": "Elon Musk kündigte das Rebranding im Juli an.",
    "es": "Elon Musk anunció el cambio de marca en julio."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "instagram-owner",
@@ -2301,7 +2328,8 @@
    "en": "Facebook bought it in 2012 for about a billion dollars.",
    "de": "Facebook kaufte es 2012 für rund eine Milliarde Dollar.",
    "es": "Facebook lo compró en 2012 por unos mil millones de dólares."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "bond-actors",
@@ -2317,7 +2345,8 @@
    "en": "Seven actors have played him, including Craig and Moore.",
    "de": "Sieben Schauspieler haben ihn gespielt, darunter Craig und Moore.",
    "es": "Siete actores lo han interpretado, entre ellos Craig y Moore."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "bohemian-rhapsody",
@@ -2333,7 +2362,8 @@
    "en": "It was unusually long for a hit single in 1975.",
    "de": "Das war 1975 für eine Hitsingle ungewöhnlich lang.",
    "es": "Era inusualmente larga para un sencillo de éxito en 1975."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "abba-sweden",
@@ -2349,7 +2379,8 @@
    "en": "They won Eurovision in 1974 with Waterloo.",
    "de": "Sie gewannen 1974 mit Waterloo den Eurovision Song Contest.",
    "es": "Ganaron Eurovisión en 1974 con Waterloo."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "shakira-colombia",
@@ -2365,7 +2396,8 @@
    "en": "She comes from Barranquilla.",
    "de": "Sie stammt aus Barranquilla.",
    "es": "Es de Barranquilla."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "despacito-views",
@@ -2381,7 +2413,8 @@
    "en": "It reached the milestone in 2017.",
    "de": "Es erreichte die Marke 2017.",
    "es": "Alcanzó la marca en 2017."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "olympics-ancient",
@@ -2429,7 +2462,8 @@
    "en": "Alan Shepard hit golf balls on Apollo 14 in 1971.",
    "de": "Alan Shepard schlug 1971 bei Apollo 14 Golfbälle.",
    "es": "Alan Shepard golpeó pelotas de golf en el Apolo 14 en 1971."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "tennis-love",
@@ -2477,7 +2511,8 @@
    "en": "It is a record for a single Grand Slam tournament.",
    "de": "Das ist Rekord für ein einzelnes Grand-Slam-Turnier.",
    "es": "Es récord para un solo torneo de Grand Slam."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "basketball-hoop",
@@ -2509,7 +2544,8 @@
    "en": "He won two sets of three in a row, in the 1990s.",
    "de": "Er gewann in den 1990ern zweimal drei in Folge.",
    "es": "Ganó dos tríos de títulos seguidos en los años 90."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "f1-schumacher",
@@ -2525,7 +2561,8 @@
    "en": "Schumacher won his titles between 1994 and 2004.",
    "de": "Schumacher gewann seine Titel zwischen 1994 und 2004.",
    "es": "Schumacher ganó sus títulos entre 1994 y 2004."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "tour-de-france-yellow",
@@ -2605,7 +2642,8 @@
    "en": "It was the city's third time hosting the Games.",
    "de": "Es war das dritte Mal, dass die Stadt die Spiele ausrichtete.",
    "es": "Fue la tercera vez que la ciudad acogió los Juegos."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "bolt-medals",
@@ -2621,7 +2659,8 @@
    "en": "One was later stripped for a teammate's doping, leaving eight officially.",
    "de": "Eine wurde später wegen Dopings eines Teamkollegen aberkannt; offiziell blieben acht.",
    "es": "Una se retiró luego por dopaje de un compañero, y quedaron ocho oficiales."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "phelps-gold",
@@ -2637,7 +2676,8 @@
    "en": "He is the most decorated Olympian ever.",
    "de": "Er ist der erfolgreichste Olympionike aller Zeiten.",
    "es": "Es el olímpico más condecorado de la historia."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "ski-jump",
@@ -2717,7 +2757,8 @@
    "en": "Argentina won that quarter-final 2-1.",
    "de": "Argentinien gewann das Viertelfinale 2:1.",
    "es": "Argentina ganó ese cuartofinal 2-1."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "pele-wc",
@@ -2733,7 +2774,8 @@
    "en": "He won in 1958, 1962 and 1970.",
    "de": "Er siegte 1958, 1962 und 1970.",
    "es": "Ganó en 1958, 1962 y 1970."
-  }
+  },
+  "era": "old"
  },
  {
   "id": "ronaldo-ucl",
@@ -2749,7 +2791,8 @@
    "en": "He scored 140 goals in the competition.",
    "de": "Er erzielte 140 Tore im Wettbewerb.",
    "es": "Marcó 140 goles en la competición."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "england-wc-66",
@@ -2765,7 +2808,8 @@
    "en": "They beat West Germany 4-2 after extra time at Wembley.",
    "de": "Sie schlugen Westdeutschland nach Verlängerung in Wembley 4:2.",
    "es": "Vencieron a Alemania Occidental 4-2 en la prórroga en Wembley."
-  }
+  },
+  "era": "old"
  },
  {
   "id": "first-var",
@@ -2781,7 +2825,8 @@
    "en": "It debuted at the 2018 World Cup in Russia.",
    "de": "Er debütierte bei der WM 2018 in Russland.",
    "es": "Debutó en el Mundial de Rusia 2018."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "real-madrid-ucl",
@@ -2861,7 +2906,8 @@
    "en": "They have four titles, last in 2019.",
    "de": "Sie haben vier Titel, zuletzt 2019.",
    "es": "Tiene cuatro títulos, el último en 2019."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "spain-2010",
@@ -2877,7 +2923,8 @@
    "en": "Andrés Iniesta scored the winner against the Netherlands.",
    "de": "Andrés Iniesta erzielte das Siegtor gegen die Niederlande.",
    "es": "Andrés Iniesta marcó el gol de la victoria ante Países Bajos."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "italy-2006",
@@ -2893,7 +2940,8 @@
    "en": "They beat France after Zidane's red card.",
    "de": "Sie schlugen Frankreich nach Zidanes Roter Karte.",
    "es": "Venció a Francia tras la roja a Zidane."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "leicester-2016",
@@ -2909,7 +2957,8 @@
    "en": "It is often called the greatest sporting upset.",
    "de": "Es gilt oft als größte Überraschung im Sport.",
    "es": "Se considera a menudo la mayor sorpresa deportiva."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "messi-barca",
@@ -2925,7 +2974,8 @@
    "en": "He played there for over 20 years.",
    "de": "Er spielte dort über 20 Jahre.",
    "es": "Jugó allí más de 20 años."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "mbappe-final",
@@ -2941,7 +2991,8 @@
    "en": "France still lost to Argentina on penalties.",
    "de": "Frankreich verlor trotzdem im Elfmeterschießen gegen Argentinien.",
    "es": "Francia aun así perdió contra Argentina en los penaltis."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "qatar-winter",
@@ -2957,7 +3008,8 @@
    "en": "Qatar's summer heat made a winter date necessary.",
    "de": "Wegen der Sommerhitze in Katar war ein Winter-Termin nötig.",
    "es": "El calor del verano en Catar obligó a jugar en invierno."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "wembley-london",
@@ -2973,7 +3025,8 @@
    "en": "It holds about 90,000 spectators.",
    "de": "Es fasst etwa 90.000 Zuschauer.",
    "es": "Tiene capacidad para unos 90.000 espectadores."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "camp-nou",
@@ -3021,7 +3074,8 @@
    "en": "The idea came to referee Ken Aston at a traffic light.",
    "de": "Die Idee kam Schiedsrichter Ken Aston an einer Ampel.",
    "es": "La idea se le ocurrió al árbitro Ken Aston ante un semáforo."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "goalkeeper-1912",
@@ -3053,7 +3107,8 @@
    "en": "Hakan Şükür scored it for Turkey in 2002.",
    "de": "Hakan Şükür erzielte es 2002 für die Türkei.",
    "es": "Hakan Şükür lo marcó para Turquía en 2002."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "brazil-7-1",
@@ -3069,7 +3124,8 @@
    "en": "It was played in Belo Horizonte.",
    "de": "Es wurde in Belo Horizonte gespielt.",
    "es": "Se jugó en Belo Horizonte."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "mario-kart-first",
@@ -3085,7 +3141,8 @@
    "en": "It came out in 1992.",
    "de": "Es erschien 1992.",
    "es": "Salió en 1992."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "pacman-ghosts",
@@ -3101,7 +3158,8 @@
    "en": "The game was released in 1980.",
    "de": "Das Spiel erschien 1980.",
    "es": "El juego salió en 1980."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "sonic-sega",
@@ -3117,7 +3175,8 @@
    "en": "He debuted on the Mega Drive in 1991.",
    "de": "Er debütierte 1991 auf dem Mega Drive.",
    "es": "Debutó en la Mega Drive en 1991."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "wii-sports",
@@ -3133,7 +3192,8 @@
    "en": "It sold over 80 million copies.",
    "de": "Es verkaufte sich über 80 Millionen Mal.",
    "es": "Vendió más de 80 millones de copias."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "gta-v-revenue",
@@ -3149,7 +3209,8 @@
    "en": "It first launched in 2013.",
    "de": "Es erschien erstmals 2013.",
    "es": "Se lanzó por primera vez en 2013."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "pong-first",
@@ -3165,7 +3226,8 @@
    "en": "Computer Space preceded it in 1971; Pong came in 1972.",
    "de": "Computer Space ging 1971 voraus; Pong erschien 1972.",
    "es": "Computer Space lo precedió en 1971; Pong llegó en 1972."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "fortnite-epic",
@@ -3181,7 +3243,8 @@
    "en": "Its battle royale mode launched in 2017.",
    "de": "Der Battle-Royale-Modus startete 2017.",
    "es": "Su modo battle royale salió en 2017."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "pokemon-first-gen",
@@ -3197,7 +3260,8 @@
    "en": "Mew is number 151.",
    "de": "Mew trägt die Nummer 151.",
    "es": "Mew es el número 151."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "playstation-sony",
@@ -3213,7 +3277,8 @@
    "en": "It started as a failed Nintendo CD add-on project.",
    "de": "Sie begann als gescheitertes CD-Zusatzprojekt mit Nintendo.",
    "es": "Empezó como un proyecto fallido de complemento de CD con Nintendo."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "doom-pregnancy",
@@ -3229,7 +3294,8 @@
    "en": "It has also been ported to calculators and printers.",
    "de": "Es wurde auch auf Taschenrechner und Drucker portiert.",
    "es": "También se ha portado a calculadoras e impresoras."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "tetris-gameboy",
@@ -3245,7 +3311,8 @@
    "en": "It helped make the handheld a worldwide success.",
    "de": "Es machte den Handheld zum weltweiten Erfolg.",
    "es": "Ayudó a que la portátil triunfara en todo el mundo."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "steve-minecraft",
@@ -3261,7 +3328,8 @@
    "en": "Markus Persson began it alone in 2009; Microsoft bought it in 2014.",
    "de": "Markus Persson begann es 2009 allein; Microsoft kaufte es 2014.",
    "es": "Markus Persson lo empezó solo en 2009; Microsoft lo compró en 2014."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "chess-deepblue",
@@ -3277,7 +3345,8 @@
    "en": "It won a six-game match 3.5 to 2.5.",
    "de": "Es gewann den Sechs-Partien-Wettkampf 3,5 zu 2,5.",
    "es": "Ganó el match de seis partidas por 3,5 a 2,5."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "tokyo-biggest",
@@ -4365,7 +4434,8 @@
    "en": "The \"Mozart effect\" was a small, short-lived effect in adults.",
    "de": "Der \"Mozart-Effekt\" war ein kleiner, kurzlebiger Effekt bei Erwachsenen.",
    "es": "El \"efecto Mozart\" fue pequeño y breve, y en adultos."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "mona-lisa-painter",
@@ -4461,7 +4531,8 @@
    "en": "It was first published in 1965.",
    "de": "Es erschien erstmals 1965.",
    "es": "Se publicó por primera vez en 1965."
-  }
+  },
+  "era": "old"
  },
  {
   "id": "cubism-braque",
@@ -4557,7 +4628,8 @@
    "en": "The USA, Canada and Mexico share hosting.",
    "de": "Die USA, Kanada und Mexiko teilen sich die Ausrichtung.",
    "es": "EE. UU., Canadá y México lo organizan juntos."
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "mario-mushroom",
@@ -4573,7 +4645,8 @@
    "en": "She is the ruler of the Mushroom Kingdom, not related to him.",
    "de": "Sie ist Herrscherin des Pilzkönigreichs und nicht mit ihm verwandt.",
    "es": "Es la gobernante del Reino Champiñón y no es pariente suya."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "pacman-name",
@@ -4589,7 +4662,8 @@
    "en": "It was renamed for the West so vandals could not change the P to an F.",
    "de": "Er wurde für den Westen umbenannt, damit niemand das P zum F ändert.",
    "es": "Se rebautizó para Occidente para que nadie cambiara la P por una F."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "sims-best",
@@ -4605,7 +4679,8 @@
    "en": "The Sims is the best-selling PC franchise.",
    "de": "Die Sims ist die meistverkaufte PC-Reihe.",
    "es": "Los Sims es la franquicia de PC más vendida."
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "pokemon-yellow",
@@ -4621,7 +4696,8 @@
    "en": "Bulbasaur is number 1; Pikachu is number 25.",
    "de": "Bisasam ist Nummer 1; Pikachu ist Nummer 25.",
    "es": "Bulbasaur es el número 1; Pikachu es el 25."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "uk-capital-scot",
@@ -4701,7 +4777,8 @@
    "en": "That category did not exist until 2002.",
    "de": "Diese Kategorie gab es erst ab 2002.",
    "es": "Esa categoría no existió hasta 2002."
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "michael-jackson-moonwalk",
@@ -4717,7 +4794,8 @@
    "en": "He popularised it in 1983, but others had done it earlier.",
    "de": "Er machte ihn 1983 berühmt, andere tanzten ihn schon früher.",
    "es": "Lo popularizó en 1983, pero otros ya lo habían hecho antes."
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "sport-fencing",

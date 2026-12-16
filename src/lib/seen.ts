@@ -1,3 +1,4 @@
+import { eraCost } from './era';
 /**
  * What this device has played recently, so new rounds prefer fresh questions,
  * events and Border Hop countries. Kept in localStorage, newest last.
@@ -57,7 +58,7 @@ function themeBias(x: unknown): number {
 export function pickFresh<T>(items: T[], n: number, idOf: (x: T) => string, k: SeenKind, weight: (x: T) => number = () => 0): T[] {
   const rec = recency(k);
   return items
-    .map((x) => ({ x, s: rec(idOf(x)) * 6 + weight(x) + themeBias(x) + Math.random() * 1.5 }))
+    .map((x) => ({ x, s: rec(idOf(x)) * 6 + weight(x) + themeBias(x) + eraCost(x) + Math.random() * 1.5 }))
     .sort((a, b) => a.s - b.s)
     .slice(0, n)
     .map((e) => e.x);

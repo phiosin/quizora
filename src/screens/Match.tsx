@@ -1,3 +1,4 @@
+import { getGen, withGens } from '../lib/era';
 import { useLive } from '../lib/live';
 import { CatIcon, catIcon, Icon } from '../components/Icon';
 import { useEffect, useRef, useState } from 'react';
@@ -309,7 +310,7 @@ function RulesScreen({ g, refresh }: { g: GameRow; refresh: () => Promise<void> 
     try {
       await backend.saveResults(g.id, st.role, {
         ...st.mine,
-        ready: { status: 'ready', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0 },
+        ready: { status: 'ready', score: 0, correct: 0, total: 0, errors: 0, timeUsed: 0, gen: getGen() ?? 'mix' },
       });
       await refresh();
     } finally {
@@ -496,8 +497,10 @@ function PickPhase({ g, refresh }: { g: GameRow; refresh: () => Promise<void> })
     const build = async () => {
       try {
         const rounds: RoundSpec[] = [];
-        for (let i = 0; i < chosen.length; i++)
-          rounds.push(await generateRound(chosen[i], levelForRound(g.settings.difficulty, i, chosen.length)));
+        await withGens([g.host_results.ready?.gen, g.guest_results.ready?.gen], async () => {
+          for (let i = 0; i < chosen.length; i++)
+            rounds.push(await generateRound(chosen[i], levelForRound(g.settings.difficulty, i, chosen.length)));
+        });
         if (cancelled) return;
         await backend.setRounds(g.id, rounds);
         sfx.start();
@@ -867,7 +870,7 @@ function ArcadeVeto({ g, refresh }: { g: GameRow; refresh: () => Promise<void> }
         const h = splitVeto(g.host_veto);
         const a = splitVeto(g.guest_veto);
         const vetoed = [h.veto, a.veto].filter((v): v is string => !!v && v !== 'none');
-        const rounds = await buildArcade(level, vetoed, undefined, h.sound && a.sound);
+        const rounds = await withGens([g.host_results.ready?.gen, g.guest_results.ready?.gen], () => buildArcade(level, vetoed, undefined, h.sound && a.sound));
         if (cancelled) return;
         await backend.setRounds(g.id, rounds);
         sfx.start();

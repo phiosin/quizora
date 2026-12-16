@@ -1,5 +1,12 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Gen Z": "Gen Z",
+  "Millennial": "Millennial",
+  "Gen X": "Gen X",
+  "Boomer": "Boomer",
+  "Mix it up": "Bunt gemischt",
+  "When were you born?": "Wann bist du geboren?",
+  "Questions about your years come up more often. Everything else still comes up, just less.": "Fragen aus deinen Jahren kommen öfter. Alles andere kommt trotzdem, nur seltener.",
   "answered": "hat geantwortet",
   "thinking…": "überlegt…",
   "your opponent": "dein Gegner",
@@ -452,6 +459,13 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Gen Z": "Gen Z",
+  "Millennial": "Millennial",
+  "Gen X": "Gen X",
+  "Boomer": "Boomer",
+  "Mix it up": "Mezcla de todo",
+  "When were you born?": "¿Cuándo naciste?",
+  "Questions about your years come up more often. Everything else still comes up, just less.": "Las preguntas de tus años salen más a menudo. Todo lo demás sigue saliendo, solo menos.",
   "answered": "ha respondido",
   "thinking…": "pensando…",
   "your opponent": "tu rival",

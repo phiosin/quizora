@@ -1,3 +1,4 @@
+import { GENS, getGen } from '../lib/era';
 import { Icon } from '../components/Icon';
 import { buildTag } from '../lib/update';
 import { isMuted, setMuted } from '../lib/sound';
@@ -126,6 +127,9 @@ export default function Home() {
         {hello === 'welcome-back' ? t('Welcome back') : t('Hi')} <strong>{profile.name}</strong>{' '}
         <button className="link" onClick={() => setEditing(true)}>
           {t('change')}
+        </button>
+        <button className="link gen-link" onClick={() => go('/gen')}>
+          {GENS.find((x) => x.id === getGen())?.name ?? t('Mix it up')}
         </button>
       </div>
       <div className="menu">

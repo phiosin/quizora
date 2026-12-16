@@ -34,7 +34,8 @@
    "en": "Arnold Schwarzenegger, The Terminator (1984)",
    "de": "Arnold Schwarzenegger, Terminator (1984)",
    "es": "Arnold Schwarzenegger, Terminator (1984)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "godfather-offer",
@@ -71,7 +72,8 @@
    "en": "Marlon Brando, The Godfather (1972)",
    "de": "Marlon Brando, Der Pate (1972)",
    "es": "Marlon Brando, El Padrino (1972)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "star-wars-force",
@@ -108,7 +110,8 @@
    "en": "Star Wars (1977)",
    "de": "Star Wars (1977)",
    "es": "La guerra de las galaxias (1977)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "vader-father",
@@ -145,7 +148,8 @@
    "en": "Darth Vader, The Empire Strikes Back (1980)",
    "de": "Darth Vader, Das Imperium schlägt zurück (1980)",
    "es": "Darth Vader, El Imperio contraataca (1980)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "wizard-oz-home",
@@ -182,7 +186,8 @@
    "en": "Dorothy, The Wizard of Oz (1939)",
    "de": "Dorothy, Der Zauberer von Oz (1939)",
    "es": "Dorothy, El mago de Oz (1939)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "gone-wind-damn",
@@ -219,7 +224,8 @@
    "en": "Rhett Butler, Gone with the Wind (1939)",
    "de": "Rhett Butler, Vom Winde verweht (1939)",
    "es": "Rhett Butler, Lo que el viento se llevó (1939)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "casablanca-paris",
@@ -256,7 +262,8 @@
    "en": "Rick, Casablanca (1942)",
    "de": "Rick, Casablanca (1942)",
    "es": "Rick, Casablanca (1942)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "jaws-boat",
@@ -293,7 +300,8 @@
    "en": "Chief Brody, Jaws (1975)",
    "de": "Chief Brody, Der weiße Hai (1975)",
    "es": "Jefe Brody, Tiburón (1975)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "forrest-chocolates",
@@ -330,7 +338,8 @@
    "en": "Forrest Gump (1994)",
    "de": "Forrest Gump (1994)",
    "es": "Forrest Gump (1994)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "titanic-king",
@@ -367,7 +376,8 @@
    "en": "Jack, Titanic (1997)",
    "de": "Jack, Titanic (1997)",
    "es": "Jack, Titanic (1997)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "et-phone-home",
@@ -404,7 +414,8 @@
    "en": "E.T. the Extra-Terrestrial (1982)",
    "de": "E.T. – Der Außerirdische (1982)",
    "es": "E.T., el extraterrestre (1982)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "jerry-maguire-money",
@@ -441,7 +452,8 @@
    "en": "Cuba Gooding Jr., Jerry Maguire (1996)",
    "de": "Cuba Gooding Jr., Jerry Maguire (1996)",
    "es": "Cuba Gooding Jr., Jerry Maguire (1996)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "gladiator-eternity",
@@ -478,7 +490,8 @@
    "en": "Maximus, Gladiator (2000)",
    "de": "Maximus, Gladiator (2000)",
    "es": "Máximo, Gladiator (2000)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "matrix-spoon",
@@ -515,7 +528,8 @@
    "en": "The Matrix (1999)",
    "de": "Matrix (1999)",
    "es": "Matrix (1999)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "toy-story-infinity",
@@ -552,7 +566,8 @@
    "en": "Buzz Lightyear, Toy Story (1995)",
    "de": "Buzz Lightyear, Toy Story (1995)",
    "es": "Buzz Lightyear, Toy Story (1995)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "lion-king-kingdom",
@@ -589,7 +604,8 @@
    "en": "Mufasa, The Lion King (1994)",
    "de": "Mufasa, Der König der Löwen (1994)",
    "es": "Mufasa, El rey león (1994)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "nemo-swimming",
@@ -626,7 +642,8 @@
    "en": "Dory, Finding Nemo (2003)",
    "de": "Dorie, Findet Nemo (2003)",
    "es": "Dory, Buscando a Nemo (2003)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "dirty-dancing-corner",
@@ -663,7 +680,8 @@
    "en": "Johnny Castle, Dirty Dancing (1987)",
    "de": "Johnny Castle, Dirty Dancing (1987)",
    "es": "Johnny Castle, Dirty Dancing (1987)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "bttf-roads",
@@ -700,7 +718,8 @@
    "en": "Doc Brown, Back to the Future (1985)",
    "de": "Doc Brown, Zurück in die Zukunft (1985)",
    "es": "Doc Brown, Regreso al futuro (1985)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "jurassic-way",
@@ -737,7 +756,8 @@
    "en": "Dr. Ian Malcolm, Jurassic Park (1993)",
    "de": "Dr. Ian Malcolm, Jurassic Park (1993)",
    "es": "Dr. Ian Malcolm, Parque Jurásico (1993)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "harry-sally-having",
@@ -774,7 +794,8 @@
    "en": "A diner in When Harry Met Sally (1989)",
    "de": "Eine Restaurantbesucherin in Harry und Sally (1989)",
    "es": "Una clienta en Cuando Harry encontró a Sally (1989)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "apollo13-problem",
@@ -811,7 +832,8 @@
    "en": "Apollo 13 (1970), in the film Apollo 13 (1995)",
    "de": "Apollo 13 (1970), im Film Apollo 13 (1995)",
    "es": "Apolo 13 (1970), en la película Apolo 13 (1995)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "sherlock-watson",
@@ -885,7 +907,8 @@
    "en": "Spock, Star Trek",
    "de": "Spock, Raumschiff Enterprise",
    "es": "Spock, Star Trek"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "spider-man-responsibility",
@@ -922,7 +945,8 @@
    "en": "Spider-Man (2002)",
    "de": "Spider-Man (2002)",
    "es": "Spider-Man (2002)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "hp-mischief",
@@ -959,7 +983,8 @@
    "en": "Harry Potter and the Prisoner of Azkaban (2004)",
    "de": "Harry Potter und der Gefangene von Askaban (2004)",
    "es": "Harry Potter y el prisionero de Azkaban (2004)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "lotr-shall-not-pass",
@@ -996,7 +1021,8 @@
    "en": "Gandalf, The Lord of the Rings: The Fellowship of the Ring (2001)",
    "de": "Gandalf, Der Herr der Ringe: Die Gefährten (2001)",
    "es": "Gandalf, El Señor de los Anillos: La Comunidad del Anillo (2001)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "lotr-precious",
@@ -1033,7 +1059,8 @@
    "en": "Gollum, The Lord of the Rings: The Two Towers (2002)",
    "de": "Gollum, Der Herr der Ringe: Die zwei Türme (2002)",
    "es": "Gollum, El Señor de los Anillos: Las dos torres (2002)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "t2-hasta-la-vista",
@@ -1070,7 +1097,8 @@
    "en": "Arnold Schwarzenegger, Terminator 2 (1991)",
    "de": "Arnold Schwarzenegger, Terminator 2 (1991)",
    "es": "Arnold Schwarzenegger, Terminator 2 (1991)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "scarface-friend",
@@ -1107,7 +1135,8 @@
    "en": "Tony Montana, Scarface (1983)",
    "de": "Tony Montana, Scarface (1983)",
    "es": "Tony Montana, Scarface (1983)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "shining-johnny",
@@ -1144,7 +1173,8 @@
    "en": "Jack Torrance, The Shining (1980)",
    "de": "Jack Torrance, Shining (1980)",
    "es": "Jack Torrance, El resplandor (1980)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "wall-street-greed",
@@ -1181,7 +1211,8 @@
    "en": "Gordon Gekko, Wall Street (1987)",
    "de": "Gordon Gekko, Wall Street (1987)",
    "es": "Gordon Gekko, Wall Street (1987)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "top-gun-speed",
@@ -1218,7 +1249,8 @@
    "en": "Maverick and Goose, Top Gun (1986)",
    "de": "Maverick und Goose, Top Gun (1986)",
    "es": "Maverick y Goose, Top Gun (1986)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "bond-james",
@@ -1255,7 +1287,8 @@
    "en": "James Bond, Dr. No (1962)",
    "de": "James Bond, James Bond jagt Dr. No (1962)",
    "es": "James Bond, 007 contra el Dr. No (1962)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "dark-knight-serious",
@@ -1292,7 +1325,8 @@
    "en": "The Joker, The Dark Knight (2008)",
    "de": "Der Joker, The Dark Knight (2008)",
    "es": "El Joker, El caballero oscuro (2008)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "sixth-sense-dead",
@@ -1329,7 +1363,8 @@
    "en": "Cole, The Sixth Sense (1999)",
    "de": "Cole, The Sixth Sense (1999)",
    "es": "Cole, El sexto sentido (1999)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "few-good-men-truth",
@@ -1366,7 +1401,8 @@
    "en": "Colonel Jessup, A Few Good Men (1992)",
    "de": "Colonel Jessup, Eine Frage der Ehre (1992)",
    "es": "Coronel Jessup, Algunos hombres buenos (1992)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "forrest-run",
@@ -1403,7 +1439,8 @@
    "en": "Jenny, Forrest Gump (1994)",
    "de": "Jenny, Forrest Gump (1994)",
    "es": "Jenny, Forrest Gump (1994)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "godfather2-enemies",
@@ -1440,7 +1477,8 @@
    "en": "Michael Corleone, The Godfather Part II (1974)",
    "de": "Michael Corleone, Der Pate – Teil II (1974)",
    "es": "Michael Corleone, El Padrino II (1974)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "some-like-it-perfect",
@@ -1477,7 +1515,8 @@
    "en": "Osgood, Some Like It Hot (1959)",
    "de": "Osgood, Manche mögen's heiß (1959)",
    "es": "Osgood, Con faldas y a lo loco (1959)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "snow-white-mirror",
@@ -1514,7 +1553,8 @@
    "en": "The Evil Queen, Snow White (1937)",
    "de": "Die böse Königin, Schneewittchen (1937)",
    "es": "La Reina Malvada, Blancanieves (1937)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "ali-baba-sesame",
@@ -1588,7 +1628,8 @@
    "en": "Obi-Wan Kenobi, Star Wars (1977)",
    "de": "Obi-Wan Kenobi, Star Wars (1977)",
    "es": "Obi-Wan Kenobi, La guerra de las galaxias (1977)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "yoda-try",
@@ -1625,7 +1666,8 @@
    "en": "Yoda, The Empire Strikes Back (1980)",
    "de": "Yoda, Das Imperium schlägt zurück (1980)",
    "es": "Yoda, El Imperio contraataca (1980)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "eastwood-day",
@@ -1662,7 +1704,8 @@
    "en": "Harry Callahan, Sudden Impact (1983)",
    "de": "Harry Callahan, Dirty Harry kommt zurück (1983)",
    "es": "Harry Callahan, Impacto súbito (1983)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "scarlett-tomorrow",
@@ -1699,7 +1742,8 @@
    "en": "Scarlett O'Hara, Gone with the Wind (1939)",
    "de": "Scarlett O'Hara, Vom Winde verweht (1939)",
    "es": "Scarlett O'Hara, Lo que el viento se llevó (1939)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "got-winter",
@@ -1736,7 +1780,8 @@
    "en": "House Stark, Game of Thrones",
    "de": "Haus Stark, Game of Thrones",
    "es": "Casa Stark, Juego de tronos"
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "pirates-rum",
@@ -1773,7 +1818,8 @@
    "en": "Jack Sparrow, Pirates of the Caribbean (2003)",
    "de": "Jack Sparrow, Fluch der Karibik (2003)",
    "es": "Jack Sparrow, Piratas del Caribe (2003)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "hitchhiker-panic",
@@ -1810,7 +1856,8 @@
    "en": "The Hitchhiker's Guide to the Galaxy, Douglas Adams",
    "de": "Per Anhalter durch die Galaxis, Douglas Adams",
    "es": "Guía del autoestopista galáctico, Douglas Adams"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "hitchhiker-42",
@@ -1847,7 +1894,8 @@
    "en": "The Hitchhiker's Guide to the Galaxy, Douglas Adams",
    "de": "Per Anhalter durch die Galaxis, Douglas Adams",
    "es": "Guía del autoestopista galáctico, Douglas Adams"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "portal-cake",
@@ -1884,7 +1932,8 @@
    "en": "Portal (2007)",
    "de": "Portal (2007)",
    "es": "Portal (2007)"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "zelda-dangerous",
@@ -1921,7 +1970,8 @@
    "en": "The old man, The Legend of Zelda (1986)",
    "de": "Der alte Mann, The Legend of Zelda (1986)",
    "es": "El anciano, The Legend of Zelda (1986)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "starfox-barrel",
@@ -1958,7 +2008,8 @@
    "en": "Peppy Hare, Star Fox 64 (1997)",
    "de": "Peppy Hare, Star Fox 64 (1997)",
    "es": "Peppy Hare, Star Fox 64 (1997)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "fallout-war",
@@ -1995,7 +2046,8 @@
    "en": "Fallout (1997)",
    "de": "Fallout (1997)",
    "es": "Fallout (1997)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "mario-another-castle",
@@ -2032,7 +2084,8 @@
    "en": "Super Mario Bros. (1985)",
    "de": "Super Mario Bros. (1985)",
    "es": "Super Mario Bros. (1985)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "mlk-dream",
@@ -2069,7 +2122,8 @@
    "en": "Martin Luther King Jr., Washington, 1963",
    "de": "Martin Luther King Jr., Washington, 1963",
    "es": "Martin Luther King Jr., Washington, 1963"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "jfk-ask-not",
@@ -2106,7 +2160,8 @@
    "en": "John F. Kennedy, Inaugural Address, 1961",
    "de": "John F. Kennedy, Antrittsrede, 1961",
    "es": "John F. Kennedy, discurso de investidura, 1961"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "armstrong-leap",
@@ -2143,7 +2198,8 @@
    "en": "Neil Armstrong, Moon landing, 1969",
    "de": "Neil Armstrong, Mondlandung, 1969",
    "es": "Neil Armstrong, alunizaje, 1969"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "churchill-beaches",
@@ -2180,7 +2236,8 @@
    "en": "Winston Churchill, 1940",
    "de": "Winston Churchill, 1940",
    "es": "Winston Churchill, 1940"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "churchill-sweat",
@@ -2217,7 +2274,8 @@
    "en": "Winston Churchill, 1940",
    "de": "Winston Churchill, 1940",
    "es": "Winston Churchill, 1940"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "jfk-berliner",
@@ -2254,7 +2312,8 @@
    "en": "John F. Kennedy, West Berlin, 1963",
    "de": "John F. Kennedy, West-Berlin, 1963",
    "es": "John F. Kennedy, Berlín Occidental, 1963"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "reagan-wall",
@@ -2291,7 +2350,8 @@
    "en": "Ronald Reagan, Berlin, 1987",
    "de": "Ronald Reagan, Berlin, 1987",
    "es": "Ronald Reagan, Berlín, 1987"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "fdr-fear",
@@ -2328,7 +2388,8 @@
    "en": "Franklin D. Roosevelt, Inaugural Address, 1933",
    "de": "Franklin D. Roosevelt, Antrittsrede, 1933",
    "es": "Franklin D. Roosevelt, discurso de investidura, 1933"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "lincoln-people",
@@ -2402,7 +2463,8 @@
    "en": "Barack Obama, 2008",
    "de": "Barack Obama, 2008",
    "es": "Barack Obama, 2008"
-  }
+  },
+  "era": "00s"
  },
  {
   "id": "jfk-moon",
@@ -2439,7 +2501,8 @@
    "en": "John F. Kennedy, Rice University, 1962",
    "de": "John F. Kennedy, Rice University, 1962",
    "es": "John F. Kennedy, Universidad Rice, 1962"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "merkel-wir-schaffen-das",
@@ -2476,7 +2539,8 @@
    "en": "Angela Merkel, 2015",
    "de": "Angela Merkel, 2015",
    "es": "Angela Merkel, 2015"
-  }
+  },
+  "era": "10s"
  },
  {
   "id": "laozi-step",
@@ -3031,7 +3095,8 @@
    "en": "Albus Dumbledore, Harry Potter and the Philosopher's Stone",
    "de": "Albus Dumbledore, Harry Potter und der Stein der Weisen",
    "es": "Albus Dumbledore, Harry Potter y la piedra filosofal"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "pope-err",
@@ -3919,7 +3984,8 @@
    "en": "L'Oréal advertising slogan",
    "de": "Werbeslogan von L'Oréal",
    "es": "Eslogan publicitario de L'Oréal"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "apple-think-different",
@@ -3956,7 +4022,8 @@
    "en": "Apple advertising slogan (1997)",
    "de": "Werbeslogan von Apple (1997)",
    "es": "Eslogan publicitario de Apple (1997)"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "redbull-wings",
@@ -3993,7 +4060,8 @@
    "en": "Red Bull advertising slogan",
    "de": "Werbeslogan von Red Bull",
    "es": "Eslogan publicitario de Red Bull"
-  }
+  },
+  "era": "90s"
  },
  {
   "id": "kitkat-break",
@@ -4030,7 +4098,8 @@
    "en": "Kit Kat advertising slogan",
    "de": "Werbeslogan von Kit Kat",
    "es": "Eslogan publicitario de Kit Kat"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "nike-just-do-it",
@@ -4067,7 +4136,8 @@
    "en": "Nike advertising slogan (1988)",
    "de": "Werbeslogan von Nike (1988)",
    "es": "Eslogan publicitario de Nike (1988)"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "ali-butterfly",
@@ -4104,7 +4174,8 @@
    "en": "Muhammad Ali",
    "de": "Muhammad Ali",
    "es": "Muhammad Ali"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "ali-greatest",
@@ -4141,7 +4212,8 @@
    "en": "Muhammad Ali",
    "de": "Muhammad Ali",
    "es": "Muhammad Ali"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "olympic-motto",
@@ -4252,7 +4324,8 @@
    "en": "Yogi Berra",
    "de": "Yogi Berra",
    "es": "Yogi Berra"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "lombardi-winning",
@@ -4289,7 +4362,8 @@
    "en": "Vince Lombardi (popularised)",
    "de": "Vince Lombardi (bekannt gemacht)",
    "es": "Vince Lombardi (popularizada)"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "gretzky-shots",
@@ -4326,7 +4400,8 @@
    "en": "Wayne Gretzky",
    "de": "Wayne Gretzky",
    "es": "Wayne Gretzky"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "herberger-ball-round",
@@ -4363,7 +4438,8 @@
    "en": "Sepp Herberger",
    "de": "Sepp Herberger",
    "es": "Sepp Herberger"
-  }
+  },
+  "era": "old"
  },
  {
   "id": "hand-of-god",
@@ -4400,7 +4476,8 @@
    "en": "Diego Maradona, 1986",
    "de": "Diego Maradona, 1986",
    "es": "Diego Maradona, 1986"
-  }
+  },
+  "era": "70s"
  },
  {
   "id": "diablo-stay",
@@ -4437,6 +4514,7 @@
    "en": "Deckard Cain, Diablo (1996)",
    "de": "Deckard Cain, Diablo (1996)",
    "es": "Deckard Cain, Diablo (1996)"
-  }
+  },
+  "era": "90s"
  }
 ]

@@ -389,7 +389,8 @@
     "de": "Tim Cook",
     "es": "Tim Cook"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "alan-turing",
@@ -487,7 +488,8 @@
     "de": "Brian Cox",
     "es": "Brian Cox"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "thomas-edison",
@@ -634,7 +636,8 @@
     "de": "Kepler-Weltraumteleskop",
     "es": "Telescopio espacial Kepler"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "telephone",
@@ -1516,7 +1519,8 @@
     "de": "Romário",
     "es": "Romário"
    }
-  ]
+  ],
+  "era": "old"
  },
  {
   "id": "maradona",
@@ -1565,7 +1569,8 @@
     "de": "Gabriel Batistuta",
     "es": "Gabriel Batistuta"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "messi",
@@ -1614,7 +1619,8 @@
     "de": "Sergio Agüero",
     "es": "Sergio Agüero"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "cristiano-ronaldo",
@@ -1663,7 +1669,8 @@
     "de": "Rui Costa",
     "es": "Rui Costa"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "zidane",
@@ -1712,7 +1719,8 @@
     "de": "Patrick Vieira",
     "es": "Patrick Vieira"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "cruyff",
@@ -1761,7 +1769,8 @@
     "de": "Dennis Bergkamp",
     "es": "Dennis Bergkamp"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "beckenbauer",
@@ -1810,7 +1819,8 @@
     "de": "Berti Vogts",
     "es": "Berti Vogts"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "iniesta",
@@ -1859,7 +1869,8 @@
     "de": "David Villa",
     "es": "David Villa"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "ronaldinho",
@@ -1908,7 +1919,8 @@
     "de": "Neymar",
     "es": "Neymar"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "mbappe",
@@ -1957,7 +1969,8 @@
     "de": "Ousmane Dembélé",
     "es": "Ousmane Dembélé"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "haaland",
@@ -2006,7 +2019,8 @@
     "de": "Alexander Isak",
     "es": "Alexander Isak"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "klose",
@@ -2055,7 +2069,8 @@
     "de": "Mario Gómez",
     "es": "Mario Gómez"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "real-madrid",
@@ -2251,7 +2266,8 @@
     "de": "Yohan Blake",
     "es": "Yohan Blake"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "michael-jordan",
@@ -2300,7 +2316,8 @@
     "de": "Larry Bird",
     "es": "Larry Bird"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "serena-williams",
@@ -2349,7 +2366,8 @@
     "de": "Steffi Graf",
     "es": "Steffi Graf"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "federer",
@@ -2398,7 +2416,8 @@
     "de": "Stan Wawrinka",
     "es": "Stan Wawrinka"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "nadal",
@@ -2447,7 +2466,8 @@
     "de": "Juan Martín del Potro",
     "es": "Juan Martín del Potro"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "muhammad-ali",
@@ -2496,7 +2516,8 @@
     "de": "George Foreman",
     "es": "George Foreman"
    }
-  ]
+  ],
+  "era": "old"
  },
  {
   "id": "michael-phelps",
@@ -2545,7 +2566,8 @@
     "de": "Ian Thorpe",
     "es": "Ian Thorpe"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "schumacher",
@@ -2594,7 +2616,8 @@
     "de": "Mika Häkkinen",
     "es": "Mika Häkkinen"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "lewis-hamilton",
@@ -2643,7 +2666,8 @@
     "de": "Jenson Button",
     "es": "Jenson Button"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "tiger-woods",
@@ -2692,7 +2716,8 @@
     "de": "Jack Nicklaus",
     "es": "Jack Nicklaus"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "lebron-james",
@@ -2741,7 +2766,8 @@
     "de": "Shaquille O'Neal",
     "es": "Shaquille O'Neal"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "simone-biles",
@@ -2790,7 +2816,8 @@
     "de": "Nadia Comăneci",
     "es": "Nadia Comăneci"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "nadia-comaneci",
@@ -2839,7 +2866,8 @@
     "de": "Larisa Latynina",
     "es": "Larisa Latynina"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "jesse-owens",
@@ -2888,7 +2916,8 @@
     "de": "Bob Beamon",
     "es": "Bob Beamon"
    }
-  ]
+  ],
+  "era": "old"
  },
  {
   "id": "wimbledon",
@@ -2986,7 +3015,8 @@
     "de": "Sonic",
     "es": "Sonic"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "pac-man",
@@ -3035,7 +3065,8 @@
     "de": "Donkey Kong",
     "es": "Donkey Kong"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "pikachu",
@@ -3084,7 +3115,8 @@
     "de": "Eevee",
     "es": "Eevee"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "sonic",
@@ -3133,7 +3165,8 @@
     "de": "Rayman",
     "es": "Rayman"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "link-zelda",
@@ -3182,7 +3215,8 @@
     "de": "Pit",
     "es": "Pit"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "lara-croft",
@@ -3231,7 +3265,8 @@
     "de": "Jill Valentine",
     "es": "Jill Valentine"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "minecraft",
@@ -3280,7 +3315,8 @@
     "de": "Fortnite",
     "es": "Fortnite"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "tetris",
@@ -3329,7 +3365,8 @@
     "de": "Bejeweled",
     "es": "Bejeweled"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "donkey-kong",
@@ -3378,7 +3415,8 @@
     "de": "Crash Bandicoot",
     "es": "Crash Bandicoot"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "kratos",
@@ -3427,7 +3465,8 @@
     "de": "Master Chief",
     "es": "Master Chief"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "master-chief",
@@ -3476,7 +3515,8 @@
     "de": "Samus Aran",
     "es": "Samus Aran"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "playstation",
@@ -3525,7 +3565,8 @@
     "de": "Nintendo 64",
     "es": "Nintendo 64"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "nintendo-switch",
@@ -3574,7 +3615,8 @@
     "de": "Wii U",
     "es": "Wii U"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "fortnite",
@@ -3623,7 +3665,8 @@
     "de": "Call of Duty: Warzone",
     "es": "Call of Duty: Warzone"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "gta-v",
@@ -3672,7 +3715,8 @@
     "de": "Watch Dogs",
     "es": "Watch Dogs"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "michael-jackson",
@@ -3721,7 +3765,8 @@
     "de": "Lionel Richie",
     "es": "Lionel Richie"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "elvis",
@@ -3770,7 +3815,8 @@
     "de": "Jerry Lee Lewis",
     "es": "Jerry Lee Lewis"
    }
-  ]
+  ],
+  "era": "old"
  },
  {
   "id": "freddie-mercury",
@@ -3819,7 +3865,8 @@
     "de": "Robert Plant",
     "es": "Robert Plant"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "taylor-swift",
@@ -3868,7 +3915,8 @@
     "de": "Ariana Grande",
     "es": "Ariana Grande"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "beyonce",
@@ -3917,7 +3965,8 @@
     "de": "Mariah Carey",
     "es": "Mariah Carey"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "david-bowie",
@@ -3966,7 +4015,8 @@
     "de": "Lou Reed",
     "es": "Lou Reed"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "bob-marley",
@@ -4015,7 +4065,8 @@
     "de": "Bob Dylan",
     "es": "Bob Dylan"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "darth-vader",
@@ -4064,7 +4115,8 @@
     "de": "Boba Fett",
     "es": "Boba Fett"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "yoda",
@@ -4113,7 +4165,8 @@
     "de": "Jar Jar Binks",
     "es": "Jar Jar Binks"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "harry-potter",
@@ -4162,7 +4215,8 @@
     "de": "Neville Longbottom",
     "es": "Neville Longbottom"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "sherlock-holmes",
@@ -4358,7 +4412,8 @@
     "de": "Goofy",
     "es": "Goofy"
    }
-  ]
+  ],
+  "era": "old"
  },
  {
   "id": "titanic-film",
@@ -4407,7 +4462,8 @@
     "de": "Gladiator",
     "es": "Gladiator"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "coca-cola",
@@ -4554,7 +4610,8 @@
     "de": "Sulley",
     "es": "Sulley"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "eiffel-tower",
@@ -6514,7 +6571,8 @@
     "de": "Ursula von der Leyen",
     "es": "Ursula von der Leyen"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "obama",
@@ -6563,7 +6621,8 @@
     "de": "George W. Bush",
     "es": "George W. Bush"
    }
-  ]
+  ],
+  "era": "10s"
  },
  {
   "id": "jfk",
@@ -6661,7 +6720,8 @@
     "de": "Steve Biko",
     "es": "Steve Biko"
    }
-  ]
+  ],
+  "era": "90s"
  },
  {
   "id": "abraham-lincoln",
@@ -6808,7 +6868,8 @@
     "de": "Golda Meir",
     "es": "Golda Meir"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "mahatma-gandhi",
@@ -6955,7 +7016,8 @@
     "de": "Nikita Chruschtschow",
     "es": "Nikita Jrushchov"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "queen-elizabeth-ii",
@@ -7151,7 +7213,8 @@
     "de": "Helmut Kohl",
     "es": "Helmut Kohl"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "rubiks-cube",
@@ -7200,7 +7263,8 @@
     "de": "Jenga",
     "es": "Jenga"
    }
-  ]
+  ],
+  "era": "70s"
  },
  {
   "id": "moon",
@@ -7298,7 +7362,8 @@
     "de": "Tiangong",
     "es": "Tiangong"
    }
-  ]
+  ],
+  "era": "00s"
  },
  {
   "id": "wikipedia",
@@ -7347,6 +7412,7 @@
     "de": "YouTube",
     "es": "YouTube"
    }
-  ]
+  ],
+  "era": "00s"
  }
 ]
