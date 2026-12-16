@@ -30,6 +30,7 @@ function Screen() {
   if (a === 'new') return <NewMatch mode={b === 'custom' ? 'custom' : 'arcade'} />;
   if (a === 'join') return <Join />;
   if (a === 'practice') return <Practice />;
+  if (a === 'review') return <Practice key="review" review />;
   if (a === 'arcade') return <Arcade />;
   if (a === 'adventure') return <Adventure />;
   if (a === 'duo') return <Duo />;

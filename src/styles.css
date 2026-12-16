@@ -4053,3 +4053,14 @@ h2 {
 .pair-item.right { border-color: var(--teal, #3ad1c4); }
 .pair-item.wrong { border-color: #ff6b6b; }
 .pair-truth { font-weight: 400; font-size: 11px; opacity: 0.75; }
+
+/* ---------- review mode ---------- */
+.review-bar { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; padding: 10px; border-radius: 14px; background: #ffffff0a; border: 1px dashed #ffffff33; }
+.review-votes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.review-votes .btn.on.keep { background: #3ad1c4; color: #10202a; border-color: #3ad1c4; }
+.review-votes .btn.on.remove { background: #ff6b6b; color: #2a1010; border-color: #ff6b6b; }
+.review-note { width: 100%; box-sizing: border-box; resize: vertical; border-radius: 10px; border: 1px solid #ffffff26; background: #0003; color: inherit; font: inherit; font-size: 14px; padding: 8px 10px; }
+.fb-list { display: flex; flex-direction: column; gap: 6px; max-height: 60vh; overflow: auto; }
+.fb-row { padding: 8px 10px; border-radius: 10px; background: #ffffff0a; border-left: 3px solid #3ad1c4; display: flex; flex-direction: column; gap: 2px; font-size: 14px; }
+.fb-row.bad { border-left-color: #ff6b6b; }
+.fb-note { font-size: 13px; }

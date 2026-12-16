@@ -1,3 +1,5 @@
+import ReviewBar from '../components/ReviewBar';
+import { choiceItem, useReview } from '../lib/review';
 import type { ImgOpt } from '../lib/images';
 import { CatIcon, Icon } from '../components/Icon';
 import { sfx } from '../lib/sound';
@@ -68,6 +70,7 @@ function SegueCard({ s, count, onSkip }: { s: Segue; count: number; onSkip: () =
 
 /** Multiple choice: 50 points per right answer + up to 50 for speed. */
 export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
+  const review = useReview();
   // Boss fights: power-ups (Swap can replace a question, 50:50 hides two options, Second chance forgives one miss)
   const { kit, can } = usePowers(spec);
   const [qs, setQs] = useState(spec.questions);
@@ -153,7 +156,7 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         setStruck([]);
       }
     };
-    if (q.why && !mode) setProceed(() => go);
+    if (review || (q.why && !mode)) setProceed(() => go);
     else setTimeout(go, mode === 'blitz' ? (ok ? 300 : 800) : mode === 'sudden' && !ok ? 1800 : ok ? 700 : 1400);
   };
 
@@ -302,7 +305,23 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
         })}
       </div>
       {picked === -1 && <div className="feedback bad center">{t("⏰ Time's up!")}</div>}
-      {picked !== null && q.why && (
+      {picked !== null && review && (
+        <>
+          {q.why && <div className={`why ${picked === q.answer ? 'ok' : 'bad'}`}><Icon name="hint" size={18} /> {q.why}</div>}
+          {proceed && (
+            <ReviewBar
+              key={i}
+              game={review.game}
+              category={review.category}
+              item={choiceItem(q)}
+              question={{ text: q.text, options: q.options, answer: q.options[q.answer], img: q.img, clues: q.clues, why: q.why }}
+              last={i + 1 >= qs.length}
+              onDone={proceed}
+            />
+          )}
+        </>
+      )}
+      {picked !== null && q.why && !review && (
         <>
           <div className={`why ${picked === q.answer ? 'ok' : 'bad'}`}><Icon name="hint" size={18} /> {q.why}</div>
           {proceed && (

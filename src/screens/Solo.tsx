@@ -38,6 +38,9 @@ export default function Solo() {
           </span>
         </button>
       </div>
+      <button className="link center" onClick={() => go("/review")}>
+        {t('Review questions: keep, remove, add notes')}
+      </button>
     </div>
   );
 }

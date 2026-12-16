@@ -1,5 +1,15 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Keep": "Behalten",
+  "Remove": "Entfernen",
+  "Note (optional), e.g. “the picture is cut off”": "Notiz (optional), z. B. „das Bild ist abgeschnitten“",
+  "Save and see results": "Speichern und Ergebnis",
+  "Save and next →": "Speichern und weiter →",
+  "Skip →": "Überspringen →",
+  "Review": "Prüfen",
+  "Keep this set of questions in the game, or take it out?": "Diese Fragen im Spiel lassen oder rausnehmen?",
+  "Play any game. After each question, keep it or take it out, and add a note if something looks wrong.": "Spiel irgendein Spiel. Nach jeder Frage: behalten oder rausnehmen, und eine Notiz, wenn etwas nicht stimmt.",
+  "Review questions: keep, remove, add notes": "Fragen prüfen: behalten, entfernen, Notizen",
   "Next boss’s special game": "Das Spezialspiel des nächsten Bosses",
   "The next run starts at Bronze with 3 hearts.": "Der nächste Lauf startet bei Bronze mit 3 Herzen.",
   "Single player": "Einzelspieler",
@@ -424,6 +434,16 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Keep": "Mantener",
+  "Remove": "Quitar",
+  "Note (optional), e.g. “the picture is cut off”": "Nota (opcional), p. ej. «la imagen está cortada»",
+  "Save and see results": "Guardar y ver resultados",
+  "Save and next →": "Guardar y seguir →",
+  "Skip →": "Saltar →",
+  "Review": "Revisar",
+  "Keep this set of questions in the game, or take it out?": "¿Dejar estas preguntas en el juego o quitarlas?",
+  "Play any game. After each question, keep it or take it out, and add a note if something looks wrong.": "Juega cualquier juego. Tras cada pregunta, mantenla o quítala, y añade una nota si algo está mal.",
+  "Review questions: keep, remove, add notes": "Revisar preguntas: mantener, quitar, notas",
   "Next boss’s special game": "El juego especial del próximo jefe",
   "The next run starts at Bronze with 3 hearts.": "La próxima partida empieza en Bronce con 3 corazones.",
   "Single player": "Un jugador",

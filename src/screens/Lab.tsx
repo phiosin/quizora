@@ -1,5 +1,6 @@
+import { loadFeedback, type FeedbackRow } from '../lib/review';
 import BossRace from '../components/rigs/BossRace';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import BossSays from '../components/rigs/BossSays';
 import BossEncounter from '../components/rigs/BossEncounter';
@@ -129,8 +130,60 @@ export default function Lab() {
       <Lairs />
       <Bosses />
       <RaceDemo />
+      <FeedbackList />
       <Soundboard />
     </div>
+  );
+}
+
+// ---------------------------------------------------------------- review votes
+/** What players said in review mode, grouped by question: removes first. */
+function FeedbackList() {
+  const [rows, setRows] = useState<FeedbackRow[] | null | 'loading'>('loading');
+  const [game, setGame] = useState('');
+  useEffect(() => {
+    loadFeedback().then(setRows);
+  }, []);
+  if (rows === 'loading') return <section className="card lab-sec"><h2>Review votes</h2><p className="muted">Loading…</p></section>;
+  if (!rows) return <section className="card lab-sec"><h2>Review votes</h2><p className="muted">The feedback table isn't there yet (or offline).</p></section>;
+  const games = [...new Set(rows.map((r) => r.game))].sort();
+  const byItem = new Map<string, FeedbackRow[]>();
+  for (const r of rows.filter((r) => !game || r.game === game)) byItem.set(r.item, [...(byItem.get(r.item) ?? []), r]);
+  const items = [...byItem.entries()].sort((a, b) => b[1].filter((r) => r.verdict === 'remove').length - a[1].filter((r) => r.verdict === 'remove').length);
+  const download = () => {
+    const blob = new Blob([JSON.stringify(rows, null, 1)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'quizora-feedback.json';
+    a.click();
+  };
+  return (
+    <section className="card lab-sec">
+      <h2>Review votes</h2>
+      <p className="muted">{rows.length} votes on {new Set(rows.map((r) => r.item)).size} questions. Players vote under Single player → Review questions.</p>
+      <div className="lab-row">
+        <button className={`btn small ${!game ? 'primary' : ''}`} onClick={() => setGame('')}>All</button>
+        {games.map((g) => (
+          <button key={g} className={`btn small ${game === g ? 'primary' : ''}`} onClick={() => setGame(g)}>{g}</button>
+        ))}
+        <button className="btn small ghost" onClick={download}>Download JSON</button>
+      </div>
+      <div className="fb-list">
+        {items.slice(0, 200).map(([item, rs]) => {
+          const q = rs[0].question as { text?: string; answer?: string } | null;
+          const rem = rs.filter((r) => r.verdict === 'remove').length;
+          return (
+            <div key={item} className={`fb-row ${rem ? 'bad' : 'ok'}`}>
+              <div><strong>{q?.text ?? item}</strong> {q?.answer && <span className="muted">→ {q.answer}</span>}</div>
+              <small className="muted">{item} · keep {rs.length - rem} · remove {rem}</small>
+              {rs.filter((r) => r.note).map((r) => (
+                <div key={r.id} className="fb-note">“{r.note}” <span className="muted">({r.player_name ?? '?'}, {r.lang})</span></div>
+              ))}
+            </div>
+          );
+        })}
+      </div>
+    </section>
   );
 }
 

@@ -1,3 +1,5 @@
+import ReviewBar from '../components/ReviewBar';
+import { ReviewCtx, roundItem } from '../lib/review';
 import { useEffect, useState } from 'react';
 import { gameOfCategory, loadJourney, unlockedGames, unlockLevel } from '../lib/journey';
 import { CATEGORIES, CATEGORY_GROUPS, LEVEL_NAMES, LEVELS } from '../lib/categories';
@@ -15,7 +17,9 @@ const PRACTICE = CATEGORIES.filter((c) => !c.hidden || (c.kind === 'chrono' && !
 
 const GROUPS = CATEGORY_GROUPS;
 
-export default function Practice() {
+/** Practice, or with review: after each question (or round) a keep/remove vote with an optional note. */
+export default function Practice({ review = false }: { review?: boolean }) {
+  const [after, setAfter] = useState<RoundSpec | null>(null);
   const [level, setLevel] = useState<Level>(1);
   const [mode, setMode] = useState<'random' | 'map-type' | 'map-locate'>('random');
   const [spec, setSpec] = useState<RoundSpec | null>(null);
@@ -51,16 +55,43 @@ export default function Practice() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  const gameOf = (catId: string) => {
+    const c = CATEGORIES.find((x) => x.id === catId);
+    return (c && gameOfCategory(c)) ?? c?.kind ?? catId;
+  };
+  if (after)
+    return (
+      <div className="screen">
+        <Logo />
+        <h2>{t('Review')}</h2>
+        <div className="card">
+          <p>{t('Keep this set of questions in the game, or take it out?')}</p>
+          <ReviewBar
+            game={gameOf(after.category)}
+            category={after.category}
+            item={roundItem(after)}
+            question={after}
+            last
+            onDone={() => {
+              setAfter(null);
+              setSpec(null);
+            }}
+          />
+        </div>
+      </div>
+    );
   if (spec)
     return (
-      <RoundPlayer
-        key={run}
-        spec={spec}
-        title={t('Practice')}
-        onEnd={() => {}}
-        onContinue={() => setSpec(null)}
-        onBack={() => setSpec(null)}
-      />
+      <ReviewCtx.Provider value={review ? { game: gameOf(spec.category), category: spec.category } : null}>
+        <RoundPlayer
+          key={run}
+          spec={spec}
+          title={review ? t('Review') : t('Practice')}
+          onEnd={() => {}}
+          onContinue={() => (review && spec.type !== 'choice' ? setAfter(spec) : setSpec(null))}
+          onBack={() => setSpec(null)}
+        />
+      </ReviewCtx.Provider>
     );
 
   return (
@@ -69,7 +100,8 @@ export default function Practice() {
       <button className="back" onClick={() => go('/')}>
         {t('← Back')}
       </button>
-      <h2>{t('Practice')}</h2>
+      <h2>{review ? t('Review') : t('Practice')}</h2>
+      {review && <p className="muted">{t('Play any game. After each question, keep it or take it out, and add a note if something looks wrong.')}</p>}
       <div className="card">
         <h3>{t('Difficulty')}</h3>
         <div className="seg">
