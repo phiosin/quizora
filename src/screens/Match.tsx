@@ -14,7 +14,7 @@ import FinishScreen from '../components/FinishScreen';
 import { cannotJoin } from '../lib/limits';
 import { buildArcade } from '../lib/arcade';
 import { VetoPicker } from './Arcade';
-import { pctOfMax } from '../lib/journey';
+import { maxScore, pctOfMax } from '../lib/journey';
 import { Logo, NameCard } from './Home';
 import { matchStatus, total } from './matchStatus';
 import { CategoryChip } from './NewMatch';
@@ -693,7 +693,7 @@ function Scoreboard({ g }: { g: GameRow }) {
           title={`${isArcade(g) ? t('Arcade') : t('Duel')} · ${t('vs {name}', { name: rightName ?? '' })}`}
           rows={rounds.map((r, i) => {
             const c = catById(r.category);
-            return { icon: catIcon(c), name: c.name, sub: `${t('Round {n}', { n: i + 1 })} · ${TYPE_LABEL[r.type] ?? ''}`, result: mine[i] };
+            return { icon: catIcon(c), name: c.name, sub: `${t('Round {n}', { n: i + 1 })} · ${TYPE_LABEL[r.type] ?? ''}`, result: mine[i], max: maxScore(r) };
           })}
           total={myTotal}
           pct={pctOfMax(myTotal, rounds)}

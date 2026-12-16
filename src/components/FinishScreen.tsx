@@ -13,6 +13,8 @@ export interface FinishRow {
   result: RoundResult | null | undefined;
   /** Journey stars this round earned. */
   stars?: number;
+  /** Most points the round could give (shows the round's percentage). */
+  max?: number;
 }
 
 interface Props {
@@ -57,7 +59,7 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
     if (done) return;
     const id = window.setTimeout(() => {
       setShown((s) => s + 1);
-      if (shown < rows.length) sfx.tick();
+      if (shown < rows.length) (rows[shown]?.stars ? sfx.star() : sfx.tick());
     }, shown === 0 ? 900 : STEP_MS);
     return () => window.clearTimeout(id);
   }, [shown, done, rows.length]);
@@ -66,6 +68,7 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
   useEffect(() => {
     if (!done) return;
     sfx.finish();
+    if (newBest) window.setTimeout(sfx.newBest, 650);
     const start = performance.now();
     const run = (now: number) => {
       const p = Math.min(1, (now - start) / 1100);
@@ -147,7 +150,10 @@ export default function FinishScreen({ title, rows, total, opponent, rankLevel, 
                     </span>
                   )}
                 </div>
-                <span className="gameover-pts">{r.result?.score ?? 0}</span>
+                <span className="gameover-pts">
+                  {r.result?.score ?? 0}
+                  {r.max ? <small className="gameover-pct-row">{Math.min(100, Math.round((100 * (r.result?.score ?? 0)) / r.max))}%</small> : null}
+                </span>
               </div>
             );
           })}

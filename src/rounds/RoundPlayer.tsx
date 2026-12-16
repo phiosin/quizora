@@ -41,7 +41,7 @@ const HOW: Record<RoundSpec['type'], string> = {
   chrono: t('Events appear one at a time. Drag each card onto the timeline (or tap a gap, then "Place it here") where you think it belongs. Once placed, its year is shown to help with the next ones. {points} points for every card in the right place.', { points: CHRONO_POINTS }),
   music: t('You hear a few seconds of a song or a soundtrack. Pick what it is: faster answers score more. 🔊 Sound on!'),
   cascade: t('Step 1 asks for one answer, step 2 for two, and so on up to six. Type them in English, German or Spanish: any correct answer counts. {points} points per answer, plus a bonus for every complete step.', { points: CASCADE_POINTS }),
-  path: t('Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). Guesses turn green when they are on a shortest route. Up to {points} points per route, minus a little for every extra guess.', { points: PATH_MAX }),
+  path: t('Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). You only learn at the end which ones were on a fastest route. Up to {points} points per route, minus a little for every extra guess.', { points: PATH_MAX }),
 };
 
 function headline(spec: RoundSpec, map: MapData | null) {

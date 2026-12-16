@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { nameOf, t } from '../lib/i18n';
 import type { MapData } from '../lib/types';
 
-export type ItemState = 'idle' | 'target' | 'found' | 'partial' | 'missed' | 'wrong' | 'hint' | 'end' | 'banned';
+export type ItemState = 'idle' | 'target' | 'found' | 'partial' | 'missed' | 'wrong' | 'hint' | 'end' | 'banned' | 'guess';
 
 interface Props {
   map: MapData;
@@ -33,8 +33,9 @@ const FILL: Record<ItemState, string> = {
   hint: 'var(--red)',
   end: '#8b6dff',
   banned: '#7a2a3a',
+  guess: '#4f8dff',
 };
-const ORDER: ItemState[] = ['idle', 'banned', 'found', 'partial', 'missed', 'target', 'wrong', 'hint', 'end'];
+const ORDER: ItemState[] = ['idle', 'banned', 'guess', 'found', 'partial', 'missed', 'target', 'wrong', 'hint', 'end'];
 
 interface View {
   k: number;

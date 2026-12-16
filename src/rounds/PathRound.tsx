@@ -39,9 +39,6 @@ function offBy(id: string, dFrom: Map<string, number>, dTo: Map<string, number>,
   if (a === undefined || b === undefined) return 99;
   return a + b - best;
 }
-const STATE_FOR = (off: number): ItemState => (off === 0 ? 'found' : off === 1 ? 'partial' : off === 2 ? 'wrong' : 'missed');
-const NOTE_FOR = (off: number) =>
-  off === 0 ? t('on a shortest route!') : off === 1 ? t('close, a small detour') : off === 2 ? t('a big detour') : t('way off');
 
 /** Puts `node` where `ph` is in a translated sentence (keeps the emphasis inside whole sentences). */
 const emph = (s: string, ph: string, node: React.ReactNode) => {
@@ -91,6 +88,7 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
   const [input, setInput] = useState('');
   const [msg, setMsg] = useState<{ text: string; kind: 'ok' | 'bad' | 'info' } | null>(null);
   const [result, setResult] = useState<RoundResult | null>(null);
+  const [perfect, setPerfect] = useState(0); // counts up on each perfect route, to replay the pop-up
   const inputRef = useRef<HTMLInputElement>(null);
 
   const pz = spec.puzzles[pi];
@@ -159,15 +157,24 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
   const endRoute = (solved: boolean, g: string[], gaveUp = false) => {
     const o = { solved, score: scoreFor(solved, g), guesses: g };
     setOver(o);
-    if (solved) sfx.correct();
+    // Perfect: connected with exactly the countries of a shortest route
+    const perfect = solved && g.length <= need;
+    if (perfect) {
+      sfx.perfect();
+      setPerfect((n) => n + 1);
+    } else if (solved) sfx.correct();
     else sfx.wrong();
+    // Always show a fastest route at the end, so you learn the countries you didn't think of
+    const fastest = info ? info.route.slice(1, -1).map(name).join(' → ') : '';
     setMsg(
-      solved
-        ? { text: t('🎉 Connected! +{n}', { n: o.score }), kind: 'ok' }
-        : {
-            text: `${gaveUp ? '' : t('Out of guesses.') + ' '}${t('One shortest route is shown in red.')}${o.score ? ` +${o.score}` : ''}`,
-            kind: 'bad',
-          },
+      perfect
+        ? { text: t('Perfect route! +{n}', { n: o.score }), kind: 'ok' }
+        : solved
+          ? { text: `${t('Connected! +{n}', { n: o.score })} ${t('Fastest: {route}', { route: fastest })}`, kind: 'ok' }
+          : {
+              text: `${gaveUp ? '' : t('Out of guesses.') + ' '}${t('Fastest: {route}', { route: fastest })}${o.score ? ` · +${o.score}` : ''}`,
+              kind: 'bad',
+            },
     );
     inputRef.current?.blur();
   };
@@ -212,21 +219,21 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
     }
     const g = [...guesses, hit.id];
     setGuesses(g);
-    const off = offBy(hit.id, info.dFrom, info.dTo, info.best);
     if (connected(graph!, pz.from, pz.to, new Set([pz.from, pz.to, ...g]))) return endRoute(true, g);
     if (g.length >= pz.guesses) return endRoute(false, g);
-    if (off === 0) sfx.correct();
-    else sfx.click();
-    setMsg({ text: `${name(hit.id)}: ${NOTE_FOR(off)}`, kind: off === 0 ? 'ok' : off <= 1 ? 'info' : 'bad' });
+    // No hint whether it is on the fastest route: that is revealed at the end
+    sfx.click();
+    setMsg({ text: t('{name} added', { name: name(hit.id) }), kind: 'info' });
   };
 
   // ---- map colours ----
   const states: Record<string, ItemState> = {};
   const labels: Record<string, boolean> = { [pz.from]: true, [pz.to]: true };
   if (info) {
-    if (over && !over.solved) for (const id of info.route) (states[id] = 'target'), (labels[id] = true);
+    // While playing every guess is neutral blue; at the end: on a fastest route green, a fastest route you missed red
+    if (over) for (const id of info.route) (states[id] = 'target'), (labels[id] = true);
     for (const id of guesses) {
-      states[id] = STATE_FOR(offBy(id, info.dFrom, info.dTo, info.best));
+      states[id] = over && offBy(id, info.dFrom, info.dTo, info.best) === 0 ? 'found' : 'guess';
       labels[id] = true;
     }
   }
@@ -343,9 +350,9 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
 
           <div className="path-guesses">
             {guesses.map((id) => {
-              const off = info ? offBy(id, info.dFrom, info.dTo, info.best) : 99;
+              const onRoute = !!over && !!info && offBy(id, info.dFrom, info.dTo, info.best) === 0;
               return (
-                <span key={id} className={`path-chip off-${Math.min(off, 3)}`}>
+                <span key={id} className={`path-chip ${onRoute ? 'off-0' : 'guess'}`}>
                   {name(id)}
                 </span>
               );
@@ -391,13 +398,35 @@ export default function PathRound({ spec, map: firstMap, onEnd, onContinue }: Pr
               </button>
             </form>
           )}
-          <div className="path-legend">
-            <span className="off-0">{t('on route')}</span>
-            <span className="off-1">{t('close')}</span>
-            <span className="off-2">{t('detour')}</span>
-            <span className="off-3">{t('far')}</span>
-          </div>
+          {over && (
+            <div className="path-legend">
+              <span className="guess">{t('your guess')}</span>
+              <span className="off-0">{t('on a fastest route')}</span>
+              <span className="route">{t('fastest route')}</span>
+            </div>
+          )}
+          {perfect > 0 && <PerfectBurst key={perfect} />}
         </div>
+      </div>
+    </div>
+  );
+}
+
+/** A perfect route: a big stamp and a fanfare. */
+function PerfectBurst() {
+  const [on, setOn] = useState(true);
+  useEffect(() => {
+    const id = window.setTimeout(() => setOn(false), 1900);
+    return () => window.clearTimeout(id);
+  }, []);
+  if (!on) return null;
+  return (
+    <div className="perfect-burst" aria-live="polite">
+      <div className="perfect-rays" />
+      <div className="perfect-stamp">
+        <Icon name="star" size={34} />
+        <span>{t('Perfect!')}</span>
+        <Icon name="star" size={34} />
       </div>
     </div>
   );

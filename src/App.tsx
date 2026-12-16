@@ -9,6 +9,7 @@ import Arcade from './screens/Arcade';
 import BossScreen from './screens/Boss';
 import Solo from './screens/Solo';
 import Language from './screens/Language';
+import Lab from './screens/Lab';
 import { hasLang } from './lib/i18n';
 import Backdrop from './components/Backdrop';
 
@@ -23,6 +24,7 @@ export default function App() {
 
 function Screen() {
   const [a, b, c, d] = useRoute();
+  if (a === 'lab') return <Lab />;
   if (!hasLang() || a === 'lang') return <Language />;
   if (a === 'new') return <NewMatch />;
   if (a === 'join') return <Join />;

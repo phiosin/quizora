@@ -81,8 +81,9 @@ export default function ChronoRound({ spec, events, onEnd, onContinue }: Props) 
     const ok = gap !== null && fits(line, gap, card);
     const at = ok ? gap! : rightGap(line, card, gap ?? line.length);
     const next = [...line.slice(0, at), { ev: card, ok }, ...line.slice(at)];
-    if (ok) sfx.correct();
-    else sfx.wrong();
+    sfx.drop();
+    if (ok) window.setTimeout(sfx.correct, 90);
+    else window.setTimeout(sfx.wrong, 90);
     setLine(next);
     setChosen(null);
     setHover(null);

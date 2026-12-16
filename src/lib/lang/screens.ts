@@ -1,5 +1,13 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Perfect route! +{n}": "Perfekte Route! +{n}",
+  "Connected! +{n}": "Verbunden! +{n}",
+  "Fastest: {route}": "Schnellster Weg: {route}",
+  "{name} added": "{name} dazu",
+  "your guess": "dein Tipp",
+  "on a fastest route": "auf einem schnellsten Weg",
+  "fastest route": "schnellster Weg",
+  "Perfect!": "Perfekt!",
   "Game {n} on the way to the boss": "Spiel {n} auf dem Weg zum Boss",
   "{boss} is waiting for you!": "{boss} wartet auf dich!",
   "1 more star to {boss}: one good game could do it": "Noch 1 Stern bis {boss}: ein gutes Spiel kann reichen",
@@ -251,6 +259,14 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Perfect route! +{n}": "¡Ruta perfecta! +{n}",
+  "Connected! +{n}": "¡Conectado! +{n}",
+  "Fastest: {route}": "La más rápida: {route}",
+  "{name} added": "{name} añadido",
+  "your guess": "tu intento",
+  "on a fastest route": "en una ruta más rápida",
+  "fastest route": "ruta más rápida",
+  "Perfect!": "¡Perfecto!",
   "Game {n} on the way to the boss": "Partida {n} camino al jefe",
   "{boss} is waiting for you!": "¡{boss} te está esperando!",
   "1 more star to {boss}: one good game could do it": "Falta 1 estrella para {boss}: una buena partida puede bastar",

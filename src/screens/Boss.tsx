@@ -105,8 +105,8 @@ export default function BossScreen() {
     if (!fight || !over || fight.recorded || recordedAt.current === fight.startedAt) return;
     recordedAt.current = fight.startedAt;
     const res = recordBoss(fight.level, won);
-    if (won) sfx.finish();
-    else sfx.wrong();
+    if (won) sfx.victory();
+    else sfx.heart();
     setJ(loadJourney());
     setFight({ ...fight, recorded: true, hearts: res.hearts, runOver: res.runOver });
   }, [fight, over, won]);

@@ -10,7 +10,7 @@ import RoundPlayer from '../rounds/RoundPlayer';
 import FinishScreen from '../components/FinishScreen';
 import { addSoloScore } from '../lib/finish';
 import JourneyPath, { BossCard, BossProgress } from '../components/JourneyPath';
-import { addGameStars, allBeaten, bossReady, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
+import { addGameStars, allBeaten, bossReady, maxScore, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
 import { Logo } from './Home';
 
 export const LEVEL_BLURB: Record<Level, string> = {
@@ -230,7 +230,8 @@ export default function Arcade() {
     if (!run || run.recorded || recordedAt.current === run.startedAt || !run.results.every((x) => x?.status === 'done')) return;
     recordedAt.current = run.startedAt;
     const total = run.results.reduce((s, x) => s + (x?.score ?? 0), 0);
-    setNewBest(recordScore(run.level, total));
+    const best_ = recordScore(run.level, total);
+    setNewBest(best_);
     addSoloScore(run.level, total);
     const stars = addGameStars(run.level, run.results);
     setJourney(loadJourney());
@@ -275,7 +276,7 @@ export default function Arcade() {
           rows={run.rounds.map((r, i) => {
             const c = catById(r.category);
             const where = 'region' in r && r.region ? ` · ${t(r.region)}` : '';
-            return { icon: catIcon(c), name: c.name, sub: t('Round {n}', { n: i + 1 }) + where, result: run.results[i], stars: run.stars?.[i] };
+            return { icon: catIcon(c), name: c.name, sub: t('Round {n}', { n: i + 1 }) + where, result: run.results[i], stars: run.stars?.[i], max: maxScore(r) };
           })}
           total={total}
           rankLevel={run.level}

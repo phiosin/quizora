@@ -1,7 +1,19 @@
-/** Tiny synthesized sound effects (no audio files). Kept quiet on purpose. */
+/**
+ * Quizora's sound kit: every sound is synthesized in the browser (no audio files, nothing to download,
+ * works offline). One small engine (notes with envelopes, filtered noise, a soft reverb, a master limiter)
+ * and a catalogue of named sounds. The soundboard (#/lab) plays every sound in SOUNDS.
+ *
+ * Style rules (see docs/concept.md):
+ * - "Night cabinet": warm and wooden (marimba, celesta, soft brass), never 8-bit beeps.
+ * - Short: UI sounds under 120 ms, feedback under 400 ms, celebrations under 2 s.
+ * - Major and rising = good, low and falling = bad, but never harsh: a wrong answer is a soft "thud".
+ * - Quiet by default; celebrations a little louder, UI ticks very quiet.
+ */
 
 const KEY = 'quizora:muted';
 let ctx: AudioContext | null = null;
+let master: GainNode | null = null;
+let verb: ConvolverNode | null = null;
 let muted = (() => {
   try {
     return localStorage.getItem(KEY) === '1';
@@ -10,12 +22,30 @@ let muted = (() => {
   }
 })();
 
-const VOLUME = 0.07;
+/** Overall loudness (0–1). */
+const VOLUME = 0.22;
 
 function ac(): AudioContext | null {
   if (muted) return null;
   try {
-    ctx ??= new AudioContext();
+    if (!ctx) {
+      ctx = new AudioContext();
+      // Master: gain → gentle limiter → speakers
+      const comp = ctx.createDynamicsCompressor();
+      comp.threshold.value = -14;
+      comp.ratio.value = 6;
+      comp.attack.value = 0.003;
+      comp.release.value = 0.18;
+      master = ctx.createGain();
+      master.gain.value = VOLUME;
+      master.connect(comp).connect(ctx.destination);
+      // A small room: a generated impulse (no file), mixed in quietly
+      verb = ctx.createConvolver();
+      verb.buffer = impulse(ctx, 1.1, 2.6);
+      const wet = ctx.createGain();
+      wet.gain.value = 0.22;
+      verb.connect(wet).connect(master);
+    }
     if (ctx.state === 'suspended') void ctx.resume();
     return ctx;
   } catch {
@@ -23,42 +53,240 @@ function ac(): AudioContext | null {
   }
 }
 
-/** One soft note. `at` is seconds from now. */
-function tone(freq: number, dur: number, at = 0, type: OscillatorType = 'sine', vol = 1) {
-  const c = ac();
-  if (!c) return;
-  const t = c.currentTime + at;
-  const osc = c.createOscillator();
-  const gain = c.createGain();
-  osc.type = type;
-  osc.frequency.setValueAtTime(freq, t);
-  gain.gain.setValueAtTime(0, t);
-  gain.gain.linearRampToValueAtTime(VOLUME * vol, t + 0.01);
-  gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-  osc.connect(gain).connect(c.destination);
-  osc.start(t);
-  osc.stop(t + dur + 0.02);
+function impulse(c: AudioContext, seconds: number, decay: number) {
+  const len = Math.floor(c.sampleRate * seconds);
+  const buf = c.createBuffer(2, len, c.sampleRate);
+  for (let ch = 0; ch < 2; ch++) {
+    const d = buf.getChannelData(ch);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, decay);
+  }
+  return buf;
 }
 
+const NOTE = (n: string) => {
+  // "C4", "F#5", "Bb3" → Hz
+  const m = /^([A-G])([#b]?)(-?\d)$/.exec(n)!;
+  const base = { C: -9, D: -7, E: -5, F: -4, G: -2, A: 0, B: 2 }[m[1] as 'C'];
+  const semis = base + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + (Number(m[3]) - 4) * 12;
+  return 440 * Math.pow(2, semis / 12);
+};
+type Pitch = number | string;
+const hz = (p: Pitch) => (typeof p === 'number' ? p : NOTE(p));
+
+interface Voice {
+  /** Waveform; 'marimba' and 'bell' are made of two partials. */
+  wave?: OscillatorType | 'marimba' | 'bell' | 'brass';
+  at?: number;
+  dur?: number;
+  vol?: number;
+  /** Glide to this pitch over the note. */
+  to?: Pitch;
+  attack?: number;
+  /** Low-pass cutoff in Hz (softer sound). */
+  lp?: number;
+  /** Reverb send 0–1. */
+  wet?: number;
+}
+
+/** One note through an envelope. */
+function note(p: Pitch, v: Voice = {}) {
+  const c = ac();
+  if (!c || !master) return;
+  const { wave = 'sine', at = 0, dur = 0.2, vol = 1, to, attack = 0.008, lp = 6000, wet = 0.3 } = v;
+  const t = c.currentTime + at;
+  const out = c.createGain();
+  out.gain.setValueAtTime(0.0001, t);
+  out.gain.linearRampToValueAtTime(vol, t + attack);
+  out.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  const filter = c.createBiquadFilter();
+  filter.type = 'lowpass';
+  filter.frequency.value = lp;
+  out.connect(filter);
+  filter.connect(master);
+  if (wet && verb) {
+    const send = c.createGain();
+    send.gain.value = wet;
+    filter.connect(send).connect(verb);
+  }
+  // Partials: [ratio, level, wave]
+  const partials: [number, number, OscillatorType][] =
+    wave === 'marimba'
+      ? [[1, 1, 'sine'], [4, 0.18, 'sine'], [10, 0.04, 'sine']]
+      : wave === 'bell'
+        ? [[1, 1, 'sine'], [2.76, 0.35, 'sine'], [5.4, 0.12, 'sine']]
+        : wave === 'brass'
+          ? [[1, 0.7, 'sawtooth'], [2, 0.25, 'square']]
+          : [[1, 1, wave]];
+  for (const [ratio, level, w] of partials) {
+    const o = c.createOscillator();
+    o.type = w;
+    o.frequency.setValueAtTime(hz(p) * ratio, t);
+    if (to) o.frequency.exponentialRampToValueAtTime(hz(to) * ratio, t + dur);
+    const g = c.createGain();
+    // Higher partials of a marimba die out faster
+    g.gain.setValueAtTime(level, t);
+    if (ratio > 1 && wave === 'marimba') g.gain.exponentialRampToValueAtTime(0.0001, t + dur * 0.35);
+    o.connect(g).connect(out);
+    o.start(t);
+    o.stop(t + dur + 0.05);
+  }
+}
+
+/** Filtered noise: swooshes, thuds, drums, paper. */
+function noise(v: { at?: number; dur?: number; vol?: number; from?: number; to?: number; type?: BiquadFilterType; q?: number; wet?: number } = {}) {
+  const c = ac();
+  if (!c || !master) return;
+  const { at = 0, dur = 0.2, vol = 0.6, from = 800, to = from, type = 'bandpass', q = 1, wet = 0.15 } = v;
+  const t = c.currentTime + at;
+  const len = Math.ceil(c.sampleRate * (dur + 0.05));
+  const buf = c.createBuffer(1, len, c.sampleRate);
+  const d = buf.getChannelData(0);
+  for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+  const src = c.createBufferSource();
+  src.buffer = buf;
+  const f = c.createBiquadFilter();
+  f.type = type;
+  f.Q.value = q;
+  f.frequency.setValueAtTime(from, t);
+  f.frequency.exponentialRampToValueAtTime(Math.max(20, to), t + dur);
+  const g = c.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.linearRampToValueAtTime(vol, t + Math.min(0.03, dur / 3));
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  src.connect(f).connect(g).connect(master);
+  if (wet && verb) {
+    const s = c.createGain();
+    s.gain.value = wet;
+    g.connect(s).connect(verb);
+  }
+  src.start(t);
+  src.stop(t + dur + 0.05);
+}
+
+const arp = (notes: Pitch[], step: number, v: Voice = {}) => notes.forEach((n, i) => note(n, { ...v, at: (v.at ?? 0) + i * step }));
+const chord = (notes: Pitch[], v: Voice = {}) => notes.forEach((n) => note(n, { ...v, vol: (v.vol ?? 1) / Math.sqrt(notes.length) }));
+/** A soft drum: a falling sine plus a little noise. */
+const drum = (at = 0, pitch = 110, vol = 0.9) => {
+  note(pitch, { at, dur: 0.35, to: pitch * 0.5, vol, wet: 0.2 });
+  noise({ at, dur: 0.08, from: 1200, vol: vol * 0.25 });
+};
+
+export interface SoundInfo {
+  id: string;
+  group: 'Interface' | 'Answers' | 'Rounds' | 'Journey' | 'Bosses' | 'Duels';
+  name: string;
+  /** When it plays, and what it should feel like. */
+  when: string;
+  play: () => void;
+}
+
+/** The catalogue. Order = order on the soundboard. */
+export const SOUNDS: SoundInfo[] = [
+  // ---- Interface ----
+  { id: 'click', group: 'Interface', name: 'Tap', when: 'Any button. A soft wooden tick, barely there.', play: () => note('E6', { wave: 'marimba', dur: 0.07, vol: 0.35, wet: 0 }) },
+  { id: 'swoosh', group: 'Interface', name: 'Page turn', when: 'Moving to another screen. Paper sliding.', play: () => noise({ dur: 0.22, from: 2500, to: 600, vol: 0.35, q: 0.7 }) },
+  { id: 'toggle', group: 'Interface', name: 'Toggle', when: 'Switching an option, picking a tile.', play: () => arp(['A5', 'E6'], 0.05, { wave: 'marimba', dur: 0.1, vol: 0.4, wet: 0.1 }) },
+  { id: 'veto', group: 'Interface', name: 'Veto stamp', when: 'A theme gets vetoed. A rubber stamp.', play: () => { noise({ dur: 0.12, from: 400, to: 150, type: 'lowpass', vol: 0.9 }); note('A2', { dur: 0.15, vol: 0.5, wet: 0.05 }); } },
+
+  // ---- Answers ----
+  { id: 'correct', group: 'Answers', name: 'Right', when: 'A right answer. Two rising marimba notes: quick and happy.', play: () => arp(['E5', 'B5'], 0.07, { wave: 'marimba', dur: 0.32, vol: 0.9 }) },
+  { id: 'wrong', group: 'Answers', name: 'Wrong', when: 'A wrong answer. A soft low thud, never a buzzer.', play: () => { note('D3', { wave: 'triangle', dur: 0.28, to: 'A2', vol: 0.8, lp: 900, wet: 0.1 }); noise({ dur: 0.1, from: 300, type: 'lowpass', vol: 0.4 }); } },
+  { id: 'streak', group: 'Answers', name: 'Streak', when: 'Several right in a row: the pitch climbs with each one (here: 5 in a row).', play: () => sfx.streak(5) },
+  { id: 'tick', group: 'Answers', name: 'Clock tick', when: 'Last 5 seconds of a question. A quiet clock.', play: () => noise({ dur: 0.03, from: 3500, vol: 0.5, q: 4, wet: 0 }) },
+  { id: 'timeup', group: 'Answers', name: 'Time up', when: 'The clock ran out. A falling sigh.', play: () => note('A4', { wave: 'triangle', dur: 0.45, to: 'D4', vol: 0.6, lp: 1600 }) },
+  { id: 'drop', group: 'Answers', name: 'Card drop', when: 'A timeline card lands, a pin goes on the map.', play: () => { noise({ dur: 0.06, from: 900, type: 'lowpass', vol: 0.7, wet: 0 }); note('G4', { wave: 'marimba', dur: 0.12, vol: 0.4 }); } },
+
+  // ---- Rounds ----
+  { id: 'countdown', group: 'Rounds', name: '3, 2, 1, go', when: 'Before a round or a duel starts.', play: () => sfx.countdown() },
+  { id: 'start', group: 'Rounds', name: 'Round start', when: 'Pressing Start. A short rising run.', play: () => arp(['C5', 'E5', 'G5', 'C6'], 0.06, { wave: 'marimba', dur: 0.25, vol: 0.7 }) },
+  { id: 'theme', group: 'Rounds', name: 'New theme', when: 'The theme card in a quiz mix flips. A celesta shimmer.', play: () => arp(['G5', 'D6', 'G6'], 0.05, { wave: 'bell', dur: 0.5, vol: 0.35, wet: 0.5 }) },
+  { id: 'star', group: 'Rounds', name: 'Star', when: 'A star stamps onto the result. A sparkle.', play: () => { note('E6', { wave: 'bell', dur: 0.6, vol: 0.5, wet: 0.6 }); note('B6', { wave: 'bell', at: 0.05, dur: 0.5, vol: 0.3, wet: 0.6 }); } },
+  { id: 'finish', group: 'Rounds', name: 'Round done', when: 'The end of a round. A small cadence.', play: () => arp(['G5', 'E5', 'G5', 'C6'], 0.1, { wave: 'marimba', dur: 0.35, vol: 0.7 }) },
+  { id: 'perfect', group: 'Rounds', name: 'Perfect!', when: 'A perfect round or route. Brass fanfare with a sparkle: excellence.', play: () => sfx.perfect() },
+  { id: 'newbest', group: 'Rounds', name: 'New best', when: 'A new personal best. A rising bell run.', play: () => arp(['C6', 'E6', 'G6', 'C7', 'E7'], 0.06, { wave: 'bell', dur: 0.7, vol: 0.35, wet: 0.6 }) },
+
+  // ---- Journey ----
+  { id: 'step', group: 'Journey', name: 'Climb a step', when: 'Your marker moves up the mountain.', play: () => { noise({ dur: 0.08, from: 600, type: 'lowpass', vol: 0.5, wet: 0 }); note('C5', { wave: 'marimba', at: 0.06, dur: 0.2, vol: 0.5 }); } },
+  { id: 'unlock', group: 'Journey', name: 'Unlocked', when: 'A new game opens. A key turns, a chest opens.', play: () => { noise({ dur: 0.05, from: 2000, vol: 0.5, q: 3, wet: 0 }); noise({ at: 0.08, dur: 0.05, from: 1500, vol: 0.5, q: 3, wet: 0 }); arp(['D5', 'F#5', 'A5', 'D6'], 0.07, { at: 0.16, wave: 'bell', dur: 0.6, vol: 0.4, wet: 0.5 }); } },
+  { id: 'heart', group: 'Journey', name: 'Heart lost', when: 'Losing a boss fight costs a heart. Hollow and a little sad.', play: () => { note('E4', { wave: 'triangle', dur: 0.3, vol: 0.6 }); note('C4', { wave: 'triangle', at: 0.18, dur: 0.6, to: 'B3', vol: 0.6, lp: 1400 }); } },
+  { id: 'runover', group: 'Journey', name: 'Run over', when: 'The last heart is gone. A slow minor fall.', play: () => arp(['A4', 'F4', 'D4', 'A3'], 0.22, { wave: 'triangle', dur: 0.7, vol: 0.55, lp: 1500, wet: 0.5 }) },
+
+  // ---- Bosses ----
+  { id: 'bossappear', group: 'Bosses', name: 'A boss appears', when: 'Enough stars: the boss shows up. Drums and a low horn.', play: () => sfx.bossAppear() },
+  { id: 'bosslaugh', group: 'Bosses', name: 'Boss gloats', when: 'The boss wins a round. A playful low "ho ho".', play: () => { note('G3', { wave: 'brass', dur: 0.18, vol: 0.35, lp: 1200 }); note('D3', { wave: 'brass', at: 0.2, dur: 0.3, vol: 0.35, lp: 1000 }); } },
+  { id: 'bosshit', group: 'Bosses', name: 'Boss stunned', when: 'You win a round against the boss. A punchy hit.', play: () => { drum(0, 160, 1); noise({ at: 0.02, dur: 0.18, from: 3000, to: 800, vol: 0.4 }); } },
+  { id: 'victory', group: 'Bosses', name: 'Boss defeated', when: 'You beat the boss. The big one: drums, brass, bells.', play: () => sfx.victory() },
+
+  // ---- Duels ----
+  { id: 'join', group: 'Duels', name: 'Someone joined', when: 'Your opponent joins the duel. A doorbell.', play: () => { note('E5', { wave: 'bell', dur: 0.5, vol: 0.45 }); note('C5', { wave: 'bell', at: 0.22, dur: 0.7, vol: 0.45 }); } },
+  { id: 'yourturn', group: 'Duels', name: 'Your turn', when: 'It is your turn to pick or play.', play: () => arp(['E5', 'A5', 'E6'], 0.08, { wave: 'marimba', dur: 0.3, vol: 0.6 }) },
+  { id: 'theirturn', group: 'Duels', name: 'Their turn', when: 'Waiting for the other player.', play: () => note('C5', { wave: 'marimba', dur: 0.3, vol: 0.4 }) },
+  { id: 'win', group: 'Duels', name: 'You won the duel', when: 'Final result: you won.', play: () => arp(['C5', 'G5', 'C6', 'E6', 'G6'], 0.09, { wave: 'marimba', dur: 0.5, vol: 0.6 }) },
+  { id: 'lose', group: 'Duels', name: 'You lost the duel', when: 'Final result: you lost. Friendly, not punishing.', play: () => arp(['G5', 'E5', 'C5'], 0.14, { wave: 'marimba', dur: 0.5, vol: 0.5, lp: 2500 }) },
+];
+
+const byId = (id: string) => SOUNDS.find((s) => s.id === id)!.play();
+
 export const sfx = {
-  click: () => tone(660, 0.06, 0, 'triangle', 0.6),
-  correct: () => {
-    tone(784, 0.12, 0, 'sine');
-    tone(1175, 0.18, 0.07, 'sine');
-  },
-  wrong: () => tone(196, 0.22, 0, 'triangle', 0.8),
-  start: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.18, i * 0.09, 'triangle')),
-  join: () => {
-    tone(880, 0.14, 0, 'sine');
-    tone(1320, 0.22, 0.12, 'sine');
-  },
+  click: () => byId('click'),
+  correct: () => byId('correct'),
+  wrong: () => byId('wrong'),
+  start: () => byId('start'),
+  join: () => byId('join'),
   /** Your veto turn starts */
-  yourTurn: () => [659, 880, 1319].forEach((f, i) => tone(f, 0.16, i * 0.08, 'triangle')),
+  yourTurn: () => byId('yourturn'),
   /** Opponent's veto turn starts */
-  theirTurn: () => tone(523, 0.18, 0, 'sine', 0.7),
-  tick: () => tone(1000, 0.05, 0, 'square', 0.25),
-  veto: () => tone(330, 0.16, 0, 'sawtooth', 0.35),
-  finish: () => [784, 659, 784, 1047].forEach((f, i) => tone(f, 0.22, i * 0.11, 'sine')),
+  theirTurn: () => byId('theirturn'),
+  tick: () => byId('tick'),
+  veto: () => byId('veto'),
+  finish: () => byId('finish'),
+  star: () => byId('star'),
+  swoosh: () => byId('swoosh'),
+  drop: () => byId('drop'),
+  timeUp: () => byId('timeup'),
+  newBest: () => byId('newbest'),
+  unlock: () => byId('unlock'),
+  heart: () => byId('heart'),
+  step: () => byId('step'),
+  bossHit: () => byId('bosshit'),
+  bossLaugh: () => byId('bosslaugh'),
+  /** n right in a row: each one a step higher on a pentatonic scale. */
+  streak: (n: number) => {
+    const scale = ['C5', 'D5', 'E5', 'G5', 'A5', 'C6', 'D6', 'E6', 'G6', 'A6'];
+    const top = Math.min(scale.length - 1, Math.max(1, n));
+    note(scale[top - 1], { wave: 'marimba', dur: 0.25, vol: 0.8 });
+    note(scale[top], { wave: 'marimba', at: 0.07, dur: 0.35, vol: 0.9 });
+    if (n >= 5) note(scale[top], { wave: 'bell', at: 0.1, dur: 0.5, vol: 0.25, wet: 0.6 });
+  },
+  countdown: () => {
+    [0, 0.6, 1.2].forEach((at) => note('A4', { wave: 'marimba', at, dur: 0.25, vol: 0.8 }));
+    chord(['A5', 'C#6', 'E6'], { wave: 'brass', at: 1.8, dur: 0.6, vol: 0.5, lp: 3000 });
+    drum(1.8, 120, 0.8);
+  },
+  perfect: () => {
+    drum(0, 130, 0.8);
+    chord(['C5', 'E5', 'G5'], { wave: 'brass', dur: 0.22, vol: 0.55, lp: 3200 });
+    chord(['C5', 'E5', 'G5'], { wave: 'brass', at: 0.18, dur: 0.18, vol: 0.5, lp: 3200 });
+    chord(['F5', 'A5', 'C6'], { wave: 'brass', at: 0.34, dur: 0.2, vol: 0.55, lp: 3400 });
+    chord(['G5', 'C6', 'E6'], { wave: 'brass', at: 0.52, dur: 0.9, vol: 0.65, lp: 3800, wet: 0.5 });
+    drum(0.52, 110, 0.9);
+    arp(['C7', 'E7', 'G7', 'C8'], 0.05, { at: 0.6, wave: 'bell', dur: 0.8, vol: 0.18, wet: 0.7 });
+  },
+  bossAppear: () => {
+    drum(0, 80, 1);
+    drum(0.35, 80, 1);
+    drum(0.55, 95, 1);
+    note('D3', { wave: 'brass', at: 0.75, dur: 1.2, vol: 0.5, lp: 900, attack: 0.15, wet: 0.6 });
+    note('A3', { wave: 'brass', at: 0.75, dur: 1.2, vol: 0.35, lp: 900, attack: 0.15, wet: 0.6 });
+  },
+  victory: () => {
+    [0, 0.15, 0.3].forEach((at) => drum(at, 120, 0.8));
+    chord(['C5', 'E5', 'G5'], { wave: 'brass', at: 0.45, dur: 0.3, vol: 0.55, lp: 3000 });
+    chord(['D5', 'F5', 'A5'], { wave: 'brass', at: 0.75, dur: 0.3, vol: 0.55, lp: 3000 });
+    chord(['E5', 'G5', 'C6'], { wave: 'brass', at: 1.05, dur: 1.4, vol: 0.7, lp: 4000, wet: 0.6 });
+    drum(1.05, 90, 1);
+    arp(['C6', 'E6', 'G6', 'C7', 'E7', 'G7'], 0.07, { at: 1.15, wave: 'bell', dur: 1, vol: 0.2, wet: 0.7 });
+  },
 };
 
 export const isMuted = () => muted;

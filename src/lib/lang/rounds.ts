@@ -8,8 +8,8 @@ export const de: Record<string, string> = {
   "Pick the right answer. Faster answers score more.": "Wähle die richtige Antwort. Je schneller, desto mehr Punkte.",
   'Events appear one at a time. Drag each card onto the timeline (or tap a gap, then "Place it here") where you think it belongs. Once placed, its year is shown to help with the next ones. {points} points for every card in the right place.':
     "Die Ereignisse kommen nacheinander. Zieh jede Karte an die passende Stelle im Zeitstrahl (oder tippe auf eine Lücke und dann auf „Hier ablegen“). Danach siehst du ihr Jahr – das hilft bei den nächsten. {points} Punkte für jede Karte am richtigen Platz.",
-  "Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). Guesses turn green when they are on a shortest route. Up to {points} points per route, minus a little for every extra guess.":
-    "Komm über Land von einem lila Land zum anderen. Tippe die Länder dazwischen ein (Deutsch, Englisch oder Spanisch). Tipps werden grün, wenn sie auf einem kürzesten Weg liegen. Bis zu {points} Punkte pro Route, für jeden zusätzlichen Tipp etwas weniger.",
+  "Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). You only learn at the end which ones were on a fastest route. Up to {points} points per route, minus a little for every extra guess.":
+    "Komm über Land von einem lila Land zum anderen. Tippe die Länder dazwischen ein (Deutsch, Englisch oder Spanisch). Erst am Ende siehst du, welche auf einem schnellsten Weg lagen. Bis zu {points} Punkte pro Route, für jeden zusätzlichen Tipp etwas weniger.",
   "{n} question": "{n} Frage",
   "{n} questions": "{n} Fragen",
   "Put {n} event in order": "Bring {n} Ereignis in die richtige Reihenfolge",
@@ -368,8 +368,8 @@ export const es: Record<string, string> = {
   "Pick the right answer. Faster answers score more.": "Elige la respuesta correcta. Cuanto más rápido, más puntos.",
   'Events appear one at a time. Drag each card onto the timeline (or tap a gap, then "Place it here") where you think it belongs. Once placed, its year is shown to help with the next ones. {points} points for every card in the right place.':
     "Los eventos aparecen uno a uno. Arrastra cada carta a su sitio en la línea del tiempo (o toca un hueco y luego «Colócala aquí»). Una vez colocada, verás su año para ayudarte con las siguientes. {points} puntos por cada carta en su sitio.",
-  "Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). Guesses turn green when they are on a shortest route. Up to {points} points per route, minus a little for every extra guess.":
-    "Ve de un país morado al otro por tierra. Escribe los países que hay entre medias (en español, inglés o alemán). Se ponen en verde si están en una de las rutas más cortas. Hasta {points} puntos por ruta, algo menos por cada intento de más.",
+  "Get from one purple country to the other over land. Type the countries in between (English, German or Spanish). You only learn at the end which ones were on a fastest route. Up to {points} points per route, minus a little for every extra guess.":
+    "Ve de un país morado al otro por tierra. Escribe los países que hay entre medias (en español, inglés o alemán). Solo al final ves cuáles estaban en una ruta más rápida. Hasta {points} puntos por ruta, algo menos por cada intento de más.",
   "{n} question": "{n} pregunta",
   "{n} questions": "{n} preguntas",
   "Put {n} event in order": "Ordena {n} evento",

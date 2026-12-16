@@ -106,7 +106,11 @@ export default function ChoiceRound({ spec, onEnd, onContinue }: Props) {
     if (picked !== null || result) return;
     setPicked(choice);
     const ok = choice === q.answer;
-    if (ok) sfx.correct();
+    // Right answers in a row climb in pitch
+    let run = 0;
+    for (let k = answers.length - 1; k >= 0 && answers[k]; k--) run++;
+    if (ok) (run >= 2 ? sfx.streak(run + 1) : sfx.correct());
+    else if (choice === -1) sfx.timeUp();
     else sfx.wrong();
     // Sudden death: every answer in a row is worth a bit more. Blitz: flat points, speed is the volume.
     const gained = !ok ? 0 : mode === 'sudden' ? 100 + 10 * streak : mode === 'blitz' ? 100 : 50 + Math.round((50 * leftNow) / spec.perQuestion);
