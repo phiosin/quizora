@@ -3458,3 +3458,93 @@ h2 {
 .gameover-pct {
   margin-top: 8px;
 }
+
+/* After a game: the way to the boss */
+.boss-progress {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+  text-align: left;
+}
+.bp-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bp-head .hand {
+  font-family: var(--hand);
+  font-size: 20px;
+  color: var(--gold);
+}
+.bp-trail {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 2px;
+  background-image: linear-gradient(90deg, var(--gold-soft) 50%, transparent 50%);
+  background-size: 10px 2px;
+  background-repeat: repeat-x;
+  background-position: 0 50%;
+}
+.bp-stop {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--card2);
+  border: 2px solid var(--teal);
+  color: var(--yellow);
+  font-size: 13px;
+}
+.bp-stop.empty {
+  border-color: var(--line);
+  color: var(--muted);
+}
+.bp-stop.new {
+  border-color: var(--gold);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--gold) 55%, transparent);
+  animation: bp-stamp 0.55s cubic-bezier(0.2, 1.6, 0.4, 1) 0.2s backwards;
+}
+.bp-stop.ghost {
+  width: 26px;
+  height: 26px;
+  border: 2px dashed var(--line);
+  background: var(--bg2);
+}
+.bp-more {
+  color: var(--muted);
+  font-weight: 800;
+}
+.bp-boss {
+  margin-left: auto;
+  flex: none;
+  border-radius: 50%;
+  padding: 2px;
+  border: 2px solid var(--line);
+  background: var(--bg2);
+  filter: grayscale(0.6);
+  opacity: 0.85;
+}
+.bp-boss.ready {
+  filter: none;
+  opacity: 1;
+  border-color: var(--pink);
+  animation: jp-pulse 1.6s ease-in-out infinite;
+}
+.bp-bar > div {
+  transition: width 1s cubic-bezier(0.3, 0.9, 0.3, 1);
+}
+.bp-text {
+  font-weight: 700;
+  color: var(--text, #fff);
+  font-size: 0.95rem;
+}
+@keyframes bp-stamp {
+  from { transform: scale(2.2) rotate(-12deg); opacity: 0; }
+}

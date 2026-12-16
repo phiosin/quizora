@@ -9,8 +9,8 @@ import type { Level, RoundResult, RoundSpec } from '../lib/types';
 import RoundPlayer from '../rounds/RoundPlayer';
 import FinishScreen from '../components/FinishScreen';
 import { addSoloScore } from '../lib/finish';
-import JourneyPath, { BossCard } from '../components/JourneyPath';
-import { addGameStars, bossReady, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
+import JourneyPath, { BossCard, BossProgress } from '../components/JourneyPath';
+import { addGameStars, allBeaten, bossReady, buildJourneyArcade, currentLevel, loadJourney, pctOfMax, STAR_GOAL } from '../lib/journey';
 import { Logo } from './Home';
 
 export const LEVEL_BLURB: Record<Level, string> = {
@@ -194,16 +194,20 @@ export default function Arcade() {
 
   useEffect(() => saveRun(run), [run]);
 
-  const start = async () => {
+  /** Builds a game. `same`: the settings of the game just played (the "Next game" button). */
+  const start = async (same?: { theme: string | null; veto: string | null; sound: boolean }) => {
+    const theme_ = same ? same.theme : theme;
+    const veto_ = same ? same.veto : veto;
+    const sound_ = same ? same.sound : sound;
     setBusy(true);
     setErr('');
     try {
-      const v = theme ? null : veto;
+      const v = theme_ ? null : veto_;
       // One way to progress: the Arcade is always played at your Journey level
       const lv = currentLevel(journey);
-      const rounds = await buildJourneyArcade(lv, v ? [v] : [], theme ?? undefined, sound);
+      const rounds = await buildJourneyArcade(lv, v ? [v] : [], theme_ ?? undefined, sound_);
       sfx.start();
-      setRun({ level: lv, vetoed: v, theme: theme ?? undefined, sound, rounds, results: rounds.map(() => null), startedAt: Date.now() });
+      setRun({ level: lv, vetoed: v, theme: theme_ ?? undefined, sound: sound_, rounds, results: rounds.map(() => null), startedAt: Date.now() });
       setNewBest(false);
       setStep('hub');
     } catch (e) {
@@ -259,6 +263,11 @@ export default function Arcade() {
       setVeto(null);
       setStep('setup');
     };
+    // Straight into the next game with the same theme, veto and sound
+    const nextGame = () => {
+      setFinish(false);
+      void start({ theme: run.theme ?? null, veto: run.vetoed, sound: !!run.sound });
+    };
     if (done && finish)
       return (
         <FinishScreen
@@ -275,11 +284,11 @@ export default function Arcade() {
           solo
           newBest={newBest}
           pct={pctOfMax(total, run.rounds)}
-          againLabel={t('🔁 Play again')}
-          onAgain={again}
+          againLabel={busy ? t('Building your game…') : t('▶ Next game')}
+          onAgain={nextGame}
           onClose={() => setFinish(false)}
         >
-          <JourneyGain run={run} ready={bossReady(journey) && run.level === currentLevel(journey)} have={journey.stars[currentLevel(journey)] ?? 0} />
+          <JourneyGain run={run} ready={bossReady(journey) && run.level === currentLevel(journey)} />
         </FinishScreen>
       );
     return (
@@ -303,19 +312,20 @@ export default function Arcade() {
           {done && <MaxShare pct={pctOfMax(total, run.rounds)} />}
           {done && <ScoreShare score={total} best={best[run.level]} />}
         </div>
+        {done && run.stars && !allBeaten(journey) && (
+          <div className="card">
+            <BossProgress j={journey} level={run.level} gained={0} />
+          </div>
+        )}
         {done && bossReady(journey) && run.level === currentLevel(journey) && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
         <RoundList rounds={run.rounds} results={run.results} next={next} onPlay={setPlaying} />
         {done ? (
           <div className="row-gap">
-            <button
-              className="btn primary wide big"
-              onClick={() => {
-                setRun(null);
-                setVeto(null);
-                setStep('setup');
-              }}
-            >
-              {t('🔁 Play again')}
+            <button className="btn primary wide big" disabled={busy} data-sfx="off" onClick={nextGame}>
+              {busy ? t('Building your game…') : t('▶ Next game')}
+            </button>
+            <button className="link center" onClick={again}>
+              {t('Change theme or veto')}
             </button>
             <button className="link center" onClick={() => setFinish(true)}>
               {t('🏁 Show the summary')}
@@ -409,7 +419,7 @@ export default function Arcade() {
         <p className="muted">{t('One round is a trivia mix. Tap the topic you are worst at: no questions will come from it.')}</p>
         <VetoPicker value={veto} onChange={setVeto} disabled={busy} />
         {err && <p className="error">{err}</p>}
-        <button className="btn primary wide big sticky-cta" disabled={busy} onClick={start} data-sfx="off">
+        <button className="btn primary wide big sticky-cta" disabled={busy} onClick={() => void start()} data-sfx="off">
           {busy ? t('Building your game…') : veto ? t('Veto {topic} & start', { topic: catById(veto).name }) : t('Start without a veto')}
         </button>
       </div>
@@ -447,25 +457,14 @@ export default function Arcade() {
 }
 
 /** Under the finish screen's total: the stars this game earned, and the boss if it's been summoned. */
-function JourneyGain({ run, ready, have }: { run: SoloRun; ready: boolean; have: number }) {
+function JourneyGain({ run, ready }: { run: SoloRun; ready: boolean }) {
   const gained = (run.stars ?? []).reduce((s, x) => s + x, 0);
-  if (!run.stars) return null;
+  const j = loadJourney();
+  if (!run.stars || allBeaten(j)) return null;
   return (
     <>
-      {run.stars.length > 0 && (
-        <div className="journey-gain">
-          {gained > 0
-            ? t('+{n} ⭐ for your Journey', { n: gained })
-            : run.level < currentLevel(loadJourney())
-              ? t('No stars here: only rounds at your current level earn them.')
-              : t('No stars this time. Next game!')}
-          {!ready && gained > 0 && (
-            <div className="star-bar">
-              <div style={{ width: `${Math.min(100, (have / STAR_GOAL) * 100)}%` }} />
-            </div>
-          )}
-        </div>
-      )}
+      <div className="journey-gain">{gained > 0 ? t('+{n} ⭐ for your Journey', { n: gained }) : t('No stars this time. Next game!')}</div>
+      <BossProgress j={j} level={run.level} gained={gained} />
       {ready && <BossCard level={run.level} onChallenge={() => go('/boss')} />}
     </>
   );

@@ -1,5 +1,12 @@
 /** UI texts (screens), keyed by the English text. Placeholders like {n} must be kept. */
 export const de: Record<string, string> = {
+  "Game {n} on the way to the boss": "Spiel {n} auf dem Weg zum Boss",
+  "{boss} is waiting for you!": "{boss} wartet auf dich!",
+  "1 more star to {boss}: one good game could do it": "Noch 1 Stern bis {boss}: ein gutes Spiel kann reichen",
+  "{n} more stars to {boss}: one good game could do it": "Noch {n} Sterne bis {boss}: ein gutes Spiel kann reichen",
+  "{n} more stars to {boss}: about {g} more games": "Noch {n} Sterne bis {boss}: etwa {g} Spiele",
+  "▶ Next game": "▶ Nächstes Spiel",
+  "Change theme or veto": "Thema oder Veto ändern",
   "You play at {level}": "Du spielst auf {level}",
   "Beat the boss to move up a level.": "Besiege den Boss, um eine Stufe aufzusteigen.",
   "Everything is fine": "Alles ist okay",
@@ -244,6 +251,13 @@ export const de: Record<string, string> = {
 };
 
 export const es: Record<string, string> = {
+  "Game {n} on the way to the boss": "Partida {n} camino al jefe",
+  "{boss} is waiting for you!": "¡{boss} te está esperando!",
+  "1 more star to {boss}: one good game could do it": "Falta 1 estrella para {boss}: una buena partida puede bastar",
+  "{n} more stars to {boss}: one good game could do it": "Faltan {n} estrellas para {boss}: una buena partida puede bastar",
+  "{n} more stars to {boss}: about {g} more games": "Faltan {n} estrellas para {boss}: unas {g} partidas más",
+  "▶ Next game": "▶ Siguiente partida",
+  "Change theme or veto": "Cambiar tema o veto",
   "You play at {level}": "Juegas en {level}",
   "Beat the boss to move up a level.": "Vence al jefe para subir de nivel.",
   "Everything is fine": "Todo me vale",

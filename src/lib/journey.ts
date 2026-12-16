@@ -172,6 +172,8 @@ export interface JourneyState {
   losses: Partial<Record<Level, number>>;
   /** Journey games played per level (new games come up more in the first few). */
   played: Partial<Record<Level, number>>;
+  /** Stars per game on each level, oldest first (for the way-to-the-boss summary). */
+  log?: Partial<Record<Level, number[]>>;
   /** Games of the last arcade, so the next one varies. */
   last?: GameKey[];
   /** Hearts left in this run: losing to a boss costs one; at zero the run is over. */
@@ -273,6 +275,7 @@ export function addGameStars(level: Level, results: (RoundResult | null)[]): num
   if (counts) {
     j.stars[level] = (j.stars[level] ?? 0) + per.reduce((s, x) => s + x, 0);
     j.played[level] = (j.played[level] ?? 0) + 1;
+    j.log = { ...j.log, [level]: [...(j.log?.[level] ?? []), per.reduce((s, x) => s + x, 0)] };
     saveJourney(j);
   }
   return per;
@@ -479,7 +482,7 @@ export function recordBoss(level: Level, won: boolean): { runOver: boolean; hear
     j.hearts -= 1;
     if (j.hearts <= 0) {
       runOver = true;
-      Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, last: undefined, hearts: HEARTS, run: j.run + 1 });
+      Object.assign(j, { lastRun: { run: j.run, reached: level }, beaten: [], stars: {}, losses: {}, played: {}, log: {}, last: undefined, hearts: HEARTS, run: j.run + 1 });
     }
   }
   saveJourney(j);
